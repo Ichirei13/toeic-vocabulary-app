@@ -1,0 +1,228 @@
+[
+ {
+  "id": 2063,
+  "exp": "▶ promise は to 不定詞をとる\n空所直前 promised に注目です。約束する内容は「これから～すること」という未来志向なので、promise to ～ の形になります。\n\n和訳: 先生は午後に生徒たちを図書館に連れていく約束をした。",
+  "th_title": "promise は to 不定詞をとる",
+  "rule": {
+   "number": 83,
+   "title": "promise は to 不定詞をとる",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "The teacher promised ------- the students to the library in the afternoon."
+ },
+ {
+  "id": 2064,
+  "exp": "▶ offer の後ろは…\n空所直前 offered に注目です。offer は「これから～することを申し出る」という未来志向の動詞なので、offer to ～ の形になります。\n【補足】暗記不要。動詞の意味から「to をとる」と判断可能!\n\n和訳: ガブリエルは今週末に私の家の屋根の修理を手伝ってくれると申し出てくれた。",
+  "th_title": "offer の後ろは…",
+  "rule": {
+   "number": 84,
+   "title": "offer の後ろは…",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "Gabriel offered ------- me fix my roof this weekend."
+ },
+ {
+  "id": 2065,
+  "exp": "▶ manage は「積極的」なイメージ\n空所直後 to ～ をとる動詞を選びます。manage to ～「何とか～する」の形になります。manage は訳語でしか説明されませんが、実は succeed と同じ意味を持ち、積極的イメージから to をとるのです。succeed は自動詞なので succeed in -ing「～することに成功する」の形で使います。\n【補足】「manage と succeed の形の判別」は定番問題。\n\n和訳: A：先週マラソンを走ったんだよね？　どうだった？　B：悪くはなかったけど、昨年の記録を超えることができなかったんだ。",
+  "th_title": "manage は「積極的」なイメージ",
+  "rule": {
+   "number": 85,
+   "title": "manage は「積極的」なイメージ",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "A: You ran in the marathon last weekend, didn't you? How did you do?\nB: Not bad, but I didn't ------- to beat the time I ran last year."
+ },
+ {
+  "id": 2066,
+  "exp": "▶ pretend は「単発」のイメージ\n空所直前 pretended に注目です。pretend to ～「～のふりをする」の形になります (今回は to ～ の否定形 not to ～ になっています)。pretend は「(今回だけ) ～のふりをする」という「単発」イメージなので to ～ をとります。ちなみに、not の位置は UNIT 2 で扱います。\n【補足】単発イメージの代表格は happen。\n\n和訳: アンは道でジョンのそばを通り過ぎたとき、彼のことが見えていないふりをした。",
+  "th_title": "pretend は「単発」のイメージ",
+  "rule": {
+   "number": 86,
+   "title": "pretend は「単発」のイメージ",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "Ann pretended ------- John when she passed him on the street."
+ },
+ {
+  "id": 2067,
+  "exp": "▶ mean は未来志向の動詞\nmean to ～「～しようとする」の形です。「これから～する」という未来志向の動詞なので to 不定詞をとるわけです。\n【補足】mean -ing なら「～という意味だ」\n\n和訳: もし雨が降っても、私たちは明日の野球の試合に行くつもりだ。",
+  "th_title": "mean は未来志向の動詞",
+  "rule": {
+   "number": 87,
+   "title": "mean は未来志向の動詞",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "Even if it rains, we mean ------- to the baseball game tomorrow."
+ },
+ {
+  "id": 2068,
+  "exp": "▶ be to 構文\nare to が「be to 構文」になっています。まずは「～することになっている」という意味を考えるわけですが、「試験結果は明日発表されることになっている」で十分ですね。強いて区別すれば「予定」ということになりますが、そんな区別は不要ですよね。Ⓑは is がアウト、ⒸとⒹは能動になっているのが変です。\n【補足】be to は「～することになっている」でOK!\n\n和訳: 試験の結果は明日発表されることになっている。",
+  "th_title": "be to 構文",
+  "rule": {
+   "number": 88,
+   "title": "be to 構文",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "The results of the exam ------- tomorrow."
+ },
+ {
+  "id": 2069,
+  "exp": "▶ 「最初に〜する人」を表すには?\nthe first woman to be elected で「選ばれた初めての女性」となります。to ～ は形容詞的用法で直前の the first woman を修飾しています (the first woman と to ～ が「SV の関係」になっています)。\n\n和訳: 作家のバーバラ・タックマンは、芸術科学アカデミーの理事長に選ばれた初めての女性だった。",
+  "th_title": "「最初に〜する人」を表すには?",
+  "rule": {
+   "number": 89,
+   "title": "「最初に〜する人」を表すには?",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "Writer Barbara Tuchman was the first woman ------- president of the Academy of Arts and Sciences."
+ },
+ {
+  "id": 2070,
+  "exp": "▶ 「〜する能力」を表すには?\n空所直後の to と相性がよい名詞を選びます。ability to ～「～する能力」で、to ～ が ability を修飾していますが、be able to ～ の able が名詞 ability になっても、「後ろに to がくるのは同じ」というイメージのほうがわかりやすいと思います。\n【補足】ability to ～「～する能力」は英作文で頻出!\n\n和訳: 科学者たちは iPS 細胞が、体内の任意の成熟細胞に分化する力を持っていることを発見した。",
+  "th_title": "「〜する能力」を表すには?",
+  "rule": {
+   "number": 90,
+   "title": "「〜する能力」を表すには?",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "Scientists found that an iPS cell had the ------- to develop into any adult cell in the body."
+ },
+ {
+  "id": 2071,
+  "exp": "▶ 結果用法で出る決まり文句\nSV, only to ～「SV だが、結局～しただけだった」という、副詞的用法の「結果」になります。直訳は「ただもう一度失敗するためだけに (only to)、ベストを尽くした」です。\n【補足】only の前に「コンマ」はないことも多い!\n\n和訳: ミゲルは最善を尽くしたが、また失敗した。",
+  "th_title": "結果用法で出る決まり文句",
+  "rule": {
+   "number": 91,
+   "title": "結果用法で出る決まり文句",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "Miguel did his best, ------- to fail again."
+ },
+ {
+  "id": 2072,
+  "exp": "▶ glad に注目\nI'm very glad to ～ で副詞的用法の「(感情の) 原因」になります。“(glad などの) 感情表現+to ～”で「～して…だ」となります。「～したことが原因でうれしい」という意味です。\n\n和訳: 私はここであなたに会えてとてもうれしい。",
+  "th_title": "glad に注目",
+  "rule": {
+   "number": 92,
+   "title": "glad に注目",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "I'm very glad ------- you here."
+ },
+ {
+  "id": 2355,
+  "b": "polaris2",
+  "ch": 2,
+  "ch_title": "仮定法・不定詞・動名詞",
+  "th_title": "「何か書くもの」をどう表す?",
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、語を並べ替えなさい（頭文字が w の語を 1 語補う問題。補う語 with も語群に入れてあります）。\nペンをなくしてしまったので、何か書くものを貸してくださいませんか。\n[　　　　　　　　　　　　　　　　　　　　]?",
+  "tokens": [
+   "as",
+   "could",
+   "I",
+   "lend",
+   "lost",
+   "me",
+   "my",
+   "pen,",
+   "please",
+   "something",
+   "to",
+   "write",
+   "you",
+   "with"
+  ],
+  "ans": [
+   "As",
+   "I",
+   "lost",
+   "my",
+   "pen,",
+   "could",
+   "you",
+   "please",
+   "lend",
+   "me",
+   "something",
+   "to",
+   "write",
+   "with"
+  ],
+  "exp": "▶ 「何か書くもの」をどう表す?\n全体は“As sv, SV”「sv なので、SV だ」となります。ポイントは「何か書くもの」で、something to write with とします。もともとは write with something という形を土台にしている「VO の関係」です。with は「道具 (～を使って)」です。ちなみに、「何か書くもの」が紙などの場合は something to write on です。\n【補足】本のとおり頭文字 w の 1 語 (with) を補うので、語群に with を入れてある。\n\n正解: As I lost my pen, could you please lend me something to write with",
+  "rule": {
+   "number": 93,
+   "title": "「何か書くもの」をどう表す?",
+   "category": "仮定法・不定詞・動名詞"
+  }
+ },
+ {
+  "id": 2073,
+  "th_title": "「…すぎて〜できない」を表すには?",
+  "rule": {
+   "number": 94,
+   "title": "「…すぎて〜できない」を表すには?",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\nマーケティング部門には情報が少なすぎて、その新製品を販売すべきかどうかを決定できなかった。\nThe marketing department [　　　　　　　　　　　　] decision on whether or not they should sell the new product.",
+  "tokens": [
+   "a",
+   "had",
+   "information",
+   "little",
+   "make",
+   "to",
+   "too"
+  ],
+  "ans": [
+   "had",
+   "too",
+   "little",
+   "information",
+   "to",
+   "make",
+   "a"
+  ],
+  "exp": "▶ 「…すぎて〜できない」を表すには?\n日本文「情報が少なすぎて、～決定できなかった」から too ... to ～ の形にすればOKです。little information の前に too を入れて「～するには少なすぎる情報 (を持っている)」とします。make a decision「決定を下す」という熟語です。\n【補足】on は「意識の接触 (～について)」\n\n正解: had too little information to make a"
+ },
+ {
+  "id": 2074,
+  "th_title": "fail doing => fail to do",
+  "rule": {
+   "number": 95,
+   "title": "fail doing => fail to do",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "Make sure that you Ⓐ<u>fill out</u> the application form and submit it Ⓑ<u>by</u> Monday morning. If you Ⓒ<u>fail doing</u> so, you Ⓓ<u>will</u> not be able to get a parking permit.",
+  "c": [
+   "fill out",
+   "by",
+   "fail doing",
+   "will"
+  ],
+  "a": 2,
+  "fix": "fail to do",
+  "exp": "▶「これから〜しない」という fail to 〜\nfail doing を、fail to ～「～しない」の形に直します。fail は「否定的」なイメージですが、「未来志向」なので to をとります。「これから～しない」ということです。意味は「～しない」です (「～に失敗する」は fail in ～)。\n【補足】fail to ～ と fail in ～ を区別しよう。\n\n和訳: 申請書はすべて埋め、月曜の朝までに提出するようにしてください。それらの点において不備があった場合、駐車許可は得られません。"
+ },
+ {
+  "id": 2075,
+  "th_title": "live celebrating => live to celebrate",
+  "rule": {
+   "number": 96,
+   "title": "live celebrating => live to celebrate",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "A girl Ⓐ<u>born in Japan today</u> will probably Ⓑ<u>live celebrating</u> her 86th birthday, the longest life expectancy Ⓒ<u>anywhere in the world</u>, according to the annual health report Ⓓ<u>released by</u> the World Health Organization today.",
+  "c": [
+   "born in Japan today",
+   "live celebrating",
+   "anywhere in the world",
+   "released by"
+  ],
+  "a": 1,
+  "fix": "live to celebrate",
+  "exp": "▶ live (無意志動詞) の後ろの形は?\nlive celebrating に注目です。live to ～「生きて、(その結果) ～する」という形に直します。副詞的用法の「結果」ですが、これは“無意志動詞 (live など)+to ～”の形をとります。\n【補足】live to ～「～まで生きる」と訳すことが多い。\n\n和訳: 今日日本で生まれた女の子はきっと86歳の誕生日を迎えるまで生きるだろう。それは今日の WHO の健康に関する年次報告によると世界のどこよりも長い寿命である。"
+ }
+]
