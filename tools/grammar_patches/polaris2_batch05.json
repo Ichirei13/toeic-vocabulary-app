@@ -1,0 +1,100 @@
+[
+ {
+  "id": 2030,
+  "exp": "▶ 「〜だったにちがいない」を表すには?\nmust have p.p.「～だったにちがいない」の形にします。Ⓓwould have happened だと仮定法「起きただろうに (実際は起きなかった)」になってしまいます。Ⓐcould have happened は仮定法以外に「～した可能性がある」にもなりますが、「救急車が来ている」から考えると、弱気すぎる発言になってしまいます。\n【補足】選択肢ⒶとⒹのことも考えられれば上級者!\n\n和訳: 救急車が来るよ！　近くで何かあったにちがいない。",
+  "th_title": "「〜だったにちがいない」を表すには?",
+  "rule": {
+   "number": 36,
+   "title": "「〜だったにちがいない」を表すには?",
+   "category": "時制・助動詞"
+  },
+  "q": "There's an ambulance coming! Something ------- have happened in the neighborhood."
+ },
+ {
+  "id": 2031,
+  "exp": "▶ 「後悔」を表すには?\n空所直後 have mentioned から“助動詞 have p.p.”の形です。「もっと早く言わなくてごめん」＝「もっと早く言うべきだったのに」という、「過去への後悔」と考え、should have p.p. の形にします。Ⓐought は ought to have mentioned の形です。\n\n和訳: もっと早く言わなくてごめんね。＝もっと早く言っておくべきだったね。",
+  "th_title": "「後悔」を表すには?",
+  "rule": {
+   "number": 37,
+   "title": "「後悔」を表すには?",
+   "category": "時制・助動詞"
+  },
+  "q": "I am sorry I didn't mention it earlier.\n= I ------- have mentioned it earlier."
+ },
+ {
+  "id": 2032,
+  "exp": "▶ 「イヤミ」を表すには?\n2文目 It's worth a fortune「値打ちがある」から、「売るべきではなかったのに」と考えます。should not have p.p.「～すべきではなかったのに」です (この問題では not の代わりに never が使われています)。\n【補足】否定文のときは確実に「後悔・イヤミ」\n\n和訳: あの漫画売らないほうがよかったのに！　今すごく値打ちがあるんだよ！",
+  "th_title": "「イヤミ」を表すには?",
+  "rule": {
+   "number": 38,
+   "title": "「イヤミ」を表すには?",
+   "category": "時制・助動詞"
+  },
+  "q": "You ------- never have sold that comic book! It's worth a fortune now!",
+  "c": [
+   "could",
+   "would",
+   "should",
+   "might"
+  ]
+ },
+ {
+  "id": 2033,
+  "exp": "▶ might have p.p.\nThey は (1文目) his books です。「本は送られる」という受動関係なので、Ⓒhave been sent「送られた」が正解です。might have p.p. = may have p.p.「～だったかもしれない」です。\n\n和訳: ジェイソンはまだ本を受け取っていない。間違った住所に送られてしまったのかもしれない。",
+  "th_title": "might have p.p.",
+  "rule": {
+   "number": 39,
+   "title": "might have p.p.",
+   "category": "時制・助動詞"
+  },
+  "q": "Jason hasn't received his books yet. They might ------- to the wrong address."
+ },
+ {
+  "id": 2034,
+  "exp": "▶ may well の「推量」の意味\nmay well「すごく～かもしれない」➡「きっと～だろう」となります。may well は「～するのももっともだ」ばかり強調されますが、今回のように「きっと～だろう」のほうが難関大では出ます。ほかの選択肢の形は無視して OK です。\n\n和訳: サッカーはおそらく世界で一番人気があるスポーツだが、アメリカでは野球のほうが人気がある。",
+  "th_title": "may well の「推量」の意味",
+  "rule": {
+   "number": 40,
+   "title": "may well の「推量」の意味",
+   "category": "時制・助動詞"
+  },
+  "q": "Soccer ------- be the world's most popular sport; however, baseball is more popular in the US."
+ },
+ {
+  "id": 2035,
+  "exp": "▶ had better は助動詞扱い\nhad better は「助動詞扱い」で、直後に原形がきます。had better は「～したほうがよい」と訳されることが多いのですが、実際には「～しないと知らないよ」という「命令・脅迫」のニュアンスを持つこともあります。\n\n和訳: 旅行者は、休暇シーズンに飛行機で旅行に行きたいなら早いうちに予約をしたほうがいい (そうしないと後で大変だよ)。",
+  "th_title": "had better は助動詞扱い",
+  "rule": {
+   "number": 41,
+   "title": "had better は助動詞扱い",
+   "category": "時制・助動詞"
+  },
+  "q": "Travelers ------- their reservations early if they want to fly during the holiday seasons."
+ },
+ {
+  "id": 2036,
+  "exp": "▶ not の位置は?\n“had better not 原形”の形にします。意味は「～しないほうがよい」となります。ちなみに、company は「いっしょにいること・つきあい」です。大学生の言う「コンパ (company)」とは「みんなでいっしょにいる (いっしょに飲み食いする) こと」が本来の意味です。\n\n和訳: 彼とは付き合わないほうがいいよ。",
+  "th_title": "not の位置は?",
+  "rule": {
+   "number": 42,
+   "title": "not の位置は?",
+   "category": "時制・助動詞"
+  }
+ },
+ {
+  "id": 2037,
+  "exp": "▶ 助動詞の need\n助動詞 need を使って、“need not 原形”の形にします。空所直後に原形 worry があるので、Ⓐaren't、Ⓑhaven't はアウト、Ⓓwouldn't「どうしても～しなかった (過去の拒絶)」は文脈と合いません。\n【補足】助動詞 need は否定文・疑問文でだけ使う。\n\n和訳: 君はそんなに心配する必要はないよ。彼女はきっと大丈夫だよ！",
+  "th_title": "助動詞の need",
+  "rule": {
+   "number": 43,
+   "title": "助動詞の need",
+   "category": "時制・助動詞"
+  },
+  "c": [
+   "aren't",
+   "haven't",
+   "needn't",
+   "wouldn't"
+  ]
+ }
+]

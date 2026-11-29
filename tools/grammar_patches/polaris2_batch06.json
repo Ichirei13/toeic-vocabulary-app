@@ -1,0 +1,184 @@
+[
+ {
+  "id": 2341,
+  "b": "polaris2",
+  "ch": 1,
+  "ch_title": "時制・助動詞",
+  "th_title": "「〜したに違いない」を表すには?",
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n彼女は、車のドアの鍵をかけ忘れたに違いない。\n[　　　　　　　　　　].",
+  "tokens": [
+   "must",
+   "door",
+   "car",
+   "left",
+   "the",
+   "unlocked",
+   "she",
+   "have"
+  ],
+  "ans": [
+   "She",
+   "must",
+   "have",
+   "left",
+   "the",
+   "car",
+   "door",
+   "unlocked"
+  ],
+  "exp": "▶ 「〜したに違いない」を表すには?\n日本文「かけ忘れたに違いない」から must have p.p. を作ります。今回は“leave OC”の形を使って、left the car door unlocked とします (この leave OC は頻出表現で、260ページでまとめます)。最初は must have unlocked と書いてしまっても left が余るので、そこで発想を変えられれば解けますね。\n【補足】leave the door unlocked「ドアの鍵をかけ忘れたままにする」\n\n正解: She must have left the car door unlocked",
+  "rule": {
+   "number": 44,
+   "title": "「〜したに違いない」を表すには?",
+   "category": "時制・助動詞"
+  }
+ },
+ {
+  "id": 2342,
+  "b": "polaris2",
+  "ch": 1,
+  "ch_title": "時制・助動詞",
+  "th_title": "be => have been",
+  "v": [],
+  "q": "The man you Ⓐ<u>met</u> last week can’t Ⓑ<u>be</u> Bill Ⓒ<u>because</u> he was Ⓓ<u>travelling</u> in China.",
+  "c": [
+   "met",
+   "be",
+   "because",
+   "travelling"
+  ],
+  "a": 1,
+  "fix": "have been",
+  "exp": "▶ can't be は「今の予想」\nlast week や was から「過去」の話ですが、can't be「はずがない」のままだと「今の予想」になってしまうので、「過去への予想」を表す can't have p.p.「～だったはずがない」に直します。\n\n和訳: あなたが先週会った人はビルだったはずがない。なぜなら、彼は中国に旅行していたのだから。",
+  "rule": {
+   "number": 45,
+   "title": "be => have been",
+   "category": "時制・助動詞"
+  }
+ },
+ {
+  "id": 2343,
+  "b": "polaris2",
+  "ch": 1,
+  "ch_title": "時制・助動詞",
+  "th_title": "had better not でいいのか?",
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n風邪をひかないように気をつけたほうがいい。\nYou [　　　　　　　　　　] catch cold.",
+  "tokens": [
+   "be",
+   "to",
+   "better",
+   "not",
+   "careful",
+   "had"
+  ],
+  "ans": [
+   "had",
+   "better",
+   "be",
+   "careful",
+   "not",
+   "to"
+  ],
+  "exp": "▶ had better not でいいのか?\n日本文「風邪をひかないように」は not to catch cold です (to ～ の否定形は not to ～ です)。選択肢を見て、つい had better not be careful にしてしまったかもしれませんが、「注意しないほうがいい」となってしまいます。こういったミスを克服することで、確実にレベルが上がっていきますよ。\n\n正解: had better be careful not to",
+  "rule": {
+   "number": 46,
+   "title": "had better not でいいのか?",
+   "category": "時制・助動詞"
+  }
+ },
+ {
+  "id": 2344,
+  "b": "polaris2",
+  "ch": 1,
+  "ch_title": "時制・助動詞",
+  "th_title": "cannot を使った熟語",
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n車を運転するときには注意しすぎることはない。\nYou [　　　　　　　　　　　　　　].",
+  "tokens": [
+   "be",
+   "drive",
+   "you",
+   "cannot",
+   "a car",
+   "too",
+   "when",
+   "careful"
+  ],
+  "ans": [
+   "cannot",
+   "be",
+   "too",
+   "careful",
+   "when",
+   "you",
+   "drive",
+   "a car"
+  ],
+  "exp": "▶ cannot を使った熟語\ncannot[can't] ～ too ... で「いくら…してもしすぎることはない」という熟語です。too は「あまりに～すぎる」で、直訳は「あまりに注意しすぎることはありえない」です。\n\n正解: cannot be too careful when you drive a car",
+  "rule": {
+   "number": 47,
+   "title": "cannot を使った熟語",
+   "category": "時制・助動詞"
+  }
+ },
+ {
+  "id": 2345,
+  "b": "polaris2",
+  "ch": 1,
+  "ch_title": "時制・助動詞",
+  "th_title": "助動詞の過去形に反応しよう",
+  "v": [],
+  "q": "I would study more if I ------- more time.",
+  "c": [
+   "had",
+   "have had",
+   "will have",
+   "would have"
+  ],
+  "a": 0,
+  "exp": "▶ 助動詞の過去形に反応しよう\nI would study more から、「仮定法過去」の公式通り、“if s 過去形”にします。正解の had は一般動詞 have の過去形です (had p.p. と混同しないように注意してください)。\n【補足】過去形 had を使って、had p.p. と混乱させる問題。\n\n和訳: もっと時間があればもっと勉強するのになあ。",
+  "rule": {
+   "number": 48,
+   "title": "助動詞の過去形に反応しよう",
+   "category": "時制・助動詞"
+  }
+ },
+ {
+  "id": 2038,
+  "exp": "▶ 仮定法過去完了の公式\nIf this regulation had been implemented から、「仮定法過去完了」の公式通り、主節を“S would have p.p.”にします。implement「施行する」は、法学部受験者はぜひ押さえたい単語です (この問題は法学部で出ています)。\n【補足】単語を難しくして、公式に気づきにくくしているだけ。\n\n和訳: もしこの規制がもっと早くに施行されていたら、かなり違っていただろう。",
+  "th_title": "仮定法過去完了の公式",
+  "rule": {
+   "number": 49,
+   "title": "仮定法過去完了の公式",
+   "category": "時制・助動詞"
+  },
+  "q": "If this regulation had been implemented earlier, it ------- made a huge difference."
+ },
+ {
+  "id": 2039,
+  "exp": "▶ 仮定法過去完了+仮定法過去\nIf she had not taken over ～ から、「仮定法過去完了」の公式かと思いきや、文末に now があります。前半が仮定法過去完了、後半が仮定法過去という「混合文」なので、Ⓓwould be が正解です。\n\n和訳: スーはジョンと結婚しなかったことを後悔している。もしスーが父親の仕事を継いでいなかったら、彼女は今頃彼と幸せな生活を送っているだろうに。",
+  "th_title": "仮定法過去完了+仮定法過去",
+  "rule": {
+   "number": 50,
+   "title": "仮定法過去完了+仮定法過去",
+   "category": "時制・助動詞"
+  },
+  "q": "Sue regrets not having married John. If she had not taken over her father's business, Sue ------- leading a happy life with him now."
+ },
+ {
+  "id": 2040,
+  "exp": "▶ 仮定法の目印は?\nshe would not be ～ から、仮定法過去の公式を考え、ついⒶdid not leave を選んでしまいそうですが、if 節には yesterday があります。これも混合文です。このように、難関大では if 節の中が問われる珍しいパターンも出ます。\n\n和訳: もし彼女が昨日そこを発っていなければ、彼女は今ここにいないだろう。",
+  "th_title": "仮定法の目印は?",
+  "rule": {
+   "number": 51,
+   "title": "仮定法の目印は?",
+   "category": "時制・助動詞"
+  },
+  "q": "If she ------- there yesterday, she would not be here now."
+ }
+]
