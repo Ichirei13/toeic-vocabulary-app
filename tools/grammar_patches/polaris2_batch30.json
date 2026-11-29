@@ -1,0 +1,125 @@
+[
+ {
+  "id": 2389,
+  "b": "polaris2",
+  "ch": 5,
+  "ch_title": "語法・名詞・代名詞",
+  "th_title": "convenient の特徴は?",
+  "v": [],
+  "q": "正しい英文を1つ選びなさい。",
+  "c": [
+   "Could you call me back whether it is not convenient for you to talk now?",
+   "Could you call me back if you are not convenient to talk now?",
+   "Could you call me back whether you are not convenient to talk now?",
+   "Could you call me back if it is not convenient for you to talk now?"
+  ],
+  "a": 3,
+  "exp": "▶ convenient の特徴は?\nconvenient は「人を主語にしない」形容詞で、It is convenient for you.「あなたは都合がよい」という形で使います (前置詞 for が問われることもあります)。you を主語にはしません。また、Ⓐは「(今話をするのが不都合であろうがなかろうが) かけ直して」では意味が通りませんよね。\n\n和訳: 今話すのに都合が悪ければ、電話をかけ直してもらえますか？",
+  "rule": {
+   "number": 290,
+   "title": "convenient の特徴は?",
+   "category": "語法・名詞・代名詞"
+  }
+ },
+ {
+  "id": 2232,
+  "th_title": "two-weeks => two-week",
+  "rule": {
+   "number": 291,
+   "title": "two-weeks => two-week",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "I am Ⓐ<u>frightfully</u> busy Ⓑ<u>because</u> I have just Ⓒ<u>got</u> back from a Ⓓ<u>two-weeks</u> vacation.",
+  "c": [
+   "frightfully",
+   "because",
+   "got",
+   "two-weeks"
+  ],
+  "a": 3,
+  "fix": "two-week",
+  "exp": "▶ ハイフンで形容詞になる\nⒹtwo-weeks は「ハイフンで形容詞化」されているので、複数の s は不要です (形容詞を複数形にすることはできない)。よって、複数の s をとって、two-week に直します。\n【補足】two-week vacation と5回言ってみよう。\n\n和訳: 2週間の休みから帰ってきたばかりなので恐ろしく忙しい。"
+ },
+ {
+  "id": 2233,
+  "exp": "▶ 「立派な」の意味になるのは?\n下線部 decent は「立派な」なので、respectable「立派な」を選びます。respectable は、“-able”が「受動」なので、「尊敬されている」➡「立派な」となります。Ⓐproud「誇りに思う」、Ⓒsuspicious「怪しい」、Ⓓtragic「悲劇的な」、Ⓔvulgar「下品な」です。\n\n和訳: 立派な人間でも、友人にさえも言うのが恐い秘密をたくさん抱えている。",
+  "th_title": "「立派な」の意味になるのは?",
+  "rule": {
+   "number": 292,
+   "title": "「立派な」の意味になるのは?",
+   "category": "語法・名詞・代名詞"
+  },
+  "c": [
+   "proud",
+   "respectable",
+   "suspicious",
+   "tragic",
+   "vulgar"
+  ],
+  "q": "Every <u>decent</u> man has a number of secrets which he is afraid to tell even to his friends.\n（下線部に最も近い意味を表す選択肢を1つ選びなさい。）"
+ },
+ {
+  "id": 2390,
+  "b": "polaris2",
+  "ch": 5,
+  "ch_title": "語法・名詞・代名詞",
+  "th_title": "数量形容詞の言い換え",
+  "v": [],
+  "q": "There are <u>quite a few</u> suspicious-looking people around Central Station late at night.\n（下線部に最も近い意味を表す選択肢を1つ選びなさい。）",
+  "c": [
+   "an extremely small number of",
+   "a fairly large number of",
+   "increasingly more",
+   "very few"
+  ],
+  "a": 1,
+  "exp": "▶ 数量形容詞の言い換え\nquite a few ～「たくさんの～」に近いのは、a fairly large number of ～「かなり多くの～」です。a (large) number of ～「たくさんの～」は、quite a few と同じく、後ろに「可算名詞」がきます。Ⓓvery few「ほとんど～ない」は、few を very で「強調しているだけ」です。\n【補足】very few はダミーの選択肢でよく使われる。\n\n和訳: 夜遅くになると、セントラル駅のまわりには不審人物がたくさんいる。",
+  "rule": {
+   "number": 293,
+   "title": "数量形容詞の言い換え",
+   "category": "語法・名詞・代名詞"
+  }
+ },
+ {
+  "id": 2234,
+  "th_title": "number => lot",
+  "rule": {
+   "number": 294,
+   "title": "number => lot",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "We Ⓐ<u>have</u> to spend a Ⓑ<u>number</u> of money Ⓒ<u>on</u> advertising to Ⓓ<u>increase</u> sales.",
+  "c": [
+   "have",
+   "number",
+   "on",
+   "increase"
+  ],
+  "a": 1,
+  "fix": "lot",
+  "exp": "▶ 不可算名詞に使えるのは?\nmoney は「お金ひとまとめ」という意味なので、数えません。Ⓑの a number of ～「たくさんの～」は「可算名詞」に使うものなので、a lot of ～「たくさんの～」に直します (これは可算・不可算両方に使える)。number は「数」という意味なので「(量ではなく) 数の概念に関するもの (可算名詞)」に使います。\n\n和訳: 当社は売り上げを伸ばすための宣伝に多額のお金を使う必要がある。"
+ },
+ {
+  "id": 2391,
+  "b": "polaris2",
+  "ch": 5,
+  "ch_title": "語法・名詞・代名詞",
+  "th_title": "意外と気づかない each の誤用",
+  "v": [],
+  "q": "①<u>Each</u> people have ②<u>a</u> ③<u>desire</u> ④<u>to be recognized</u>.",
+  "c": [
+   "Each",
+   "a",
+   "desire",
+   "to be recognized"
+  ],
+  "a": 0,
+  "fix": "All",
+  "exp": "▶ 意外と気づかない each の誤用\n文頭 Each は「単数扱い」なので、後ろに複数形はきません。s がついた単語なら気づきやすいのですが、people だとミスする人が増えます。同様に、every も注意が必要で、英作文で、× Every people と書いてしまう受験生がたくさんいます。all people を口癖にしてください。\n\n和訳: 誰もが認められたいという欲望を持っている。",
+  "rule": {
+   "number": 295,
+   "title": "意外と気づかない each の誤用",
+   "category": "語法・名詞・代名詞"
+  }
+ }
+]
