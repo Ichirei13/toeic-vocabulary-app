@@ -1,0 +1,63 @@
+[
+ {
+  "id": 2244,
+  "exp": "▶ 形容詞の前にくるのは自動詞\n空所直後には形容詞 open があるので、「自動詞」が入ります。自動詞 lie の過去形 lay を選びます。lie open「開いたままになる」です。Ⓓは be to 構文「～することになっている」になって、意味が合いません。\n【補足】形容詞 open は「開いている (状態)」\n\n和訳: 彼のベッドの側で本が開いたままになっていた。前の晩に眠りに落ちる前に彼はそれを読んでいたのだった。",
+  "th_title": "形容詞の前にくるのは自動詞",
+  "rule": {
+   "number": 307,
+   "title": "形容詞の前にくるのは自動詞",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "On the floor beside his bed a book ------- open. He had been reading it before he fell asleep the previous night."
+ },
+ {
+  "id": 2245,
+  "exp": "▶ rise と raise の区別\n空所直前 was から、(他動詞 raise の) 過去分詞 raised を選びます (受動態の形)。raise は「上げる」から、「育てる」や「昇進させる」という意味があります。Ⓐarose は、arise の過去形です (rise と同じ自動詞)。Ⓓrisen は自動詞 rise の過去分詞です。自動詞は絶対に受動態になりません。\n【補足】難関大では「昇進させる」の raise もよく出る。\n\n和訳: ジョージはもっと責任をともなう地位に昇進した。",
+  "th_title": "rise と raise の区別",
+  "rule": {
+   "number": 308,
+   "title": "rise と raise の区別",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "George was ------- to a position of greater responsibility."
+ },
+ {
+  "id": 2246,
+  "exp": "▶ arise は自動詞\n空所直後には simply because ～ という副詞節があるので、「自動詞」が入ります。自動詞 arise の過去分詞 arisen を選びます。自動詞 arise は、rise と同じ (厳密には違いがありますが) と考えれば入試問題はすべて解けます。arise - arose - arisen と変化も rise と同じパターンです。\n【補足】rear「育てる」、rouse「起こす」は他動詞。\n\n和訳: 学生が先生の指示に従わなかったというだけの理由で、その問題は生じた。",
+  "th_title": "arise は自動詞",
+  "rule": {
+   "number": 309,
+   "title": "arise は自動詞",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "The problem has ------- simply because the students did not follow the teacher's instructions."
+ },
+ {
+  "id": 2247,
+  "exp": "▶ grow up と bring up の区別\n他動詞 bring up ～「～を育てる」が受動態で使われたⒷが正解です。bring up・raise・rear は「(人を) 育てる」です。grow up「育つ」は自動詞なので、受動態にはなりません (目的語をとらない自動詞は受動態に変えようがありませんね)。\n\n和訳: 私は東京で育った。",
+  "th_title": "grow up と bring up の区別",
+  "rule": {
+   "number": 310,
+   "title": "grow up と bring up の区別",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "I ------- in Tokyo.",
+  "c": [
+   "was grown up",
+   "was brought up",
+   "raised",
+   "reared"
+  ]
+ },
+ {
+  "id": 2248,
+  "exp": "▶ seat は他動詞\nseat は「他動詞」なので後ろに名詞が必要ですが、空所の後には名詞がありません。そこで受動態の形と考え、過去分詞 seated を選びます。remain seated は、直訳「座らされたままでいる」➡「座ったままでいる」です。\n【補足】with your seat belt fastened は、“with OC”「O を C のままで」\n\n和訳: 客室乗務員は次のようにアナウンスした。「安全のため、機体が完全に止まるまでシートベルトをしっかり締めてご着席していてください」",
+  "th_title": "seat は他動詞",
+  "rule": {
+   "number": 311,
+   "title": "seat は他動詞",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "A flight attendant announced, “For your safety, please remain ------- with your seat belt fastened until the aircraft has completely stopped.”"
+ }
+]
