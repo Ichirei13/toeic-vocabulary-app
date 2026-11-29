@@ -1,0 +1,257 @@
+[
+ {
+  "id": 2257,
+  "exp": "▶ for か to か?\nbuy 人 物 ⇔ buy 物 for 人 の書き換えパターンです。今回は、受動態“物 is bought for 人”の形です。今回のように for をとるのは「“for 人”がなくても文の意味が通じるとき」、to をとるのは「“to 人”がないと文の意味が通じないとき」です。「買う」には必ずしも「誰に」がなくても OK ですね。\n【補足】V 物 for 人 になるのは、“for 人”がなくても OK なとき!\n\n和訳: 父がこの本を私への誕生日プレゼントとして買ってくれた。",
+  "th_title": "for か to か?",
+  "rule": {
+   "number": 322,
+   "title": "for か to か?",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "This book was bought ------- me as a birthday present by my father."
+ },
+ {
+  "id": 2258,
+  "exp": "▶ 「お願いするとき」は何て言う?\nCould you do me a favor? の do は「与える」で、「私に親切 (a favor) を与えて (do) くれませんか？」➡「お願いがあるのですが」となりました。\n【補足】Ⓒ Do you have the time? は「今、何時？」\n\n和訳: X：少しお願いがあるのですが。　Y：いいですよ。何が必要なのですか？　X：教科書を貸していただけませんか。今日、家に忘れてきてしまいました。",
+  "th_title": "「お願いするとき」は何て言う?",
+  "rule": {
+   "number": 323,
+   "title": "「お願いするとき」は何て言う?",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "X: -------\nY: Sure. What do you want?\nX: Could you lend me your textbook? I left mine at home today.",
+  "c": [
+   "Could you do me a favor?",
+   "Can I help you?",
+   "Do you have the time?",
+   "Can I do anything for you?"
+  ]
+ },
+ {
+  "id": 2259,
+  "exp": "▶ harm に反応する!\n問題文は受動態ですが、もとの能動態は、S ( ) any harm to the children. です。目的語に harm があるので、動詞は do「与える」を使います。do 人 harm「人に害を与える」が受動態になった文です。\n【補足】「与える」の do は、決まった目的語しかとらない。\n\n和訳: 子供たちに何か害になることはあった？",
+  "th_title": "harm に反応する!",
+  "rule": {
+   "number": 324,
+   "title": "harm に反応する!",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "Was any harm ------- to the children?"
+ },
+ {
+  "id": 2260,
+  "exp": "▶ take の語法\n空所直後 me over an hour に注目して、“take 人 物”の形を選びます。It takes 人 時間 to ～「～することが人から時間を奪う」➡「人が～するのに時間がかかる」となります (It は仮主語、to ～ は真主語)。do も“V 人 物”の形をとれますが、物には good・harm などの決まった名詞しかきませんね。\n【補足】take は、仮主語 It の構文で使われる。\n\n和訳: 部屋が散らかっていた。きれいに片付けるのに1時間以上かかった。",
+  "th_title": "take の語法",
+  "rule": {
+   "number": 325,
+   "title": "take の語法",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "My room was a mess. It ------- me over an hour to clean it up."
+ },
+ {
+  "id": 2261,
+  "th_title": "offer は give 型",
+  "rule": {
+   "number": 326,
+   "title": "offer は give 型",
+   "category": "語法・名詞・代名詞"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\nその市立図書館は住民に知識を広げる場を提供している。\nThe [　　　　　　　　　　　　　　　] to expand their knowledge.",
+  "tokens": [
+   "offers",
+   "city",
+   "a",
+   "citizens",
+   "the",
+   "library",
+   "place"
+  ],
+  "ans": [
+   "city",
+   "library",
+   "offers",
+   "the",
+   "citizens",
+   "a",
+   "place"
+  ],
+  "exp": "▶ offer は give 型\noffer は give 型なので、offer 人 物「人に物を提供する」の形をとります。人が the citizens で、物が a place to ～ です。\n\n正解: city library offers the citizens a place"
+ },
+ {
+  "id": 2262,
+  "th_title": "to her boyfriend => her boyfriend",
+  "rule": {
+   "number": 327,
+   "title": "to her boyfriend => her boyfriend",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "She asked Ⓐ<u>to her boyfriend</u> if he Ⓑ<u>could</u> help her Ⓒ<u>cook</u> Ⓓ<u>breakfast</u>.",
+  "c": [
+   "to her boyfriend",
+   "could",
+   "cook",
+   "breakfast"
+  ],
+  "a": 0,
+  "fix": "her boyfriend (to を削除)",
+  "exp": "▶ ask はどう使う?\nask は give 型で、ask 人 物の形をとります。よって、Ⓐto her boyfriend の to を削除すれば OK です。今回は物が if 節「～かどうか」になっています。\n【補足】“ask 物 of 人”の形もチェック。\n\n和訳: 彼女はボーイフレンドに朝食を作るのを手伝ってくれるかどうか聞いた。"
+ },
+ {
+  "id": 2263,
+  "th_title": "good は名詞",
+  "rule": {
+   "number": 328,
+   "title": "good は名詞",
+   "category": "語法・名詞・代名詞"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\nサービスが悪いと不平を言ってもあなたにとって何もいいことはないよ。\nComplaining [　　　　　　　　　　　　　　] good.",
+  "tokens": [
+   "any",
+   "about",
+   "won't",
+   "do",
+   "you",
+   "poor",
+   "service",
+   "the"
+  ],
+  "ans": [
+   "about",
+   "the",
+   "poor",
+   "service",
+   "won't",
+   "do",
+   "you",
+   "any"
+  ],
+  "exp": "▶ good は名詞\n主語は Complaining about the poor service「悪いサービスについて不平を言うこと」です。動詞 do と文末 good に注目して、“do 人 good”「人に利益を与える」にします。won't do you any good「あなたに何も利益を与えない」です。\n\n正解: about the poor service won't do you any"
+ },
+ {
+  "id": 2264,
+  "th_title": "take 型の cost",
+  "rule": {
+   "number": 329,
+   "title": "take 型の cost",
+   "category": "語法・名詞・代名詞"
+  },
+  "type": "order",
+  "q": "[　]内の語を並べ替えなさい。（和訳: 過労と栄養不良のために彼女は左目の視力を失ったのかもしれない。）\nOverwork and undernourishment may [　　　　　　　　　　] in her left eye.",
+  "tokens": [
+   "her",
+   "cost",
+   "the",
+   "vision",
+   "have"
+  ],
+  "ans": [
+   "have",
+   "cost",
+   "her",
+   "the",
+   "vision"
+  ],
+  "exp": "▶ take 型の cost\ncost 人 物「人から物を奪う」の形、“cost her the vision”「彼女から視力を奪う」とします。have は、may have p.p.「～だったかもしれない」とします。cost は無変化 (cost-cost-cost) です。\n【補足】cost は無変化 (cost-cost-cost)\n\n正解: have cost her the vision"
+ },
+ {
+  "id": 2265,
+  "th_title": "「手間を省く」を表すには?",
+  "rule": {
+   "number": 330,
+   "title": "「手間を省く」を表すには?",
+   "category": "語法・名詞・代名詞"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\nポールがメールをくれたおかげで、彼女に電話をする手間が省けた。\nAn email [　　　　　　　　　　　　　　　　　].",
+  "tokens": [
+   "me",
+   "saved",
+   "the",
+   "her",
+   "of calling",
+   "from Paul",
+   "trouble"
+  ],
+  "ans": [
+   "from Paul",
+   "saved",
+   "me",
+   "the",
+   "trouble",
+   "of calling",
+   "her"
+  ],
+  "exp": "▶ 「手間を省く」を表すには?\n主語は An email from Paul「ポールからのメール」です。動詞は、日本文「手間が省けた」から、save 人 手間「人の手間を省く」にします。この構文において、save の目的語は90%以上、“the trouble of ～”しか出ていません。\n【補足】save[spare] 人 手間\n\n正解: from Paul saved me the trouble of calling her"
+ },
+ {
+  "id": 2266,
+  "exp": "▶ 使役動詞 have\nhaving を見て、SVOC を予想します。次に hair と cut の関係を考えます (hair が s'、cut が v')。「髪が cut する／cut される」を考えると、当然「髪は cut される」なので、過去分詞 (cut) を選びます。\n【補足】Ⓒの cutted なんて単語は存在しませんね。\n\n和訳: 散髪すると気分がよくなるし、少しはかっこよく見えるような気がするから、毎月髪を切るのが好きだ。",
+  "th_title": "使役動詞 have",
+  "rule": {
+   "number": 331,
+   "title": "使役動詞 have",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "I like having my ------- every month because it makes me feel tidy and I think it helps me look good.",
+  "c": [
+   "cutting hair",
+   "hair cut",
+   "hair cutted",
+   "hair cutting"
+  ]
+ },
+ {
+  "id": 2267,
+  "exp": "▶ look の語法に注意!\nmakes から SVOC を予想し、me が s'、( ) が v' と考えます。能動のⒸlook で「私を太って見えるようにする」とすれば OK です。looked というミスが多いのですが、“S look 形容詞”「S は形容詞のように見える」では能動態ですよね。「見えさせる」という日本語で混乱すると looked を選んでしまいます。\n\n和訳: このドレスを着ると、太って見える。",
+  "th_title": "look の語法に注意!",
+  "rule": {
+   "number": 332,
+   "title": "look の語法に注意!",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "This dress makes me ------- fat."
+ },
+ {
+  "id": 2268,
+  "exp": "▶ 「声が聞こえる」を表すには?\nmake oneself understood「話が通じる」は有名ですが、難関大ではこれ以外に、make oneself heard「声が聞こえる」も出ます。make OC を意識して、直訳「自分自身の声が (まわりの人に) 聞かれる」➡「自分の声が聞こえる・通る」となりました。\n【補足】make oneself heard という熟語も make OC で理解可能。\n\n和訳: 場内がとても騒がしかったので、ゲストスピーカーの声は聞こえなかった。",
+  "th_title": "「声が聞こえる」を表すには?",
+  "rule": {
+   "number": 333,
+   "title": "「声が聞こえる」を表すには?",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "There was so much noise in the hall that the guest speaker couldn't make herself -------."
+ },
+ {
+  "id": 2269,
+  "exp": "▶ 知覚動詞 see\nsaw に注目です。see は知覚動詞なので、「能動関係 (～する)」を表すときは後ろに「原形」か「-ing」をとります (to ～ はとりません)。よって、Ⓐtaking を選べば OK です。\n【補足】see 人 -ing「人が～している (途中の様子) のを見る」\n\n和訳: 私はその本に何が起こったのか知っている。ポールがジェニーの机からそれを取ったところを見たのだ。",
+  "th_title": "知覚動詞 see",
+  "rule": {
+   "number": 334,
+   "title": "知覚動詞 see",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "I know what happened to the book. I saw Paul ------- it from Jenny's desk."
+ },
+ {
+  "id": 2270,
+  "th_title": "catch の後ろは?",
+  "rule": {
+   "number": 335,
+   "title": "catch の後ろは?",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "The teacher caught him -------.",
+  "c": [
+   "cheat",
+   "cheated",
+   "cheating",
+   "to cheat"
+  ],
+  "a": 2,
+  "exp": "▶ catch の後ろは?\ncatch 人 -ing「人が～しているのを目撃する」という熟語です。catch は知覚動詞です。しかし、× catch 人 原形は NG です。「目撃する」という行為は、「一部 (途中) の姿だけを見かける」ことなので、「途中・一部」を表す -ing しか使われません。\n【補足】「原形」なら「完結 (最初から最後まで)」を表す。\n\n和訳: 先生は彼がカンニングするのを見つけた。"
+ }
+]
