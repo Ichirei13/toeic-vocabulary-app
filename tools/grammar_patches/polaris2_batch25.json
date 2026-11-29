@@ -1,0 +1,163 @@
+[
+ {
+  "id": 2187,
+  "exp": "▶ 「今何時?」を表すには?\nDo you have the time?「今、何時ですか？」に対する返答を選びます。the は「共通認識」で、the time は「共通認識できる時間」➡「今の時刻」なので、Do you have the time?「今現在の時刻を所有してる？(してたら教えて)」となります。\n【補足】the は「共通認識」\n\n和訳: A：今お時間わかりますか？　B：いいえ、時計を持っていないんです。",
+  "th_title": "「今何時?」を表すには?",
+  "rule": {
+   "number": 244,
+   "title": "「今何時?」を表すには?",
+   "category": "関係詞・比較"
+  },
+  "a": 2,
+  "q": "A: Do you have the time?\nB: No, I don't have -------.",
+  "c": [
+   "fun",
+   "time",
+   "a watch",
+   "any space"
+  ]
+ },
+ {
+  "id": 2188,
+  "exp": "▶ the の感覚\na は「正体不明」なもの、the は「共通認識」できるものにつけます。今回は「(あのコーヒーショップで出される) コーヒー」なので、2人で共通認識できるため、the がつきます。\n\n和訳: X：あのコーヒーショップに行かない？　Y：いいね。あそこで出されるコーヒーはおいしいんだよ。",
+  "th_title": "the の感覚",
+  "rule": {
+   "number": 245,
+   "title": "the の感覚",
+   "category": "関係詞・比較"
+  },
+  "a": 2,
+  "q": "X: Shall we go to that coffee shop?\nY: Yes, ------- they serve is delicious.",
+  "c": [
+   "coffee",
+   "a coffee",
+   "the coffee",
+   "coffees"
+  ]
+ },
+ {
+  "id": 2189,
+  "exp": "▶ 「卵の食べかす」を表すには?\n“egg”と素の状態で使うと、卵の「量」になります (ここでは「卵の黄身」)。Ⓐa few eggs「複数の卵」、Ⓑan egg「1個の卵」、Ⓓsome eggs「複数の卵」ですから、卵が丸々ネクタイにくっついていることになってしまいます。\n\n和訳: ネクタイに卵がついてるよ。朝ごはん、目玉焼きだったの？",
+  "th_title": "「卵の食べかす」を表すには?",
+  "rule": {
+   "number": 246,
+   "title": "「卵の食べかす」を表すには?",
+   "category": "関係詞・比較"
+  },
+  "c": [
+   "a few eggs",
+   "an egg",
+   "some egg",
+   "some eggs"
+  ],
+  "q": "You've got ------- on your tie. Did you have fried eggs for breakfast?"
+ },
+ {
+  "id": 2190,
+  "exp": "▶ 目に見えないものは…\ninformation「情報」は、「目に見えない (ので具体的な形がイメージできない)」ため数えません。よって、可算・不可算どちらにも使える a lot of が正解です。その他の選択肢はすべて「可算名詞」にしか使えません。ちなみに、Ⓐquite a few「たくさんの」は形容詞 (215ページ) で解説します。\n【補足】情報系 (information・news・advice) は数えない。\n\n和訳: このプロジェクトの情報がもっと必要だ。",
+  "th_title": "目に見えないものは…",
+  "rule": {
+   "number": 247,
+   "title": "目に見えないものは…",
+   "category": "関係詞・比較"
+  },
+  "c": [
+   "quite a few",
+   "many",
+   "a lot of",
+   "several"
+  ],
+  "q": "We need ------- information about this project."
+ },
+ {
+  "id": 2191,
+  "exp": "▶ 不可算名詞 news\nnews「知らせ」は、「目に見えない」ので数えません。よって、不可算名詞に使う little を選びます。残りの選択肢 (a・few・a few) は可算名詞にしか使えません。\n\n和訳: 彼からほとんど便りがなかった。",
+  "th_title": "不可算名詞 news",
+  "rule": {
+   "number": 248,
+   "title": "不可算名詞 news",
+   "category": "関係詞・比較"
+  },
+  "a": 3,
+  "c": [
+   "a",
+   "few",
+   "a few",
+   "little"
+  ],
+  "q": "We have had ------- news from him."
+ },
+ {
+  "id": 2192,
+  "exp": "▶ homework は目に見える?\nhomework「宿題」は、「目に見えない」ので数えません。あくまで「本」が見えるのであって、「宿題」自体は目に見えないという発想です。よって、a や複数の s はつきません。\n【補足】宿題も仕事も「見えない」というのが英語の発想。\n\n和訳: 私は家に着いてすぐに宿題の一部をやった。",
+  "th_title": "homework は目に見える?",
+  "rule": {
+   "number": 249,
+   "title": "homework は目に見える?",
+   "category": "関係詞・比較"
+  },
+  "q": "I did some of ------- as soon as I got home.",
+  "c": [
+   "my homework",
+   "homeworks",
+   "a homework",
+   "my homeworks"
+  ]
+ },
+ {
+  "id": 2193,
+  "exp": "▶ oil は切っても OK だから…\noil「石油」は、「切っても OK」なものなので数えません。よって、Ⓐa little とⒸlittle に絞れますが、文脈からⒸlittle「ほとんど～ない」が適切です。Ⓑfew は可算名詞に使います。\n\n和訳: 日本には石油がほとんどないので、その結果、ほぼ全てを輸入に頼っている。",
+  "th_title": "oil は切っても OK だから…",
+  "rule": {
+   "number": 250,
+   "title": "oil は切っても OK だから…",
+   "category": "関係詞・比較"
+  },
+  "c": [
+   "a little",
+   "few",
+   "little",
+   "small"
+  ],
+  "q": "Japan has ------- oil and therefore is almost entirely dependent on imports."
+ },
+ {
+  "id": 2194,
+  "exp": "▶ furniture は「家具ひとまとめ・一式」\nfurniture はもともと「ひとまとめ」なので、数えません。ⒷとⒹに絞れますが、文脈に合うのは、Ⓑa piece of furniture「1つの家具」です。a piece of ～「1つの～」は furniture や advice を数えるときに使う表現です。\n【補足】furniture は「家具ひとまとめ」\n\n和訳: 正直に言うと、最近私は自分のクラスの先生についてあまり考えたことがなかった。それはまるで、彼が学校にある1つの備品のようなものだった。",
+  "th_title": "furniture は「家具ひとまとめ・一式」",
+  "rule": {
+   "number": 251,
+   "title": "furniture は「家具ひとまとめ・一式」",
+   "category": "関係詞・比較"
+  },
+  "c": [
+   "a furniture",
+   "a piece of furniture",
+   "furnitures",
+   "much furniture"
+  ],
+  "q": "To be honest, in those days, I never thought much about our class teacher, as if he had been ------- belonging to the school."
+ },
+ {
+  "id": 2195,
+  "exp": "▶ bread はどう数える?\nbread「パン」は、「切っても OK」なので数えません。a loaf of bread「パン1個 (1斤)」という形にします。loaf は「ロウフ」と読みます。ちなみに loaf を1枚ずつに切ると、a slice of bread「パンひと切れ」や、a piece of bread「パン (の小さい) 1個」になります。\n\n和訳: 買い物に行ったらパンを1斤買うのを忘れないでね。",
+  "th_title": "bread はどう数える?",
+  "rule": {
+   "number": 252,
+   "title": "bread はどう数える?",
+   "category": "関係詞・比較"
+  },
+  "q": "Don't forget to buy a ------- of bread when you go shopping."
+ },
+ {
+  "id": 2196,
+  "exp": "▶ friend は何人必要か?\nmake friends with ～「～と友達になる」という熟語です。日本語の世界では「目の前の新しい友達が1人いるだけ」ですが、英語の世界では「自分自身も含めて、この世に2人の友達が生まれた」という発想から、friends になります。\n\n和訳: 彼女はクラスの全員と友達になろうとした。",
+  "th_title": "friend は何人必要か?",
+  "rule": {
+   "number": 253,
+   "title": "friend は何人必要か?",
+   "category": "関係詞・比較"
+  },
+  "q": "She tried to ------- friends with everyone in the class."
+ }
+]
