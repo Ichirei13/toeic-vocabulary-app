@@ -1,0 +1,93 @@
+[
+ {
+  "id": 2013,
+  "exp": "▶ 過去完了形の感覚\nBy the time I came back「帰ってきたときまでには」から過去の1点までに「(すでに) 結論を出していた」わけですから、過去完了形 (had p.p.) を選びます。\n【補足】まずは「基準はどこか?」を探す。\n\n和訳: 私が東京から帰ってきたときには、彼らは結論を出していた。",
+  "th_title": "過去完了形の感覚",
+  "rule": {
+   "number": 14,
+   "title": "過去完了形の感覚",
+   "category": "時制・助動詞"
+  },
+  "q": "By the time I came back from Tokyo, they ------- to a decision."
+ },
+ {
+  "id": 2014,
+  "exp": "▶ before 以下の時制に注目\nbefore the company filed for bankruptcy「破産申し立てをした、その前に」はすでに株を「売り払った」ということですから、過去完了形を選びます。前半の are は「(過去のことを知って) 今驚いた」だけですね。ちなみに、file for ～「～を申請する」です。\n【補足】bankruptcy「破産」は長文でも重要!\n\n和訳: 顧客は、その会社が破産申し立てをする前に、代理店が株を全部売り払ったのを知って驚いている。",
+  "th_title": "before 以下の時制に注目",
+  "rule": {
+   "number": 15,
+   "title": "before 以下の時制に注目",
+   "category": "時制・助動詞"
+  }
+ },
+ {
+  "id": 2015,
+  "exp": "▶ 未来完了形の感覚\nAt the end of next month「来月末」という未来の1点まで「ずっと住んでいる」という内容から、未来完了形 (will have p.p.) を選びます。未来の一時点までの「継続」を表します。\n\n和訳: 私たちは来月末で、そこで暮らして3年になる。",
+  "th_title": "未来完了形の感覚",
+  "rule": {
+   "number": 16,
+   "title": "未来完了形の感覚",
+   "category": "時制・助動詞"
+  },
+  "q": "At the end of next month, we ------- there for three years."
+ },
+ {
+  "id": 2016,
+  "exp": "▶ by the time 以下に注目\nby the time you finish ～「～を終えるまでには」から、未来の1点までに「映画が終わっている」と考えて、未来完了形を選びます。「時・条件を表す副詞節の中では未来形の代わりに現在形」なので、現在形 finish は未来のことを表しています。\n\n和訳: 君がその大きな入れ物に入ったポップコーンを食べ終える頃には、映画は終わっているだろう。",
+  "th_title": "by the time 以下に注目",
+  "rule": {
+   "number": 17,
+   "title": "by the time 以下に注目",
+   "category": "時制・助動詞"
+  }
+ },
+ {
+  "id": 2017,
+  "exp": "▶ 現在完了形の感覚\nfor the last two weeks「ここ2週間」から、現在完了形を選びます。has been broken で「ずっと壊れている (継続)」となります。\n\n和訳: 水道管がここ2週間壊れたままだ。",
+  "th_title": "現在完了形の感覚",
+  "rule": {
+   "number": 18,
+   "title": "現在完了形の感覚",
+   "category": "時制・助動詞"
+  }
+ },
+ {
+  "id": 2018,
+  "exp": "▶ since の考え方を変えよう!\nsince last April「4月からずっと今まで」から現在完了形を選びます (since は「～以来」ではなく、「～以来ずっと今まで」と考えたほうが役立ちます)。「ずっと～している」という「継続」の用法では、原則として現在完了進行形 (have been -ing) を使います (もちろん進行形にできない動詞は have p.p. のままで OK です)。\n【補足】since は「～以来ずっと今まで」\n\n和訳: 私たちはこの前の4月からこの企画に取り組んでいる。私たちはそれを今月末までに完了させたいと思っている。",
+  "th_title": "since の考え方を変えよう!",
+  "rule": {
+   "number": 19,
+   "title": "since の考え方を変えよう!",
+   "category": "時制・助動詞"
+  },
+  "q": "We ------- on this project since last April. We hope to complete it by the end of this month."
+ },
+ {
+  "id": 2019,
+  "exp": "▶ 「時が過ぎる」という慣用表現\nIt has been 年月 since ～. のパターンです。ages は「長い間」という意味です。本来、since があるので has been を使いますが、「時間の It is」と混同して It is 年月 since ～. も許容され、it is ages since ～ となることもあります。\n【補足】What with A and B「A や B の理由で」\n\n和訳: 僕は日本に、ケイコはオーストラリアに住んでいるので、彼女ともう長らく会っていない。また連絡を取るのが待ち遠しい。",
+  "th_title": "「時が過ぎる」という慣用表現",
+  "rule": {
+   "number": 20,
+   "title": "「時が過ぎる」という慣用表現",
+   "category": "時制・助動詞"
+  },
+  "q": "What with me living in Japan, and Keiko living in Australia, it ------- her, though I can't wait to get back in touch.",
+  "c": [
+   "has been ages since I saw",
+   "is ages that I didn't see",
+   "was ages since I saw",
+   "was ages that I haven't seen"
+  ]
+ },
+ {
+  "id": 2020,
+  "exp": "▶ 「行ったことがある」をどう表す?\n文末 before「以前」に注目です (この before は副詞です)。have been to ～「～へ行ったことがある (経験)」を使います。Ⓐは he が意味不明ですね。ちなみに have been to ～ には「～へ行ってきたところだ (完了)」の意味もあります。\n\n和訳: X：この夏休みはどこに行こうか？　Y：うーん、時と場合によるけど。今まで青森に行ったことはある？",
+  "th_title": "「行ったことがある」をどう表す?",
+  "rule": {
+   "number": 21,
+   "title": "「行ったことがある」をどう表す?",
+   "category": "時制・助動詞"
+  },
+  "q": "X: Where shall we go this summer vacation?\nY: Well, that depends. ------- to Aomori before?"
+ }
+]
