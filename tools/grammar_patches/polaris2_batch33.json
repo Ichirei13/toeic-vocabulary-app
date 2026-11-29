@@ -1,0 +1,198 @@
+[
+ {
+  "id": 2249,
+  "exp": "▶ 「〜と結婚する」を表すには?\n空所直後に「名詞」がきているので、他動詞 marry「～と結婚する」をそのまま使います。ちなみに、marry = get married to なので、Ⓑget married には to が必要です。\n【補足】marry = get married to\n\n和訳: ブライアンは同僚の1人と結婚する予定だ。",
+  "th_title": "「〜と結婚する」を表すには?",
+  "rule": {
+   "number": 312,
+   "title": "「〜と結婚する」を表すには?",
+   "category": "語法・名詞・代名詞"
+  },
+  "c": [
+   "be married",
+   "get married",
+   "marry",
+   "marry with"
+  ],
+  "q": "Brian is going to ------- one of his colleagues."
+ },
+ {
+  "id": 2250,
+  "exp": "▶ 直後に名詞があるから…\n空所直後に「名詞」がきているので、他動詞 attend「～に出席する」を選びます。同じ意味では、participate in ～・take part in ～ があります。Ⓐabsorb「夢中にさせる・吸収する」、Ⓒconstitute「構成する」です。\n【補足】Ⓓ participate には in が必要。\n\n和訳: ヘンリーはロングビーチで夏の仕事をつかむためにライフセービングの講習会に参加した。",
+  "th_title": "直後に名詞があるから…",
+  "rule": {
+   "number": 313,
+   "title": "直後に名詞があるから…",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "Henry ------- a seminar on lifesaving to get a summer job at Long Beach."
+ },
+ {
+  "id": 2251,
+  "exp": "▶ There is 構文\nThere is 構文を使って、There must be a lot of noise「ひどい騒音があるに違いない」とします。ⒶとⒷは it が指すものが不明です。\n\n和訳: ポールは人通りの多い交差点の近くに住んでいるので、彼のアパートは騒音がひどいに違いない。",
+  "th_title": "There is 構文",
+  "rule": {
+   "number": 314,
+   "title": "There is 構文",
+   "category": "語法・名詞・代名詞"
+  },
+  "c": [
+   "it must be",
+   "it seems to be",
+   "there must be",
+   "there must have had"
+  ],
+  "q": "Since Paul lives near a busy intersection, ------- a lot of noise in his apartment."
+ },
+ {
+  "id": 2252,
+  "exp": "▶ SV の一致に注意\n“There is 名詞 分詞”の形になります。元の形は、Nothing was left to eat or drink. で、これが There is 構文を使って、There was nothing left ～ となりました。\n\n和訳: 私たちが誕生会の会場に着いたときには、食べ物も飲み物も残ってなかった。",
+  "th_title": "SV の一致に注意",
+  "rule": {
+   "number": 315,
+   "title": "SV の一致に注意",
+   "category": "語法・名詞・代名詞"
+  },
+  "c": [
+   "they were",
+   "it was",
+   "there was",
+   "we were"
+  ],
+  "q": "When we arrived at the birthday party, ------- nothing left to eat or drink."
+ },
+ {
+  "id": 2253,
+  "exp": "▶ seem 型の動詞\n空所直後の unconscious「意識不明の」は「形容詞」なので、空所には seem 型の動詞 remain「～のままでいる」が入ります。\n【補足】seem 型の後ろは「形容詞」\n\n和訳: その少年は車にひかれてから、2日間意識不明だった。",
+  "th_title": "seem 型の動詞",
+  "rule": {
+   "number": 316,
+   "title": "seem 型の動詞",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "After the car hit the boy, he ------- unconscious for two days."
+ },
+ {
+  "id": 2394,
+  "b": "polaris2",
+  "ch": 5,
+  "ch_title": "語法・名詞・代名詞",
+  "th_title": "discuss は他動詞",
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n市長たちは大気汚染について何ができるかについて議論した。\nThe mayors [　　　　　　　　　　　　　　　　].",
+  "tokens": [
+   "what",
+   "discussed",
+   "about",
+   "air pollution",
+   "can",
+   "do",
+   "they"
+  ],
+  "ans": [
+   "discussed",
+   "what",
+   "they",
+   "can",
+   "do",
+   "about",
+   "air pollution"
+  ],
+  "exp": "▶ discuss は他動詞\ndiscuss は他動詞なので、直後に名詞 (目的語) がきます。今回は what they can do about air pollution という「名詞節」がきています。ちなみに、選択肢にはわざとらしく discussed と about が並べられていますが、discuss の直後には名詞がきますね。\n【補足】“discuss 名詞”を強く意識!\n\n正解: discussed what they can do about air pollution",
+  "rule": {
+   "number": 317,
+   "title": "discuss は他動詞",
+   "category": "語法・名詞・代名詞"
+  }
+ },
+ {
+  "id": 2254,
+  "th_title": "with => to",
+  "rule": {
+   "number": 318,
+   "title": "with => to",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "She Ⓐ<u>got</u> married Ⓑ<u>with</u> her boyfriend last autumn at the big church Ⓒ<u>in</u> the center of the city Ⓓ<u>by</u> the lake.",
+  "c": [
+   "got",
+   "with",
+   "in",
+   "by"
+  ],
+  "a": 1,
+  "fix": "to",
+  "exp": "▶ marry と使う前置詞は to\nget married to ～「～と結婚する」の形にします。もともと marry は「花嫁を与える」という意味で、S marry A to B「S は A (花嫁) を B (男性) に与える」で、これが受動態“A is(get) married to B”になっただけなんです。\n【補足】marry は本来「花嫁を与える」という意味。\n\n和訳: 彼女は、昨年の秋に街の中心にある、湖のそばの大きな教会で恋人と結婚した。"
+ },
+ {
+  "id": 2255,
+  "th_title": "to it => it",
+  "rule": {
+   "number": 319,
+   "title": "to it => it",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "Ⓐ<u>For some</u>, it’s just a rite of passage Ⓑ<u>into the</u> working world. Let’s face Ⓒ<u>to it</u>, we all Ⓓ<u>have to</u> make a living.",
+  "c": [
+   "For some",
+   "into the",
+   "to it",
+   "have to"
+  ],
+  "a": 2,
+  "fix": "it (to を削除)",
+  "exp": "▶ face は他動詞\nface「直面する・向かい合う」は「他動詞」なので、Ⓒto it の to を削除します。be faced with ～「～と直面している」という熟語が有名ですが、これは「～と向かい合わされている」ということです。\n【補足】難関大では他動詞 face が急増中。\n\n和訳: いくらかの人にとっては、それは実社会に出るための通過儀礼にすぎない。現実を見てみよう、我々はみんな生計を立てなければいけないのだ。"
+ },
+ {
+  "id": 2395,
+  "b": "polaris2",
+  "ch": 5,
+  "ch_title": "語法・名詞・代名詞",
+  "th_title": "There is 構文の頻出パターン",
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n冷蔵庫の中にはジュースがほとんど残っていなかった。\nThere was [　　　　　　　　　　　　].",
+  "tokens": [
+   "juice",
+   "in",
+   "refrigerator",
+   "the",
+   "left",
+   "little"
+  ],
+  "ans": [
+   "little",
+   "juice",
+   "left",
+   "in",
+   "the",
+   "refrigerator"
+  ],
+  "exp": "▶ There is 構文の頻出パターン\n文頭 There was に注目して、“There is 名詞 分詞”の形を作ります。名詞は little juice、分詞は left です。もとの文は、Little juice was left in the refrigerator. となります。\n\n正解: little juice left in the refrigerator",
+  "rule": {
+   "number": 320,
+   "title": "There is 構文の頻出パターン",
+   "category": "語法・名詞・代名詞"
+  }
+ },
+ {
+  "id": 2256,
+  "th_title": "keep quietly => keep quiet",
+  "rule": {
+   "number": 321,
+   "title": "keep quietly => keep quiet",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "In Ⓐ<u>English-speaking countries</u>, if you Ⓑ<u>keep quietly</u> about a proposal, you Ⓒ<u>are considered</u> Ⓓ<u>to have accepted</u> it.",
+  "c": [
+   "English-speaking countries",
+   "keep quietly",
+   "are considered",
+   "to have accepted"
+  ],
+  "a": 1,
+  "fix": "keep quiet",
+  "exp": "▶ seem 型の直後は?\nⒷkeep は seem 型なので、直後に「形容詞」がきます。よって、副詞 quietly を形容詞 quiet に直せば OK です。\n【補足】keep の語法は、SVOC・seem 型・prevent 型。\n\n和訳: 英語圏の国では、ある提案に対して何も発言しないと、それに対して賛成したとみなされる。"
+ }
+]
