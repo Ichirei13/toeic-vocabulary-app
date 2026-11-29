@@ -1,0 +1,27 @@
+from common import *
+items = [
+ORD(166, "「思ったほどでない」を表すには?", "", "The test wasn't as [　　　　　　　　　] be.",
+  ['it would','I thought','as','difficult'], ['difficult','as','I thought','it would'],
+  "not as ～ as ...「…ほど～でない」の形にします。もともと、The test wasn't as difficult as I thought it would be {difficult}. で「テストは難しいと予想していたほど難しくなかった」が直訳です。この「思ったほど～でない」は会話でもよく使う便利な表現です。",
+  instr="[　]内の語句を並べ替えなさい。（和訳: テストは思ったより難しくなかった。）"),
+ORD(167, "倍数表現の応用", "太陽は地球の100万倍以上の大きさがあります。", "The sun is [　　　　　　　　　　　　] the earth.",
+  ['of','the size','one million','times','more than'], ['more than','one million','times','the size','of'],
+  "語群 the size に注目して、名詞表現への書き換えパターン“X times the 名詞”の形を作ります。the の位置に注意してください。「100万倍以上」は more than one million times です。", "size・length を見たら倍数表現を考えよう!"),
+ORD(168, "倍数表現の発展", "今は1960年代と比べると3倍もの大学生がいる。", "There are [　　　　　　　　　　　　　　] in the 1960s.",
+  ['were','college','times','than','three','there','students','more'], ['three','times','more','college','students','than','there','were'],
+  "日本文「3倍もの大学生」から、倍数表現 (three times more ～ than ...) の形にします。“X times as ～ as A”「A の X 倍～だ」の形が有名ですが、今回は as ～ as ... の代わりに more ～ than ... が使われています。このように as ～ as ではなく、比較級を使った倍数表現もあり、難関大では新傾向として出始めました。"),
+ORD(169, "比較対象の省略", "ペンは欲しい欲しいと思っていた矢先でしたので、これよりよいプレゼントはありません。", "You [　　　　　　　　　　　　　], for a pen is what I have been wanting.",
+  ["couldn't",'a','have','me','given','better','present'], ["couldn't",'have','given','me','a','better','present'],
+  "本来は You couldn't have given me a better present {than this}. で、直訳「あなたは私に、これ以上 (than this) よいプレゼント (better present) なんて、仮の世界でもあげられなかっただろう (couldn't have given)」となります。", "比較級を見たら、後ろに“than this”を補おう!"),
+X(161, "名詞をまとめてはさむ", "後ろの as に注目して、as ～ as の形にします。“many 名詞”や“much 名詞”の場合、「名詞までまとめてはさむ」のは難関大でよく出ますが、今回は、As many cars as last year will be exported this year.「去年と同じ台数の車が～」と考えればわかりやすいと思います。このように、大きく文ごと as ～ as ではさむ文はセンター試験でもよく出ます。", "今年は、去年と同じ台数の車が輸出される。", "② More and more は「ますます」",
+  q="------- cars will be exported this year as last year.", ans=1),
+X(162, "as ～ as を使った慣用表現", "do not so much as 原形「～さえしない」という表現です。直訳「原形と同程度のことさえもしない」です。", "彼女の怠け者の夫は自分の皿を洗うことすらしない。",
+  q="Her lazy husband does not so ------- as wash his own dishes.", ans=2),
+X(163, "as ～ as の強調", "as many as ～「～というくらい多くの」の形です。as ～ as ... で後ろの語句を「強調」する働きがあります。今回は後ろの語句が可算名詞 (flights) なので、much ではなく many を使います。ちなみに普通の as ～ as ... (同等比較) との判別は、この as many as というカタマリを取り除いても OK なら「強調」です。", "大嵐のせいで20便ものフライトが欠航になった。", "構文上余分な“as ～ as”は「強調」の働きです。",
+  q="------- 20 flights were cancelled due to the heavy storm.", ans=2),
+X(164, "nearly の位置は?", "nearly「ほとんど」➡「約1倍」と考えて、as ～ as の直前に置きます。nearly as ～ as で「ほぼ同じくらい」です。twice as much as ... などの倍数表現は昔からよく出ますが、最近ではこの nearly・about「ほぼ同じ」のパターンも増えています。", "彼はそれほど仕事熱心ではないのにもかかわらず、私とほとんど同じくらい稼いでいる。", "nearly・about は「約1倍」",
+  q="Although he isn't serious in his job, he earns ------- I do.", ans=2),
+X(165, "否定文+ still less ～", "「否定文」の後なので、still less ～「ましてや～はなおさらだ」を選びます。この still は「比較級を強調するはたらき」です。当然、much にも強調のはたらきがあるので、much less ～ でも同じ意味になります。①much more、③still more は、実際の入試で正解になることは絶対にありません。", "彼らは詩を読むことに興味がない。詩を書くなんてなおさら興味がない。", None,
+  ans=4, a=3, q="They are not interested in reading poetry, ------- in writing it."),
+]
+write('polaris2_batch17.json', items)

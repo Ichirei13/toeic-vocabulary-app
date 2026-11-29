@@ -1,0 +1,174 @@
+[
+ {
+  "id": 2368,
+  "b": "polaris2",
+  "ch": 3,
+  "ch_title": "分詞・受動態",
+  "th_title": "「思ったほどでない」を表すには?",
+  "v": [],
+  "type": "order",
+  "q": "[　]内の語句を並べ替えなさい。（和訳: テストは思ったより難しくなかった。）\nThe test wasn't as [　　　　　　　　　] be.",
+  "tokens": [
+   "it would",
+   "I thought",
+   "as",
+   "difficult"
+  ],
+  "ans": [
+   "difficult",
+   "as",
+   "I thought",
+   "it would"
+  ],
+  "exp": "▶ 「思ったほどでない」を表すには?\nnot as ～ as ...「…ほど～でない」の形にします。もともと、The test wasn't as difficult as I thought it would be {difficult}. で「テストは難しいと予想していたほど難しくなかった」が直訳です。この「思ったほど～でない」は会話でもよく使う便利な表現です。\n\n正解: difficult as I thought it would",
+  "rule": {
+   "number": 166,
+   "title": "「思ったほどでない」を表すには?",
+   "category": "分詞・受動態"
+  }
+ },
+ {
+  "id": 2133,
+  "th_title": "倍数表現の応用",
+  "rule": {
+   "number": 167,
+   "title": "倍数表現の応用",
+   "category": "分詞・受動態"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n太陽は地球の100万倍以上の大きさがあります。\nThe sun is [　　　　　　　　　　　　] the earth.",
+  "tokens": [
+   "of",
+   "the size",
+   "one million",
+   "times",
+   "more than"
+  ],
+  "ans": [
+   "more than",
+   "one million",
+   "times",
+   "the size",
+   "of"
+  ],
+  "exp": "▶ 倍数表現の応用\n語群 the size に注目して、名詞表現への書き換えパターン“X times the 名詞”の形を作ります。the の位置に注意してください。「100万倍以上」は more than one million times です。\n【補足】size・length を見たら倍数表現を考えよう!\n\n正解: more than one million times the size of"
+ },
+ {
+  "id": 2134,
+  "th_title": "倍数表現の発展",
+  "rule": {
+   "number": 168,
+   "title": "倍数表現の発展",
+   "category": "分詞・受動態"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n今は1960年代と比べると3倍もの大学生がいる。\nThere are [　　　　　　　　　　　　　　] in the 1960s.",
+  "tokens": [
+   "were",
+   "college",
+   "times",
+   "than",
+   "three",
+   "there",
+   "students",
+   "more"
+  ],
+  "ans": [
+   "three",
+   "times",
+   "more",
+   "college",
+   "students",
+   "than",
+   "there",
+   "were"
+  ],
+  "exp": "▶ 倍数表現の発展\n日本文「3倍もの大学生」から、倍数表現 (three times more ～ than ...) の形にします。“X times as ～ as A”「A の X 倍～だ」の形が有名ですが、今回は as ～ as ... の代わりに more ～ than ... が使われています。このように as ～ as ではなく、比較級を使った倍数表現もあり、難関大では新傾向として出始めました。\n\n正解: three times more college students than there were"
+ },
+ {
+  "id": 2135,
+  "th_title": "比較対象の省略",
+  "rule": {
+   "number": 169,
+   "title": "比較対象の省略",
+   "category": "分詞・受動態"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\nペンは欲しい欲しいと思っていた矢先でしたので、これよりよいプレゼントはありません。\nYou [　　　　　　　　　　　　　], for a pen is what I have been wanting.",
+  "tokens": [
+   "couldn't",
+   "a",
+   "have",
+   "me",
+   "given",
+   "better",
+   "present"
+  ],
+  "ans": [
+   "couldn't",
+   "have",
+   "given",
+   "me",
+   "a",
+   "better",
+   "present"
+  ],
+  "exp": "▶ 比較対象の省略\n本来は You couldn't have given me a better present {than this}. で、直訳「あなたは私に、これ以上 (than this) よいプレゼント (better present) なんて、仮の世界でもあげられなかっただろう (couldn't have given)」となります。\n【補足】比較級を見たら、後ろに“than this”を補おう!\n\n正解: couldn't have given me a better present"
+ },
+ {
+  "id": 2128,
+  "exp": "▶ 名詞をまとめてはさむ\n後ろの as に注目して、as ～ as の形にします。“many 名詞”や“much 名詞”の場合、「名詞までまとめてはさむ」のは難関大でよく出ますが、今回は、As many cars as last year will be exported this year.「去年と同じ台数の車が～」と考えればわかりやすいと思います。このように、大きく文ごと as ～ as ではさむ文はセンター試験でもよく出ます。\n【補足】Ⓑ More and more は「ますます」\n\n和訳: 今年は、去年と同じ台数の車が輸出される。",
+  "th_title": "名詞をまとめてはさむ",
+  "rule": {
+   "number": 161,
+   "title": "名詞をまとめてはさむ",
+   "category": "分詞・受動態"
+  },
+  "q": "------- cars will be exported this year as last year."
+ },
+ {
+  "id": 2129,
+  "exp": "▶ as ～ as を使った慣用表現\ndo not so much as 原形「～さえしない」という表現です。直訳「原形と同程度のことさえもしない」です。\n\n和訳: 彼女の怠け者の夫は自分の皿を洗うことすらしない。",
+  "th_title": "as ～ as を使った慣用表現",
+  "rule": {
+   "number": 162,
+   "title": "as ～ as を使った慣用表現",
+   "category": "分詞・受動態"
+  },
+  "q": "Her lazy husband does not so ------- as wash his own dishes."
+ },
+ {
+  "id": 2130,
+  "exp": "▶ as ～ as の強調\nas many as ～「～というくらい多くの」の形です。as ～ as ... で後ろの語句を「強調」する働きがあります。今回は後ろの語句が可算名詞 (flights) なので、much ではなく many を使います。ちなみに普通の as ～ as ... (同等比較) との判別は、この as many as というカタマリを取り除いても OK なら「強調」です。\n【補足】構文上余分な“as ～ as”は「強調」の働きです。\n\n和訳: 大嵐のせいで20便ものフライトが欠航になった。",
+  "th_title": "as ～ as の強調",
+  "rule": {
+   "number": 163,
+   "title": "as ～ as の強調",
+   "category": "分詞・受動態"
+  },
+  "q": "------- 20 flights were cancelled due to the heavy storm."
+ },
+ {
+  "id": 2131,
+  "exp": "▶ nearly の位置は?\nnearly「ほとんど」➡「約1倍」と考えて、as ～ as の直前に置きます。nearly as ～ as で「ほぼ同じくらい」です。twice as much as ... などの倍数表現は昔からよく出ますが、最近ではこの nearly・about「ほぼ同じ」のパターンも増えています。\n【補足】nearly・about は「約1倍」\n\n和訳: 彼はそれほど仕事熱心ではないのにもかかわらず、私とほとんど同じくらい稼いでいる。",
+  "th_title": "nearly の位置は?",
+  "rule": {
+   "number": 164,
+   "title": "nearly の位置は?",
+   "category": "分詞・受動態"
+  },
+  "q": "Although he isn't serious in his job, he earns ------- I do."
+ },
+ {
+  "id": 2132,
+  "exp": "▶ 否定文+ still less ～\n「否定文」の後なので、still less ～「ましてや～はなおさらだ」を選びます。この still は「比較級を強調するはたらき」です。当然、much にも強調のはたらきがあるので、much less ～ でも同じ意味になります。Ⓐmuch more、Ⓒstill more は、実際の入試で正解になることは絶対にありません。\n\n和訳: 彼らは詩を読むことに興味がない。詩を書くなんてなおさら興味がない。",
+  "th_title": "否定文+ still less ～",
+  "rule": {
+   "number": 165,
+   "title": "否定文+ still less ～",
+   "category": "分詞・受動態"
+  },
+  "a": 3,
+  "q": "They are not interested in reading poetry, ------- in writing it."
+ }
+]
