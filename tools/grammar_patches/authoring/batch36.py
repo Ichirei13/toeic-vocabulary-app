@@ -1,0 +1,27 @@
+from common import *
+items = [
+X(345, "“V 人 to ～”をとる動詞は?", "空所直後の you to change に注目して、cause 人 to ～「人が～するのを引き起こす」の形を選びます。全体は、What caused you to change your mind?「何が、あなたが考えを変えることを引き起こしたの？」➡「なぜ考えを変えたの？」となります。", "どうしてそんな急に心変わりしたの？", "What caused you to ～ は「理由」を聞く。", ans=4,
+  q="What ------- you to change your mind so suddenly?"),
+choice_new(346, "In some countries, drivers are required ------- a fee each time they use highways.", ["having paid","paying","to pay","to paying"], 2, "require の語法", "空所直前 are required に注目して、require 人 to ～「人が～するのを要求する」の受動態“人 is required to ～”を選びます。ちなみに、each time「～するたびに」は「接続詞」です (every time と同じイメージ)。", "高速道路を走る時に毎回料金を払わなければならない国もある。"),
+X(347, "help は要注意!", "help に注目です。“help 人 原形”の形をとるので、原形 look を選びます。help は、もともとは help 人 to 原形の形でしたが、徐々にセレブの仲間入りをして原形もとれるようになった特殊な動詞でしたね。", "会社の鍵を探すのを手伝ってくれない？　どこにも見当たらないんだ。", "help は to がない形が出題される!", ans=1,
+  q="Can you help me ------- for my office key? I can't find it anywhere."),
+X(348, "help の語法 (応用)", "“help 原形”「～するのに役立つ」の形です。③helping her discover は文の述語動詞になりません。また、④was helping discover も形自体は OK なのですが、時制 (過去進行形) が文脈に合いません。", "キュリー夫人は夫のピエールと共同で、放射線のいくつかの基本原理の発見に一役買った。", ans=1,
+  q="In partnership with her husband Pierre, Madame Curie ------- some basic principles of radioactivity.", c=["helped discover","helped discovering","helping her discover","was helping discover"]),
+choice_new(349, "------- sustainable, the rate of growth in a mature economy should not exceed more than 4 to 5 percent a year.", ["In regard to","Regarded of","Regarding to","Regardless of","To be regarded as"], 4, "後半とつながるのは?", "後半の文脈とつながるのは⑤を入れた To be regarded as sustainable「持続可能とみなされるためには」です (regard O as C「O を C とみなす」の受動態)。ほかは①In regard to「～に関して」、④Regardless of「～にかかわらず」が重要です。", "成熟経済における成長率が持続可能とみなされるためには、1年で4～5パーセントを超えてはいけない。", "“V O as C”は C に「形容詞」がきても OK です。"),
+ORD(350, "「エンジンかけっぱなし」のパターン", "エンジンをかけっぱなしにして車を降りてはいけません。", "You shouldn't [　　　　　　　　　　　　　　　] of the car.",
+  ['leave','you','the engine','out','when','get','running'], ['leave','the engine','running','when','you','get','out'],
+  "日本文「エンジンをかけっぱなし」から、“leave the engine running”の形にします。the engine が s'、running が v' ですね。その後は get out of ～「～から降りる」という熟語を使って、when you get out of ～ とすれば OK です。"),
+ORD(351, "「鍵かけっぱなし」のパターン", "これらの窓は、いつも鍵をかけたままにしておかなければなりません。", "These [　　　　　　　　　　　　　].",
+  ['locked','kept','be','at','must','windows','all times'], ['windows','must','be','kept','locked','at','all times'],
+  "日本文「鍵をかけたまま」から、“keep these windows locked”の形を考えます。今回の問題は These windows が主語なので、受動態 (must be kept) にします。「いつも」は at all times です。"),
+ORD(352, "get を見たら、まずは get OC", "リックは、別の事務所に引っ越しをするので、ファイルを整理するのにとても忙しくしている。", "Rick [　　　　　　　　　　　　　　　] transferring to another office.",
+  ['as he','been','busy','getting','files','has','is','organized'], ['has','been','busy','getting','files','organized','as he','is'],
+  "まず「忙しい」は“be busy -ing”「～するのに忙しい」とします。-ing は getting しかないので、SVOC を考え、getting files organized「ファイルが organize される」とします。最後は、as he is transferring to ～「彼が～に引っ越すので」とすれば完成です。"),
+ORD(353, "enable の語法", "息子は奨学金をもらって留学した。", "My son [　　　　　　　　　　　　　　　　　　　].",
+  ['him','abroad','scholarship','which','to','study','enabled','a','won'], ['won','a','scholarship','which','enabled','him','to','study','abroad'],
+  "まず、My son won a scholarship「息子は奨学金をもらった」とします (win=get と考えるとわかりやすいです)。その後は enable 人 to ～「人が～するのを可能にする」の形を作って、関係代名詞 which でつなげます。"),
+build(354, {'q': "The origins of monasticism were very far from anything ①<u>like</u> the ordered, disciplined, quiet life ②<u>which</u> we ③<u>think</u> as typical ④<u>of</u> monks today.\n（誤りがない場合は⑤と答えなさい）",
+  'c': ['like','which','think','of','誤りなし (NO ERROR)'], 'a': 2, 'fix': 'think of',
+  'exp': circ("▶ regard 型の think of\n③think と後ろの as から、think of O as C「O を C とみなす」の形と考えます。think of が regard 型であることがポイントです。\n\n和訳: 修道院生活の起源は、我々が今日の修道僧の典型例としてイメージするような、規則正しく、規律をしっかりと守った、静かな生活などとははるかにかけ離れたものであった。")}, "regard 型の think of"),
+]
+write('polaris2_batch36.json', items)
