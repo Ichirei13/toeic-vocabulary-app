@@ -1,0 +1,190 @@
+[
+ {
+  "id": 2271,
+  "th_title": "「なぜ」を作る make OC",
+  "rule": {
+   "number": 336,
+   "title": "「なぜ」を作る make OC",
+   "category": "語法・名詞・代名詞"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n彼が当選するって、なぜそれほど確信が持てるの？\nWhat [　　　　　　　　　　　　　　] elected?",
+  "tokens": [
+   "about",
+   "being",
+   "confident",
+   "his",
+   "makes",
+   "so",
+   "you"
+  ],
+  "ans": [
+   "makes",
+   "you",
+   "so",
+   "confident",
+   "about",
+   "his",
+   "being"
+  ],
+  "exp": "▶ 「なぜ」を作る make OC\nWhat makes OC? の形を作ります。直訳「何が O を C させるの？」➡「なぜ O は C なの？」という表現です。make は今回のように、“make O 形容詞”の形もとることがあり、The news made me happy.「そのニュースで私はうれしくなった」などでおなじみですね。\n【補足】What makes OC?「なぜ O は C なんだ？」\n\n正解: makes you so confident about his being"
+ },
+ {
+  "id": 2396,
+  "b": "polaris2",
+  "ch": 5,
+  "ch_title": "語法・名詞・代名詞",
+  "th_title": "使役動詞 have",
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\nお母さんが健康を取り戻すまで、きみは誰かにいっしょにいてもらうべきだね。\nYou should [　　　　　　　　　　　　　　　] gets her health back.",
+  "tokens": [
+   "have",
+   "mother",
+   "someone",
+   "stay",
+   "until",
+   "with",
+   "you",
+   "your"
+  ],
+  "ans": [
+   "have",
+   "someone",
+   "stay",
+   "with",
+   "you",
+   "until",
+   "your",
+   "mother"
+  ],
+  "exp": "▶ 使役動詞 have\n語群 have から、SVOC を予想して、have someone stay「誰かにいてもらう」とします。「someone は stay する」という能動関係なので、原形 stay が使われています。have は「利益」を表し、「～してもらう」となります。\n【補足】have は「利益・被害」の意味。\n\n正解: have someone stay with you until your mother",
+  "rule": {
+   "number": 337,
+   "title": "使役動詞 have",
+   "category": "語法・名詞・代名詞"
+  }
+ },
+ {
+  "id": 2272,
+  "th_title": "使役動詞 let",
+  "rule": {
+   "number": 338,
+   "title": "使役動詞 let",
+   "category": "語法・名詞・代名詞"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n二度とあのようなことを起こさせまいと私たちは決意している。ただし不要な語が1語ある。\nWe [　　　　　　　　　　] never [　　　　　　　　　　　] that happen again.（2つの［　］に入る語を、順に1列に並べる）",
+  "tokens": [
+   "determined",
+   "let",
+   "are",
+   "decide",
+   "anything",
+   "to",
+   "like"
+  ],
+  "ans": [
+   "are",
+   "determined",
+   "to",
+   "let",
+   "anything",
+   "like"
+  ],
+  "exp": "▶ 使役動詞 let\nbe determined to ～「～することを決心している」という熟語です。後半は使役動詞 let に注目して、SVOC の形にします。anything like that が s'、原形 happen が v' です。to の否定は、not to の語順が原則ですが、今回のように to not[never] になることも稀にあります (気にしなくて大丈夫です)。不要語は decide です。\n【補足】会社が不祥事を起こした後に使う文です。\n\n正解: are determined to let anything like"
+ },
+ {
+  "id": 2397,
+  "b": "polaris2",
+  "ch": 5,
+  "ch_title": "語法・名詞・代名詞",
+  "th_title": "felt の後ろは?",
+  "v": [],
+  "type": "order",
+  "q": "選択肢を並べ替えなさい。（和訳: 突然、足元の地面が激しく揺れるのを感じた。）\nSuddenly [ ① ] under our [ ② ] violently.（①②に入る語を、順に1列に並べる）",
+  "tokens": [
+   "earth",
+   "shake",
+   "feet",
+   "the",
+   "we",
+   "felt"
+  ],
+  "ans": [
+   "we",
+   "felt",
+   "the",
+   "earth",
+   "feet",
+   "shake"
+  ],
+  "exp": "▶ felt の後ろは?\n知覚動詞 felt に注目して、SVOC の形にします。the earth under our feet が s'、shake が v' です。今回のように、整序問題では s' が長くなったものがよく出ます。常に SVOC の形を意識するようにしてください。\n文の完成形: Suddenly we felt the earth under our feet shake violently.\n【補足】突然、足元の地面が激しく揺れるのを感じた。\n\n正解: we felt the earth feet shake",
+  "rule": {
+   "number": 339,
+   "title": "felt の後ろは?",
+   "category": "語法・名詞・代名詞"
+  }
+ },
+ {
+  "id": 2273,
+  "exp": "▶ 「開けっぱなし」のパターン\nleft に注目して、「開けっぱなし」のパターン“leave the door open”の形にします。the door が s'、open が v' ですが、この open は形容詞で「開いている (状態)」です。\n【補足】お店で見かける“open”は形容詞。\n\n和訳: 彼はドアを開けっぱなしにした。",
+  "th_title": "「開けっぱなし」のパターン",
+  "rule": {
+   "number": 340,
+   "title": "「開けっぱなし」のパターン",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "He left -------.",
+  "c": [
+   "open the door",
+   "the door openness",
+   "the door open",
+   "the door for open"
+  ]
+ },
+ {
+  "id": 2274,
+  "exp": "▶ get の語法\ngot に注目です。SVOC を予想して、the maintenance person が s'、( ) が v' と考えます。「整備士が repair する」という能動関係が自然なので、Ⓓto repair を選びます。get 人 to ～「人に～させる」の形です。get は「使役」ではなく「使役もどき」なので、原形はとりません。\n【補足】get は「使役」ではなく「使役もどき」\n\n和訳: 彼は整備士にテレビを直してもらった。",
+  "th_title": "get の語法",
+  "rule": {
+   "number": 341,
+   "title": "get の語法",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "He got the maintenance person ------- the TV set."
+ },
+ {
+  "id": 2275,
+  "exp": "▶ get O p.p. のパターン\ngot に注目です。SVOC を予想し、my umbrella が s'、( ) が v' と考えます。「傘が catch される (はさまれる)」という受動関係なので、過去分詞 (caught) を選びます。受動関係のときは、to be p.p. にはなりません。使役動詞のマネをして「直接 p.p. をとる」わけです。\n\n和訳: 電車のドアに私の傘がはさまれたとき、とても恥ずかしかった。",
+  "th_title": "get O p.p. のパターン",
+  "rule": {
+   "number": 342,
+   "title": "get O p.p. のパターン",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "It was quite embarrassing when I got my umbrella ------- between the doors on the train."
+ },
+ {
+  "id": 2276,
+  "exp": "▶ allow の語法\nallow 人 to ～「人が～するのを許可する」の受動態です。“人 is allowed to ～”となります。ちなみに allow は発音問題でも頻出で、「アラウ」と読みます。\n\n和訳: 学生はたくさんの選択肢の中から授業を選ぶことができる。",
+  "th_title": "allow の語法",
+  "rule": {
+   "number": 343,
+   "title": "allow の語法",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "Students are ------- to choose courses from among a large selection."
+ },
+ {
+  "id": 2277,
+  "exp": "▶ expect の語法\nis expected に注目して、expect 人 to ～「人が～するのを期待する」の受動態を考えます。Ⓐ以外は“人 is expected to ～”の形になっていますが、「報告書が release される」が自然なので、Ⓑto be released を選びます (人は便宜上のものなので、今回のように物がきても OK です)。\n\n和訳: 報告書の全文は今月後半に発表される予定だ。",
+  "th_title": "expect の語法",
+  "rule": {
+   "number": 344,
+   "title": "expect の語法",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "A full report is expected ------- later this month."
+ }
+]

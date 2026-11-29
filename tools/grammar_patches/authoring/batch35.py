@@ -1,0 +1,27 @@
+from common import *
+items = [
+ORD(336, "「なぜ」を作る make OC", "彼が当選するって、なぜそれほど確信が持てるの？", "What [　　　　　　　　　　　　　　] elected?",
+  ['about','being','confident','his','makes','so','you'], ['makes','you','so','confident','about','his','being'],
+  "What makes OC? の形を作ります。直訳「何が O を C させるの？」➡「なぜ O は C なの？」という表現です。make は今回のように、“make O 形容詞”の形もとることがあり、The news made me happy.「そのニュースで私はうれしくなった」などでおなじみですね。", "What makes OC?「なぜ O は C なんだ？」"),
+ORD(337, "使役動詞 have", "お母さんが健康を取り戻すまで、きみは誰かにいっしょにいてもらうべきだね。", "You should [　　　　　　　　　　　　　　　] gets her health back.",
+  ['have','mother','someone','stay','until','with','you','your'], ['have','someone','stay','with','you','until','your','mother'],
+  "語群 have から、SVOC を予想して、have someone stay「誰かにいてもらう」とします。「someone は stay する」という能動関係なので、原形 stay が使われています。have は「利益」を表し、「～してもらう」となります。", "have は「利益・被害」の意味。"),
+ORD(338, "使役動詞 let", "二度とあのようなことを起こさせまいと私たちは決意している。ただし不要な語が1語ある。", "We [　　　　　　　　　　] never [　　　　　　　　　　　] that happen again.（2つの［　］に入る語を、順に1列に並べる）",
+  ['determined','let','are','decide','anything','to','like'], ['are','determined','to','let','anything','like'],
+  "be determined to ～「～することを決心している」という熟語です。後半は使役動詞 let に注目して、SVOC の形にします。anything like that が s'、原形 happen が v' です。to の否定は、not to の語順が原則ですが、今回のように to not[never] になることも稀にあります (気にしなくて大丈夫です)。不要語は decide です。", "会社が不祥事を起こした後に使う文です。"),
+ORD(339, "felt の後ろは?", "", "Suddenly [ ① ] under our [ ② ] violently.（①②に入る語を、順に1列に並べる）",
+  ['earth','shake','feet','the','we','felt'], ['we','felt','the','earth','feet','shake'],
+  "知覚動詞 felt に注目して、SVOC の形にします。the earth under our feet が s'、shake が v' です。今回のように、整序問題では s' が長くなったものがよく出ます。常に SVOC の形を意識するようにしてください。\n文の完成形: Suddenly we felt the earth under our feet shake violently.", "突然、足元の地面が激しく揺れるのを感じた。",
+  instr="選択肢を並べ替えなさい。（和訳: 突然、足元の地面が激しく揺れるのを感じた。）"),
+X(340, "「開けっぱなし」のパターン", "left に注目して、「開けっぱなし」のパターン“leave the door open”の形にします。the door が s'、open が v' ですが、この open は形容詞で「開いている (状態)」です。", "彼はドアを開けっぱなしにした。", "お店で見かける“open”は形容詞。", ans=3,
+  q="He left -------.", c=["open the door","the door openness","the door open","the door for open"]),
+X(341, "get の語法", "got に注目です。SVOC を予想して、the maintenance person が s'、( ) が v' と考えます。「整備士が repair する」という能動関係が自然なので、④to repair を選びます。get 人 to ～「人に～させる」の形です。get は「使役」ではなく「使役もどき」なので、原形はとりません。", "彼は整備士にテレビを直してもらった。", "get は「使役」ではなく「使役もどき」", ans=4,
+  q="He got the maintenance person ------- the TV set."),
+X(342, "get O p.p. のパターン", "got に注目です。SVOC を予想し、my umbrella が s'、( ) が v' と考えます。「傘が catch される (はさまれる)」という受動関係なので、過去分詞 (caught) を選びます。受動関係のときは、to be p.p. にはなりません。使役動詞のマネをして「直接 p.p. をとる」わけです。", "電車のドアに私の傘がはさまれたとき、とても恥ずかしかった。", ans=3,
+  q="It was quite embarrassing when I got my umbrella ------- between the doors on the train."),
+X(343, "allow の語法", "allow 人 to ～「人が～するのを許可する」の受動態です。“人 is allowed to ～”となります。ちなみに allow は発音問題でも頻出で、「アラウ」と読みます。", "学生はたくさんの選択肢の中から授業を選ぶことができる。", ans=4,
+  q="Students are ------- to choose courses from among a large selection."),
+X(344, "expect の語法", "is expected に注目して、expect 人 to ～「人が～するのを期待する」の受動態を考えます。①以外は“人 is expected to ～”の形になっていますが、「報告書が release される」が自然なので、②to be released を選びます (人は便宜上のものなので、今回のように物がきても OK です)。", "報告書の全文は今月後半に発表される予定だ。", ans=2,
+  q="A full report is expected ------- later this month."),
+]
+write('polaris2_batch35.json', items)
