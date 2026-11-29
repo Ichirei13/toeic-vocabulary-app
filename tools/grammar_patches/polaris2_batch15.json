@@ -1,0 +1,197 @@
+[
+ {
+  "id": 2113,
+  "exp": "▶ 関係代名詞と関係副詞の判別\n空所直後 our family spent the winter enjoying the beautiful scenery は「完全」な形 (“spend 時間 -ing”の形。315ページ参照) なので、空所には関係副詞が入ります。空所以下が直前の the cottage を修飾しています。\n【補足】「cottage が場所だから where」なんて解き方はしないように。\n\n和訳: これは、私たちの家族が美しい景色を楽しんで冬を過ごした別荘だ。",
+  "th_title": "関係代名詞と関係副詞の判別",
+  "rule": {
+   "number": 142,
+   "title": "関係代名詞と関係副詞の判別",
+   "category": "分詞・受動態"
+  },
+  "q": "This is the cottage ------- our family spent the winter enjoying the beautiful scenery."
+ },
+ {
+  "id": 2114,
+  "exp": "▶ find は“find OC”の形を作る\n空所の後ろにある知覚動詞 find は“find OC”の形を作ります。you may find ∅ useful の形なので、「目的語がない」➡「目的格の関係代名詞」と考えます。空所以下が直前の a copy of a short article を修飾しています。\n【補足】英文全体は A copy ～ is attached. が倒置されている。\n\n和訳: 添付してあるのは、あなたが役に立つと思う可能性のある短い記事のコピーです。",
+  "th_title": "find は“find OC”の形を作る",
+  "rule": {
+   "number": 143,
+   "title": "find は“find OC”の形を作る",
+   "category": "分詞・受動態"
+  },
+  "q": "Attached is a copy of a short article ------- you may find useful."
+ },
+ {
+  "id": 2115,
+  "exp": "▶ “名詞 SV”は関係代名詞の省略\nⒸI slept in を入れて、the bed {which} I slept in last night「昨夜寝たベッド」とします。in の後ろが欠けた「不完全」な形です。また、関係代名詞は省略されています。sleep は自動詞なので、ⒶI slept は「完全」です。\n【補足】“前置詞+that”も NG なので、Ⓑもアウト。\n\n和訳: 昨夜寝たベッドはあまり快適ではなかったので、よく眠れなかった。",
+  "th_title": "“名詞 SV”は関係代名詞の省略",
+  "rule": {
+   "number": 144,
+   "title": "“名詞 SV”は関係代名詞の省略",
+   "category": "分詞・受動態"
+  },
+  "q": "As the bed ------- last night wasn't very comfortable, I couldn't get much sleep.",
+  "c": [
+   "I slept",
+   "in that I slept",
+   "I slept in",
+   "in I slept"
+  ],
+  "a": 2
+ },
+ {
+  "id": 2116,
+  "exp": "▶ 前置詞+関係代名詞のパターン\n空所直後 the body can resist disease は SVO の形で「完全」です。Ⓑto which の“前置詞+関係代名詞”の後ろは「完全」がきますね。直前 the degree を修飾しています。熟語の to a degree「ある程度 (までは)」のように、degree と to は相性がよいのです。\n【補足】the degree to which ～ は「どの程度～か」と意訳可能。\n\n和訳: 白血球の数を数えることで、肉体がどの程度まで病気に耐えることが出来るのか、推測することができる。",
+  "th_title": "前置詞+関係代名詞のパターン",
+  "rule": {
+   "number": 145,
+   "title": "前置詞+関係代名詞のパターン",
+   "category": "分詞・受動態"
+  },
+  "q": "By counting the white blood cells, we can estimate the degree ------- the body can resist disease."
+ },
+ {
+  "id": 2117,
+  "exp": "▶ 名詞+前置詞+関係代名詞のパターン\nもとの2つの文は、He wrote novels. + The subjects of them were ～. です。them ➡ which になって、「which だけ前に出す/of which を前に出す」というのもアリですが、the subjects of which 丸ごと前に出すことがよくあり、それが問題文の形です (今回はもともと先頭にありますが)。\n【補足】the subjects of which で「1つのカタマリ」!\n\n和訳: 彼は小説を書いたが、そのテーマは現実世界からアイディアを得たものだった。",
+  "th_title": "名詞+前置詞+関係代名詞のパターン",
+  "rule": {
+   "number": 146,
+   "title": "名詞+前置詞+関係代名詞のパターン",
+   "category": "分詞・受動態"
+  },
+  "q": "He wrote novels, the subjects of ------- were taken from real life."
+ },
+ {
+  "id": 2118,
+  "th_title": "補語の代わりは?",
+  "rule": {
+   "number": 147,
+   "title": "補語の代わりは?",
+   "category": "分詞・受動態"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n彼女はかつてのようなすばらしいピアニストではない。\nShe is not [　　　　　　　　　　　] used to be.",
+  "tokens": [
+   "pianist",
+   "the brilliant",
+   "she",
+   "that"
+  ],
+  "ans": [
+   "the brilliant",
+   "pianist",
+   "that",
+   "she"
+  ],
+  "exp": "▶ 補語の代わりは?\nthat 以下が直前 pianist を修飾しています。she used to be ∅ で、be の「補語」が欠けています。「補語が不足 ➡ 補格の関係代名詞」と言いたいところですが、英語には「補格」なんてものはありません。こういう場合は which か that を使います。この用法は「人」の説明ではなく「人の状態」の説明なので、who は使えません。\n【補足】補語とはいえ「不完全」なので関係代名詞を使う!\n\n正解: the brilliant pianist that she"
+ },
+ {
+  "id": 2364,
+  "b": "polaris2",
+  "ch": 3,
+  "ch_title": "分詞・受動態",
+  "th_title": "“名詞 ( ) sv V”のパターン",
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n私たちが有罪だと思った人は、実は無罪かもしれない。\nThe [　　　　　　　　　　　　　　] actually be innocent.",
+  "tokens": [
+   "guilty",
+   "man",
+   "might",
+   "thought",
+   "was",
+   "we",
+   "who"
+  ],
+  "ans": [
+   "man",
+   "who",
+   "we",
+   "thought",
+   "was",
+   "guilty",
+   "might"
+  ],
+  "exp": "▶ “名詞 ( ) sv V”のパターン\nThe man who we thought {that} ∅ was guilty までが長い主語です。who 以下は「was の主語がない不完全」の形“名詞 ( ) sv V”のパターンです。ちなみに we thought の後には接続詞 that が省略されています。\n\n正解: man who we thought was guilty might",
+  "rule": {
+   "number": 148,
+   "title": "“名詞 ( ) sv V”のパターン",
+   "category": "分詞・受動態"
+  }
+ },
+ {
+  "id": 2119,
+  "th_title": "whose の使い方",
+  "rule": {
+   "number": 149,
+   "title": "whose の使い方",
+   "category": "分詞・受動態"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n私たちはその女性のダイヤの指輪を家中捜してあげて、彼女を落ち着かせようと努めました。\nWe tried to calm down the lady [　　　　　　　　　　　　] all over the house.",
+  "tokens": [
+   "whose",
+   "for",
+   "we",
+   "ring",
+   "looked",
+   "diamond"
+  ],
+  "ans": [
+   "whose",
+   "diamond",
+   "ring",
+   "we",
+   "looked",
+   "for"
+  ],
+  "exp": "▶ whose の使い方\nもとの英文は we looked for her diamond ring ～ です。her は「所有格」なので、「所有格の関係代名詞 (whose)」に変えます。さらに“whose+無冠詞名詞”をまとめて前に移動し、the lady の直後にくっつけたのが解答の英文です。\n\n正解: whose diamond ring we looked for"
+ },
+ {
+  "id": 2120,
+  "th_title": "名詞+前置詞+関係代名詞のパターン",
+  "rule": {
+   "number": 150,
+   "title": "名詞+前置詞+関係代名詞のパターン",
+   "category": "分詞・受動態"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\nそのホテルの特徴はそれぞれ300人以上を収容する大広間があることだ。\nThe hotel features ballrooms, [　　　　　　　　　　　　　　　].",
+  "tokens": [
+   "accommodates",
+   "each of",
+   "more",
+   "than",
+   "three hundred people",
+   "which"
+  ],
+  "ans": [
+   "each of",
+   "which",
+   "accommodates",
+   "more",
+   "than",
+   "three hundred people"
+  ],
+  "exp": "▶ 名詞+前置詞+関係代名詞のパターン\n関係代名詞を使う前の2文は、The hotel features ballrooms. + Each of them accommodates ～. です。them を which に変え、「which だけ前に出す/of which を前に出す」もアリですが、each of which 丸ごと前に出すことがよくあり、それが問題文の形です (今回はもともと先頭にありますが)。\n【補足】accommodate は「収容する」\n\n正解: each of which accommodates more than three hundred people"
+ },
+ {
+  "id": 2121,
+  "th_title": "where => which [that]",
+  "rule": {
+   "number": 151,
+   "title": "where => which [that]",
+   "category": "分詞・受動態"
+  },
+  "q": "Okayama is Ⓐ<u>my favorite city</u> Ⓑ<u>where</u> I visit Ⓒ<u>during</u> Ⓓ<u>the summer vacation</u>.",
+  "c": [
+   "my favorite city",
+   "where",
+   "during",
+   "the summer vacation"
+  ],
+  "a": 1,
+  "fix": "which (that)",
+  "exp": "▶ visit は他動詞\nⒷwhere (関係副詞) の後ろは「完全」になるはずですが、他動詞 visit の目的語がない (「不完全」がきてしまっている) ので、関係代名詞を使います。最近は visit の自動詞用法も辞書に載ってはいますが、入試に出るのはすべて他動詞と判断して大丈夫です (最新の問題でもこれで通用しますのでご安心を)。\n【補足】visit は他動詞!\n\n和訳: 岡山は、私が夏休みに訪れるお気に入りの都市だ。"
+ }
+]
