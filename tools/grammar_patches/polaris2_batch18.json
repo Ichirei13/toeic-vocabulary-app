@@ -1,0 +1,260 @@
+[
+ {
+  "id": 2136,
+  "exp": "▶ ラテン比較級\n空所直後の to に注目です。be preferable to ～「～より好ましい」というラテン比較級の形です。preferable の動詞は prefer で、prefer A to B「B より A が好き」の形をとりますね。\n\n和訳: イブニングパーティーにはカジュアルな格好よりもフォーマルドレスのほうがいいと思う。",
+  "th_title": "ラテン比較級",
+  "rule": {
+   "number": 170,
+   "title": "ラテン比較級",
+   "category": "分詞・受動態"
+  },
+  "q": "I think the formal dress is ------- to the casual one for the evening party."
+ },
+ {
+  "id": 2137,
+  "exp": "▶ the 比較級 of the two の形\n空所直後 of the two secretaries に注目です。「2つのうちで～なほう」という場合、“the 比較級”の形になります。この形は高校で習いますが、中学で習った最上級の形 (the 最上級 of the three) が比較級 (the 比較級 of the two) になっただけなんです。\n\n和訳: アマンダのほうが社内の2人の秘書の中では信頼できる。",
+  "th_title": "the 比較級 of the two の形",
+  "rule": {
+   "number": 171,
+   "title": "the 比較級 of the two の形",
+   "category": "分詞・受動態"
+  }
+ },
+ {
+  "id": 2369,
+  "b": "polaris2",
+  "ch": 3,
+  "ch_title": "分詞・受動態",
+  "th_title": "none the less for ～「～にもかかわらず」",
+  "v": [],
+  "q": "I love him none the less for his fault.\n= ------- his fault, I love him.",
+  "c": [
+   "In spite of",
+   "In connection with",
+   "Although he does not have",
+   "If he does not have"
+  ],
+  "a": 0,
+  "exp": "▶ none the less for ～「～にもかかわらず」\nthe は「その分だけ」という特殊な意味で、for は「理由」を表します。「欠点を理由に (for his faults)、その分だけ (the) 彼を好きじゃなくなる (less) ことはない (none)」➡「欠点はあるけれども (彼が好き)」となります。\n\n和訳: 彼には欠点があるにもかかわらず、私は彼が好きだ。",
+  "rule": {
+   "number": 172,
+   "title": "none the less for ～「～にもかかわらず」",
+   "category": "分詞・受動態"
+  }
+ },
+ {
+  "id": 2138,
+  "exp": "▶ クジラの構文+比較対象の省略\n後半の文は本来は Money is no less important {than love}. で「矢印2つ」で考えると、(1) no less important「大事じゃない (less) ことはない (no)」➡「超大事」、(2) no ～ than love「愛と同じくらい」で、「お金は愛と同じくらい超大事」となります。\n【補足】no less は「超」と考えるのもアリ!\n\n和訳: 愛が大切だというのはもちろんだ。そうはいっても、お金もまったく同じくらい大切なのである。",
+  "th_title": "クジラの構文+比較対象の省略",
+  "rule": {
+   "number": 173,
+   "title": "クジラの構文+比較対象の省略",
+   "category": "分詞・受動態"
+  },
+  "q": "It is true that love is important. Still, money is ------- important.",
+  "c": [
+   "much",
+   "little",
+   "no more",
+   "no less"
+  ]
+ },
+ {
+  "id": 2139,
+  "exp": "▶ 熟語だって「矢印2つ」\n文脈に合うのはⒸno less だけで、no less than ～「～も (多くの)」です。no less than a million dollars も「矢印2つ」を向けて考えると、(1) no less「少ないなんて決してない」➡「超多い」、(2) no ～ than a million dollars「100万ドルと同じ」となり、直訳「超多い額だ。それは100万ドルと同じ」➡「100万ドルもする」になります。\n\n和訳: 彼らは何て大きい家を持ってるんだ！100万ドルもするに違いないよ。",
+  "th_title": "熟語だって「矢印2つ」",
+  "rule": {
+   "number": 174,
+   "title": "熟語だって「矢印2つ」",
+   "category": "分詞・受動態"
+  },
+  "q": "What a huge house they have! It must be worth ------- than a million dollars."
+ },
+ {
+  "id": 2140,
+  "th_title": "最上級の基本",
+  "rule": {
+   "number": 175,
+   "title": "最上級の基本",
+   "category": "分詞・受動態"
+  },
+  "q": "Last night's football game was ------- of all the games I had ever seen.",
+  "c": [
+   "more exciting than",
+   "the most exciting",
+   "as exciting as",
+   "such an exciting game"
+  ],
+  "a": 1,
+  "exp": "▶ 最上級の基本\n「今まで見たすべての試合の中で1番」という文脈から、最上級を選びます。「今まで見たすべての～の中で」という of all the 名詞 I had ever seen は英作文で問われますし、自由英作文で書く機会も多いので、この英文は書けるようにしておきましょう。\n\n和訳: 昨夜のサッカーの試合は今まで見た中で1番興奮する試合だった。"
+ },
+ {
+  "id": 2141,
+  "th_title": "「〇番目」を表すには?",
+  "rule": {
+   "number": 176,
+   "title": "「〇番目」を表すには?",
+   "category": "分詞・受動態"
+  },
+  "q": "Is it true that Osaka is the third ------- city in Japan?",
+  "c": [
+   "as large as",
+   "large",
+   "larger than",
+   "largest"
+  ],
+  "a": 3,
+  "exp": "▶ 「〇番目」を表すには?\n「1番～だ」は the -est ですが、「〇番目に～だ」には“the 序数+-est”の形で表します。the third largest「3番目に大きい」となります。自由英作文では「地元紹介」がよく出ますが、その際にこういった言い方は重宝するはずです。\n\n和訳: 大阪が日本で3番目の大都市だというのは本当ですか？"
+ },
+ {
+  "id": 2142,
+  "th_title": "実質「最上級」の表現",
+  "rule": {
+   "number": 177,
+   "title": "実質「最上級」の表現",
+   "category": "分詞・受動態"
+  },
+  "q": "Mt. Fuji is higher than ------- in Japan.",
+  "c": [
+   "no other mountain",
+   "no other mountains",
+   "any other mountain",
+   "any other mountains"
+  ],
+  "a": 2,
+  "exp": "▶ 実質「最上級」の表現\n比較級 than any other 単数形「ほかのどの単数形よりも～だ」の形です。any は「どれでも」で、「ほかの (other) どれでもいいが (any)、単数名詞よりも～だ」が直訳です。実質「1番」ということですね。比較級の構文ですから、「1 vs. 1」で比べるため、「単数形」になります。Ⓓany other mountains はアウトですね。\n\n和訳: 日本では、富士山がほかのどの山よりも高い。"
+ },
+ {
+  "id": 2370,
+  "b": "polaris2",
+  "ch": 3,
+  "ch_title": "分詞・受動態",
+  "th_title": "超ひっかけパターン",
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n年をとるにつれて、人はへそ曲がりだってわかってきたよ。\nThe older I get, [　　　　　　　　　　] of the human mind.",
+  "tokens": [
+   "I'm",
+   "of",
+   "more",
+   "the perversity",
+   "the",
+   "aware"
+  ],
+  "ans": [
+   "the",
+   "more",
+   "aware",
+   "I'm",
+   "of",
+   "the perversity"
+  ],
+  "exp": "▶ 超ひっかけパターン\n日本文と文頭 The older から The 比較級 sv, the 比較級 SV. の形を作ります。この構文のポイントは「まとめて前に出す」です。aware (原級) が more aware (比較級) になり、さらに the がついて「まとめて」前に出します。\n【補足】× the more I'm aware of としないように!\n\n正解: the more aware I'm of the perversity",
+  "rule": {
+   "number": 178,
+   "title": "超ひっかけパターン",
+   "category": "分詞・受動態"
+  }
+ },
+ {
+  "id": 2371,
+  "b": "polaris2",
+  "ch": 3,
+  "ch_title": "分詞・受動態",
+  "th_title": "クジラ構文の変形パターン",
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n遊びが人生の目的でないのと同様に、お金は人生の目的ではあるまい。\nMoney [　　　　　　　　　　　　　　　] is.",
+  "tokens": [
+   "any",
+   "is",
+   "life",
+   "more",
+   "not",
+   "of",
+   "play",
+   "purpose",
+   "than",
+   "the"
+  ],
+  "ans": [
+   "is",
+   "not",
+   "the",
+   "purpose",
+   "of",
+   "life",
+   "any",
+   "more",
+   "than",
+   "play"
+  ],
+  "exp": "▶ クジラ構文の変形パターン\n日本文「…と同様に、～ではない」から、no more ～ than ... を考えます。今回は no ではなく not があるので、no = not ～ any を使って、no more ～ than ... = not ～ any more than ... の形にします。\n【補足】古いと思われてるクジラ構文、実は入試頻出!\n\n正解: is not the purpose of life any more than play",
+  "rule": {
+   "number": 179,
+   "title": "クジラ構文の変形パターン",
+   "category": "分詞・受動態"
+  }
+ },
+ {
+  "id": 2372,
+  "b": "polaris2",
+  "ch": 3,
+  "ch_title": "分詞・受動態",
+  "th_title": "実質「最上級」の表現",
+  "v": [],
+  "type": "order",
+  "q": "[　]内の語句を並べ替えなさい。（和訳: 日本では、人々はよくグループになって行動している。このことを示している事実として、日本人の旅行の仕方ほど明らかなものはない。）\nIn Japan, people often perform activities in groups, and [　　　　　　　　　　　　　　　　　].",
+  "tokens": [
+   "Japanese people travel",
+   "more clearly than",
+   "nothing",
+   "shows this",
+   "the way in which"
+  ],
+  "ans": [
+   "nothing",
+   "shows this",
+   "more clearly than",
+   "the way in which",
+   "Japanese people travel"
+  ],
+  "exp": "▶ 実質「最上級」の表現\n語群の nothing と more clearly than を見て、「nothing を主語にして、実質最上級の内容にする文」だと予想しないといけません。the way in which sv「sv する方法・sv の仕方」です。\n\n正解: nothing shows this more clearly than the way in which Japanese people travel",
+  "rule": {
+   "number": 180,
+   "title": "実質「最上級」の表現",
+   "category": "分詞・受動態"
+  }
+ },
+ {
+  "id": 2373,
+  "b": "polaris2",
+  "ch": 3,
+  "ch_title": "分詞・受動態",
+  "th_title": "比較級を使った頻出熟語",
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\nそんな二束三文のがらくたに大金をつぎ込むようなことはすべきでない。ただし1語不要な語がある。\nYou ought to [　　　　　　　　　] lots of money on such worthless junk.",
+  "tokens": [
+   "than",
+   "to",
+   "know",
+   "no",
+   "spend",
+   "better"
+  ],
+  "ans": [
+   "know",
+   "better",
+   "than",
+   "to",
+   "spend"
+  ],
+  "exp": "▶ 比較級を使った頻出熟語\nknow better than to ～「～するほどばかじゃない・～しないだけの分別がある」という熟語です。直訳「～することよりも、よく知っている」➡「～するほどばかじゃない・～しないだけの分別がある」となりました。不要語は no です。\n【補足】熟語は「直訳」すれば理解できる。\n\n正解: know better than to spend",
+  "rule": {
+   "number": 181,
+   "title": "比較級を使った頻出熟語",
+   "category": "分詞・受動態"
+  }
+ }
+]
