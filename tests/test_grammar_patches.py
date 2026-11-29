@@ -1,0 +1,79 @@
+"""tools/apply_grammar_patches.py の検査とパッチ当てのテスト（Vault 不要）。"""
+import json
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+import apply_grammar_patches as agp  # noqa: E402
+
+
+def base(**kw):
+    q = {"id": 9001, "b": "polaris2", "ch": 1, "ch_title": "時制", "th_title": "現在形",
+         "q": "He ------- to school every day.", "exp": "解説", "v": []}
+    q.update(kw)
+    return q
+
+
+def test_choice_ok_and_two_choice():
+    assert agp.validate_question(base(c=["go", "goes", "going", "gone"], a=1)) == []
+    assert agp.validate_question(base(c=["正しい", "誤り"], a=0)) == []
+
+
+def test_choice_rejects_dummy_and_bad_answer():
+    assert any("ダミー" in e for e in agp.validate_question(base(c=["①", "②", "③", "④"], a=1)))
+    assert any("範囲外" in e for e in agp.validate_question(base(c=["a", "b"], a=2)))
+    assert any("選択肢は" in e for e in agp.validate_question(base(c=["a"], a=0)))
+
+
+def test_choice_rejects_ocr_noise():
+    errs = agp.validate_question(base(c=["go", "© RECRUIT HOLDINGS", "x", "y"], a=0))
+    assert any("ゴミ" in e for e in errs)
+
+
+def test_order_allows_extra_distractor_and_duplicates():
+    q = base(type="order", tokens=["to", "want", "to", "go", "not"], ans=["want", "to", "go"])
+    assert agp.validate_question(q) == []
+    q2 = base(type="order", tokens=["a", "b"], ans=["a", "c"])
+    assert any("tokens に無い" in e for e in agp.validate_question(q2))
+    q3 = base(type="order", tokens=["a", "b"], ans=["a", "a"])  # 個数超過
+    assert any("tokens に無い" in e for e in agp.validate_question(q3))
+
+
+def test_order_alt_answers_checked():
+    q = base(type="order", tokens=["a", "b", "c"], ans=["a", "b", "c"], ansAlt=[["a", "x", "c"]])
+    assert any("ansAlt[0]" in e for e in agp.validate_question(q))
+
+
+def test_input_variants():
+    assert agp.validate_question(base(type="input", ans="goes")) == []
+    assert agp.validate_question(base(type="input", ans=["goes", "does go"])) == []
+    assert agp.validate_question(base(type="input", ans=[])) != []
+    assert agp.validate_question(base(type="input", ans="  ")) != []
+
+
+def test_unknown_type_and_book():
+    assert agp.validate_question(base(type="essay")) != []
+    assert agp.validate_question(base(b="other", c=["a", "b"], a=0)) != []
+
+
+def test_apply_patches_replaces_adds_and_sorts():
+    raw = [base(id=2, c=["a", "b"], a=0), base(id=1, c=["a", "b"], a=0)]
+    patches = [base(id=2, c=["x", "y"], a=1), base(id=3, c=["p", "q"], a=0)]
+    out = agp.apply_patches(raw, patches)
+    assert [q["id"] for q in out] == [1, 2, 3]
+    assert out[1]["c"] == ["x", "y"]
+
+
+def test_apply_patches_rejects_duplicate_in_patch():
+    with pytest.raises(SystemExit):
+        agp.apply_patches([], [base(id=5, c=["a", "b"], a=0), base(id=5, c=["a", "b"], a=0)])
+
+
+def test_write_roundtrip_without_patches_is_identity():
+    """パッチなしで書き戻しても data/grammar.js の本文が 1 バイトも変わらない。"""
+    text, m, raw = agp.load_grammar_js()
+    body = json.dumps(raw, ensure_ascii=False)
+    assert text[: m.start(2)] + body + text[m.end(2):] == text

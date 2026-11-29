@@ -1,0 +1,154 @@
+#!/usr/bin/env python3
+"""文法問題データ（data/grammar.js の RAW_GRAMMAR）に、問題単位の修正パッチを当てる。
+
+パッチは tools/grammar_patches/*.json（問題オブジェクトの配列）。
+  - 同じ id が grammar.js にあれば丸ごと置き換え、無ければ追加する
+  - 当てた後の全問題を validate_question() で検査し、1 件でも不正なら書き込まず終了する
+  - KIN_PHASES など RAW_GRAMMAR 以外の部分は一切変えない
+
+使い方:
+  python3 tools/apply_grammar_patches.py            # 当てて書き込む
+  python3 tools/apply_grammar_patches.py --check    # 書き込まず、検査だけ（パッチ当て後の内容）
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+GRAMMAR_JS = ROOT / "data" / "grammar.js"
+PATCH_DIR = ROOT / "tools" / "grammar_patches"
+BOOKS = {"sekai", "kin", "polaris2", "toplevel"}
+RAW_PATTERN = re.compile(r"(const RAW_GRAMMAR = )(\[.*?\])(;\s*\n\s*const KIN_PHASES)", re.DOTALL)
+DUMMY_CHOICE = re.compile(r"^[①-④]$")
+
+
+def norm_token(s):
+    """src/grammar-question.js の整序の正規化と同じ（アポストロフィ統一・trim・小文字化）。"""
+    return str(s).replace("’", "'").replace("‘", "'").strip().lower()
+
+
+def validate_question(q):
+    """問題 1 件の不正を日本語の文字列リストで返す（空なら正常）。"""
+    errs = []
+    qid = q.get("id")
+    if not isinstance(qid, int) or isinstance(qid, bool):
+        return [f"id が整数ではない: {qid!r}"]
+    tag = f"ID {qid}"
+    if q.get("b") not in BOOKS:
+        errs.append(f"{tag}: b が不正: {q.get('b')!r}")
+    if not (isinstance(q.get("ch"), int) and q["ch"] > 0):
+        errs.append(f"{tag}: ch が正の整数ではない")
+    for key in ("ch_title", "th_title"):
+        if not (isinstance(q.get(key), str) and q[key].strip()):
+            errs.append(f"{tag}: {key} が空")
+    if not (isinstance(q.get("q"), str) and len(q["q"].strip()) > 5):
+        errs.append(f"{tag}: q が短すぎる/文字列でない")
+    if not isinstance(q.get("exp"), str):
+        errs.append(f"{tag}: exp が文字列でない")
+    if not isinstance(q.get("v", []), list):
+        errs.append(f"{tag}: v がリストでない")
+    if "badge" in q and not isinstance(q["badge"], str):
+        errs.append(f"{tag}: badge が文字列でない")
+
+    typ = q.get("type", "choice")
+    if typ == "choice":
+        c = q.get("c")
+        if not (isinstance(c, list) and 2 <= len(c) <= 5):
+            errs.append(f"{tag}: 選択肢は 2〜5 件")
+        else:
+            if not all(isinstance(x, str) and x.strip() for x in c):
+                errs.append(f"{tag}: 空の選択肢がある")
+            if all(isinstance(x, str) and DUMMY_CHOICE.match(x) for x in c):
+                errs.append(f"{tag}: 選択肢がダミー（①〜④のみ）")
+            if any(isinstance(x, str) and re.search(r"BY EAT|ERA EA|POSEN|PERS|RECRUIT|無断複製", x) for x in c):
+                errs.append(f"{tag}: 選択肢に OCR のゴミが混ざっている")
+            a = q.get("a")
+            if not (isinstance(a, int) and not isinstance(a, bool) and 0 <= a < len(c)):
+                errs.append(f"{tag}: a が範囲外: {a!r}")
+        if "fix" in q and not (isinstance(q["fix"], str) and q["fix"].strip()):
+            errs.append(f"{tag}: fix が空")
+    elif typ == "order":
+        tokens = q.get("tokens")
+        if not (isinstance(tokens, list) and len(tokens) >= 2 and all(isinstance(t, str) and t.strip() for t in tokens)):
+            errs.append(f"{tag}: tokens は空でない文字列 2 件以上")
+        else:
+            bank = sorted(norm_token(t) for t in tokens)
+            answers = [q.get("ans")] + list(q.get("ansAlt", []))
+            for i, ans in enumerate(answers):
+                label = "ans" if i == 0 else f"ansAlt[{i - 1}]"
+                if not (isinstance(ans, list) and ans and all(isinstance(t, str) for t in ans)):
+                    errs.append(f"{tag}: {label} が文字列の配列でない")
+                    continue
+                used = sorted(norm_token(t) for t in ans)
+                # 不要語があってもよいので、正解の語がバンクに（個数込みで）含まれることだけ確かめる
+                remaining = list(bank)
+                for t in used:
+                    if t in remaining:
+                        remaining.remove(t)
+                    else:
+                        errs.append(f"{tag}: {label} の語 {t!r} が tokens に無い")
+                        break
+    elif typ == "input":
+        ans = q.get("ans")
+        items = ans if isinstance(ans, list) else [ans]
+        if not (items and all(isinstance(x, str) and x.strip() for x in items)):
+            errs.append(f"{tag}: ans は空でない文字列または文字列の配列")
+    else:
+        errs.append(f"{tag}: type が不正: {typ!r}")
+    return errs
+
+
+def load_grammar_js(path=GRAMMAR_JS):
+    text = path.read_text(encoding="utf-8")
+    m = RAW_PATTERN.search(text)
+    if not m:
+        raise SystemExit("data/grammar.js の RAW_GRAMMAR が見つかりません")
+    return text, m, json.loads(m.group(2))
+
+
+def load_patches(patch_dir=PATCH_DIR):
+    patches = []
+    for f in sorted(patch_dir.glob("*.json")):
+        data = json.loads(f.read_text(encoding="utf-8"))
+        if not isinstance(data, list):
+            raise SystemExit(f"{f.name}: 配列ではありません")
+        patches.extend(data)
+    return patches
+
+
+def apply_patches(raw, patches):
+    """id で置き換え・追加し、id 昇順にそろえて返す。"""
+    by_id = {q["id"]: q for q in raw}
+    seen = set()
+    for p in patches:
+        if p["id"] in seen:
+            raise SystemExit(f"パッチ内で ID {p['id']} が重複しています")
+        seen.add(p["id"])
+        by_id[p["id"]] = p
+    return [by_id[i] for i in sorted(by_id)]
+
+
+def main(argv):
+    check_only = "--check" in argv
+    text, m, raw = load_grammar_js()
+    patches = load_patches() if PATCH_DIR.exists() else []
+    merged = apply_patches(raw, patches)
+    errors = [e for q in merged for e in validate_question(q)]
+    if errors:
+        print(f"不正な問題が {len(errors)} 件あります（書き込みません）:")
+        for e in errors[:50]:
+            print("  -", e)
+        return 1
+    print(f"パッチ {len(patches)} 件を当てた結果: {len(merged)} 問（元は {len(raw)} 問）")
+    if check_only:
+        return 0
+    body = json.dumps(merged, ensure_ascii=False)
+    new_text = text[: m.start(2)] + body + text[m.end(2):]
+    GRAMMAR_JS.write_text(new_text, encoding="utf-8")
+    print("data/grammar.js を更新しました")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
