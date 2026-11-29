@@ -1,0 +1,116 @@
+[
+ {
+  "id": 2282,
+  "exp": "▶ tell 型の基本\ntold に注目して、tell 人 to ～「人に～するように言う」の形を選びます。tell 型の基本形です (その他の基本形は、tell 人 of ～／tell 人 that ～ ですね)。\n\n和訳: 彼は私に部屋で待つように言った。",
+  "th_title": "tell 型の基本",
+  "rule": {
+   "number": 355,
+   "title": "tell 型の基本",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "He told me ------- in the room."
+ },
+ {
+  "id": 2283,
+  "exp": "▶ remind の語法\nremind は tell 型の動詞なので、remind 人 to ～「人に～を思い出させる」の形を選びます。\n【補足】remind は、of 以外に、that と to もとる。\n\n和訳: 明日の朝一番に、ベンジャミンに E メールを送るよう私に念押ししてね。",
+  "th_title": "remind の語法",
+  "rule": {
+   "number": 356,
+   "title": "remind の語法",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "Please remind me ------- an email to Benjamin first thing tomorrow morning."
+ },
+ {
+  "id": 2284,
+  "exp": "▶ 受動態のパターン\nconvince は tell 型なので、convince 人 that ～「人に～を確信させる・納得させる」の形です。さらに今回はその受動態“人 is convinced that ～”「人は～に納得している」になっています。\n【補足】tell 型は「受動態」の形でもよく狙われる。\n\n和訳: 遅かれ早かれ、彼らは私が会議で言ったことが正しかったと納得するだろう。",
+  "th_title": "受動態のパターン",
+  "rule": {
+   "number": 357,
+   "title": "受動態のパターン",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "Sooner or later, they will ------- that what I said at the meeting was true.",
+  "c": [
+   "be convinced of",
+   "be convinced",
+   "convince",
+   "be convincing"
+  ]
+ },
+ {
+  "id": 2285,
+  "exp": "▶ “V 人 to ～”をとる動詞は?\n空所直後の me to buy に注目です。“V 人 to ～”になっているので、persuade 人 to ～「～するように人を説得する」の形を選びます。persuade は tell 型の動詞です。\n【補足】Ⓐ retreat「撤退する」、Ⓓ applaud「拍手する」\n\n和訳: 先日、あるセールスマンが新しいコンピューターを買うように私を説得しようとした。",
+  "th_title": "“V 人 to ～”をとる動詞は?",
+  "rule": {
+   "number": 358,
+   "title": "“V 人 to ～”をとる動詞は?",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "The other day, a salesman tried to ------- me to buy a new computer.",
+  "c": [
+   "retreat",
+   "listen",
+   "persuade",
+   "applaud",
+   "disagree"
+  ]
+ },
+ {
+  "id": 2286,
+  "exp": "▶ inform の語法は?\ninformed に注目です。tell 型の動詞なので、inform 人 of ～「人に～を知らせる」の形を選びます。\n\n和訳: 警察は交通事故が起きたと伝えた。",
+  "th_title": "inform の語法は?",
+  "rule": {
+   "number": 359,
+   "title": "inform の語法は?",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "The police informed us ------- the traffic accident."
+ },
+ {
+  "id": 2287,
+  "exp": "▶ explain はどう使う?\n空所直前 explain に注目です。say 型なので、explain 物 to 人「物を人に説明する」の形を選びます。“to 人”の部分を押さえておけば、簡単に解けますね。また、物が長いときは explain to 人 物 という形になることもあります。\n【補足】explain は“to 人”がポイント!\n\n和訳: あなたがそのカードゲームをするのは今回が初めてだから、ルールを説明するね。",
+  "th_title": "explain はどう使う?",
+  "rule": {
+   "number": 360,
+   "title": "explain はどう使う?",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "Since this is the first time for you to play the card game, I'll explain -------.",
+  "c": [
+   "the rules of you",
+   "the rules to you",
+   "you of the rules",
+   "you the rules"
+  ]
+ },
+ {
+  "id": 2288,
+  "exp": "▶ suggest は要注意!\n空所直前 suggested に注目です。suggest は say 型なので、後ろは“to 人”になります。suggest といえば「that 以下に should 原形／原形がくる」ことが有名ですが (292ページ参照)、このように“to 人”も狙われます。\n【補足】suggest が say 型なのは盲点。\n\n和訳: 先生は彼女に1人で病院に行くように言った。",
+  "th_title": "suggest は要注意!",
+  "rule": {
+   "number": 361,
+   "title": "suggest は要注意!",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "My teacher suggested ------- go to see a doctor alone.",
+  "c": [
+   "her to",
+   "her",
+   "her that she",
+   "to her that she"
+  ],
+  "a": 3
+ },
+ {
+  "id": 2289,
+  "exp": "▶ “V to 人 for ～”になるのは…\n空所後の to Miss Suzuki for your rude behavior に注目します。( ) to 人 for ～ の形をとるのは、Ⓒapologize です。apologize は say 型と thank 型を兼ねた動詞で、apologize to 人 for ～「人に～を理由に謝る」です。\n【補足】apologize の語法を覚えよう。\n\n和訳: 君はスズキさんに昨夜の無礼な行いを謝らなければならない。彼女はそれですごく傷ついていたから。",
+  "th_title": "“V to 人 for ～”になるのは…",
+  "rule": {
+   "number": 362,
+   "title": "“V to 人 for ～”になるのは…",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "You must ------- to Miss Suzuki for your rude behavior last night because she was very hurt by it."
+ }
+]
