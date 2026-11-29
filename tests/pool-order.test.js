@@ -1,0 +1,209 @@
+// 出題順（シャッフル／教材順）の切り替えの検証。単語・文法の両方。
+// 実行: NODE_PATH=$(npm root -g) node tests/pool-order.test.js
+// リポジトリ直下を自前の静的サーバで配信し、Playwright(Chromium)で index.html を操作する。
+const http = require('http');
+const fs = require('fs');
+const path = require('path');
+const assert = require('assert');
+const { chromium } = require('playwright');
+
+const ROOT = path.resolve(__dirname, '..');
+const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json', '.webmanifest': 'application/json', '.png': 'image/png' };
+
+function startServer() {
+  const server = http.createServer((req, res) => {
+    const rel = decodeURIComponent(req.url.split('?')[0]);
+    const file = path.join(ROOT, rel === '/' ? 'index.html' : rel);
+    if (!file.startsWith(ROOT) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) {
+      res.writeHead(404).end();
+      return;
+    }
+    res.writeHead(200, { 'Content-Type': TYPES[path.extname(file)] || 'application/octet-stream' });
+    fs.createReadStream(file).pipe(res);
+  });
+  return new Promise(resolve => server.listen(0, () => resolve(server)));
+}
+
+let browser;
+let baseUrl;
+const consoleErrors = [];
+
+// storage の中身を localStorage に入れてから index.html を開く。再読み込みでは入れ直さない
+async function withPage(storage, fn) {
+  const context = await browser.newContext({ viewport: { width: 420, height: 800 } });
+  await context.addInitScript(items => {
+    try {
+      if (sessionStorage.getItem('__test_init')) return;
+      sessionStorage.setItem('__test_init', '1');
+      Object.entries(items).forEach(([k, v]) => localStorage.setItem(k, v));
+    } catch (e) { /* 使えなければ何もしない */ }
+  }, storage);
+  const page = await context.newPage();
+  page.on('pageerror', e => consoleErrors.push(String(e)));
+  page.on('console', m => { if (m.type() === 'error') consoleErrors.push(m.text()); });
+  await page.goto(baseUrl + '/index.html');
+  try {
+    await fn(page);
+  } finally {
+    await context.close();
+  }
+}
+
+// 「300問以上」のナッジが開いていたら閉じる
+async function dismissNudge(page) {
+  await page.evaluate(() => {
+    const m = document.getElementById('filter-nudge-modal');
+    if (m && m.classList.contains('open')) dismissNudge();
+  });
+}
+
+async function openGrammar(page) {
+  await dismissNudge(page);
+  await page.click('.app-type-segments .segment[data-app="grammar"]');
+  await dismissNudge(page);
+}
+
+// 絞り込みシートを開いて、出題順のボタンを押す
+async function chooseOrder(page, order) {
+  await page.evaluate(() => openFilterSheet());
+  await page.click(`#order-segments .segment[data-order="${order}"]`);
+  await dismissNudge(page);
+}
+
+const grammarIds = page => page.evaluate(() => state.grammarPool.map(g => g.id));
+const wordIndexes = page => page.evaluate(() => state.pool.map(w => WORD_INDEX.get(w)));
+const settings = page => page.evaluate(() => JSON.parse(localStorage.getItem('toeic_settings') || '{}'));
+const activeOrder = page => page.evaluate(() => document.querySelector('#order-segments .segment.active')?.dataset.order);
+const isAscending = arr => arr.every((v, i) => i === 0 || arr[i - 1] < v);
+
+const tests = [];
+const test = (name, fn) => tests.push([name, fn]);
+
+test('grammar_default_is_shuffle_and_settings_unchanged', () => withPage({}, async page => {
+  await openGrammar(page);
+  const ids = await grammarIds(page);
+  assert.strictEqual(ids.length, 983);
+  assert.ok(!isAscending(ids), '初期値はシャッフル');
+  assert.strictEqual(await activeOrder(page), 'shuffle');
+  const s = await settings(page);
+  // シャッフルのままなら、保存する設定に項目を足さない（前の版と同じ中身）
+  assert.ok(!('grammarOrder' in s) && !('vocabOrder' in s), JSON.stringify(Object.keys(s)));
+}));
+
+test('grammar_book_order_sorts_by_id_and_persists', () => withPage({}, async page => {
+  await openGrammar(page);
+  await chooseOrder(page, 'book');
+  const ids = await grammarIds(page);
+  assert.strictEqual(ids.length, 983);
+  assert.ok(isAscending(ids), '教材順は ID の順');
+  assert.deepStrictEqual(ids.slice(0, 2), [1, 2]); // 世界一 → 金 → ポラリス2 → トップレベル
+  assert.strictEqual((await settings(page)).grammarOrder, 'book');
+  assert.strictEqual(await page.evaluate(() => state.currentGrammarIndex), 0);
+  // 開き直しても教材順で、同じ続きから
+  await page.reload();
+  await dismissNudge(page);
+  assert.strictEqual(await page.evaluate(() => state.app), 'grammar');
+  assert.ok(isAscending(await grammarIds(page)));
+  assert.strictEqual(await activeOrder(page), 'book');
+}));
+
+test('grammar_book_order_respects_filters', () => withPage({}, async page => {
+  await openGrammar(page);
+  await chooseOrder(page, 'book');
+  await page.click('#grammar-book-segments .segment[data-gbook="kin"]');
+  await dismissNudge(page);
+  const ids = await grammarIds(page);
+  assert.strictEqual(ids.length, 160);
+  assert.strictEqual(ids[0], 1001);
+  assert.ok(isAscending(ids));
+}));
+
+test('grammar_back_to_shuffle_removes_setting', () => withPage({}, async page => {
+  await openGrammar(page);
+  await chooseOrder(page, 'book');
+  await chooseOrder(page, 'shuffle');
+  assert.ok(!isAscending(await grammarIds(page)));
+  assert.ok(!('grammarOrder' in await settings(page)));
+}));
+
+test('vocab_book_order_and_independent_from_grammar', () => withPage({}, async page => {
+  await dismissNudge(page);
+  // 単語は初期値が「苦手+未」。全部出るように「すべて」にする
+  await page.evaluate(() => openFilterSheet());
+  await page.click('#weak-segments .segment[data-weak="all"]');
+  await dismissNudge(page);
+  assert.ok(!isAscending(await wordIndexes(page)));
+  await chooseOrder(page, 'book');
+  const idx = await wordIndexes(page);
+  assert.ok(idx.length > 2000);
+  assert.ok(isAscending(idx), '日々の単語（追加日の順）→ TEPPAN（番号の順）');
+  const s = await settings(page);
+  assert.strictEqual(s.vocabOrder, 'book');
+  assert.ok(!('grammarOrder' in s), '単語と文法の並び順は別々');
+  // TEPPAN だけでも番号の順
+  await page.click('#source-segments .segment[data-source="teppan"]');
+  await dismissNudge(page);
+  const nos = await page.evaluate(() => state.pool.map(w => w.no));
+  assert.ok(isAscending(nos));
+  assert.strictEqual(nos[0], 1);
+  // 文法に切り替えるとシャッフルの表示（シートの中の切り替えボタンを使う）
+  await page.click('#sheet-app-type-segments .segment[data-app="grammar"]');
+  await dismissNudge(page);
+  assert.strictEqual(await activeOrder(page), 'shuffle');
+  assert.ok(!isAscending(await grammarIds(page)));
+}));
+
+test('shuffle_session_saved_by_previous_version_is_restored', () => withPage({
+  // 前の版で保存した続き（並び順の項目なし）
+  toeic_settings: JSON.stringify({ app: 'grammar', grammarBook: 'all', grammarChapter: [], grammarWeakFilter: 'all', grammarRule: null }),
+  toeic_session: JSON.stringify({ grammar: { sig: JSON.stringify([983, 'all', [], null, 'all']), pool: [3, 1, 2], index: 1, score: 1, answered: 1 } }),
+}, async page => {
+  await dismissNudge(page);
+  assert.deepStrictEqual(await grammarIds(page), [3, 1, 2]);
+  assert.strictEqual(await page.evaluate(() => state.currentGrammarIndex), 1);
+}));
+
+test('switching_order_drops_saved_session', () => withPage({
+  toeic_settings: JSON.stringify({ app: 'grammar', grammarBook: 'all', grammarChapter: [], grammarWeakFilter: 'all', grammarRule: null, grammarOrder: 'book' }),
+  // シャッフルで保存した続きは、教材順のときは使わない
+  toeic_session: JSON.stringify({ grammar: { sig: JSON.stringify([983, 'all', [], null, 'all']), pool: [3, 1, 2], index: 1, score: 1, answered: 1 } }),
+}, async page => {
+  await dismissNudge(page);
+  const ids = await grammarIds(page);
+  assert.strictEqual(ids.length, 983);
+  assert.ok(isAscending(ids));
+}));
+
+test('invalid_saved_order_falls_back_to_shuffle', () => withPage({
+  toeic_settings: JSON.stringify({ app: 'grammar', grammarOrder: 'weird', vocabOrder: 42 }),
+}, async page => {
+  await dismissNudge(page);
+  assert.deepStrictEqual(await page.evaluate(() => [state.grammarOrder, state.vocabOrder]), ['shuffle', 'shuffle']);
+  assert.ok(!isAscending(await grammarIds(page)));
+}));
+
+// ==================== 実行 ====================
+
+(async () => {
+  const server = await startServer();
+  baseUrl = `http://localhost:${server.address().port}`;
+  browser = await chromium.launch();
+  let failed = 0;
+  for (const [name, fn] of tests) {
+    try {
+      await fn();
+      console.log(`PASS ${name}`);
+    } catch (e) {
+      failed++;
+      console.log(`FAIL ${name}\n     ${String(e.message).split('\n').slice(0, 4).join('\n     ')}`);
+    }
+  }
+  if (consoleErrors.length) {
+    failed++;
+    console.log(`FAIL console_errors\n     ${consoleErrors.slice(0, 5).join('\n     ')}`);
+  }
+  await browser.close();
+  server.close();
+  console.log(`${tests.length - (failed - (consoleErrors.length ? 1 : 0))}/${tests.length} tests passed${consoleErrors.length ? ', console errors present' : ''}`);
+  process.exit(failed ? 1 : 0);
+})();

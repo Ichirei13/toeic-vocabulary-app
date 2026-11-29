@@ -24,6 +24,7 @@ function setApp(app) {
   document.getElementById('grammar-filters').style.display = isGrammar ? 'block' : 'none';
   document.getElementById('vocab-weak-group').style.display = isGrammar ? 'none' : 'block';
   document.getElementById('grammar-weak-group').style.display = isGrammar ? 'block' : 'none';
+  syncOrderUI();
   resetActionBar();
 
   if (isGrammar) {
@@ -62,14 +63,33 @@ function syncFilterUI() {
   mark('#weak-segments .segment', d => d.weak === state.weakFilter);
   mark('#grammar-book-segments .segment', d => d.gbook === state.grammarBook);
   mark('#grammar-weak-segments .segment', d => d.gweak === state.grammarWeakFilter);
+  syncOrderUI();
   renderGrammarChapterFilters();
   updateSourceRows();
   if (typeof renderLabelFilterChip === 'function') renderLabelFilterChip(); // js/labels-ui.js（あとで読み込む）
 }
 
+// 出題順の行は単語・文法で共用。今の学習対象の並び順を選択表示にする
+function syncOrderUI() {
+  const order = state.app === 'grammar' ? state.grammarOrder : state.vocabOrder;
+  document.querySelectorAll('#order-segments .segment').forEach(b => b.classList.toggle('active', b.dataset.order === order));
+}
+
 function initFilters() {
   document.querySelectorAll('.app-type-segments .segment').forEach(btn => {
     btn.addEventListener('click', e => setApp(e.currentTarget.dataset.app));
+  });
+
+  // 出題順を変えたら、今の絞り込みのまま最初から出題し直す（続きの照合 sessionSignature にも並び順が入る）
+  document.querySelectorAll('#order-segments .segment').forEach(btn => {
+    btn.addEventListener('click', e => {
+      const order = POOL_ORDERS.includes(e.currentTarget.dataset.order) ? e.currentTarget.dataset.order : 'shuffle';
+      const isGrammar = state.app === 'grammar';
+      state[isGrammar ? 'grammarOrder' : 'vocabOrder'] = order;
+      syncOrderUI();
+      saveSettings();
+      if (isGrammar) applyGrammarFilters(); else applyFilters();
+    });
   });
 
   initGrammarFilters();

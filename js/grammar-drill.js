@@ -200,7 +200,8 @@ function filteredGrammar() {
 
 function applyGrammarFilters() {
   clearNearDrill(); // フィルターで出題し直すので、近い問題の出題は終わり
-  state.grammarPool = shuffle(filteredGrammar());
+  // 教材順は ID の順（教材ごとに ID の範囲が分かれ、教材の中では ID が問題の順。世界一 → 金 → ポラリス2 → トップレベル）
+  state.grammarPool = arrangePool(filteredGrammar(), state.grammarOrder, ex => ex.id);
   resetReview();
   state.currentGrammarIndex = 0;
   state.grammarScore = 0;

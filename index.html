@@ -210,6 +210,14 @@
         <div class="segment" data-gweak="due">要復習<span id="grammar-due-badge" class="weak-badge" style="display:none">0</span></div>
       </div>
     </div>
+    <!-- 出題順（単語・文法で共用の行。選択は今の学習対象のもの。js/filter-sheet.js の syncOrderUI） -->
+    <div class="filter-section-group" id="order-group">
+      <div class="filter-section-label">出題順</div>
+      <div class="segments" id="order-segments">
+        <div class="segment active" data-order="shuffle">シャッフル</div>
+        <div class="segment" data-order="book">教材順</div>
+      </div>
+    </div>
     <div class="filter-zero-note" id="filter-zero-note" role="status" hidden>条件に合う問題がありません。条件をゆるめてください。</div>
     <button class="filter-apply-btn" id="filter-apply-btn" onclick="closeFilterSheet()">この条件で解く</button>
   </div>

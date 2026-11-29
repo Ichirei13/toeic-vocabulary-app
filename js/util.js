@@ -35,6 +35,15 @@ function shuffle(array) {
   return array;
 }
 
+// 出題順の選択肢。'shuffle'（シャッフル）| 'book'（教材順）
+const POOL_ORDERS = ['shuffle', 'book'];
+
+// 出題する問題を並べる。教材順はデータの並び（rank が小さい順）、それ以外はシャッフル。配列はその場で並べ替えて返す
+function arrangePool(array, order, rank) {
+  if (order !== 'book') return shuffle(array);
+  return array.sort((a, b) => rank(a) - rank(b));
+}
+
 // ---- 保存（localStorage） ----
 
 // localStorage が壊れていたり使えなかったり（プライベートモードなど）しても起動できるようにする

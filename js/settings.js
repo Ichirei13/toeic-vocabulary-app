@@ -19,7 +19,10 @@ function settingsSnapshot() {
   const keys = ['app', 'mode', 'sourceFilter', 'rangeFilter', 'dateFilter', 'posFilter', 'weakFilter',
                 'grammarBook', 'grammarChapter', 'grammarWeakFilter', 'grammarRule', 'grammarLabel', 'vocabLabel', 'lastLabelId', 'weakSort',
                 'wordbookRed', 'wordbookTest', 'weakReviewMode', 'weakIntervalDays', 'weakGraduateStreak'];
-  return Object.fromEntries(keys.map(k => [k, state[k]]));
+  const snapshot = Object.fromEntries(keys.map(k => [k, state[k]]));
+  // 出題順は、教材順にしたときだけ書く（シャッフルのままなら前の版と同じ中身にして、無駄な書き込みをしない）
+  ['vocabOrder', 'grammarOrder'].forEach(k => { if (state[k] === 'book') snapshot[k] = 'book'; });
+  return snapshot;
 }
 
 function saveSettings() {
@@ -64,6 +67,8 @@ function restoreSettings() {
   const labelIds = StudyCore.activeLabels(state.labels).map(l => l.id);
   ['grammarLabel', 'vocabLabel', 'lastLabelId'].forEach(k => { state[k] = labelIds.includes(saved[k]) ? saved[k] : null; });
   state.grammarWeakFilter = pick(saved.grammarWeakFilter, ['all', 'weak_unlearned', 'weak_only', 'due'], 'all');
+  state.vocabOrder = pick(saved.vocabOrder, POOL_ORDERS, 'shuffle');
+  state.grammarOrder = pick(saved.grammarOrder, POOL_ORDERS, 'shuffle');
   state.weakSort = pick(saved.weakSort, ['new', 'old', 'due', 'order'], 'new');
   state.weakReviewMode = pick(saved.weakReviewMode, ['immediate', 'interval'], 'interval');
   state.weakIntervalDays = Number.isInteger(saved.weakIntervalDays) && saved.weakIntervalDays > 0 ? saved.weakIntervalDays : 1;
@@ -78,10 +83,12 @@ function restoreSettings() {
 function sessionSignature(app) {
   return JSON.stringify(app === 'grammar'
     ? [RAW_GRAMMAR.length, state.grammarBook, state.grammarChapter, state.grammarRule, state.grammarWeakFilter,
-       ...(state.grammarLabel ? ['label', state.grammarLabel] : [])] // ラベルを使わないときは今までと同じ値（保存済みの続きを使える）
+       ...(state.grammarLabel ? ['label', state.grammarLabel] : []), // ラベルを使わないときは今までと同じ値（保存済みの続きを使える）
+       ...(state.grammarOrder === 'book' ? ['order', 'book'] : [])] // シャッフルのときは今までと同じ値。並び順を変えたら出題し直す
     : [RAW_WORDS.length, state.sourceFilter, state.rangeFilter, state.dateFilter, state.posFilter, state.weakFilter,
        ...(state.weakFilter !== 'all' ? [state.mode] : []), // 苦手で絞るときは出題範囲がモードで変わる
-       ...(state.vocabLabel ? ['label', state.vocabLabel] : [])]);
+       ...(state.vocabLabel ? ['label', state.vocabLabel] : []),
+       ...(state.vocabOrder === 'book' ? ['order', 'book'] : [])]);
 }
 
 // 保存先 SESSION_KEY は { vocab, grammar } の2枠。今の app の枠だけ書き換え、もう片方は残す。

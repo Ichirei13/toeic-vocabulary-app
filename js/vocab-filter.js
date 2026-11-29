@@ -59,7 +59,8 @@ function filteredWords() {
 }
 
 function applyFilters() {
-  state.pool = shuffle(filteredWords());
+  // 教材順は data/words.js の並び（日々の単語は追加日の順 → TEPPAN は番号の順）
+  state.pool = arrangePool(filteredWords(), state.vocabOrder, w => WORD_INDEX.get(w));
   resetReview();
   state.currentIndex = 0;
   state.score = 0;

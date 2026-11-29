@@ -303,7 +303,10 @@ let state = {
   weakIntervalDays: 1, // 間隔復習の日数
   weakGraduateStreak: 2, // 克服に必要な連続正解数
   wordbookRed: true, // 単語帳PDFで日本語を赤字にする
-  wordbookTest: true // 単語帳PDFに確認テストをつける
+  wordbookTest: true, // 単語帳PDFに確認テストをつける
+  // 出題順。'shuffle'（シャッフル）| 'book'（教材順）。単語と文法で別々に持つ。端末ごとの表示設定（settings.js）
+  vocabOrder: 'shuffle',
+  grammarOrder: 'shuffle'
 };
 // 初期値の作成に grammarStats と grammarWeakData を使うので、state ができたあとで読み込む
 state.grammarSeen = loadGrammarSeen();
