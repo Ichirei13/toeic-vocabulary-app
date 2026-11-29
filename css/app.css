@@ -2504,3 +2504,188 @@ body {
   font-size: 12px;
   color: var(--text-muted);
 }
+
+/* ==================== 多形式文法問題（整序・記述・スキップ・苦手トグル） ==================== */
+.grammar-blank {
+  color: var(--seal);
+  font-weight: 700;
+  text-decoration: underline;
+}
+.grammar-underlined {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  font-weight: 700;
+}
+
+.skip-btn {
+  background: transparent;
+  color: var(--text-muted);
+  border: 1px solid var(--ui-border);
+  font-family: inherit;
+  padding: 13px 14px;
+  min-height: 46px;
+  border-radius: 13px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.skip-btn:active {
+  background: var(--ui-surface);
+  transform: scale(0.98);
+}
+
+.grammar-ans-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+.grammar-ans-head .grammar-correct-ans {
+  margin-bottom: 0;
+}
+.grammar-weak-toggle {
+  appearance: none;
+  border: 1px solid var(--ui-border);
+  background: transparent;
+  color: var(--text-card-muted, var(--muted));
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+}
+.grammar-weak-toggle.is-active {
+  background: rgba(220, 53, 69, 0.12);
+  border-color: rgba(220, 53, 69, 0.45);
+  color: var(--wrong);
+}
+
+.grammar-order-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+.order-answer-zone {
+  min-height: 58px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 1.5px dashed var(--ui-border);
+  background: var(--ui-surface, rgba(127, 127, 127, 0.06));
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.order-placeholder {
+  font-size: 13px;
+  color: var(--text-muted, var(--muted));
+  width: 100%;
+  text-align: center;
+  user-select: none;
+}
+.order-bank-zone {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 4px 2px;
+}
+.order-bank-slot {
+  display: inline-flex;
+  border-radius: 12px;
+  background: rgba(127, 127, 127, 0.1);
+}
+.order-bank-slot.is-used > .order-chip,
+.order-bank-slot.is-dragging-source > .order-chip {
+  visibility: hidden;
+  pointer-events: none;
+}
+.order-chip {
+  appearance: none;
+  border: 1.5px solid var(--ui-border);
+  background: var(--card-bg, #fff);
+  color: var(--text-card, var(--ink));
+  border-radius: 12px;
+  padding: 8px 12px;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: inherit;
+  line-height: 1.25;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.08);
+  touch-action: none;
+  user-select: none;
+}
+.order-chip.is-dragging-source {
+  opacity: 0.32;
+}
+.order-chip.is-ok {
+  border-color: var(--correct);
+  background: rgba(46, 160, 67, 0.12);
+  color: var(--correct);
+}
+.order-chip.is-ng {
+  border-color: var(--wrong);
+  background: rgba(220, 53, 69, 0.12);
+  color: var(--wrong);
+}
+.order-chip-key {
+  font-size: 11px;
+  font-weight: 700;
+  opacity: 0.55;
+  font-variant-numeric: tabular-nums;
+}
+.order-drop-caret {
+  width: 3px;
+  height: 30px;
+  border-radius: 2px;
+  background: var(--ios-blue, var(--accent, #007aff));
+  display: inline-block;
+}
+.order-drag-ghost {
+  position: fixed;
+  z-index: 9999;
+  pointer-events: none;
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+}
+.order-controls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.order-reset-btn {
+  appearance: none;
+  border: 1px solid var(--ui-border);
+  background: transparent;
+  color: var(--text-muted, var(--muted));
+  border-radius: 12px;
+  padding: 11px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+}
+.order-reset-btn:disabled,
+.order-submit-btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.order-controls .order-submit-btn {
+  flex: 1;
+  margin-top: 0;
+}
+.grammar-input-box {
+  background: var(--card-bg, #fff);
+  border-radius: 16px;
+  padding: 14px 16px;
+  border: 1px solid var(--ui-border);
+}

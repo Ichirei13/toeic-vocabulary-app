@@ -358,6 +358,12 @@
   color: var(--ios-blue);
   font-weight: 500;
 }
+[data-theme="ios"] .skip-btn {
+  border: none;
+  background: transparent;
+  color: var(--ios-label-secondary, #8e8e93);
+  font-weight: 500;
+}
 [data-theme="ios"] .filter-toggle {
   border: none;
   border-radius: 999px;
