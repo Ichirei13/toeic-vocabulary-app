@@ -1,0 +1,145 @@
+[
+ {
+  "id": 2216,
+  "th_title": "another => other",
+  "rule": {
+   "number": 273,
+   "title": "another => other",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "It is Ⓐ<u>a student’s</u> responsibility to keep Ⓑ<u>food</u>, drink and Ⓒ<u>another</u> harmful objects Ⓓ<u>away</u> from computers.",
+  "c": [
+   "a student’s",
+   "food",
+   "another",
+   "away"
+  ],
+  "a": 2,
+  "fix": "other",
+  "exp": "▶ another の後ろは?\nⒸanother の後ろに「複数形 (harmful objects)」がきています。another を other に直せば OK です。another =“an+other”という感覚を持っていれば、確実に気づけるようになります。\n【補足】another は“an+other”\n\n和訳: コンピューターのそばに食べ物や飲み物、ほかに何らかの支障をきたすようなものを置かないようにするのは生徒の責任である。"
+ },
+ {
+  "id": 2217,
+  "th_title": "that => those",
+  "rule": {
+   "number": 274,
+   "title": "that => those",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "Ⓐ<u>Changes</u> have Ⓑ<u>taken place</u> in many areas of national life, particularly in Ⓒ<u>that</u> which are related Ⓓ<u>to</u> employment and medical costs.",
+  "c": [
+   "Changes",
+   "taken place",
+   "that",
+   "to"
+  ],
+  "a": 2,
+  "fix": "those",
+  "exp": "▶ 前の名詞を受ける that・those\nin many areas of national life の後で、particularly「特に」を使って、in areas which ～ と具体例を挙げているイメージです。当然 areas と複数形なので、that ではなく those にします。\n【補足】that を見たら「何を受けるか」考える!\n\n和訳: 国の生活の多くの場所で様々な変化が起こってきた。特に、雇用と医療費に関係あるところだ。"
+ },
+ {
+  "id": 2218,
+  "th_title": "none => neither",
+  "rule": {
+   "number": 275,
+   "title": "none => neither",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "There are two public libraries Ⓐ<u>in</u> the city, but Ⓑ<u>none</u> of them is located Ⓒ<u>close</u> to Ⓓ<u>where</u> I live.",
+  "c": [
+   "in",
+   "none",
+   "close",
+   "where"
+  ],
+  "a": 1,
+  "fix": "neither",
+  "exp": "▶ 2か3か?\ntwo public libraries とあります。Ⓑnone は「3つ以上」を表すので、「2つ」を表す neither に直します。\n\n和訳: 街に2つの図書館があるが、どちらも私の住んでいるところに近くない。"
+ },
+ {
+  "id": 2219,
+  "th_title": "almost my friends => almost all (of) my friends",
+  "rule": {
+   "number": 276,
+   "title": "almost my friends => almost all (of) my friends",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "Ⓐ<u>Although</u> Ⓑ<u>almost my friends</u> Ⓒ<u>finished reading</u> the book, I have not done it Ⓓ<u>yet</u>.",
+  "c": [
+   "Although",
+   "almost my friends",
+   "finished reading",
+   "yet"
+  ],
+  "a": 1,
+  "fix": "almost all (of) my friends",
+  "exp": "▶ almost の用法\nalmost は「副詞」なので、× almost 名詞とは言えません。そのため、「もとは形容詞だった単語 (all)」を使って、almost all of my friends と直します。また、「イコールの of」は省略可能なので、almost all my friends としても OK です。\n【補足】almost は「形容詞関係」の名詞ならば修飾可能!\n\n和訳: 私の友達のほぼ全員がその本を読破したのだが、私はまだ読み終えていない。"
+ },
+ {
+  "id": 2388,
+  "b": "polaris2",
+  "ch": 5,
+  "ch_title": "語法・名詞・代名詞",
+  "th_title": "most the audience => most of the audience",
+  "v": [],
+  "q": "She Ⓐ<u>gave</u> a superb performance, Ⓑ<u>which</u> had Ⓒ<u>most the audience</u> Ⓓ<u>in</u> tears.",
+  "c": [
+   "gave",
+   "which",
+   "most the audience",
+   "in"
+  ],
+  "a": 2,
+  "fix": "most of the audience",
+  "exp": "▶ 省略できる of は?\nⒸmost the audience に注目です。of が省略できるのは「イコール」の関係になっているときだけです。当然 most の後ろの of は省略できないので、most of the audience に直します。\n【補足】「イコールの of」以外は省略不可。\n\n和訳: 彼女は最高の演奏をして、聴衆のほとんどが涙した。",
+  "rule": {
+   "number": 277,
+   "title": "most the audience => most of the audience",
+   "category": "語法・名詞・代名詞"
+  }
+ },
+ {
+  "id": 2220,
+  "exp": "▶ 形容詞 (叙述用法)\nalike「似ている」は、叙述用法で使います (今回も are の補語になっています)。Ⓒlikely「ありそうな」は意味がおかしいですね (be likely to ～「～しそうだ」の形でよく使われる単語です)。また、Ⓓsame には the が必要です。exactly the same「まったく同じ」は、会話でよく使われます。\n\n和訳: 「あなたの CD プレーヤーは妹さんのと似ていますか？」「そうです、本当にそっくりなんですよ」",
+  "th_title": "形容詞 (叙述用法)",
+  "rule": {
+   "number": 278,
+   "title": "形容詞 (叙述用法)",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "“Is your CD player anything like your sister's?”\n“Yes, they're exactly -------.”"
+ },
+ {
+  "id": 2221,
+  "exp": "▶ -able は「受動」\nregretful「後悔している」が適切です。be regretful for ～「～に対して後悔している」です。Ⓒregrettable は、“-able／-ible”が持つ「受動」の意味から、「後悔されるような・残念な」です。\n【補足】“-able”は「受動」\n\n和訳: 先日彼女にしたことを、私はとても後悔している。",
+  "th_title": "-able は「受動」",
+  "rule": {
+   "number": 279,
+   "title": "-able は「受動」",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "I am very ------- for what I did to her the other day."
+ },
+ {
+  "id": 2222,
+  "exp": "▶ 「空席」を表すには?\navailable「利用できる」が適切です。available が後ろから修飾して、seats available で「利用できる席・空席」となります。available は「スタンバイ OK」というイメージで押さえてください。また、Ⓒoffensive「不快な」は難しいですが、難関大には必要な単語です。\n【補足】available は今後、超要注意の単語!\n\n和訳: その女性は、その便に空席があるかどうかを調べた。",
+  "th_title": "「空席」を表すには?",
+  "rule": {
+   "number": 280,
+   "title": "「空席」を表すには?",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "The woman checked if there were any seats ------- on the flight."
+ },
+ {
+  "id": 2223,
+  "exp": "▶ 「都合がつく」を表すには?\navailable「都合がつく」を選びます。available は「人がスタンバイ OK」➡「人の予定が空いている」となります。物ばかりに使われていた available が、最新の入試では、人に使う用法が増えてきました。Ⓐacceptable「承諾できる」、Ⓑaccountable「責任がある」、Ⓒapplicable「適用できる」です。\n【補足】available のイメージは「スタンバイ OK」\n\n和訳: A：水曜日は空いていますか？　B：すみません。その日は空いていないんです。",
+  "th_title": "「都合がつく」を表すには?",
+  "rule": {
+   "number": 281,
+   "title": "「都合がつく」を表すには?",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "A: Are you free on Wednesday?\nB: Sorry, I am not ------- on that day."
+ }
+]
