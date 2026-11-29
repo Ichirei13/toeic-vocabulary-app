@@ -1,0 +1,164 @@
+[
+ {
+  "id": 2084,
+  "exp": "▶ be used to は「反復」のイメージ\nbe used to -ing「～することに慣れている」という形です。「反復して慣れる」というイメージから -ing をとります。\n【補足】to -ing はイメージから攻める!\n\n和訳: フランクは50年間1人で生活してきたので、1人暮らしに慣れている。",
+  "th_title": "be used to は「反復」のイメージ",
+  "rule": {
+   "number": 106,
+   "title": "be used to は「反復」のイメージ",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "Frank has lived alone for 50 years, so he is used ------- alone.",
+  "c": [
+   "to live",
+   "living",
+   "to living",
+   "lived"
+  ],
+  "a": 2
+ },
+ {
+  "id": 2085,
+  "exp": "▶ be used to -ing のひっかけ問題\nbe used to -ing と区別しないといけないのが、used to 原形「よく～したものだ」です (29ページ参照)。今回は I used で、be 動詞がありません。\n【補足】ミスした人は「助動詞」を復習しておこう。\n\n和訳: 若いときにはよく旅行をしたものだ。",
+  "th_title": "be used to -ing のひっかけ問題",
+  "rule": {
+   "number": 107,
+   "title": "be used to -ing のひっかけ問題",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "I used ------- a lot when I was young.",
+  "c": [
+   "to travel",
+   "to travelling",
+   "travelling",
+   "travel"
+  ]
+ },
+ {
+  "id": 2086,
+  "exp": "▶ -ing をとる動詞\n空所直後 seeing に注目です。-ing をとる動詞を選びます。miss「逃す」は「逃避」のイメージで、-ing をとります。Ⓐを選ぶと「見たことを忘れたくない」となり、文の意味が不自然です。\n【補足】miss は「逃避」の「逃」\n\n和訳: A：この映画を見る予定はある？　B：うん。見逃したくないよね。来週から上映するんだよ。",
+  "th_title": "-ing をとる動詞",
+  "rule": {
+   "number": 108,
+   "title": "-ing をとる動詞",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "A: Are you planning to watch this movie?\nB: Yeah, I don't want to ------- seeing it. It's at the theater from next week."
+ },
+ {
+  "id": 2087,
+  "exp": "▶ postpone は「未来」より「逃避」のイメージ\n空所直前 postpone は未来と結びつきそうですが、この動詞は「延期する (やらなくてはいけないことを先延ばしする)」➡「逃避」というイメージで、-ing をとります。postpone = put off です。\n\n和訳: 全員が計画を見終わるまで決定は延期しよう。",
+  "th_title": "postpone は「未来」より「逃避」のイメージ",
+  "rule": {
+   "number": 109,
+   "title": "postpone は「未来」より「逃避」のイメージ",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "Let's postpone ------- until everybody has seen the plan."
+ },
+ {
+  "id": 2088,
+  "exp": "▶ remember は文脈を考える\n空所直前 remember に注目です。「(これから) ビタミン剤を摂取することを覚えておく」という文脈なので、remember to ～「これから～することを覚えておく」です。\n【補足】remember -ing なら「(過去に) したことを覚えておく」\n\n和訳: 1日3回、食後にビタミン剤を摂取することを覚えておくのは、難しいことがよくある。",
+  "th_title": "remember は文脈を考える",
+  "rule": {
+   "number": 110,
+   "title": "remember は文脈を考える",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "It is often hard to remember ------- vitamin pills three times a day after meals.",
+  "c": [
+   "to take",
+   "taking",
+   "to have taken",
+   "to be taken",
+   "having taken"
+  ]
+ },
+ {
+  "id": 2357,
+  "b": "polaris2",
+  "ch": 2,
+  "ch_title": "仮定法・不定詞・動名詞",
+  "th_title": "look forward to go and have => look forward to going and having",
+  "v": [],
+  "q": "“Ⓐ<u>How about going</u> to Disneyland Ⓑ<u>after we finish</u> all of the entrance examinations?” said Megumi. “My mother gave me free tickets for all of us.” Ⓒ<u>For just one second</u>, we were so enthusiastic about the idea Ⓓ<u>that we almost forgot</u> that we still had at least one month to go before Ⓔ<u>all the exams were over</u>. Still, I really Ⓕ<u>look forward to go and have</u> fun!",
+  "c": [
+   "How about going",
+   "after we finish",
+   "For just one second",
+   "that we almost forgot",
+   "all the exams were over",
+   "look forward to go and have"
+  ],
+  "a": 5,
+  "fix": "look forward to going and having",
+  "exp": "▶ to の後ろだけど…\nⒻlook forward to「～を楽しみに待つ」は、「楽しいことを頭の中で何度も反復して考える」というイメージから、-ing をとります。\n\n和訳:「入試が全部終わったらディズニーランドに行かない？　お母さんが全員分の無料チケットをくれたの」とメグミは言った。少しの間、私たちはとても夢中になってすべての試験が終わるまでに少なくとも1か月あるということを忘れかけた。でも、私は本当に楽しみだ。",
+  "rule": {
+   "number": 111,
+   "title": "look forward to go and have => look forward to going and having",
+   "category": "仮定法・不定詞・動名詞"
+  }
+ },
+ {
+  "id": 2358,
+  "b": "polaris2",
+  "ch": 2,
+  "ch_title": "仮定法・不定詞・動名詞",
+  "th_title": "to study => studying",
+  "v": [],
+  "q": "I wonder if you Ⓐ<u>were aware</u> that Ⓑ<u>because of work</u> he had to Ⓒ<u>give up</u> Ⓓ<u>to study</u>.",
+  "c": [
+   "were aware",
+   "because of work",
+   "give up",
+   "to study"
+  ],
+  "a": 3,
+  "fix": "studying",
+  "exp": "▶ give up は「中断」のイメージ\nⒸgive up「～をやめる」は、「中断」のイメージから -ing をとるので、studying に直します。\n\n和訳: 仕事のために彼は勉強をあきらめなくてはいけなかったと、君は気づいていたのかな。",
+  "rule": {
+   "number": 112,
+   "title": "to study => studying",
+   "category": "仮定法・不定詞・動名詞"
+  }
+ },
+ {
+  "id": 2089,
+  "th_title": "was opposed => was opposed to",
+  "rule": {
+   "number": 113,
+   "title": "was opposed => was opposed to",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "Ⓐ<u>Although</u> everybody Ⓑ<u>was opposed</u> Ⓒ<u>his proposal</u>, he finally Ⓓ<u>succeeded in changing</u> Ⓔ<u>the rules</u>.",
+  "c": [
+   "Although",
+   "was opposed",
+   "his proposal",
+   "succeeded in changing",
+   "the rules"
+  ],
+  "a": 1,
+  "fix": "was opposed to",
+  "exp": "▶ to -ing をとるもの\nⒷwas opposed に注目です。to を補えば OK です。この熟語は be opposed to -ing の形でよく出てきますが、今回は to の後は、-ing (動名詞) ではなく、his proposal (名詞) がきています。\n\n和訳: 彼の提案にはみな反対したけれども、彼はついにルールを改定することができた。"
+ },
+ {
+  "id": 2090,
+  "th_title": "recording => record",
+  "rule": {
+   "number": 114,
+   "title": "recording => record",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "Please don’t forget to Ⓐ<u>recording</u> my Ⓑ<u>favorite</u> TV Ⓒ<u>program</u> Ⓓ<u>at</u> eight tonight.",
+  "c": [
+   "recording",
+   "favorite",
+   "program",
+   "at"
+  ],
+  "a": 0,
+  "fix": "record",
+  "exp": "▶ forget の後ろの形は?\nforget に注目です。forget の後ろは“to 不定詞”か“-ing”です。“to recording”はありえない形ですね。原形 record に直します。forget to ～ は「(これから) ～するのを忘れる」です。\n\n和訳: 今夜8時に私のお気に入りのテレビ番組を録画するのを忘れないでね。"
+ }
+]
