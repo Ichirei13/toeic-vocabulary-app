@@ -1,0 +1,204 @@
+[
+ {
+  "id": 2315,
+  "exp": "▶ tell 人 物\n空所直後 us nothing に注目です。( ) 人 物 の形になっているので、Ⓓtold を選びます。give 型の基本形 (tell 人 物) です。ちなみに、say は直後に“to 人”をとり、speak と talk は原則「自動詞」なので、直後に名詞はきません。\n【補足】「言う」の識別は「形で」攻める!\n\n和訳: 「ジーンが新しい仕事に就いたって知ってるかい？」「知らなかったよ。彼女は私たちに何も言ってなかったよ」",
+  "th_title": "tell 人 物",
+  "rule": {
+   "number": 394,
+   "title": "tell 人 物",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "“Do you know that Jean has got a new job?”\n“No, she ------- us nothing about it.”",
+  "c": [
+   "said",
+   "spoke",
+   "talked",
+   "told"
+  ]
+ },
+ {
+  "id": 2316,
+  "exp": "▶ tell 人 to ～\n空所直後 his students to open に注目します。( ) 人 to ～ の形になっているので、Ⓓtold を選びます。tell 人 to ～「人に～するように言う」という tell 型の基本形です。\n【補足】tell が一番狙われるので、まずは tell を完璧に。\n\n和訳: 先生は、生徒に教科書を開くように言った。",
+  "th_title": "tell 人 to ～",
+  "rule": {
+   "number": 395,
+   "title": "tell 人 to ～",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "The teacher ------- his students to open their textbooks."
+ },
+ {
+  "id": 2317,
+  "exp": "▶ 直後に that 節をとるものは?\n空所直後の that 節に注目します。文脈を考え、後ろに that 節がとれるⒸsaid を選べば OK です。tell は基本的に、tell 人 that ～ の形をとります。tell that ～ も例外的にありますが、「～だとわかる」という意味なので文脈に合いませんね。\n\n和訳: ノブオはスピーチで、より効率よく学習したかったら仮眠をとる必要があると言った。",
+  "th_title": "直後に that 節をとるものは?",
+  "rule": {
+   "number": 396,
+   "title": "直後に that 節をとるものは?",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "In his speech, Nobuo ------- that we needed to take naps if we wanted to be better learners."
+ },
+ {
+  "id": 2318,
+  "exp": "▶ 「無料で持っていく」は?\n空所直後 this book に注目です。「本を無料で借りる」と考え、Ⓐborrow を選べば OK です。Ⓑhire も「借りる」という意味ですが、こちらは「有料」のときに使います。\n【補足】borrow と hire は「無料 or 有料」で区別する!\n\n和訳: この本を借りたいのですが。どれくらいの期間借りていてもよいのですか？",
+  "th_title": "「無料で持っていく」は?",
+  "rule": {
+   "number": 397,
+   "title": "「無料で持っていく」は?",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "I would like to ------- this book. How long can I keep it?"
+ },
+ {
+  "id": 2319,
+  "exp": "▶ 「家」関係に反応する!\n空所直後 an apartment に注目です。目的語に「家」関係がくるのは rent です。rent-rented-rented の変化です。Ⓐborrowed は「無料で借りる」とき、Ⓑhired は「(有料で) 人・車・衣装など」に使います。\n【補足】「家・部屋」がきたら rent を考えよう!\n\n和訳: ニューヨークに住んでいたときアパートを借りていたが、とても高かった。",
+  "th_title": "「家」関係に反応する!",
+  "rule": {
+   "number": 398,
+   "title": "「家」関係に反応する!",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "We ------- an apartment when we lived in New York, but it was very expensive."
+ },
+ {
+  "id": 2320,
+  "th_title": "talked => told",
+  "rule": {
+   "number": 399,
+   "title": "talked => told",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "It Ⓐ<u>goes</u> without saying that the professor Ⓑ<u>talked</u> his students to Ⓒ<u>finish</u> the work as soon as Ⓓ<u>they could</u>.",
+  "c": [
+   "goes",
+   "talked",
+   "finish",
+   "they could"
+  ],
+  "a": 1,
+  "fix": "told",
+  "exp": "▶ talk は原則「自動詞」\nⒷtalked に注目します。talk は原則「自動詞」なので、後ろに名詞をとりません。英文では名詞 (his students) がきているので、同じ意味で「他動詞」の tell に変えれば OK です。tell 人 to ～「人に～するように言う」の形です。\n【補足】talk の後ろに人がくるのは persuade 型のときだけ!\n\n和訳: 教授が学生にできるだけ早く課題を終わらせるように言ったのは、言うまでもないことだ。"
+ },
+ {
+  "id": 2321,
+  "th_title": "told to => said to",
+  "rule": {
+   "number": 400,
+   "title": "told to => said to",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "Many of the local people he met Ⓐ<u>told to</u> him “Peter, you Ⓑ<u>speak</u> such lovely Japanese. Where did you Ⓒ<u>learn</u> it?”",
+  "c": [
+   "told to",
+   "speak",
+   "learn"
+  ],
+  "a": 1,
+  "fix": "said to",
+  "exp": "▶ to の有無に注意!\n× told to 人はアウトなので、say 型“say to 人 that ～”の形にします (今回は that ～ の代わりに「発言」がきています)。told him に直してしまうと、後ろに発言がとれません。\n【補足】speak は原則「自動詞」だが、直後に「言語」は OK。\n\n和訳: 彼があった地元の人のほとんどが彼に「ピーター、君はすごく上手に日本語を話すね。どこで学んだの？」と言った。"
+ },
+ {
+  "id": 2410,
+  "b": "polaris2",
+  "ch": 6,
+  "ch_title": "前置詞・接続詞・構文",
+  "th_title": "lend は give 型",
+  "v": [],
+  "type": "order",
+  "q": "[　]内の語句を並べ替えなさい。（和訳: あっ、家に財布忘れてきちゃった！　明日まで少しお金貸してくれない？）\nOh no, I left my purse at home! Is there [　　　　　　　　　　] some money until tomorrow?",
+  "tokens": [
+   "of",
+   "any chance",
+   "you",
+   "me",
+   "lending"
+  ],
+  "ans": [
+   "any chance",
+   "of",
+   "you",
+   "lending",
+   "me"
+  ],
+  "exp": "▶ lend は give 型\nany chance of ～「～という可能性」が主語です。その後は選択肢 lending に注目して、lend 人 物の形にします (lend は give 型)。\n\n正解: any chance of you lending me",
+  "rule": {
+   "number": 401,
+   "title": "lend は give 型",
+   "category": "前置詞・接続詞・構文"
+  }
+ },
+ {
+  "id": 2322,
+  "th_title": "could borrow => could lend",
+  "rule": {
+   "number": 402,
+   "title": "could borrow => could lend",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "I was wondering if you Ⓐ<u>could borrow</u> me Ⓑ<u>that pen for a few</u> minutes Ⓒ<u>while</u> Ⓓ<u>I fill</u> out this form.",
+  "c": [
+   "could borrow",
+   "that pen for a few",
+   "while",
+   "I fill"
+  ],
+  "a": 0,
+  "fix": "could lend",
+  "exp": "▶ V 人 物の形になるのは?\nⒶの borrow の直後 me that pen に注目です。V 人 物の形になっていますが、borrow はこの形をとれません。give 型の lend を使って、lend 人 物「人に物を貸す」の形になります。\n\n和訳: この書類を記入する数分の間ペンを貸していただけませんか。"
+ },
+ {
+  "id": 2323,
+  "exp": "▶ 「思いつく」は目的語に注目\ncome up with ～「～を思いつく」です。“人 come with up 考え”で使います。ちなみに、Ⓒの put は put up with ～「～を我慢する」という重要熟語です。\n\n和訳: 意見を求めたのだが、誰も建設的な意見を思いついていなかった。",
+  "th_title": "「思いつく」は目的語に注目",
+  "rule": {
+   "number": 403,
+   "title": "「思いつく」は目的語に注目",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "I asked for opinions, but nobody ------- up with anything constructive."
+ },
+ {
+  "id": 2324,
+  "exp": "▶ 「似合う」はどう表す?\n空所直後の you に注目して、物 suit 人「物が人に似合う」の形を選びます。It really suits you. は普段の会話でもよく使われますし、リスニングでも出てきます。\n\n和訳: そのシャツいいね。本当に似合っているよ。",
+  "th_title": "「似合う」はどう表す?",
+  "rule": {
+   "number": 404,
+   "title": "「似合う」はどう表す?",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "I like your shirt. It really ------- you."
+ },
+ {
+  "id": 2325,
+  "exp": "▶ 「似合う」のひっかけ\n物 ( ) 物 の形になっているので、match を選びます。物 match 物「物が物に似合う」です。Ⓑfit は直後に「人・物」両方とりますが、「大きさが合う」という意味です。また、Ⓒgo は go with ならOKです。\n【補足】fit は「フィットする」というイメージ。\n\n和訳: 僕ならそのセーターは買わないな。大きすぎるし、君のジャケットと色が合わないよ。",
+  "th_title": "「似合う」のひっかけ",
+  "rule": {
+   "number": 405,
+   "title": "「似合う」のひっかけ",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "I wouldn't buy that sweater if I were you. It's too big and the colours don't ------- your jacket."
+ },
+ {
+  "id": 2326,
+  "exp": "▶ 「許す」の識別\npermit 人 to ～「人が～するのを許可する」の形です。選択肢の中で、直後に“人 to ～”の形をとれるのは permit だけです。permit は「これからの行為を許す (許可する)」という意味なので、「未来志向」の to を使います。\n【補足】permit は「(これからの行為を) 許す」なので to を使う。\n\n和訳: 昨夜父は、僕たちが車を借りることを許してくれなかった。",
+  "th_title": "「許す」の識別",
+  "rule": {
+   "number": 406,
+   "title": "「許す」の識別",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "Father would not ------- us to borrow the car last night."
+ },
+ {
+  "id": 2327,
+  "exp": "▶ 「許す」の識別\nexcuse 人 for ～「人が～したのを許す」の形です。excuse は「すでにやってしまったことを許す (勘弁する)」という意味なので、未来志向の to 不定詞をとることはありません。\n\n和訳: 大変遅れてしまったことをお許しください。ひどい渋滞に巻き込まれてしまったのです。",
+  "th_title": "「許す」の識別",
+  "rule": {
+   "number": 407,
+   "title": "「許す」の識別",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "Please excuse me ------- being so late. I was caught in heavy traffic."
+ }
+]
