@@ -1,0 +1,338 @@
+[
+ {
+  "id": 2101,
+  "exp": "▶ 分詞の基本\n空所には、直前 the only woman を修飾する分詞が入ります。「～を身につけている」という能動関係なので、-ing を選びます。分詞が名詞を修飾するときに、Ⓑhaving worn のような having p.p. になることはありません。\n\n和訳: ミキは黒と黄色の帽子を被っていた唯一の女性だった。― 彼女はまるで蜂のようだった。",
+  "th_title": "分詞の基本",
+  "rule": {
+   "number": 125,
+   "title": "分詞の基本",
+   "category": "分詞・受動態"
+  },
+  "q": "Miki was the only woman ------- a black and yellow hat — she looked like a bee."
+ },
+ {
+  "id": 2102,
+  "exp": "▶ 感情動詞は「〜させる」\nexcite は「ワクワクさせる」という意味です。「彼はワクワクさせられる」となるので、受動関係の p.p. を選びます。この文は本来 He was excited. ➡ He appeared excited. と、be 動詞が appear になったイメージです。\n\n和訳: 彼は、その結果に興奮していたように見えた。",
+  "th_title": "感情動詞は「〜させる」",
+  "rule": {
+   "number": 126,
+   "title": "感情動詞は「〜させる」",
+   "category": "分詞・受動態"
+  },
+  "q": "彼は、その結果に興奮していたように見えた。\nHe appeared ------- by the outcome."
+ },
+ {
+  "id": 2103,
+  "exp": "▶ thrill は「ワクワクさせる」\na very ( ) sport という形から、(a と sport にはさまれた) 空所には sport を修飾する分詞が入ると考えます。「ワクワクさせるようなスポーツ」ですから、能動関係になる -ing を選びます。thrill は「スリル」よりも「ワクワクさせる」と考えてください。実際の会話ではよく使うのですが、まったく知られていない重要単語です。\n【補足】thrill は「スリル」よりも「ワクワクさせる」と覚える!\n\n和訳: ロッククライミングはとてもワクワクするスポーツだ。",
+  "th_title": "thrill は「ワクワクさせる」",
+  "rule": {
+   "number": 127,
+   "title": "thrill は「ワクワクさせる」",
+   "category": "分詞・受動態"
+  },
+  "q": "Rock climbing is a very ------- sport."
+ },
+ {
+  "id": 2104,
+  "exp": "▶ get の語法を見抜けるか?\nget に注目です。get OC「O を C にさせる」という形です (people が O、空所が C)。つまりここでは主語 A great actor ではなく、people と空所の関係を考えないといけません。「人々はワクワクさせられる」という受動関係から p.p. を選びます。\n【補足】主語だけを見るとミスする。\n\n和訳: 偉大な俳優は人々を新しい映画で本当に興奮させることができる。",
+  "th_title": "get の語法を見抜けるか?",
+  "rule": {
+   "number": 128,
+   "title": "get の語法を見抜けるか?",
+   "category": "分詞・受動態"
+  },
+  "q": "A great actor can really get people ------- about a new movie."
+ },
+ {
+  "id": 2105,
+  "exp": "▶ “with”を見たらまずは「付帯状況」\n付帯状況の with の形になっています (its lights が O、空所が C)。「ライトは点滅する」という能動関係なので、-ing を選びます。\n\n和訳: 救急車はライトを点滅させながら子供たちに近づいていた。",
+  "th_title": "“with”を見たらまずは「付帯状況」",
+  "rule": {
+   "number": 129,
+   "title": "“with”を見たらまずは「付帯状況」",
+   "category": "分詞・受動態"
+  },
+  "q": "The ambulance was approaching the children with its lights -------."
+ },
+ {
+  "id": 2106,
+  "th_title": "observing => observed",
+  "rule": {
+   "number": 130,
+   "title": "observing => observed",
+   "category": "分詞・受動態"
+  },
+  "q": "In the Milky Way galaxy, Ⓐ<u>the most</u> recently Ⓑ<u>observing</u> supernova Ⓒ<u>appeared</u> Ⓓ<u>in</u> 1604.",
+  "c": [
+   "the most",
+   "observing",
+   "appeared",
+   "in"
+  ],
+  "a": 1,
+  "fix": "observed",
+  "exp": "▶ 分詞の形容詞的用法\nⒷobserving は分詞で、直後 supernova を修飾しています。「観測された超新星」という受動関係なので、observed (p.p.) に直します。ちなみに、supernova は「超新星」という意味ですが、文頭の In the Milky Way galaxy から「星」的なものだと予想できれば十分です。\n\n和訳: 銀河において、最も最近観測された超新星は1604年に現れた。"
+ },
+ {
+  "id": 2107,
+  "th_title": "frightening => frightened",
+  "rule": {
+   "number": 131,
+   "title": "frightening => frightened",
+   "category": "分詞・受動態"
+  },
+  "q": "It’s important to Ⓐ<u>speak</u> in a language class, Ⓑ<u>but</u> it Ⓒ<u>frightens</u> many students. They are too Ⓓ<u>frightening</u> to speak in front of so many people.",
+  "c": [
+   "speak",
+   "but",
+   "frightens",
+   "frightening"
+  ],
+  "a": 3,
+  "fix": "frightened",
+  "exp": "▶ -ing と p.p. の判別\n2文目は They (= many students) が主語です。「学生は怖がらされる」という受動関係なので、p.p. に直します。ちなみに、Ⓒfrightens は「話すことは (it) 学生を怖がらせる」という意味で、問題ありません。\n【補足】frighten は最近の入試で出題が急増中。\n\n和訳: 語学のクラスでは話すことが大事だが、それは多くの学生が怖がっていることだ。彼らは大勢の前で話すのにあまりにもビクビクしているのだ。"
+ },
+ {
+  "id": 2359,
+  "b": "polaris2",
+  "ch": 3,
+  "ch_title": "分詞・受動態",
+  "th_title": "with OC「O が C のままで」",
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\nジョンは口いっぱいに食べ物をほおばりながら、メアリーに話しかけた。\nJohn [　　　　　　　　　　　　　　　　　].",
+  "tokens": [
+   "to",
+   "with",
+   "of",
+   "mouth",
+   "talked",
+   "Mary",
+   "full",
+   "food",
+   "his"
+  ],
+  "ans": [
+   "talked",
+   "to",
+   "Mary",
+   "with",
+   "his",
+   "mouth",
+   "full",
+   "of",
+   "food"
+  ],
+  "exp": "▶ with OC「O が C のままで」\n日本文「口いっぱいに食べ物をほおばりながら」から、「付帯状況の with」の形“with OC”を使います。his mouth が O、full of food が C です (full は形容詞です。この問題に分詞は出てきませんが、付帯状況の with でよく出る問題なのでここで確認しておきましょう)。\n\n正解: talked to Mary with his mouth full of food",
+  "rule": {
+   "number": 132,
+   "title": "with OC「O が C のままで」",
+   "category": "分詞・受動態"
+  }
+ },
+ {
+  "id": 2108,
+  "exp": "▶ 分詞構文の基本\n“( ) ～, SV”という形なので、分詞構文の問題と判断します。the expert が主語なので、それを空所の前に引きずり出して復元するイメージです。「expert が conclude する」という能動関係なので、-ing を選びます。\n\n和訳: その専門家はスピーチを締めくくって、聴衆から質問を受け付けると申し出た。",
+  "th_title": "分詞構文の基本",
+  "rule": {
+   "number": 133,
+   "title": "分詞構文の基本",
+   "category": "分詞・受動態"
+  },
+  "q": "------- her speech, the expert offered to take questions from the audience."
+ },
+ {
+  "id": 2109,
+  "exp": "▶ exhaust は感情動詞\n“( ) ～, SV”という形から、分詞構文の問題です。the man が主語なので空所の前に補います。exhaust「疲れさせる」は感情動詞なので、「その気持ちにさせる/させられる」を考えると、「the man は疲れさせられる」という受動関係なので、p.p. を選びます。exhaust は苦手な人が多いですが、このレベルの大学ではよく出ます。\n【補足】exhaust の発音は「イグゾースト」\n\n和訳: 男は一晩中運転して疲れたので、車を止めて仮眠をとることにした。",
+  "th_title": "exhaust は感情動詞",
+  "rule": {
+   "number": 134,
+   "title": "exhaust は感情動詞",
+   "category": "分詞・受動態"
+  },
+  "q": "------- after driving all night, the man decided to park to get some sleep.",
+  "c": [
+   "Be exhausted",
+   "Being exhausting",
+   "Exhaust",
+   "Exhausted",
+   "Exhausting"
+  ],
+  "a": 3
+ },
+ {
+  "id": 2110,
+  "exp": "▶ あくまで能動・受動という視点で解く\n“( ) ～, SV”という形なので、分詞構文の問題です。主語の the city hall を空所前に補って考えると、「the city hall は build される」なので、受動関係のⒷbeen built が正解です。\n【補足】having p.p. は主節よりも「1つ前の時制」を表す!\n\n和訳: その市役所は1975年に建てられ、何年にもわたって何度も増築および改修をしている。",
+  "th_title": "あくまで能動・受動という視点で解く",
+  "rule": {
+   "number": 135,
+   "title": "あくまで能動・受動という視点で解く",
+   "category": "分詞・受動態"
+  },
+  "q": "Having ------- in 1975, the city hall has undergone many expansions and upgrades over the years."
+ },
+ {
+  "id": 2111,
+  "exp": "▶ There is 構文の分詞構文は?\nThere being は、There is 構文が分詞構文になった形です。分詞構文の主語と主節の主語が違うので、There をそのまま残します (There is 構文の本当の主語は no vacant seat ですが、There is 構文では見かけ上の主語 There を残すルールになっています)。\n【補足】There being ～, SV は「There is の分詞構文」\n\n和訳: 電車に空席がなかったので、私たちは京都まで立ちっぱなしだった。",
+  "th_title": "There is 構文の分詞構文は?",
+  "rule": {
+   "number": 136,
+   "title": "There is 構文の分詞構文は?",
+   "category": "分詞・受動態"
+  },
+  "q": "There ------- no vacant seat in the train, we kept on standing to Kyoto."
+ },
+ {
+  "id": 2112,
+  "exp": "▶ 分詞構文の慣用表現\ngiven ～「～を考慮すると」という分詞構文を使った慣用表現です (辞書で given と引けば載っているくらい、英語ではよく使います)。直訳「～を (考える材料として) 与えられると」➡「～を考慮すると」となりました。長文の下線部和訳でも頻出の表現です。\n\n和訳: ひどい天気を考慮すると、かなりの生徒が遅れてくると思った。",
+  "th_title": "分詞構文の慣用表現",
+  "rule": {
+   "number": 137,
+   "title": "分詞構文の慣用表現",
+   "category": "分詞・受動態"
+  },
+  "q": "------- the terrible weather, I expected quite a few students to be late."
+ },
+ {
+  "id": 2360,
+  "b": "polaris2",
+  "ch": 3,
+  "ch_title": "分詞・受動態",
+  "th_title": "分詞構文は副詞のカタマリ",
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\nジュディーは、食べ物が顔についているのかと気にして、手で払った。\nJudy nervously wiped her face, [　　　　　　　　　　　　　] it.",
+  "tokens": [
+   "food",
+   "have",
+   "might",
+   "stuck on",
+   "she",
+   "some",
+   "thinking"
+  ],
+  "ans": [
+   "thinking",
+   "she",
+   "might",
+   "have",
+   "some",
+   "food",
+   "stuck on"
+  ],
+  "exp": "▶ 分詞構文は副詞のカタマリ\n整序部分の前までで文は完成しているので (SVO)、整序部分以降は余分な副詞のカタマリ (分詞構文) と考え、thinking (that) sv という形にします。have some food stuck on は使役動詞 have OC の形です。直訳は「食べ物が (顔に) くっつけられて」です。ちなみに stick「くっつく」からできたのが sticker「ステッカー」です。\n【補足】分詞構文は「副詞」という意識で!\n\n正解: thinking she might have some food stuck on",
+  "rule": {
+   "number": 138,
+   "title": "分詞構文は副詞のカタマリ",
+   "category": "分詞・受動態"
+  }
+ },
+ {
+  "id": 2361,
+  "b": "polaris2",
+  "ch": 3,
+  "ch_title": "分詞・受動態",
+  "th_title": "分詞構文を使う",
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n農業をやっているので、毎朝早起きしなければならない。\nBeing [　　　　　　　　　　　　] every morning.",
+  "tokens": [
+   "a",
+   "early",
+   "farmer,",
+   "get",
+   "have",
+   "I",
+   "to",
+   "up"
+  ],
+  "ans": [
+   "a",
+   "farmer,",
+   "I",
+   "have",
+   "to",
+   "get",
+   "up",
+   "early"
+  ],
+  "exp": "▶ 分詞構文を使う\n日本文「ので」に相当するつなぎ語が、文頭 Being の分詞構文です。もともとは As I am a farmer, I have to get up early ～. ➡ Being a farmer, I have to get up early ～. となりました。\n\n正解: a farmer, I have to get up early",
+  "rule": {
+   "number": 139,
+   "title": "分詞構文を使う",
+   "category": "分詞・受動態"
+  }
+ },
+ {
+  "id": 2362,
+  "b": "polaris2",
+  "ch": 3,
+  "ch_title": "分詞・受動態",
+  "th_title": "There is 構文の分詞構文",
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n地下鉄には空席がなかったので、私はずっと立ちっぱなしだった。\nThere [　　　　　　　　　　　　　　　　　] standing.",
+  "tokens": [
+   "kept on",
+   "vacant",
+   "seat",
+   "on",
+   "no",
+   "the subway,",
+   "being",
+   "I"
+  ],
+  "ans": [
+   "being",
+   "no",
+   "vacant",
+   "seat",
+   "on",
+   "the subway,",
+   "I",
+   "kept on"
+  ],
+  "exp": "▶ There is 構文の分詞構文\nThere is 構文が分詞構文になった形です。As there was no vacant seat on the subway, I kept on standing. ➡ There being no vacant seat on the subway, I kept on standing. となりました。ちなみに keep on -ing「～し続ける」という熟語です。\n【補足】vacant は「空いている」\n\n正解: being no vacant seat on the subway, I kept on",
+  "rule": {
+   "number": 140,
+   "title": "There is 構文の分詞構文",
+   "category": "分詞・受動態"
+  }
+ },
+ {
+  "id": 2363,
+  "b": "polaris2",
+  "ch": 3,
+  "ch_title": "分詞・受動態",
+  "th_title": "分詞構文の慣用表現",
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n私の伯父の服の状態から判断すると、彼は昨夜あれを着たまま寝たんだ。\n[　　　　　　　　　　　　　　　　　　], he slept in them last night.",
+  "tokens": [
+   "my",
+   "from",
+   "state",
+   "the",
+   "clothes",
+   "judging",
+   "of",
+   "uncle's"
+  ],
+  "ans": [
+   "judging",
+   "from",
+   "the",
+   "state",
+   "of",
+   "my",
+   "uncle's",
+   "clothes"
+  ],
+  "exp": "▶ 分詞構文の慣用表現\n日本文「から判断すると」は judging from ～「～から判断すると」という分詞構文を使った慣用表現です。後半に he slept という SV (主節) があるので、“-ing ～, SV”という、分詞構文が主節の前に置かれた形です。\n\n正解: judging from the state of my uncle's clothes",
+  "rule": {
+   "number": 141,
+   "title": "分詞構文の慣用表現",
+   "category": "分詞・受動態"
+  }
+ }
+]
