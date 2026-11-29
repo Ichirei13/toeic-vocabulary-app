@@ -187,6 +187,7 @@
       const dy = e.clientY - drag.startY;
       if (!drag.moved && Math.hypot(dx, dy) >= DRAG_THRESHOLD_PX) {
         drag.moved = true;
+        try { wrap.setPointerCapture(e.pointerId); } catch (err) { /* 合成イベントなど */ }
         const g = document.createElement('div');
         g.className = 'order-chip order-drag-ghost';
         g.textContent = drag.text;
@@ -202,7 +203,7 @@
       const ansZone = wrap.querySelector('.order-answer-zone');
       if (!ansZone) return;
       const az = ansZone.getBoundingClientRect();
-      const inAnswerZone = e.clientY >= az.top - 28 && e.clientY <= az.bottom + 32 && e.clientX >= az.left - 24 && e.clientX <= az.right + 24;
+      const inAnswerZone = e.clientY >= az.top - 28 && e.clientY <= az.bottom + 8 && e.clientX >= az.left - 24 && e.clientX <= az.right + 24;
       let nextCaret = null;
       if (inAnswerZone) {
         const chips = [...ansZone.querySelectorAll('.order-chip.in-answer')];

@@ -25,8 +25,8 @@ document.addEventListener('keydown', e => {
     return;
   }
   const t = e.target;
-  // テキスト入力中はキーボードショートカットを発火させない
-  if ((t.tagName === 'INPUT' && !t.disabled) || t.tagName === 'TEXTAREA' || t.isContentEditable) return;
+  // テキスト入力中はキーボードショートカットを発火させない（回答後の readOnly 欄はショートカットを許可）
+  if ((t.tagName === 'INPUT' && !t.disabled && !t.readOnly) || t.tagName === 'TEXTAREA' || t.isContentEditable) return;
   if (typeof currentAppPage !== 'undefined' && currentAppPage !== 'practice') return;
 
   const dk = document.getElementById('dont-know-btn');
@@ -55,8 +55,8 @@ document.addEventListener('keydown', e => {
     return;
   }
 
-  // 文法ドリルの語句整序（回答前）: 1〜9 でバンクのチップ選択、Backspace で1つ戻す、Enter で答え合わせ
-  if (state.app === 'grammar' && !state.grammarAnswered && typeof activeGrammarOrderUI !== 'undefined' && activeGrammarOrderUI) {
+  // 文法ドリルの語句整序（回答前・見直し外）: 1〜9 でバンクのチップ選択、Backspace で1つ戻す、Enter で答え合わせ
+  if (state.app === 'grammar' && state.reviewIndex === null && !state.grammarAnswered && typeof activeGrammarOrderUI !== 'undefined' && activeGrammarOrderUI) {
     let ord = -1;
     if (/^[1-9]$/.test(rawKey)) ord = Number(rawKey) - 1;
     else if (/^Digit[1-9]$/.test(e.code)) ord = Number(e.code.replace('Digit', '')) - 1;

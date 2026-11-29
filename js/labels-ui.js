@@ -247,7 +247,7 @@ function renderLabelContents(labelId) {
           <span class="label-item-book">${getBookBadge(ex.b)} ${getChapterLabel(ex.b, ex.ch, ex.ch_title)}</span>
           ${remove(key)}
         </div>
-        <div class="label-item-q">${ex.q}</div>
+        <div class="label-item-q">${StudyCore.formatGrammarQuestionHtml(ex.q)}</div>
         <div class="label-item-answer">正解: ${escapeHtml(StudyCore.formatGrammarAnswer(ex))}</div>
         ${ex.exp ? `<details class="label-item-exp"><summary>解説</summary><div class="grammar-exp-text">${ex.exp}</div></details>` : ''}
       </div>`

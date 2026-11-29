@@ -58,7 +58,7 @@ function startServer() {
       const custom = [
         {
           id: 90001, b: 'polaris2', ch: 1, ch_title: '時制', th_title: '正誤',
-          q: '“Ken, I ①<u>know that</u> you like films. ②<u>How often</u> did you see it?”',
+          q: 'Check <a tall boy>: “Ken, I ①<u>know that</u> you like films. ②<u>How often</u> did you see it?”',
           c: ['know that', 'How often', 'did you', 'see it'], a: 1, fix: 'How many times',
           exp: '回数を聞くので How many times に直す。', v: [],
         },
@@ -129,20 +129,28 @@ function startServer() {
     assert.strictEqual(await page.evaluate(() => state.grammarScore), 2);
     await page.click('#next-btn');
 
-    // 3. input（記述）: 空欄 Enter は無視され、正しい入力で正解になる。ラベルを付けて表示も確認
+    // 3. input（記述）: 空欄 Enter は無視され、1回目 Enter で正解判定 → L キーでラベル付与 → 2回目 Enter で次へ進める
     assert.strictEqual(await page.locator('#skip-btn').isVisible(), true, 'input ではスキップ表示');
+    // 未回答状態で「← 前へ」で直前の整序問題(90002)へ戻り、Enter キーで見直しから次へ戻れることも検証
+    await page.click('#back-btn');
+    assert.ok((await page.locator('.review-badge').textContent()).includes('正解'));
+    await page.keyboard.press('Enter');
+    assert.strictEqual(await page.locator('#grammar-type-input').isVisible(), true, '整序見直し中の Enter で元の未回答問題へ戻れる');
+
     const input = page.locator('#grammar-type-input');
+    await input.focus();
     await input.press('Enter');
     assert.strictEqual(await page.locator('#grammar-exp-box').isVisible(), false, '空欄 Enter では送信しない');
     await input.fill('One.');
     await input.press('Enter');
     assert.strictEqual(await page.locator('#grammar-exp-box').isVisible(), true, 'ピリオド・大文字付きでも正解');
     assert.strictEqual(await page.evaluate(() => state.grammarScore), 3);
-    // ラベルを1つ付与
-    await page.click('#label-btn');
-    await page.click('#next-btn');
+    // 回答直後にそのままキーボード L でラベルを付け、2回目の Enter で次の問題へ進める
+    await page.keyboard.press('l');
+    await page.keyboard.press('Enter');
+    assert.ok((await page.locator('.grammar-question').textContent()).includes('最終問題スキップ検証'), '2回目の Enter で次の問題へ進む');
 
-    // 4. 最終問題（90004）を「スキップ」: スコア・解答数・統計・苦手・既読が増えず完了画面へ遷移する
+    // 4. 最終問題（90004）を「スキップ」: スコア・解答数・統計・苦手・既読が増えず完了画面へ遷移し、経過時間タイマーも停止している
     const beforeSkip = await page.evaluate(() => ({
       score: state.grammarScore,
       answered: state.grammarAnsweredCount,
@@ -152,6 +160,9 @@ function startServer() {
     }));
     await page.click('#skip-btn');
     assert.ok((await page.locator('#quiz-container').textContent()).includes('文法ドリル完了'));
+    await page.waitForTimeout(220);
+    const liveActive = await page.evaluate(() => Boolean(document.getElementById('footer-pace')?.classList.contains('live')));
+    assert.strictEqual(liveActive, false, '最終問題スキップ後の完了画面で経過タイマーが動き続けない');
     const afterSkip = await page.evaluate(() => ({
       score: state.grammarScore,
       answered: state.grammarAnsweredCount,
@@ -166,18 +177,83 @@ function startServer() {
     assert.ok((await page.locator('.review-badge').textContent()).includes('スキップ'));
     assert.ok((await page.locator('.grammar-correct-ans').textContent()).includes('has been'));
 
-    // 5. 苦手リスト（90001: fix付き）とラベル一覧（90003: input）で正解文字列が崩れない
-    await page.evaluate(() => toggleWeakList());
-    const weakText = await page.locator('#weak-list-content').textContent();
-    assert.ok(weakText.includes('(B) How often → How many times'));
+    // 5. 苦手リスト（90001: <a tall boy> + <u> + fix付き）とラベル一覧（90001 & 90003）で山括弧エスケープと正解表示が正しい
+    await page.evaluate(() => {
+      const lbl = StudyCore.activeLabels(state.labels)[0];
+      state.labels = StudyCore.setLabel(state.labels, lbl.id, 'g:90001', true, Date.now());
+      toggleWeakList();
+    });
+    const weakCheck = await page.evaluate(() => {
+      const box = document.getElementById('weak-list-content');
+      return {
+        text: box.textContent,
+        anchors: box.querySelectorAll('a').length,
+        underlined: box.querySelectorAll('.grammar-underlined').length,
+      };
+    });
+    assert.ok(weakCheck.text.includes('<a tall boy>'), '苦手リストで <a tall boy> が消えずに表示される');
+    assert.strictEqual(weakCheck.anchors, 0, '苦手リストで生 <a> タグにならない');
+    assert.strictEqual(weakCheck.underlined, 2, '苦手リストでも <u> が下線クラスになる');
+    assert.ok(weakCheck.text.includes('(B) How often → How many times'));
     await page.evaluate(() => closeSheet());
 
-    const labelHtml = await page.evaluate(() => {
+    const labelCheck = await page.evaluate(() => {
       const lbl = StudyCore.activeLabels(state.labels)[0];
       renderLabelContents(lbl.id);
-      return document.getElementById('weak-list-content').textContent;
+      const box = document.getElementById('weak-list-content');
+      return {
+        text: box.textContent,
+        anchors: box.querySelectorAll('a').length,
+        underlined: box.querySelectorAll('.grammar-underlined').length,
+      };
     });
-    assert.ok(labelHtml.includes('正解: one'));
+    assert.ok(labelCheck.text.includes('<a tall boy>'), 'ラベル一覧でも <a tall boy> が表示される');
+    assert.strictEqual(labelCheck.anchors, 0, 'ラベル一覧で生 <a> タグにならない');
+    assert.strictEqual(labelCheck.underlined, 2, 'ラベル一覧でも <u> が下線クラスになる');
+    assert.ok(labelCheck.text.includes('正解: one'));
+    await page.evaluate(() => closeSheet());
+
+    // 6. 375×667（iPhone SE 相当）で4ボタン同時表示時にアクションバーが折り返し崩壊せず、長文整序の「答え合わせ」にも到達できる
+    await page.setViewportSize({ width: 375, height: 667 });
+    await page.evaluate(() => {
+      const longOrder = {
+        id: 90005, b: 'polaris2', ch: 1, ch_title: '時制', th_title: '長文整序',
+        type: 'order',
+        q: '日本語の意味になるように、[ ]内の語句を並べ替えなさい。\nマーケティング部門には情報が少なすぎて、その新製品を販売すべきかどうかを決定できなかった。\nThe marketing department ------- whether to launch the product.',
+        tokens: ['had', 'too', 'little', 'information', 'to', 'decide', 'on', 'the', 'plan', 'extra'],
+        ans: ['had', 'too', 'little', 'information', 'to', 'decide', 'on', 'the', 'plan'],
+        exp: 'too ~ to ... 構文。', v: [],
+      };
+      RAW_GRAMMAR.push(longOrder);
+      GRAMMAR_BY_ID.set(longOrder.id, longOrder);
+      const lbl = StudyCore.activeLabels(state.labels)[0];
+      state.labels = StudyCore.setLabel(state.labels, lbl.id, 'g:90005', true, Date.now());
+      startGrammarCustomDrill([90001, 90005], '狭小画面テスト', 'near');
+    });
+    await page.locator('#choices-container .choice-btn').nth(1).click();
+    await page.click('#next-btn');
+
+    const seCheck = await page.evaluate(() => {
+      const dk = document.getElementById('dont-know-btn');
+      const sk = document.getElementById('skip-btn');
+      const bar = document.querySelector('.action-bar').getBoundingClientRect();
+      const dkRect = dk.getBoundingClientRect();
+      const mainRect = document.querySelector('.main-area').getBoundingClientRect();
+      const choices = document.getElementById('choices-container');
+      choices.scrollTop = choices.scrollHeight;
+      const choicesRect = choices.getBoundingClientRect();
+      const subRect = document.querySelector('.order-submit-btn').getBoundingClientRect();
+      return {
+        dkWrap: dk.scrollHeight - dk.clientHeight,
+        skWrap: sk.scrollHeight - sk.clientHeight,
+        dkInsideBar: dkRect.right <= bar.right + 1 && dkRect.bottom <= bar.bottom + 2,
+        submitReachable: subRect.bottom <= choicesRect.bottom + 2 && choicesRect.bottom <= mainRect.bottom + 2,
+      };
+    });
+    assert.ok(seCheck.dkWrap <= 2, `375px 幅で「わからない」が複数行に潰れない (diff=${seCheck.dkWrap})`);
+    assert.ok(seCheck.skWrap <= 2, `375px 幅で「スキップ」が複数行に潰れない (diff=${seCheck.skWrap})`);
+    assert.strictEqual(seCheck.dkInsideBar, true, 'アクションバー内に全ボタンが収まる');
+    assert.strictEqual(seCheck.submitReachable, true, '375×667 でも整序の答え合わせボタンまで到達できる');
 
     assert.deepStrictEqual(errors, []);
     await context.close();

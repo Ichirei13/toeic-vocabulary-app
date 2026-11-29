@@ -1193,7 +1193,8 @@ body {
   font-size: 14px;
   font-weight: 500;
   cursor: pointer;
-  flex: 1;
+  flex: 1 0 auto;
+  white-space: nowrap;
   display: none;
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
@@ -2530,10 +2531,33 @@ body {
   font-weight: 600;
   cursor: pointer;
   flex-shrink: 0;
+  white-space: nowrap;
 }
 .skip-btn:active {
   background: var(--ui-surface);
   transform: scale(0.98);
+}
+@media (max-width: 430px) {
+  .action-bar {
+    gap: 6px;
+  }
+  .action-bar .back-btn,
+  .action-bar .skip-btn,
+  .action-bar .dont-know-btn {
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 13px;
+  }
+  .action-bar .label-btn {
+    flex: 0 1 auto;
+    min-width: 38px;
+    padding: 0 9px;
+  }
+}
+@media (max-height: 700px) {
+  .grammar-card {
+    min-height: 110px;
+  }
 }
 
 .grammar-ans-head {
@@ -2568,8 +2592,12 @@ body {
 .grammar-order-wrap {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 10px;
   width: 100%;
+  flex-shrink: 0;
+}
+#practice-page:not(.has-feedback) #choices-container:has(.grammar-order-wrap) {
+  max-height: 70%;
 }
 .order-answer-zone {
   min-height: 58px;
@@ -2608,7 +2636,7 @@ body {
 .order-chip {
   appearance: none;
   border: 1.5px solid var(--ui-border);
-  background: var(--card-bg, #fff);
+  background: var(--bg-card, #fff);
   color: var(--text-card, var(--ink));
   border-radius: 12px;
   padding: 8px 12px;
@@ -2623,6 +2651,10 @@ body {
   box-shadow: 0 2px 0 rgba(0, 0, 0, 0.08);
   touch-action: none;
   user-select: none;
+}
+.order-chip * {
+  touch-action: none;
+  pointer-events: none;
 }
 .order-chip.is-dragging-source {
   opacity: 0.32;
@@ -2684,8 +2716,13 @@ body {
   margin-top: 0;
 }
 .grammar-input-box {
-  background: var(--card-bg, #fff);
+  background: var(--bg-card, #fff);
+  color: var(--text-card, var(--ink));
   border-radius: 16px;
   padding: 14px 16px;
   border: 1px solid var(--ui-border);
+}
+.grammar-input-box .type-input::placeholder {
+  color: var(--text-card-muted, var(--muted));
+  opacity: 0.7;
 }

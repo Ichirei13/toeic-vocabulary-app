@@ -364,7 +364,10 @@ function startLiveTimer(kind) {
 function syncLiveTimer() {
   const grammar = state.app === 'grammar';
   const answered = grammar ? state.grammarAnswered : state.answered;
-  if (currentAppPage !== 'practice' || state.reviewIndex !== null || answered) {
+  const pool = grammar ? state.grammarPool : state.pool;
+  const idx = grammar ? state.currentGrammarIndex : state.currentIndex;
+  const noActiveQuestion = !Array.isArray(pool) || pool.length === 0 || idx >= pool.length;
+  if (currentAppPage !== 'practice' || state.reviewIndex !== null || answered || noActiveQuestion) {
     stopLiveTimer();
     return;
   }

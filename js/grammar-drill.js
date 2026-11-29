@@ -411,7 +411,7 @@ function renderCurrentGrammar() {
     (ex.c || []).forEach((choice, idx) => {
       const btn = document.createElement('button');
       btn.className = 'choice-btn';
-      btn.innerHTML = `<span class="choice-key">${idx + 1}</span><span class="choice-label">${labels[idx] || String.fromCharCode(65 + idx)}</span><span class="choice-text">${choice}</span>`;
+      btn.innerHTML = `<span class="choice-key">${idx + 1}</span><span class="choice-label">${labels[idx] || String.fromCharCode(65 + idx)}</span><span class="choice-text">${escapeHtml(choice)}</span>`;
       if (!review) btn.onclick = () => handleGrammarAnswer(idx, btn);
       if (review && idx === review.sel && !review.ok) btn.classList.add('wrong');
       choicesDiv.appendChild(btn);
@@ -530,7 +530,10 @@ function handleGrammarInputAnswer(rawVal) {
   const answerDisplay = StudyCore.formatGrammarAnswer(ex);
   const input = document.getElementById('grammar-type-input');
   const checkBtn = document.getElementById('grammar-type-check');
-  if (input) input.readOnly = true;
+  if (input) {
+    input.readOnly = true;
+    input.blur();
+  }
   if (checkBtn) checkBtn.style.display = 'none';
 
   playDuoSound(res.ok);
@@ -583,7 +586,10 @@ function handleGrammarDontKnow() {
   } else if (qType === 'input') {
     const input = document.getElementById('grammar-type-input');
     const checkBtn = document.getElementById('grammar-type-check');
-    if (input) input.readOnly = true;
+    if (input) {
+    input.readOnly = true;
+    input.blur();
+  }
     if (checkBtn) checkBtn.style.display = 'none';
   }
   playDuoSound(false);
@@ -682,7 +688,7 @@ function renderGrammarWeakList() {
           <button class="del-btn" data-remove-weak="${key}">削除</button>
         </div>
         ${ex.rule ? weakRuleHtml(ex) : ''}
-        <div style="font-size:13px;font-weight:600;color:var(--ink);">${ex.q}</div>
+        <div style="font-size:13px;font-weight:600;color:var(--ink);">${StudyCore.formatGrammarQuestionHtml(ex.q)}</div>
         <div style="font-size:12px;color:var(--jade);">正解: ${escapeHtml(StudyCore.formatGrammarAnswer(ex))}</div>
         ${dueLabel(entry)}
       </div>

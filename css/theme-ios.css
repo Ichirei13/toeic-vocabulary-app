@@ -364,6 +364,10 @@
   color: var(--ios-label-secondary, #8e8e93);
   font-weight: 500;
 }
+[data-theme="ios"] .order-chip,
+[data-theme="ios"] .order-chip * {
+  touch-action: none;
+}
 [data-theme="ios"] .filter-toggle {
   border: none;
   border-radius: 999px;

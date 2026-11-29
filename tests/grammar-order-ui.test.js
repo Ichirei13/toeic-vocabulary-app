@@ -138,6 +138,75 @@ async function dragBetween(page, fromLocator, toX, toY) {
 
     assert.deepStrictEqual(errors, []);
     await context.close();
+
+    // 4. ダークモード（iOS ダーク & Duolingo）でチップ背景と文字色が白×白にならない
+    const darkCtx = await browser.newContext({ viewport: { width: 390, height: 780 }, colorScheme: 'dark', hasTouch: true });
+    const darkPage = await darkCtx.newPage();
+    darkPage.on('pageerror', e => errors.push(String(e)));
+    await darkPage.goto(baseUrl + '/__order_harness.html');
+    await darkPage.evaluate(() => {
+      window.__ui = GrammarOrderUI.mount(document.getElementById('host'), {
+        tokens: ['first', 'second', 'third'],
+        initialPicked: [0, 2],
+      });
+    });
+    for (const theme of ['ios', 'duolingo']) {
+      const style = await darkPage.evaluate(t => {
+        document.documentElement.setAttribute('data-theme', t);
+        const chip = document.querySelector('.order-chip');
+        const cs = getComputedStyle(chip);
+        return { bg: cs.backgroundColor, fg: cs.color, touchAction: cs.touchAction };
+      }, theme);
+      assert.notStrictEqual(style.bg, style.fg, `${theme} ダーク環境で背景と文字色が同一にならない (${style.bg})`);
+      assert.strictEqual(style.touchAction, 'none', `${theme} で .order-chip の touch-action が none になる`);
+    }
+
+    // 5. iOS テーマ実タッチ操作（CDP dispatchTouchEvent）でバンクのラベル span から上段隙間へドラッグ挿入＆上段からバンク上辺へドラッグ返却できる
+    await darkPage.evaluate(() => document.documentElement.setAttribute('data-theme', 'ios'));
+    const cdp = await darkCtx.newCDPSession(darkPage);
+    const bankSpanBox = await darkPage.locator('.order-bank-slot').nth(1).locator('.order-chip-label').boundingBox();
+    const ans0Box = await darkPage.locator('.order-answer-zone .order-chip').nth(0).boundingBox();
+    const ans1Box = await darkPage.locator('.order-answer-zone .order-chip').nth(1).boundingBox();
+    const gapX = (ans0Box.x + ans0Box.width + ans1Box.x) / 2;
+    const gapY = ans0Box.y + ans0Box.height / 2;
+    const sx = bankSpanBox.x + bankSpanBox.width / 2;
+    const sy = bankSpanBox.y + bankSpanBox.height / 2;
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: sx, y: sy, id: 1 }] });
+    for (let step = 1; step <= 6; step++) {
+      const x = sx + ((gapX - sx) * step) / 6;
+      const y = sy + ((gapY - sy) * step) / 6;
+      await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x, y, id: 1 }] });
+    }
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+    assert.deepStrictEqual(
+      await darkPage.evaluate(() => window.__ui.getSelectedTokens()),
+      ['first', 'second', 'third'],
+      'iOSテーマのタッチドラッグでバンクから上段の隙間へ挿入できる'
+    );
+
+    // 上段の 'second' をバンク上辺（top + 10px）へタッチドラッグして返却できる
+    const secBox = await darkPage.locator('.order-answer-zone .order-chip').nth(1).boundingBox();
+    const bankBox = await darkPage.locator('.order-bank-zone').boundingBox();
+    const fsx = secBox.x + secBox.width / 2;
+    const fsy = secBox.y + secBox.height / 2;
+    const ftx = bankBox.x + 30;
+    const fty = bankBox.y + 10;
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: fsx, y: fsy, id: 2 }] });
+    for (let step = 1; step <= 5; step++) {
+      await cdp.send('Input.dispatchTouchEvent', {
+        type: 'touchMove',
+        touchPoints: [{ x: fsx + ((ftx - fsx) * step) / 5, y: fsy + ((fty - fsy) * step) / 5, id: 2 }],
+      });
+    }
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+    assert.deepStrictEqual(
+      await darkPage.evaluate(() => window.__ui.getSelectedTokens()),
+      ['first', 'third'],
+      'バンク上辺へのドロップで確実に返却される'
+    );
+
+    assert.deepStrictEqual(errors, []);
+    await darkCtx.close();
     console.log('PASS grammar-order-ui');
   } finally {
     await browser.close();
