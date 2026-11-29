@@ -1,0 +1,213 @@
+[
+ {
+  "id": 2091,
+  "exp": "▶ 動名詞の意味上の主語\n空所直前 mind は、mind -ing の形になります。さらに今回は -ing の前に「動名詞の意味上の主語」として him (目的格です。所有格の his でも OK) が割り込んだ形です。\n【補足】復習：不定詞の意味上の主語は for を使う。\n\n和訳: 私は彼が自分の息子に指導するのが嫌ではない。彼がすぐれた水泳の指導者であることを知っているからだ。",
+  "th_title": "動名詞の意味上の主語",
+  "rule": {
+   "number": 115,
+   "title": "動名詞の意味上の主語",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "I don't mind ------- my son. I know he is an excellent swimming instructor.",
+  "c": [
+   "for him coaching",
+   "he coach",
+   "he coaching",
+   "him coaching"
+  ],
+  "a": 3
+ },
+ {
+  "id": 2092,
+  "exp": "▶ 動名詞の慣用表現\nfeel like -ing「～したい」という熟語です。この like は前置詞なので、直後には -ing がきます。この熟語は、英作文や英会話で活躍するのですが、なかなか受験生はパッと出てこないようです。今回の英文はつい言いたくなる内容でしょうから、何度か暗唱してみてください。\n\n和訳: こんなに天気のいい日は、勉強をする気になれない。",
+  "th_title": "動名詞の慣用表現",
+  "rule": {
+   "number": 116,
+   "title": "動名詞の慣用表現",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "I don't feel ------- studying on such a beautiful day."
+ },
+ {
+  "id": 2093,
+  "exp": "▶ 前置詞+-ing の熟語\n選択肢の中で、“前置詞+-ing”の形で意味が通るのは、ⒸOn だけです。on -ing「～するとすぐに」という熟語です。on の核心は「接触」なので、「2つの行為が接触するくらい (すぐに)」➡「～するとすぐに」となりました。\n\n和訳: 警察はその犯罪現場に着くとすぐに、容疑者がすでに逃げたことに気づいた。",
+  "th_title": "前置詞+-ing の熟語",
+  "rule": {
+   "number": 117,
+   "title": "前置詞+-ing の熟語",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "------- arriving at the scene of the crime, the police discovered the suspect had already gone."
+ },
+ {
+  "id": 2094,
+  "exp": "▶ 「言うまでもない」を表すには?\nIt goes without saying that ～「～は言うまでもない」という熟語です。It は「状況の it」で、直訳「～を言わなくても (without saying that ～) 状況は進んでいく (It goes)」➡「～は言うまでもない」となりました。\n\n和訳: 正しい発音が正しいつづりと同じくらい重要であることは言うまでもない。",
+  "th_title": "「言うまでもない」を表すには?",
+  "rule": {
+   "number": 118,
+   "title": "「言うまでもない」を表すには?",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "It goes ------- saying that correct pronunciation is just as important as correct spelling."
+ },
+ {
+  "id": 2095,
+  "exp": "▶ 「〜できない」を表す熟語\nThere is no -ing「～できない」という熟語です。動名詞の否定形は not -ing ですが、この熟語は本来 There is no {way of} -ing「～する方法がない」だったので、その名残で no になることに注意です。ちなみに、今回の tell は「言う」➡「わかる」で、There is no telling ～「～がわからない」という訳になります。\n\n和訳: 現在の政治情勢で次に何が起こるのかはわからない。",
+  "th_title": "「〜できない」を表す熟語",
+  "rule": {
+   "number": 119,
+   "title": "「〜できない」を表す熟語",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "There is ------- what might come next in the present political situation.",
+  "c": [
+   "no telling",
+   "not known",
+   "not understandable",
+   "impossible to realize"
+  ],
+  "a": 0
+ },
+ {
+  "id": 2096,
+  "th_title": "意味上の主語をどこに置く?",
+  "rule": {
+   "number": 120,
+   "title": "意味上の主語をどこに置く?",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\nチームが試合に負けたことを恥ずかしいとは思いません。\nI'm not [　　　　　　　　　　　　　].",
+  "tokens": [
+   "of",
+   "the game",
+   "my team",
+   "having lost",
+   "ashamed"
+  ],
+  "ans": [
+   "ashamed",
+   "of",
+   "my team",
+   "having lost",
+   "the game"
+  ],
+  "exp": "▶ 意味上の主語をどこに置く?\n日本文「恥ずかしい」は be ashamed of です。「チームが負けた」なので、「意味上の主語」my team を、having lost the game の前に置きます。「負けた」のは過去のことなので、having p.p. という動名詞の「完了形」になっています。\n\n正解: ashamed of my team having lost the game"
+ },
+ {
+  "id": 2097,
+  "th_title": "動名詞を使った「提案」表現",
+  "rule": {
+   "number": 121,
+   "title": "動名詞を使った「提案」表現",
+   "category": "分詞・受動態"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n今度の日曜日に私といっしょに映画を見に行きませんか。\n[　　　　　　　　　　　　　　　　] next Sunday?",
+  "tokens": [
+   "do",
+   "going to",
+   "movies",
+   "say",
+   "the",
+   "to",
+   "you",
+   "what"
+  ],
+  "ans": [
+   "What",
+   "do",
+   "you",
+   "say",
+   "to",
+   "going to",
+   "the",
+   "movies"
+  ],
+  "exp": "▶ 動名詞を使った「提案」表現\nWhat do you say to -ing「～するのはどうですか？」という「提案」表現です。直訳「～することに対して (to) 君は何て言う？ (Yes、それとも No？)」➡「～するのはどうですか？」となりました。to は「～に対して」という意味で前置詞の to なので、後ろには -ing がきます。\n\n正解: What do you say to going to the movies"
+ },
+ {
+  "id": 2098,
+  "th_title": "「最新技術となると」をどう表す?",
+  "rule": {
+   "number": 122,
+   "title": "「最新技術となると」をどう表す?",
+   "category": "分詞・受動態"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n最新技術となると、私はいつも一歩遅れている。\nI am always a [　　　　　　　　　　　　] technology.",
+  "tokens": [
+   "behind",
+   "comes",
+   "it",
+   "new",
+   "step",
+   "to",
+   "when"
+  ],
+  "ans": [
+   "step",
+   "behind",
+   "when",
+   "it",
+   "comes",
+   "to",
+   "new"
+  ],
+  "exp": "▶ 「最新技術となると」をどう表す?\nwhen it comes to -ing「～することになると」を使います (今回は -ing ではなく名詞がきていますが)。ちなみに、be behind「遅れている」の前に a step「一歩」を置いて、「一歩遅れている」という意味になります。\n【補足】この behind は前置詞ではなく、副詞。\n\n正解: step behind when it comes to new"
+ },
+ {
+  "id": 2099,
+  "th_title": "動名詞の慣用表現",
+  "rule": {
+   "number": 123,
+   "title": "動名詞の慣用表現",
+   "category": "分詞・受動態"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\nこの道を進むべきか迷う。\nI have [　　　　　　　　　　　　　　　] on this street.",
+  "tokens": [
+   "continue",
+   "deciding",
+   "to",
+   "trouble",
+   "whether or not"
+  ],
+  "ans": [
+   "trouble",
+   "deciding",
+   "whether or not",
+   "to",
+   "continue"
+  ],
+  "exp": "▶ 動名詞の慣用表現\n日本文「迷う」➡「決めるのに苦労する」で、have trouble {in} -ing「～するのに苦労する」を使います (本来は in「～する際に」がありますが省略されることがほとんどです)。ちなみに whether (or not) to 原形「～すべきかどうか (否か)」という意味です。\n【補足】trouble 以外にも difficulty・a hard time でも OK。\n\n正解: trouble deciding whether or not to continue"
+ },
+ {
+  "id": 2100,
+  "th_title": "「〜せずにはいられなかった」を表すには?",
+  "rule": {
+   "number": 124,
+   "title": "「〜せずにはいられなかった」を表すには?",
+   "category": "分詞・受動態"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n彼の話があまりにおもしろいので笑わずにはいられなかった。\nHis story was [　　　　　　　　　　].",
+  "tokens": [
+   "couldn't",
+   "funny",
+   "help",
+   "I",
+   "laughing",
+   "so"
+  ],
+  "ans": [
+   "so",
+   "funny",
+   "I",
+   "couldn't",
+   "help",
+   "laughing"
+  ],
+  "exp": "▶ 「〜せずにはいられなかった」を表すには?\ncannot help -ing「～せざるをえない・どうしても～してしまう」という熟語です。この help は「避ける」という意味で、(動名詞の「逃避」のイメージから) -ing をとります。「～することを避けられない」➡「どうしても～してしまう」となりました。\n【補足】I can't help it.「仕方ないよ」という決まり文句もある。\n\n正解: so funny I couldn't help laughing"
+ }
+]
