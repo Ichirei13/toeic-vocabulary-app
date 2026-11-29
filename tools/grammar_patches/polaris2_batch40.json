@@ -1,0 +1,177 @@
+[
+ {
+  "id": 2307,
+  "exp": "▶ suggest 型の基本\nsuggested に注目です。suggest 型の that 以下は“should 原形／原形”になります。suggest 型はすべて「命令」の意味をベースにしているので、that 節の中も「命令文 (動詞の原形)」になるんでしたね。\n\n和訳: マイロン教授は、自分の授業を取る前にこの授業を取るよう、生徒に勧めた。",
+  "th_title": "suggest 型の基本",
+  "rule": {
+   "number": 385,
+   "title": "suggest 型の基本",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "Prof. Myron suggested that students ------- this course before taking his course.",
+  "c": [
+   "to take",
+   "take",
+   "taking",
+   "have taken"
+  ]
+ },
+ {
+  "id": 2308,
+  "exp": "▶ that 節の中が should go ということは…\n後半 we should go に注目します。that 以下が“should 原形”の形なので、suggest 型を選びます。選択肢の動詞はすべて過去形ですが、suggest 型の動詞ではそんな時制など一切関係なく、that 以下には“should 原形／原形”がきます。\n【補足】「suggest 型の動詞」を選ぶという逆パターンの問題。\n\n和訳: 父はキャンプに行こうと私たちに提案した。",
+  "th_title": "that 節の中が should go ということは…",
+  "rule": {
+   "number": 386,
+   "title": "that 節の中が should go ということは…",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "My father ------- that we should go camping."
+ },
+ {
+  "id": 2309,
+  "exp": "▶ suggest 型のひっかけパターン\npropose は suggest 型で、that 以下が“should 原形／原形”になります。that 節の中が「受動態 (be revised)」になるひっかけパターンです。いきなり be が出てくるとミスする受験生が多いのですが、be 動詞であろうと「原形」を選ぶことに変わりはありませんね。\n【補足】いきなり出てくる“be”に慣れよう!\n\n和訳: 彼らはそのルールを改正することを提案した。",
+  "th_title": "suggest 型のひっかけパターン",
+  "rule": {
+   "number": 387,
+   "title": "suggest 型のひっかけパターン",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "They proposed that the rules ------- revised.",
+  "c": [
+   "will be",
+   "may be",
+   "be",
+   "being"
+  ]
+ },
+ {
+  "id": 2310,
+  "exp": "▶ “to 人”に気をつける\nsuggested に注目します。that 以下は“should 原形／原形”です。“S suggest to 人 that s should 原形／原形”の形になっている、ひっかけパターンの問題です。to Mary に惑わされないように注意してください。\n\n和訳: メアリーに道に落ちている空き缶をいっしょに収集しようと提案したのだが、彼女は忙しすぎてできないと言った。",
+  "th_title": "“to 人”に気をつける",
+  "rule": {
+   "number": 388,
+   "title": "“to 人”に気をつける",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "I suggested to Mary ------- with me to collect empty cans on the street, but she said she was too busy.",
+  "c": [
+   "come",
+   "that she come",
+   "that she had come",
+   "to have come"
+  ]
+ },
+ {
+  "id": 2311,
+  "exp": "▶ think 型の熟語\n空所直後 of に注目して、be aware of ～「～に気づいている」という熟語を作ります。この of も「～について (認識している)」という意味ですね。\n\n和訳: 彼らはその部屋の落ち着かない雰囲気に気づいていた。",
+  "th_title": "think 型の熟語",
+  "rule": {
+   "number": 389,
+   "title": "think 型の熟語",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "They were ------- of the uncomfortable atmosphere in the room."
+ },
+ {
+  "id": 2312,
+  "th_title": "rests => (should) rest",
+  "rule": {
+   "number": 390,
+   "title": "rests => (should) rest",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "The doctor Ⓐ<u>strongly</u> recommended Ⓑ<u>that</u> he Ⓒ<u>rests</u> Ⓓ<u>for</u> a week.",
+  "c": [
+   "strongly",
+   "that",
+   "rests",
+   "for"
+  ],
+  "a": 2,
+  "fix": "(should) rest",
+  "exp": "▶ recommend は suggest 型の動詞\nrecommend は suggest 型なので、that 以下は“should 原形／原形”になります。\n\n和訳: その医者は彼に1週間休んだほうがいいと強く勧めた。"
+ },
+ {
+  "id": 2313,
+  "th_title": "いきなり出てくる be に注意",
+  "rule": {
+   "number": 391,
+   "title": "いきなり出てくる be に注意",
+   "category": "前置詞・接続詞・構文"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\nその工場の労働者達は賃上げを要求している。\nThe workers at the factory [　　　　　　　　　　　　　　　　].",
+  "tokens": [
+   "are",
+   "be",
+   "demanding",
+   "raised",
+   "that",
+   "their",
+   "wages"
+  ],
+  "ans": [
+   "are",
+   "demanding",
+   "that",
+   "their",
+   "wages",
+   "be",
+   "raised"
+  ],
+  "exp": "▶ いきなり出てくる be に注意\n語群 demanding に注目です。demand は suggest 型なので、that 以下は“should 原形／原形”になります。よって that 以下は、their wages be raised「彼らの賃金が上げられる」とします。いきなり出てくる be に慣れておきましょう。\n\n正解: are demanding that their wages be raised"
+ },
+ {
+  "id": 2409,
+  "b": "polaris2",
+  "ch": 6,
+  "ch_title": "前置詞・接続詞・構文",
+  "th_title": "think 型の熟語",
+  "v": [],
+  "type": "order",
+  "q": "[　]内の語を並べ替えなさい。（和訳: 発明者とは、新しい機械のアイデアを思いついたり何かを行う新しい方法を思いついたりする人のことだ。）\nAn inventor is someone who has an idea for a new machine or [　　　　　　　　　　　] something.",
+  "tokens": [
+   "a",
+   "to",
+   "new",
+   "thinks",
+   "way",
+   "of",
+   "do"
+  ],
+  "ans": [
+   "thinks",
+   "of",
+   "a",
+   "new",
+   "way",
+   "to",
+   "do"
+  ],
+  "exp": "▶ think 型の熟語\nthinks に注目して、think of ～「～と思う・～を思いつく」の形にします。その後は、to 不定詞 (形容詞的用法) を用いて a new way to do something「何かを行うための新しい方法」と続ければ OK です。\n\n正解: thinks of a new way to do",
+  "rule": {
+   "number": 392,
+   "title": "think 型の熟語",
+   "category": "前置詞・接続詞・構文"
+  }
+ },
+ {
+  "id": 2314,
+  "th_title": "from => of [about]",
+  "rule": {
+   "number": 393,
+   "title": "from => of [about]",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "Some people Ⓐ<u>like</u> Ⓑ<u>to complain</u> Ⓒ<u>from</u> education Ⓓ<u>at</u> the primary and secondary levels.",
+  "c": [
+   "like",
+   "to complain",
+   "from",
+   "at"
+  ],
+  "a": 2,
+  "fix": "of [about]",
+  "exp": "▶ complain は think 型の動詞\ncomplain に注目します。complain は think 型の動詞なので、complain of[about] ～「～について不満を言う」の形です。think 型で使う of「～について」を意識して覚えていれば、こういった問題もすぐに解けますね。\n\n和訳: 小中学校における教育を批判するのが好きな人もいる。"
+ }
+]
