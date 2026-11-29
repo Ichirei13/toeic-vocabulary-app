@@ -1,0 +1,27 @@
+from common import *
+items = [
+X(73, "受動態の基本", "主語は the meeting、「会議は中止される」という受動態にします。選択肢の中で受動関係を表すのは、③had to be cancelled だけです (have to の後が be p.p. になっています)。", "昨日すべての電車が止まったので、会議は中止にならざるをえなかった。",
+  q="All trains stopped yesterday and the meeting -------."),
+X(74, "get を使った受動態", "dress は他動詞「人に服を着せる」です。普段は“人 is dressed”「人が服を着せられている」で使い、さらに今回は be 動詞→get になっています。get は「動作」を強調するので「着ている (状態)」ではなく「着る (動作)」となります。", "今夜の晩餐会のために正装しなくてはいけません。", "余談:「サラダのドレッシング」は dress の -ing 形。",
+  q="You have to get ------- for the dinner party tonight."),
+X(75, "前置詞が残る受動態", "laugh at で1つの動詞扱いなので、これを受動態にすると、be laughed at by ～ となります。", "彼女はパジャマでクラスパーティーにやって来たとき、友達に笑われた。", "勝手に at を消さないように!"),
+X(76, "知覚動詞を受動態にすると?", "空所直前 was seen に注目です。知覚動詞 see が受動態になっているので、to ～ を選べば OK です。間違っても原形 run にしないようにしてください。", "泥棒はそのビルから走って逃げるのを目撃された。", "SVOC の受動態に注意!"),
+X(77, "知覚動詞の受動態 (ひっかけ)", "空所直前 was seen に注目です。to ～ を選ばせる問題かと思いきや、選択肢に to がありません。そこで「-ing のときはそのまま -ing」のパターンと考え、②going を選びます。もとの文は They saw him going into a coffee shop ～. で、これが受動態になったわけです。", "彼は友達とコーヒーショップに入るところを見られた。"),
+ORD(78, "助動詞+be p.p.", "館外で購入した飲食物を、映画館に持ち込むことはできません。", "No food or [　　　　　　　　　　　　] the movie theater.",
+  ['into','bought','drinks','be','may','brought','outside'], ['drinks','bought','outside','may','be','brought','into'],
+  "日本文「館外で購入した飲食物」は food or drinks bought outside「外で購入された飲食物」となります (bought ～ は分詞で、直前の名詞を修飾)。「(主語の) 飲食物は持ち込まれる」という受動関係なので、may be brought (助動詞+be p.p. の形) にします。"),
+ORD(79, "hear from の受動態", "アメリカに行ってから彼女から連絡がない。", "She [　　　　　　　　　] she left for the U.S.",
+  ['been','since','heard','from','has','not'], ['has','not','been','heard','from','since'],
+  "hear from「～から連絡がある」の受動態で、be heard from の形にします。", "受動態の英文は能動態で訳してもOK。"),
+X(80, "be followed by をどう考える?", "日本文は「ガス爆発→火事」の順なので、A gas explosion was followed by a fire. という文で表せます (be followed by は「矢印」扱いですね)。これを There is 構文で表した④が正解です (この There is 構文での表し方は頻繁に目にするものなので、240ページで詳しく解説します)。", "ガス爆発があり、引きつづき火事が発生した。", "be followed by は「矢印」で解決!",
+  q="与えられている日本語の英訳として最も適切なものを、1つ選びなさい。\nガス爆発があり、引きつづき火事が発生した。",
+  c=["A gas explosion continued a fire.","A fire continued after a gas explosion.","A gas explosion followed a fire.","There was a gas explosion followed by a fire."], a=3),
+err_segs(81, [('Even though',), ' the place was empty, we were made ', ('wait',), ' several minutes ', ('for',), ' a table since no one came ', ('to seat',), ' us.'],
+  1, 'to wait',
+  "▶ 使役動詞の受動態\n②の直前 were made に注目です。使役動詞 make の受動態なので、wait という原形は NG です。wait を to wait に直します。\n\n和訳: 席は空いていたけれども、誰も席の案内に来なかったので、数分待たされた。",
+  'wait => to wait'),
+ORD(82, "by 以外の受動態", "その社長は、新しい秘書が仕事があまりできないことにがっかりした。", "The company [　　　　　　　　　　　　] performance of her new secretary.",
+  ['with','poor','was','disappointed','the','president'], ['president','was','disappointed','with','the','poor'],
+  "be disappointed with ～「～にがっかりしている」という熟語です。disappoint はもともと「がっかりさせる」という意味です (99ページ)。"),
+]
+write('polaris2_batch09.json', items)

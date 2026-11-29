@@ -1,0 +1,189 @@
+[
+ {
+  "id": 2056,
+  "exp": "▶ 受動態の基本\n主語は the meeting、「会議は中止される」という受動態にします。選択肢の中で受動関係を表すのは、Ⓒhad to be cancelled だけです (have to の後が be p.p. になっています)。\n\n和訳: 昨日すべての電車が止まったので、会議は中止にならざるをえなかった。",
+  "th_title": "受動態の基本",
+  "rule": {
+   "number": 73,
+   "title": "受動態の基本",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "All trains stopped yesterday and the meeting -------."
+ },
+ {
+  "id": 2057,
+  "exp": "▶ get を使った受動態\ndress は他動詞「人に服を着せる」です。普段は“人 is dressed”「人が服を着せられている」で使い、さらに今回は be 動詞→get になっています。get は「動作」を強調するので「着ている (状態)」ではなく「着る (動作)」となります。\n【補足】余談:「サラダのドレッシング」は dress の -ing 形。\n\n和訳: 今夜の晩餐会のために正装しなくてはいけません。",
+  "th_title": "get を使った受動態",
+  "rule": {
+   "number": 74,
+   "title": "get を使った受動態",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "You have to get ------- for the dinner party tonight."
+ },
+ {
+  "id": 2058,
+  "exp": "▶ 前置詞が残る受動態\nlaugh at で1つの動詞扱いなので、これを受動態にすると、be laughed at by ～ となります。\n【補足】勝手に at を消さないように!\n\n和訳: 彼女はパジャマでクラスパーティーにやって来たとき、友達に笑われた。",
+  "th_title": "前置詞が残る受動態",
+  "rule": {
+   "number": 75,
+   "title": "前置詞が残る受動態",
+   "category": "仮定法・不定詞・動名詞"
+  }
+ },
+ {
+  "id": 2059,
+  "exp": "▶ 知覚動詞を受動態にすると?\n空所直前 was seen に注目です。知覚動詞 see が受動態になっているので、to ～ を選べば OK です。間違っても原形 run にしないようにしてください。\n【補足】SVOC の受動態に注意!\n\n和訳: 泥棒はそのビルから走って逃げるのを目撃された。",
+  "th_title": "知覚動詞を受動態にすると?",
+  "rule": {
+   "number": 76,
+   "title": "知覚動詞を受動態にすると?",
+   "category": "仮定法・不定詞・動名詞"
+  }
+ },
+ {
+  "id": 2060,
+  "exp": "▶ 知覚動詞の受動態 (ひっかけ)\n空所直前 was seen に注目です。to ～ を選ばせる問題かと思いきや、選択肢に to がありません。そこで「-ing のときはそのまま -ing」のパターンと考え、Ⓑgoing を選びます。もとの文は They saw him going into a coffee shop ～. で、これが受動態になったわけです。\n\n和訳: 彼は友達とコーヒーショップに入るところを見られた。",
+  "th_title": "知覚動詞の受動態 (ひっかけ)",
+  "rule": {
+   "number": 77,
+   "title": "知覚動詞の受動態 (ひっかけ)",
+   "category": "仮定法・不定詞・動名詞"
+  }
+ },
+ {
+  "id": 2352,
+  "b": "polaris2",
+  "ch": 2,
+  "ch_title": "仮定法・不定詞・動名詞",
+  "th_title": "助動詞+be p.p.",
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n館外で購入した飲食物を、映画館に持ち込むことはできません。\nNo food or [　　　　　　　　　　　　] the movie theater.",
+  "tokens": [
+   "into",
+   "bought",
+   "drinks",
+   "be",
+   "may",
+   "brought",
+   "outside"
+  ],
+  "ans": [
+   "drinks",
+   "bought",
+   "outside",
+   "may",
+   "be",
+   "brought",
+   "into"
+  ],
+  "exp": "▶ 助動詞+be p.p.\n日本文「館外で購入した飲食物」は food or drinks bought outside「外で購入された飲食物」となります (bought ～ は分詞で、直前の名詞を修飾)。「(主語の) 飲食物は持ち込まれる」という受動関係なので、may be brought (助動詞+be p.p. の形) にします。\n\n正解: drinks bought outside may be brought into",
+  "rule": {
+   "number": 78,
+   "title": "助動詞+be p.p.",
+   "category": "仮定法・不定詞・動名詞"
+  }
+ },
+ {
+  "id": 2353,
+  "b": "polaris2",
+  "ch": 2,
+  "ch_title": "仮定法・不定詞・動名詞",
+  "th_title": "hear from の受動態",
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\nアメリカに行ってから彼女から連絡がない。\nShe [　　　　　　　　　] she left for the U.S.",
+  "tokens": [
+   "been",
+   "since",
+   "heard",
+   "from",
+   "has",
+   "not"
+  ],
+  "ans": [
+   "has",
+   "not",
+   "been",
+   "heard",
+   "from",
+   "since"
+  ],
+  "exp": "▶ hear from の受動態\nhear from「～から連絡がある」の受動態で、be heard from の形にします。\n【補足】受動態の英文は能動態で訳してもOK。\n\n正解: has not been heard from since",
+  "rule": {
+   "number": 79,
+   "title": "hear from の受動態",
+   "category": "仮定法・不定詞・動名詞"
+  }
+ },
+ {
+  "id": 2061,
+  "exp": "▶ be followed by をどう考える?\n日本文は「ガス爆発→火事」の順なので、A gas explosion was followed by a fire. という文で表せます (be followed by は「矢印」扱いですね)。これを There is 構文で表したⒹが正解です (この There is 構文での表し方は頻繁に目にするものなので、240ページで詳しく解説します)。\n【補足】be followed by は「矢印」で解決!\n\n和訳: ガス爆発があり、引きつづき火事が発生した。",
+  "th_title": "be followed by をどう考える?",
+  "rule": {
+   "number": 80,
+   "title": "be followed by をどう考える?",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "与えられている日本語の英訳として最も適切なものを、1つ選びなさい。\nガス爆発があり、引きつづき火事が発生した。",
+  "c": [
+   "A gas explosion continued a fire.",
+   "A fire continued after a gas explosion.",
+   "A gas explosion followed a fire.",
+   "There was a gas explosion followed by a fire."
+  ],
+  "a": 3
+ },
+ {
+  "id": 2062,
+  "th_title": "wait => to wait",
+  "rule": {
+   "number": 81,
+   "title": "wait => to wait",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "Ⓐ<u>Even though</u> the place was empty, we were made Ⓑ<u>wait</u> several minutes Ⓒ<u>for</u> a table since no one came Ⓓ<u>to seat</u> us.",
+  "c": [
+   "Even though",
+   "wait",
+   "for",
+   "to seat"
+  ],
+  "a": 1,
+  "fix": "to wait",
+  "exp": "▶ 使役動詞の受動態\nⒷの直前 were made に注目です。使役動詞 make の受動態なので、wait という原形は NG です。wait を to wait に直します。\n\n和訳: 席は空いていたけれども、誰も席の案内に来なかったので、数分待たされた。"
+ },
+ {
+  "id": 2354,
+  "b": "polaris2",
+  "ch": 2,
+  "ch_title": "仮定法・不定詞・動名詞",
+  "th_title": "by 以外の受動態",
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\nその社長は、新しい秘書が仕事があまりできないことにがっかりした。\nThe company [　　　　　　　　　　　　] performance of her new secretary.",
+  "tokens": [
+   "with",
+   "poor",
+   "was",
+   "disappointed",
+   "the",
+   "president"
+  ],
+  "ans": [
+   "president",
+   "was",
+   "disappointed",
+   "with",
+   "the",
+   "poor"
+  ],
+  "exp": "▶ by 以外の受動態\nbe disappointed with ～「～にがっかりしている」という熟語です。disappoint はもともと「がっかりさせる」という意味です (99ページ)。\n\n正解: president was disappointed with the poor",
+  "rule": {
+   "number": 82,
+   "title": "by 以外の受動態",
+   "category": "仮定法・不定詞・動名詞"
+  }
+ }
+]
