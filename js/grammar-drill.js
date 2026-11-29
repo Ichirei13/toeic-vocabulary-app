@@ -1,5 +1,14 @@
 // ==================== GRAMMAR LOGIC ====================
 
+let activeGrammarOrderUI = null;
+
+function destroyActiveOrderUI() {
+  if (activeGrammarOrderUI) {
+    activeGrammarOrderUI.destroy();
+    activeGrammarOrderUI = null;
+  }
+}
+
 function saveGrammarWeakData() {
   saveJSON('toeic_weak_grammar', state.grammarWeakData);
   updateGrammarWeakBadge();
@@ -264,6 +273,7 @@ function updateNearDrillBanner() {
 }
 
 function renderCurrentGrammar() {
+  destroyActiveOrderUI();
   resetActionBar();
   checkFilterNudge();
   document.getElementById('choices-container').classList.remove('compact');
@@ -298,8 +308,10 @@ function renderCurrentGrammar() {
   choicesDiv.innerHTML = '';
   nextBtn.style.display = 'none';
 
-  // Highlight blank in question
-  const formattedQ = ex.q.replace(/-{3,}/g, '<span style="color:var(--seal);font-weight:bold;text-decoration:underline;">_______</span>');
+  const formattedQ = StudyCore.formatGrammarQuestionHtml(ex.q);
+  const qType = StudyCore.questionType(ex);
+  const badgeText = StudyCore.questionBadge(ex);
+  const answerDisplay = StudyCore.formatGrammarAnswer(ex);
 
   const isKin = ex.b === 'kin';
   const bookBadgeHtml = getBookBadge(ex.b);
@@ -329,13 +341,16 @@ function renderCurrentGrammar() {
   container.innerHTML = `
     <div class="card grammar-card" id="main-card">
       <div class="grammar-meta" style="width:100%;">
-        <span class="grammar-badge">Part 5</span>
+        <span class="grammar-badge">${escapeHtml(badgeText)}</span>
         ${bookBadgeHtml}
         ${gStatHtml}
       </div>
       <div class="grammar-question">${formattedQ}</div>
       <div class="grammar-exp-container" id="grammar-exp-box" style="display:none;">
-        <div class="grammar-correct-ans">正解: (${grammarChoiceLabel(ex.a)}) ${ex.c[ex.a]}</div>
+        <div class="grammar-ans-head">
+          <div class="grammar-correct-ans">正解: ${escapeHtml(answerDisplay)}</div>
+          <button type="button" class="grammar-weak-toggle" id="grammar-weak-toggle"></button>
+        </div>
         <div class="grammar-your-ans" id="grammar-your-ans" style="display:none;"></div>
         <div class="grammar-theme-revealed">${getChapterLabel(ex.b, ex.ch, ex.ch_title)} ・${ex.th_title}</div>
         ${ruleHtml}
@@ -353,22 +368,77 @@ function renderCurrentGrammar() {
     </div>
   `;
 
-  const labels = ['A', 'B', 'C', 'D', 'E'];
-  ex.c.forEach((choice, idx) => {
-    const btn = document.createElement('button');
-    btn.className = 'choice-btn';
-    btn.innerHTML = `<span class="choice-key">${idx + 1}</span><span class="choice-label">${labels[idx] || String.fromCharCode(65 + idx)}</span><span class="choice-text">${choice}</span>`;
-    if (!review) btn.onclick = () => handleGrammarAnswer(idx, btn);
-    if (review && idx === review.sel && !review.ok) btn.classList.add('wrong');
-    choicesDiv.appendChild(btn);
-  });
+  const weakToggleBtn = document.getElementById('grammar-weak-toggle');
+  if (weakToggleBtn) {
+    refreshGrammarWeakToggle(ex);
+    weakToggleBtn.onclick = () => toggleGrammarWeakManual(ex);
+  }
+
+  if (qType === 'order') {
+    activeGrammarOrderUI = GrammarOrderUI.mount(choicesDiv, {
+      tokens: ex.tokens || [],
+      initialPicked: review && Array.isArray(review.picked) ? review.picked : [],
+      readOnly: Boolean(review),
+      ex,
+      onSubmit: (picked, selectedWords) => handleGrammarOrderAnswer(picked, selectedWords),
+    });
+  } else if (qType === 'input') {
+    const placeholder = escapeHtml(ex.prompt || '英語で入力');
+    choicesDiv.innerHTML = `
+      <div class="type-input-container grammar-input-box">
+        <input type="text" id="grammar-type-input" class="type-input" placeholder="${placeholder}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
+        <button type="button" class="type-check-btn" id="grammar-type-check">答え合わせ</button>
+      </div>
+    `;
+    const input = document.getElementById('grammar-type-input');
+    const checkBtn = document.getElementById('grammar-type-check');
+    if (review) {
+      input.value = review.typed || '';
+      input.readOnly = true;
+      checkBtn.style.display = 'none';
+    } else {
+      input.focus();
+      input.addEventListener('keydown', e => {
+        if (e.key !== 'Enter' || e.isComposing || e.keyCode === 229 || state.grammarAnswered) return;
+        e.preventDefault();
+        e.stopPropagation();
+        handleGrammarInputAnswer(input.value);
+      });
+      checkBtn.onclick = () => handleGrammarInputAnswer(input.value);
+    }
+  } else {
+    const labels = ['A', 'B', 'C', 'D', 'E'];
+    (ex.c || []).forEach((choice, idx) => {
+      const btn = document.createElement('button');
+      btn.className = 'choice-btn';
+      btn.innerHTML = `<span class="choice-key">${idx + 1}</span><span class="choice-label">${labels[idx] || String.fromCharCode(65 + idx)}</span><span class="choice-text">${choice}</span>`;
+      if (!review) btn.onclick = () => handleGrammarAnswer(idx, btn);
+      if (review && idx === review.sel && !review.ok) btn.classList.add('wrong');
+      choicesDiv.appendChild(btn);
+    });
+  }
+
   if (review) {
-    if (review.sel !== null && !review.ok) showGrammarYourAnswer(ex, review.sel);
-    markGrammarAnswer(ex);
-    addReviewBadge(review.sel === null ? 'わからない' : (review.ok ? '正解' : '不正解'), review.ok ? 'ok' : 'ng');
-    showDuoBanner(review.ok, `(${grammarChoiceLabel(ex.a)}) ${ex.c[ex.a]}`, { review: true, skipped: review.sel === null });
+    if (review.skipped) {
+      markGrammarAnswer(ex);
+      addReviewBadge('スキップ', 'ng');
+    } else {
+      if (qType === 'choice' && review.sel !== null && !review.ok) showGrammarYourAnswer(ex, review.sel);
+      if (qType === 'input' && review.typed && !review.ok) showGrammarYourRawAnswer(review.typed);
+      if (qType === 'order' && Array.isArray(review.picked) && review.picked.length > 0 && !review.ok) {
+        showGrammarYourRawAnswer(review.picked.map(i => (ex.tokens || [])[i]).join(' '));
+      }
+      markGrammarAnswer(ex);
+      const skippedDk = review.dk === true || (qType === 'choice' && review.sel === null);
+      addReviewBadge(skippedDk ? 'わからない' : (review.ok ? '正解' : '不正解'), review.ok ? 'ok' : 'ng');
+      showDuoBanner(review.ok, answerDisplay, { review: true, skipped: skippedDk });
+    }
     showNextButton(reviewNext);
   } else {
+    if (qType === 'order' || qType === 'input') {
+      setSkipVisible(true);
+      document.getElementById('skip-btn').onclick = handleGrammarSkip;
+    }
     setDontKnowVisible(true);
     document.getElementById('dont-know-btn').onclick = handleGrammarDontKnow;
   }
@@ -377,12 +447,39 @@ function renderCurrentGrammar() {
   updateFooter();
 }
 
+function refreshGrammarWeakToggle(ex) {
+  const btn = document.getElementById('grammar-weak-toggle');
+  if (!btn) return;
+  const inWeak = Boolean(state.grammarWeakData[ex.id]);
+  btn.classList.toggle('is-active', inWeak);
+  btn.textContent = inWeak ? '📌 苦手に登録中 ✓' : '📌 苦手に残す';
+  btn.setAttribute('aria-pressed', String(inWeak));
+}
+
+function toggleGrammarWeakManual(ex) {
+  const tombKey = `g:${ex.id}`;
+  if (state.grammarWeakData[ex.id]) {
+    delete state.grammarWeakData[ex.id];
+    markWeakDeleted(tombKey);
+  } else {
+    const now = Date.now();
+    state.grammarWeakData[ex.id] = { streak: 0, added: now, due: now, u: now };
+    if (state.weakDeleted && state.weakDeleted[tombKey]) {
+      delete state.weakDeleted[tombKey];
+      saveJSON(WEAK_DELETED_KEY, state.weakDeleted);
+    }
+  }
+  saveGrammarWeakData();
+  refreshGrammarWeakToggle(ex);
+}
+
 function handleGrammarAnswer(selectedIdx, btn) {
   if (state.grammarAnswered) return;
   const ex = state.grammarPool[state.currentGrammarIndex];
   const isCorrect = selectedIdx === ex.a;
+  const answerDisplay = StudyCore.formatGrammarAnswer(ex);
   playDuoSound(isCorrect);
-  showDuoBanner(isCorrect, `(${grammarChoiceLabel(ex.a)}) ${ex.c[ex.a]}`);
+  showDuoBanner(isCorrect, answerDisplay);
 
   if (!isCorrect) {
     btn.classList.add('wrong');
@@ -397,27 +494,111 @@ function handleGrammarAnswer(selectedIdx, btn) {
   revealGrammarAnswer(ex);
 }
 
+function handleGrammarOrderAnswer(picked, selectedWords) {
+  if (state.grammarAnswered) return;
+  const ex = state.grammarPool[state.currentGrammarIndex];
+  const isCorrect = StudyCore.checkOrderAnswer(ex, selectedWords);
+  const answerDisplay = StudyCore.formatGrammarAnswer(ex);
+  playDuoSound(isCorrect);
+  showDuoBanner(isCorrect, answerDisplay);
+
+  destroyActiveOrderUI();
+  activeGrammarOrderUI = GrammarOrderUI.mount(document.getElementById('choices-container'), {
+    tokens: ex.tokens || [],
+    initialPicked: picked,
+    readOnly: true,
+    ex,
+  });
+
+  if (!isCorrect) {
+    shakeCard();
+    showGrammarYourRawAnswer(selectedWords.join(' '));
+    recordWeakGrammar(ex, false);
+  } else {
+    state.grammarScore++;
+    recordWeakGrammar(ex, true);
+  }
+  state.grammarLog[state.currentGrammarIndex] = { ok: isCorrect, picked };
+  revealGrammarAnswer(ex);
+}
+
+function handleGrammarInputAnswer(rawVal) {
+  if (state.grammarAnswered) return;
+  const ex = state.grammarPool[state.currentGrammarIndex];
+  const res = StudyCore.checkInputAnswer(ex, rawVal);
+  if (res.empty) return;
+  const answerDisplay = StudyCore.formatGrammarAnswer(ex);
+  const input = document.getElementById('grammar-type-input');
+  const checkBtn = document.getElementById('grammar-type-check');
+  if (input) input.readOnly = true;
+  if (checkBtn) checkBtn.style.display = 'none';
+
+  playDuoSound(res.ok);
+  showDuoBanner(res.ok, answerDisplay);
+  if (!res.ok) {
+    shakeCard();
+    showGrammarYourRawAnswer(rawVal.trim());
+    recordWeakGrammar(ex, false);
+  } else {
+    state.grammarScore++;
+    recordWeakGrammar(ex, true);
+  }
+  state.grammarLog[state.currentGrammarIndex] = { ok: res.ok, typed: rawVal };
+  revealGrammarAnswer(ex);
+}
+
 function showGrammarYourAnswer(ex, selectedIdx) {
+  showGrammarYourRawAnswer(`(${grammarChoiceLabel(selectedIdx)}) ${ex.c[selectedIdx]}`);
+}
+
+function showGrammarYourRawAnswer(text) {
   const yours = document.getElementById('grammar-your-ans');
-  yours.textContent = `あなたの回答: (${grammarChoiceLabel(selectedIdx)}) ${ex.c[selectedIdx]}`;
+  if (!yours) return;
+  yours.textContent = `あなたの回答: ${text}`;
   yours.style.display = 'block';
+}
+
+// 「スキップ」（整序・記述のみ）: 解説を開かず、成績・苦手・既読を一切動かさずに次の問題へ進む
+function handleGrammarSkip() {
+  if (state.grammarAnswered) return;
+  state.grammarLog[state.currentGrammarIndex] = { ok: false, skipped: true };
+  state.currentGrammarIndex++;
+  renderCurrentGrammar();
 }
 
 // 「わからない」: 正解と解説を見せて苦手に登録。スコアは増やさず、赤表示や揺れは出さない
 function handleGrammarDontKnow() {
   if (state.grammarAnswered) return;
   const ex = state.grammarPool[state.currentGrammarIndex];
+  const qType = StudyCore.questionType(ex);
+  if (qType === 'order') {
+    const curPicked = activeGrammarOrderUI ? activeGrammarOrderUI.getPicked() : [];
+    destroyActiveOrderUI();
+    activeGrammarOrderUI = GrammarOrderUI.mount(document.getElementById('choices-container'), {
+      tokens: ex.tokens || [],
+      initialPicked: curPicked,
+      readOnly: true,
+      ex,
+    });
+  } else if (qType === 'input') {
+    const input = document.getElementById('grammar-type-input');
+    const checkBtn = document.getElementById('grammar-type-check');
+    if (input) input.readOnly = true;
+    if (checkBtn) checkBtn.style.display = 'none';
+  }
   playDuoSound(false);
-  showDuoBanner(false, `(${grammarChoiceLabel(ex.a)}) ${ex.c[ex.a]}`, { skipped: true });
-  state.grammarLog[state.currentGrammarIndex] = { ok: false, sel: null };
+  showDuoBanner(false, StudyCore.formatGrammarAnswer(ex), { skipped: true });
+  state.grammarLog[state.currentGrammarIndex] = { ok: false, sel: null, dk: true };
   recordWeakGrammar(ex, false);
   revealGrammarAnswer(ex);
 }
 
 function revealGrammarAnswer(ex) {
   state.grammarAnswered = true;
+  setSkipVisible(false);
   setDontKnowVisible(false);
   markGrammarAnswer(ex);
+  refreshGrammarWeakToggle(ex);
 
   showNextButton(() => {
     hideDuoBanner();
@@ -429,14 +610,16 @@ function revealGrammarAnswer(ex) {
 
 // 正解の選択肢に印を付け、解説を開く。回答直後と見直しで共通
 function markGrammarAnswer(ex) {
-  const choicesDiv = document.getElementById('choices-container');
-  choicesDiv.querySelectorAll('.choice-btn').forEach((b, i) => {
-    if (i === ex.a) b.classList.add('correct');
-    const mark = i === ex.a ? '✓' : (b.classList.contains('wrong') ? '✗' : '');
-    if (mark) b.insertAdjacentHTML('beforeend', `<span class="choice-mark">${mark}</span>`);
-    // 回答後は全文表示のまま。タップで記号だけの1行に縮めて解説を広く読める（再タップで戻る）
-    b.onclick = () => choicesDiv.classList.toggle('compact');
-  });
+  if (StudyCore.questionType(ex) === 'choice') {
+    const choicesDiv = document.getElementById('choices-container');
+    choicesDiv.querySelectorAll('.choice-btn').forEach((b, i) => {
+      if (i === ex.a) b.classList.add('correct');
+      const mark = i === ex.a ? '✓' : (b.classList.contains('wrong') ? '✗' : '');
+      if (mark) b.insertAdjacentHTML('beforeend', `<span class="choice-mark">${mark}</span>`);
+      // 回答後は全文表示のまま。タップで記号だけの1行に縮めて解説を広く読める（再タップで戻る）
+      b.onclick = () => choicesDiv.classList.toggle('compact');
+    });
+  }
 
   const expBox = document.getElementById('grammar-exp-box');
   if (expBox) expBox.style.display = 'block';
@@ -500,7 +683,7 @@ function renderGrammarWeakList() {
         </div>
         ${ex.rule ? weakRuleHtml(ex) : ''}
         <div style="font-size:13px;font-weight:600;color:var(--ink);">${ex.q}</div>
-        <div style="font-size:12px;color:var(--jade);">正解: (${grammarChoiceLabel(ex.a)}) ${ex.c[ex.a]}</div>
+        <div style="font-size:12px;color:var(--jade);">正解: ${escapeHtml(StudyCore.formatGrammarAnswer(ex))}</div>
         ${dueLabel(entry)}
       </div>
     `;

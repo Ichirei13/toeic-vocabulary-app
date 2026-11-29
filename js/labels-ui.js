@@ -248,7 +248,7 @@ function renderLabelContents(labelId) {
           ${remove(key)}
         </div>
         <div class="label-item-q">${ex.q}</div>
-        <div class="label-item-answer">正解: (${grammarChoiceLabel(ex.a)}) ${ex.c[ex.a]}</div>
+        <div class="label-item-answer">正解: ${escapeHtml(StudyCore.formatGrammarAnswer(ex))}</div>
         ${ex.exp ? `<details class="label-item-exp"><summary>解説</summary><div class="grammar-exp-text">${ex.exp}</div></details>` : ''}
       </div>`
     : ({ key, word }) => `

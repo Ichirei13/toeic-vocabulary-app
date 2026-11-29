@@ -37,7 +37,7 @@ document.addEventListener('keydown', e => {
   };
 
   // 全角数字やテンキー対応のための正規化
-  const fullToHalf = { '１': '1', '２': '2', '３': '3', '４': '4', '５': '5', '０': '0' };
+  const fullToHalf = { '１': '1', '２': '2', '３': '3', '４': '4', '５': '5', '６': '6', '７': '7', '８': '8', '９': '9', '０': '0' };
   const rawKey = fullToHalf[e.key] || e.key;
 
   // L: 🏷 ボタン（出題中なら回答前でも使える）
@@ -53,6 +53,29 @@ document.addEventListener('keydown', e => {
     if ((rawKey === '1' || e.code === 'Digit1' || e.code === 'Numpad1' || e.key === 'ArrowLeft') && isShown(dk)) return press(dk);
     if ((rawKey === '2' || e.code === 'Digit2' || e.code === 'Numpad2' || e.key === 'ArrowRight' || e.key === 'Enter') && isShown(nextBtn)) return press(nextBtn);
     return;
+  }
+
+  // 文法ドリルの語句整序（回答前）: 1〜9 でバンクのチップ選択、Backspace で1つ戻す、Enter で答え合わせ
+  if (state.app === 'grammar' && !state.grammarAnswered && typeof activeGrammarOrderUI !== 'undefined' && activeGrammarOrderUI) {
+    let ord = -1;
+    if (/^[1-9]$/.test(rawKey)) ord = Number(rawKey) - 1;
+    else if (/^Digit[1-9]$/.test(e.code)) ord = Number(e.code.replace('Digit', '')) - 1;
+    else if (/^Numpad[1-9]$/.test(e.code)) ord = Number(e.code.replace('Numpad', '')) - 1;
+    if (ord >= 0) {
+      e.preventDefault();
+      activeGrammarOrderUI.pickUnusedOrdinal(ord);
+      return;
+    }
+    if (e.key === 'Backspace') {
+      e.preventDefault();
+      activeGrammarOrderUI.popLast();
+      return;
+    }
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      activeGrammarOrderUI.submit();
+      return;
+    }
   }
 
   // 選択肢インデックス判定（1〜5, テンキー1〜5, A〜Eキー）

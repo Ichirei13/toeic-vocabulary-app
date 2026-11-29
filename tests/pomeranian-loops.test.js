@@ -85,7 +85,8 @@ test('ホームのマスコットは、最初は動き、約8秒後には止ま�
   const page = await context.newPage();
   page.setDefaultTimeout(4000);
   await page.goto(base + '/index.html#home');
-  await page.evaluate(() => { dismissNudge(); dailyActivity.days = {}; switchAppPage('home'); renderHomePage(); });
+  // 22〜4時は status-night / status-sleep になるため、昼間（10時）として neutral.svg を描画させる
+  await page.evaluate(() => { Date.prototype.getHours = () => 10; dismissNudge(); dailyActivity.days = {}; switchAppPage('home'); renderHomePage(); });
   const img = page.locator('#app img[src="assets/pomeranian/neutral.svg"]').filter({ visible: true }).first();
   await img.evaluate(img => img.decode());
   await page.waitForTimeout(300);

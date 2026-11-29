@@ -77,11 +77,18 @@ function setDontKnowVisible(visible) {
   if (dk) dk.style.display = visible ? 'block' : 'none';
 }
 
-// 下のボタンを両方隠し、カードモードで書き換えた文言を元に戻す
+function setSkipVisible(visible) {
+  const sk = document.getElementById('skip-btn');
+  if (sk) sk.style.display = visible ? 'block' : 'none';
+}
+
+// 下のボタンを隠し、カードモードで書き換えた文言を元に戻す
 function resetActionBar() {
   hideDuoBanner();
+  const sk = document.getElementById('skip-btn');
   const dk = document.getElementById('dont-know-btn');
   const nextBtn = document.getElementById('next-btn');
+  if (sk) sk.style.display = 'none';
   dk.style.display = 'none';
   dk.innerText = 'わからない';
   nextBtn.style.display = 'none';
