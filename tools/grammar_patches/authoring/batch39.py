@@ -1,0 +1,27 @@
+from common import *
+items = [
+X(376, "“V 人 for ～”の形をとるのは…", "( ) 人 for ～ の形になっているので、thank 型の動詞を選びます。blame 人 for ～「～で人を責める」です。", "彼らは失業率が高いことで政治家を非難している。", ans=2,
+  q="They ------- politicians for the high unemployment rate."),
+choice_new(377, "We ------- to customers for making a mistake in our handling of their personal data.", ["aplogize","apologyze","apologize","applogize","appologize"], 2, "つづりに注意!", "apologize のつづりを問う珍しい問題です。つづりだけでなく、型もしっかりチェックしておきましょう。apologize は say 型と thank 型を兼ねた動詞で、apologize to 人 for ～「～で人に謝る」の形になっていますね。", "私たちは個人データの取り扱いでミスをしたことでお客様に謝る。"),
+X(378, "talk him に反応する!", "空所直前 talk him に注目です。persuade 型の talk 人 out of -ing「人を説得して～をやめさせる」の形にします。今回は -ing (動名詞) が it (代名詞) になっています (「名詞つながり」で問題ありません)。", "ケンは冬にその山に登ろうとしているんです！　彼を説得してやめさせるべきですよ。", "最新入試では、-ing の代わりに it が多い。", ans=2,
+  q="Ken intends to climb that mountain in winter! You must talk him ------- it."),
+X(379, "prevent 型の基本", "( ) 人 from -ing の形になっているので、prevent 型の動詞を選びます。prevent 人 from -ing「人が～するのを妨げる」です。from は「分離 (～から離れて)」のイメージなので、prevent「妨げる」と相性がよいのです。また、直訳 (人が～するのを妨げる) ではなく、意訳 (S によって人は～しない) も知っておきましょう。", "貧しかったので、彼は大学に行けなかった。", "prevent の意訳は和訳・整序などで大活躍!", ans=3,
+  q="As he was poor, he could not go to university.\n= Poverty ------- him from going to university."),
+X(380, "keep の語法", "空所前 keep に注目です。prevent 型の keep 人 from -ing「人が～するのを妨げる」の形にします。直訳は keep young people from smoking「若者が煙草を吸うのを妨げる」ですが、「若者を禁煙させる」くらいに意訳します。", "若者を禁煙させるのはとても難しい。", "prevent 型の keep・stop は見落としがちなので注意!", ans=2,
+  q="It's very hard to keep young people ------- smoking."),
+ORD(381, "「説得した」を表すには?", "私は、医者の診察を受けるように妻を説得した。", "I [　　　　　　　　　　　　　　　　].",
+  ['a doctor','into','my','seeing','talked','wife'], ['talked','my','wife','into','seeing','a doctor'],
+  "日本文「説得した」と talked に注目して、talk 人 into -ing「人を説得して～させる」の形にします。-ing の部分は、seeing a doctor「医者に診てもらう」となります。", "see は「(医者に) 会う」➡「診てもらう」"),
+ORD(382, "「〜のせいで」に反応する!", "我々は雪のせいで定刻に到着できなかった。", "[　　　　　　　　　　　　] on time.",
+  ['arriving','from','prevented','snow','the','us'], ['the','snow','prevented','us','from','arriving'],
+  "prevented に注目して、prevent 人 from -ing の形にします。S prevent 人 from -ing「S によって人は -ing しない (できない)」という意訳を押さえておけば、日本文「雪のせいで到着できなかった」ですぐに判断できますね。", "日本語を見て (選択肢を見ずに) 英作文してみよう!"),
+err_segs(383, ['His wife tried to prohibit him ', ('out of',), ' wasting their money ', ('on',), ' useless things and consulted ', ('with',), ' her friends ', ('about',), ' the matter.'],
+  0, 'from',
+  "▶ prohibit の語法は?\nprohibit に注目です。prohibit は prevent 型なので、prohibit 人 from -ing の形をとります。prohibit「禁止する」とは、「動作から分離 (from) させる」ということなので、prohibit と from は相性がいいわけです。\n\n和訳: 彼の妻は、彼がお金を無駄なものに使うことを禁止しようとして、その問題を友達に相談した。",
+  'out of => from'),
+ORD(384, "stop は prevent 型", "", "Neither [ ① ] [ ② ] snow [ ③ ] him [ ④ ] jogging for [ ⑤ ].（①〜⑤に入る語を順に並べる）",
+  ['from','nor','stopped','rain','exercise'], ['rain','nor','stopped','from','exercise'],
+  "文頭は Neither A nor B の形です。動詞は、stop 人 from -ing の形を作ります。今回のように無生物主語の否定文は、「たとえ S であっても人は～しないことはない (～する)」と訳すと自然な日本語になります。\n文の完成形: Neither rain nor snow stopped him from jogging for exercise.", "prevent 型は否定文でも出るので意訳できるように。",
+  instr="空所に適する語を語群から選んで入れ、英文を完成させなさい。（和訳: 雨でも雪でも、彼は運動のためにジョギングをやめるようなことはしない。）"),
+]
+write('polaris2_batch39.json', items)

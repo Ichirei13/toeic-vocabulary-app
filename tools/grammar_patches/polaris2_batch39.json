@@ -1,0 +1,178 @@
+[
+ {
+  "id": 2301,
+  "exp": "▶ “V 人 for ～”の形をとるのは…\n( ) 人 for ～ の形になっているので、thank 型の動詞を選びます。blame 人 for ～「～で人を責める」です。\n\n和訳: 彼らは失業率が高いことで政治家を非難している。",
+  "th_title": "“V 人 for ～”の形をとるのは…",
+  "rule": {
+   "number": 376,
+   "title": "“V 人 for ～”の形をとるのは…",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "They ------- politicians for the high unemployment rate."
+ },
+ {
+  "id": 2406,
+  "b": "polaris2",
+  "ch": 6,
+  "ch_title": "前置詞・接続詞・構文",
+  "th_title": "つづりに注意!",
+  "v": [],
+  "q": "We ------- to customers for making a mistake in our handling of their personal data.",
+  "c": [
+   "aplogize",
+   "apologyze",
+   "apologize",
+   "applogize",
+   "appologize"
+  ],
+  "a": 2,
+  "exp": "▶ つづりに注意!\napologize のつづりを問う珍しい問題です。つづりだけでなく、型もしっかりチェックしておきましょう。apologize は say 型と thank 型を兼ねた動詞で、apologize to 人 for ～「～で人に謝る」の形になっていますね。\n\n和訳: 私たちは個人データの取り扱いでミスをしたことでお客様に謝る。",
+  "rule": {
+   "number": 377,
+   "title": "つづりに注意!",
+   "category": "前置詞・接続詞・構文"
+  }
+ },
+ {
+  "id": 2302,
+  "exp": "▶ talk him に反応する!\n空所直前 talk him に注目です。persuade 型の talk 人 out of -ing「人を説得して～をやめさせる」の形にします。今回は -ing (動名詞) が it (代名詞) になっています (「名詞つながり」で問題ありません)。\n【補足】最新入試では、-ing の代わりに it が多い。\n\n和訳: ケンは冬にその山に登ろうとしているんです！　彼を説得してやめさせるべきですよ。",
+  "th_title": "talk him に反応する!",
+  "rule": {
+   "number": 378,
+   "title": "talk him に反応する!",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "Ken intends to climb that mountain in winter! You must talk him ------- it."
+ },
+ {
+  "id": 2303,
+  "exp": "▶ prevent 型の基本\n( ) 人 from -ing の形になっているので、prevent 型の動詞を選びます。prevent 人 from -ing「人が～するのを妨げる」です。from は「分離 (～から離れて)」のイメージなので、prevent「妨げる」と相性がよいのです。また、直訳 (人が～するのを妨げる) ではなく、意訳 (S によって人は～しない) も知っておきましょう。\n【補足】prevent の意訳は和訳・整序などで大活躍!\n\n和訳: 貧しかったので、彼は大学に行けなかった。",
+  "th_title": "prevent 型の基本",
+  "rule": {
+   "number": 379,
+   "title": "prevent 型の基本",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "As he was poor, he could not go to university.\n= Poverty ------- him from going to university."
+ },
+ {
+  "id": 2304,
+  "exp": "▶ keep の語法\n空所前 keep に注目です。prevent 型の keep 人 from -ing「人が～するのを妨げる」の形にします。直訳は keep young people from smoking「若者が煙草を吸うのを妨げる」ですが、「若者を禁煙させる」くらいに意訳します。\n【補足】prevent 型の keep・stop は見落としがちなので注意!\n\n和訳: 若者を禁煙させるのはとても難しい。",
+  "th_title": "keep の語法",
+  "rule": {
+   "number": 380,
+   "title": "keep の語法",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "It's very hard to keep young people ------- smoking."
+ },
+ {
+  "id": 2305,
+  "th_title": "「説得した」を表すには?",
+  "rule": {
+   "number": 381,
+   "title": "「説得した」を表すには?",
+   "category": "前置詞・接続詞・構文"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n私は、医者の診察を受けるように妻を説得した。\nI [　　　　　　　　　　　　　　　　].",
+  "tokens": [
+   "a doctor",
+   "into",
+   "my",
+   "seeing",
+   "talked",
+   "wife"
+  ],
+  "ans": [
+   "talked",
+   "my",
+   "wife",
+   "into",
+   "seeing",
+   "a doctor"
+  ],
+  "exp": "▶ 「説得した」を表すには?\n日本文「説得した」と talked に注目して、talk 人 into -ing「人を説得して～させる」の形にします。-ing の部分は、seeing a doctor「医者に診てもらう」となります。\n【補足】see は「(医者に) 会う」➡「診てもらう」\n\n正解: talked my wife into seeing a doctor"
+ },
+ {
+  "id": 2407,
+  "b": "polaris2",
+  "ch": 6,
+  "ch_title": "前置詞・接続詞・構文",
+  "th_title": "「〜のせいで」に反応する!",
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n我々は雪のせいで定刻に到着できなかった。\n[　　　　　　　　　　　　] on time.",
+  "tokens": [
+   "arriving",
+   "from",
+   "prevented",
+   "snow",
+   "the",
+   "us"
+  ],
+  "ans": [
+   "the",
+   "snow",
+   "prevented",
+   "us",
+   "from",
+   "arriving"
+  ],
+  "exp": "▶ 「〜のせいで」に反応する!\nprevented に注目して、prevent 人 from -ing の形にします。S prevent 人 from -ing「S によって人は -ing しない (できない)」という意訳を押さえておけば、日本文「雪のせいで到着できなかった」ですぐに判断できますね。\n【補足】日本語を見て (選択肢を見ずに) 英作文してみよう!\n\n正解: the snow prevented us from arriving",
+  "rule": {
+   "number": 382,
+   "title": "「〜のせいで」に反応する!",
+   "category": "前置詞・接続詞・構文"
+  }
+ },
+ {
+  "id": 2306,
+  "th_title": "out of => from",
+  "rule": {
+   "number": 383,
+   "title": "out of => from",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "His wife tried to prohibit him Ⓐ<u>out of</u> wasting their money Ⓑ<u>on</u> useless things and consulted Ⓒ<u>with</u> her friends Ⓓ<u>about</u> the matter.",
+  "c": [
+   "out of",
+   "on",
+   "with",
+   "about"
+  ],
+  "a": 0,
+  "fix": "from",
+  "exp": "▶ prohibit の語法は?\nprohibit に注目です。prohibit は prevent 型なので、prohibit 人 from -ing の形をとります。prohibit「禁止する」とは、「動作から分離 (from) させる」ということなので、prohibit と from は相性がいいわけです。\n\n和訳: 彼の妻は、彼がお金を無駄なものに使うことを禁止しようとして、その問題を友達に相談した。"
+ },
+ {
+  "id": 2408,
+  "b": "polaris2",
+  "ch": 6,
+  "ch_title": "前置詞・接続詞・構文",
+  "th_title": "stop は prevent 型",
+  "v": [],
+  "type": "order",
+  "q": "空所に適する語を語群から選んで入れ、英文を完成させなさい。（和訳: 雨でも雪でも、彼は運動のためにジョギングをやめるようなことはしない。）\nNeither [ ① ] [ ② ] snow [ ③ ] him [ ④ ] jogging for [ ⑤ ].（①〜⑤に入る語を順に並べる）",
+  "tokens": [
+   "from",
+   "nor",
+   "stopped",
+   "rain",
+   "exercise"
+  ],
+  "ans": [
+   "rain",
+   "nor",
+   "stopped",
+   "from",
+   "exercise"
+  ],
+  "exp": "▶ stop は prevent 型\n文頭は Neither A nor B の形です。動詞は、stop 人 from -ing の形を作ります。今回のように無生物主語の否定文は、「たとえ S であっても人は～しないことはない (～する)」と訳すと自然な日本語になります。\n文の完成形: Neither rain nor snow stopped him from jogging for exercise.\n【補足】prevent 型は否定文でも出るので意訳できるように。\n\n正解: rain nor stopped from exercise",
+  "rule": {
+   "number": 384,
+   "title": "stop は prevent 型",
+   "category": "前置詞・接続詞・構文"
+  }
+ }
+]
