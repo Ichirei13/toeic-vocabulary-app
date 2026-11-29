@@ -1,12 +1,12 @@
 from common import *
 items = [
-X(322, "for か to か?", "buy 人 物 ⇔ buy 物 for 人 の書き換えパターンです。今回は、受動態“物 is bought for 人”の形です。今回のように for をとるのは「“for 人”がなくても文の意味が通じるとき」、to をとるのは「“to 人”がないと文の意味が通じないとき」です。「買う」には必ずしも「誰に」がなくても OK ですね。", "父がこの本を私への誕生日プレゼントとして買ってくれた。", "V 物 for 人 になるのは、“for 人”がなくても OK なとき!", ans=1,
+X(322, "for か to か?", "buy 人 物 ⇔ buy 物 for 人 の書き換えパターンです。今回は、受動態“物 is bought for 人”の形です。今回のように for をとるのは「“for 人”がなくても文の意味が通じるとき」、to をとるのは「“to 人”がないと文の意味が通じないとき」です。「買う」には必ずしも「誰に」がなくても OK ですね。", "父がこの本を私への誕生日プレゼントとして買ってくれた。", "V 物 for 人 になるのは、“for 人”がなくても OK なとき!", ans=1, c=['for', 'in', 'out', 'to'],
   q="This book was bought ------- me as a birthday present by my father."),
 X(323, "「お願いするとき」は何て言う?", "Could you do me a favor? の do は「与える」で、「私に親切 (a favor) を与えて (do) くれませんか？」➡「お願いがあるのですが」となりました。", "X：少しお願いがあるのですが。　Y：いいですよ。何が必要なのですか？　X：教科書を貸していただけませんか。今日、家に忘れてきてしまいました。", "③ Do you have the time? は「今、何時？」", ans=1,
   q="X: -------\nY: Sure. What do you want?\nX: Could you lend me your textbook? I left mine at home today.", c=["Could you do me a favor?","Can I help you?","Do you have the time?","Can I do anything for you?"]),
 X(324, "harm に反応する!", "問題文は受動態ですが、もとの能動態は、S ( ) any harm to the children. です。目的語に harm があるので、動詞は do「与える」を使います。do 人 harm「人に害を与える」が受動態になった文です。", "子供たちに何か害になることはあった？", "「与える」の do は、決まった目的語しかとらない。", ans=2,
   q="Was any harm ------- to the children?"),
-X(325, "take の語法", "空所直後 me over an hour に注目して、“take 人 物”の形を選びます。It takes 人 時間 to ～「～することが人から時間を奪う」➡「人が～するのに時間がかかる」となります (It は仮主語、to ～ は真主語)。do も“V 人 物”の形をとれますが、物には good・harm などの決まった名詞しかきませんね。", "部屋が散らかっていた。きれいに片付けるのに1時間以上かかった。", "take は、仮主語 It の構文で使われる。", ans=3,
+X(325, "take の語法", "空所直後 me over an hour に注目して、“take 人 物”の形を選びます。It takes 人 時間 to ～「～することが人から時間を奪う」➡「人が～するのに時間がかかる」となります (It は仮主語、to ～ は真主語)。do も“V 人 物”の形をとれますが、物には good・harm などの決まった名詞しかきませんね。", "部屋が散らかっていた。きれいに片付けるのに1時間以上かかった。", "take は、仮主語 It の構文で使われる。", ans=3, c=['did', 'had', 'took', 'worked'],
   q="My room was a mess. It ------- me over an hour to clean it up."),
 ORD(326, "offer は give 型", "その市立図書館は住民に知識を広げる場を提供している。", "The [　　　　　　　　　　　　　　　] to expand their knowledge.",
   ['offers','city','a','citizens','the','library','place'], ['city','library','offers','the','citizens','a','place'],

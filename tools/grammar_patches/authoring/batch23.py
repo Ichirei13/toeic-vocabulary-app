@@ -2,7 +2,7 @@ from common import *
 items = [
 X(216, "「影響の on」の意外な使い方", "the impact on ～「～への影響」の形にします。この on は「接触」➡「影響」となりました。「接触」しているだけでなく、グイグイと圧力を加える力強いイメージで、have an influence on ～「～に影響を与える」などで有名です。今回は the impact と on の間に of ～「主格の of」が入っています。", "地球温暖化が気候の変化に与える影響を私たちは研究している。", "the impact (of 名詞) on ～ 「(名詞の) ～への影響」", ans=2,
   q="We study the impact of global warming ------- climate change."),
-X(217, "for は「方向性」", "make for ～「～に向かう」という熟語です。for は本来「方向性 (～に向かって)」の意味です。ほかの選択肢で重要なのは、make up「(話を) でっちあげる・仲直りする」です (「仲直りする」は「壊れた関係を作り上げる」がもとの意味)。", "市の中心に向かっていく途中でコーヒーショップを見つけよう。", "電車の表示で For Shibuya は「渋谷行き」", ans=1,
+X(217, "for は「方向性」", "make for ～「～に向かう」という熟語です。for は本来「方向性 (～に向かって)」の意味です。ほかの選択肢で重要なのは、make up「(話を) でっちあげる・仲直りする」です (「仲直りする」は「壊れた関係を作り上げる」がもとの意味)。", "市の中心に向かっていく途中でコーヒーショップを見つけよう。", "電車の表示で For Shibuya は「渋谷行き」", ans=1, c=['for', 'up', 'off', 'on'],
   q="Let's make ------- the city center and find a coffee shop on the way."),
 X(218, "「区別」の from", "tell A from B「A と B を区別する」という熟語です。この from は「区別」を表しています。「出発点 (～から)」➡「分離 (～から離れて)」➡「区別 (頭の中で分離できるということは区別がついている)」となりました。また、two girls なので、one・the other が使われています。", "その2人の少女は区別がつかないくらい似ていた。", "distinguish A from B も「A と B を区別する」", ans=3,
   q="The two girls were so much alike that I couldn't ------- one from the other."),

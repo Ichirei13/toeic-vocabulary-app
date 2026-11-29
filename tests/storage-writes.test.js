@@ -87,7 +87,14 @@ const SCENARIO = async () => {
 
   // 文法を解く
   setApp('grammar'); await sleep(50);
-  for (let i = 0; i < 4; i++) { await answer(i + 1); await next(); }
+  for (let i = 0; i < 4; i++) {
+    // 整序・記述の問題（選択肢の無い形式）が出たら「わからない」で進む。選択式のときだけ従来どおり答える
+    const ex = state.grammarPool[state.currentGrammarIndex];
+    if (ex && ex.type && ex.type !== 'choice') document.getElementById('dont-know-btn').click();
+    else await answer(i + 1);
+    await sleep(30);
+    await next();
+  }
 
   // バックアップを書き出し、さらに解いてから、上書き復元 → 取り消し → 統合復元
   const backupText = JSON.stringify(buildBackup());

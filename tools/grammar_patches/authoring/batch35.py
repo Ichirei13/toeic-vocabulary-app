@@ -15,7 +15,7 @@ ORD(339, "felt の後ろは?", "", "Suddenly [ ① ] under our [ ② ] violently
   instr="選択肢を並べ替えなさい。（和訳: 突然、足元の地面が激しく揺れるのを感じた。）"),
 X(340, "「開けっぱなし」のパターン", "left に注目して、「開けっぱなし」のパターン“leave the door open”の形にします。the door が s'、open が v' ですが、この open は形容詞で「開いている (状態)」です。", "彼はドアを開けっぱなしにした。", "お店で見かける“open”は形容詞。", ans=3,
   q="He left -------.", c=["open the door","the door openness","the door open","the door for open"]),
-X(341, "get の語法", "got に注目です。SVOC を予想して、the maintenance person が s'、( ) が v' と考えます。「整備士が repair する」という能動関係が自然なので、④to repair を選びます。get 人 to ～「人に～させる」の形です。get は「使役」ではなく「使役もどき」なので、原形はとりません。", "彼は整備士にテレビを直してもらった。", "get は「使役」ではなく「使役もどき」", ans=4,
+X(341, "get の語法", "got に注目です。SVOC を予想して、the maintenance person が s'、( ) が v' と考えます。「整備士が repair する」という能動関係が自然なので、④to repair を選びます。get 人 to ～「人に～させる」の形です。get は「使役」ではなく「使役もどき」なので、原形はとりません。", "彼は整備士にテレビを直してもらった。", "get は「使役」ではなく「使役もどき」", ans=4, c=['repair', 'repairing', 'repaired', 'to repair'],
   q="He got the maintenance person ------- the TV set."),
 X(342, "get O p.p. のパターン", "got に注目です。SVOC を予想し、my umbrella が s'、( ) が v' と考えます。「傘が catch される (はさまれる)」という受動関係なので、過去分詞 (caught) を選びます。受動関係のときは、to be p.p. にはなりません。使役動詞のマネをして「直接 p.p. をとる」わけです。", "電車のドアに私の傘がはさまれたとき、とても恥ずかしかった。", ans=3,
   q="It was quite embarrassing when I got my umbrella ------- between the doors on the train."),

@@ -4,7 +4,7 @@ X(235, "as ～ as をともなう接続詞", "空所直後に SV (you are) が�
   q="It matters little where you live ------- you are happy."),
 X(236, "as far as を使った決まり文句", "文頭 As far as から、as far as S is concerned「S に関する限りは」の形にします。これ以外で far を使うものの中では、as far as the eye can see「見渡す限り」、as far as I know「私の知る限り」がよく出てきます。", "子どもを作ることに関する限り、一般的な風潮は、ますます高齢出産になっている。", "as far as が使われるのは「距離・程度」", ans=2,
   q="As far as starting a family -------, the general trend is having children later in life."),
-X(237, "「譲歩の as」のヒントは?", "Strange ( ) it may seem の strange は to ～ は seem の後ろにあった strange (形容詞) が文頭に出た形です。これは「譲歩の as」で、“X as sv, SV.”「X だけれども、SV だ」の形で使います。", "生徒さんのうちには変に思える人もいるかもしれませんが、私自身もかつては生徒だったのです。", "「変な語順」なら「譲歩の as」", ans=2,
+X(237, "「譲歩の as」のヒントは?", "Strange ( ) it may seem の strange は to ～ は seem の後ろにあった strange (形容詞) が文頭に出た形です。これは「譲歩の as」で、“X as sv, SV.”「X だけれども、SV だ」の形で使います。", "生徒さんのうちには変に思える人もいるかもしれませんが、私自身もかつては生徒だったのです。", "「変な語順」なら「譲歩の as」", ans=2, c=['this', 'as', 'but', 'even'],
   q="Strange ------- it may seem to some of my students, I myself was once a student."),
 X(238, "接続詞の後に起きる「省略」", "文頭 If は接続詞なので、直後は SV のはずですが、選択肢には SV がありません。そこで「SV の省略」を考え、「主節の主語 (he) と be 動詞 (is)」を補います。If {he is} ( ), ～ から、③asked「彼は ask されるなら」となります。", "もし頼まれたら、彼は私たちの仕事を手伝ってくれるだろう。", ans=3,
   q="If -------, he will help us with our work."),
