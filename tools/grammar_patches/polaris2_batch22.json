@@ -1,0 +1,215 @@
+[
+ {
+  "id": 2157,
+  "exp": "▶ 後ろが倒置になっているから…\n空所直後 did I have ～ は「倒置」になっているので、文頭には否定語 Rarely「めったに～ない」が入ります。「文頭に否定語→倒置」というパターンです。\n【補足】Ⓑ は Only ではなく、Oily「油っこい」…\n\n和訳: 仕事を始める前に食事をとる時間があることはめったになかった。",
+  "th_title": "後ろが倒置になっているから…",
+  "rule": {
+   "number": 206,
+   "title": "後ろが倒置になっているから…",
+   "category": "関係詞・比較"
+  },
+  "q": "------- did I have time to eat before I had to start work."
+ },
+ {
+  "id": 2158,
+  "exp": "▶ only は否定語\nonly は「～しかない」という「否定語」です。only の直後に副詞 (then) が割り込んで、空所は「倒置」になります (今回の only は「that 節内では」文頭にあります)。\n【補足】only then「そのときになってはじめて」は頻出パターン。\n\n和訳: ビルは、そのときになってはじめて彼女の真意がわかった。",
+  "th_title": "only は否定語",
+  "rule": {
+   "number": 207,
+   "title": "only は否定語",
+   "category": "関係詞・比較"
+  },
+  "q": "Bill said that only then ------- what she meant."
+ },
+ {
+  "id": 2159,
+  "exp": "▶ “So VS.”「S もそうだ」\n空所直前の文で are が使われているので、do ではなく are を使った選択肢が正解です。\n【補足】Ⓐ So am I.「私も大切な人だ」は意味が変。\n\n和訳: A：君にはいつも驚いてばかりだよ、ローラ。　B：それはお互い様よ、ジョン。　A：君は僕にとって一番大切な人なんだ。　B：あなたもよ。",
+  "th_title": "“So VS.”「S もそうだ」",
+  "rule": {
+   "number": 208,
+   "title": "“So VS.”「S もそうだ」",
+   "category": "関係詞・比較"
+  },
+  "q": "A: You never cease to amaze me, Laura.\nB: The feeling is mutual, John.\nA: You are the most important person to me.\nB: -------."
+ },
+ {
+  "id": 2160,
+  "exp": "▶ 強調構文\n“It is 副詞 that ...”の形は必ず強調構文です。この判別法は長文で非常に役立ちますよ。\n【補足】“It is 副詞 that ...”は絶対に強調構文!\n\n和訳: 大西洋横断中にタイタニック号が沈没したのは1912年のことだった。",
+  "th_title": "強調構文",
+  "rule": {
+   "number": 209,
+   "title": "強調構文",
+   "category": "関係詞・比較"
+  },
+  "q": "It ------- the Titanic sank while crossing the Atlantic Ocean.",
+  "c": [
+   "is 1912 when",
+   "which was in 1912",
+   "in 1912 that",
+   "was in 1912 that"
+  ],
+  "a": 3
+ },
+ {
+  "id": 2161,
+  "exp": "▶ 「〜してはじめて」を表すには?\nIt is not until ～ that ...「～してはじめて…する」は強調構文です (このまま暗記している人が多いのですが、これも“It is 副詞 that ...”の形です)。Ⓓを It is と that ではさむと、この形になります。直訳「～まで…しない」➡「～してはじめて…する」という意味です。\n\n和訳: 現代になってはじめて、水泳が娯楽としての役割を果たすようになった。",
+  "th_title": "「〜してはじめて」を表すには?",
+  "rule": {
+   "number": 210,
+   "title": "「〜してはじめて」を表すには?",
+   "category": "関係詞・比較"
+  },
+  "q": "It is ------- in modern times that swimming has come to play a part as recreation."
+ },
+ {
+  "id": 2380,
+  "b": "polaris2",
+  "ch": 4,
+  "ch_title": "関係詞・比較",
+  "th_title": "第2文型の倒置",
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n彼女の性格はクラスのみんなから好感をもたれるほどのものだった。\nSuch [　　　　　　　　　　　　　　　] her.",
+  "tokens": [
+   "everyone",
+   "her nature",
+   "in her class",
+   "liked",
+   "that",
+   "was"
+  ],
+  "ans": [
+   "was",
+   "her nature",
+   "that",
+   "everyone",
+   "in her class",
+   "liked"
+  ],
+  "exp": "▶ 第2文型の倒置\n文頭 Such の後にくる形容詞・名詞がないので、SVC の倒置“Such is S that ～”「S がすごいので～・S は～するほどすごいもの」の形にします。もともとは、“S is such that ～”「S はすごいので～」の構文です (“such a 形容詞 名詞”➡“such 1語”になったイメージで、この such は「すごいもの」という意味)。\n\n正解: was her nature that everyone in her class liked",
+  "rule": {
+   "number": 211,
+   "title": "第2文型の倒置",
+   "category": "関係詞・比較"
+  }
+ },
+ {
+  "id": 2162,
+  "th_title": "has => have",
+  "rule": {
+   "number": 212,
+   "title": "has => have",
+   "category": "関係詞・比較"
+  },
+  "q": "Ⓐ<u>Never</u> before Ⓑ<u>has</u> so many people in this country Ⓒ<u>been</u> Ⓓ<u>interested</u> in soccer.",
+  "c": [
+   "Never",
+   "has",
+   "been",
+   "interested"
+  ],
+  "a": 1,
+  "fix": "have",
+  "exp": "▶ M の割り込みに注意\n文頭に否定語 Never、直後に副詞 (before) が割り込み、has so many people ～ が倒置になっています。倒置ですから、has の主語は so many people in this country ですが、複数形の主語 (so many people) に動詞が単数扱い (has) はおかしいですね。\n\n和訳: 以前はこの国でそこまで多くの人がサッカーに興味を持ったことはなかった。"
+ },
+ {
+  "id": 2381,
+  "b": "polaris2",
+  "ch": 4,
+  "ch_title": "関係詞・比較",
+  "th_title": "強調構文の本当の姿",
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n問題は、コストではなくサービスの質です。\nIt is [　　　　　　　　　　　　　　　　　　].",
+  "tokens": [
+   "matters",
+   "the quality of",
+   "the cost",
+   "but",
+   "that",
+   "not",
+   "the service"
+  ],
+  "ans": [
+   "not",
+   "the cost",
+   "but",
+   "the quality of",
+   "the service",
+   "that",
+   "matters"
+  ],
+  "exp": "▶ 強調構文の本当の姿\n強調構文の基本形“It is not A but B that ～.”「～なのは A ではなく B なんだ」を作ります。A は the cost、B は the quality of the service、最後は that matters「重要なのは」です (この matter は動詞「重要である」)。今回のように、強調構文は「対比」が前提に使われることが非常に多いです。\n【補足】強調構文は「対比」が前提になっている!\n\n正解: not the cost but the quality of the service that matters",
+  "rule": {
+   "number": 213,
+   "title": "強調構文の本当の姿",
+   "category": "関係詞・比較"
+  }
+ },
+ {
+  "id": 2382,
+  "b": "polaris2",
+  "ch": 4,
+  "ch_title": "関係詞・比較",
+  "th_title": "疑問詞の強調構文",
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\nあなたが今度のパーティーで私に会わせたい人は誰ですか？\n[　　　　　　　　　　　　　] to see at the party?",
+  "tokens": [
+   "is",
+   "it",
+   "me",
+   "that",
+   "you want",
+   "who"
+  ],
+  "ans": [
+   "who",
+   "is",
+   "it",
+   "that",
+   "you want",
+   "me"
+  ],
+  "exp": "▶ 疑問詞の強調構文\n疑問詞の強調構文“疑問詞 is it that ～?”の形にします。“It is 疑問詞 that ～”の形から疑問詞が文頭に出ただけですが、入試ではよく狙われます。ちなみに、訳すときは「～なのはいったい全体誰？」と強調するべきです。\n\n正解: who is it that you want me",
+  "rule": {
+   "number": 214,
+   "title": "疑問詞の強調構文",
+   "category": "関係詞・比較"
+  }
+ },
+ {
+  "id": 2383,
+  "b": "polaris2",
+  "ch": 4,
+  "ch_title": "関係詞・比較",
+  "th_title": "代名詞は間にはさむ",
+  "v": [],
+  "type": "order",
+  "q": "[　]内の語を並べ替えなさい。（和訳: 伝言を承りましょうか。それとも彼が戻ったらかけなおさせましょうか。）\nMay I take your message or [　　　　　　　　　　　] when he returns?",
+  "tokens": [
+   "call",
+   "have",
+   "shall",
+   "him",
+   "back",
+   "you",
+   "I"
+  ],
+  "ans": [
+   "shall",
+   "I",
+   "have",
+   "him",
+   "call",
+   "you",
+   "back"
+  ],
+  "exp": "▶ 代名詞は間にはさむ\ncall back「電話をかけ直す」で you をはさみます。have は使役動詞 (SVOC の形)。have him call you back「彼に折り返し電話させる」です。\n【補足】have は使役動詞 (SVOC の形)。\n\n正解: shall I have him call you back",
+  "rule": {
+   "number": 215,
+   "title": "代名詞は間にはさむ",
+   "category": "関係詞・比較"
+  }
+ }
+]
