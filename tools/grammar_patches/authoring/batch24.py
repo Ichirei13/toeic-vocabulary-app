@@ -1,0 +1,28 @@
+from common import *
+items = [
+X(235, "as ～ as をともなう接続詞", "空所直後に SV (you are) があるので、接続詞 as long as「～する限り」を選びます。①otherwise は副詞、③unless「～しない限り」は接続詞ですが意味が合わず、④so that は、SV so that sv (助動詞)「sv する目的で SV だ」の形で使います。", "幸せである限り、どこに住もうが大した問題ではない。", ans=2,
+  q="It matters little where you live ------- you are happy."),
+X(236, "as far as を使った決まり文句", "文頭 As far as から、as far as S is concerned「S に関する限りは」の形にします。これ以外で far を使うものの中では、as far as the eye can see「見渡す限り」、as far as I know「私の知る限り」がよく出てきます。", "子どもを作ることに関する限り、一般的な風潮は、ますます高齢出産になっている。", "as far as が使われるのは「距離・程度」", ans=2,
+  q="As far as starting a family -------, the general trend is having children later in life."),
+X(237, "「譲歩の as」のヒントは?", "Strange ( ) it may seem の strange は to ～ は seem の後ろにあった strange (形容詞) が文頭に出た形です。これは「譲歩の as」で、“X as sv, SV.”「X だけれども、SV だ」の形で使います。", "生徒さんのうちには変に思える人もいるかもしれませんが、私自身もかつては生徒だったのです。", "「変な語順」なら「譲歩の as」", ans=2,
+  q="Strange ------- it may seem to some of my students, I myself was once a student."),
+X(238, "接続詞の後に起きる「省略」", "文頭 If は接続詞なので、直後は SV のはずですが、選択肢には SV がありません。そこで「SV の省略」を考え、「主節の主語 (he) と be 動詞 (is)」を補います。If {he is} ( ), ～ から、③asked「彼は ask されるなら」となります。", "もし頼まれたら、彼は私たちの仕事を手伝ってくれるだろう。", ans=3,
+  q="If -------, he will help us with our work."),
+X(239, "名詞節を作る if", "ask 人 物「人に物を尋ねる」の形で、空所からは物扱い、つまり名詞節になります。名詞節を作る if「～かどうか」を選びます。確かに that も名詞節を作りますが、that は断定認識 (～ということ) を表します。ask「尋ねる」と相性がよいのは疑念を含む if の「～かどうか」という意味なんです。", "彼女に家まで送って行って欲しいか聞いた。", ans=1,
+  q="I asked her ------- she wanted me to see her home."),
+ORD(240, "the moment は接続詞", "", "Frank was so shy that he dashed from the room [ ① ] he saw her [ ② ] much as [ ③ ].（①②③に入る語句を、順に1列に並べる）",
+  ['the','moment','without','as','a glance','in her direction'], ['the','moment','without','as','a glance','in her direction'],
+  "1つ目の空所直後が he saw という SV なので、その前には接続詞が必要です。the moment「～するとすぐに」が接続詞の働きをします。without as[so] much as ～ は「～さえしないで」という熟語です。\n文の完成形: Frank was so shy that he dashed from the room the moment he saw her without as much as a glance in her direction.",
+  "without as[so] much as ～ は「～さえしないで」という熟語。", instr="選択肢を並べ替えなさい。（和訳: フランクはとても恥ずかしがり屋なので、彼女を見た瞬間に、彼女のほうをちらりと見ることさえせずに部屋からダッシュで逃げた。）"),
+ORD(241, "provided は接続詞", "所有できるだけの財力があるなら、自家用機での移動は便利だろう。", "[　　　　　　　　　　　　　　　　　　] can afford to have one.",
+  ['can be','convenient','private jet','provided','traveling by','you'], ['traveling by','private jet','can be','convenient','provided','you'],
+  "日本文「所有できるだけの財力があるなら」から、provided you can afford ～ とします。provided は if と同じでしたね。Traveling by private jet can be convenient (provided you can afford to have one). のように、provided から副詞節を作ります。", "afford to ～「～する余裕がある」"),
+ORD(242, "when の後ろに SV の省略", "その会社は協定違反をしている証拠を突きつけられて弁解に必死だった。", "The firm, [　　　　　　　　　　　　　　　] the agreement, was extremely defensive.",
+  ['on','evidence of','confronted','cheating','when','with'], ['when','confronted','with','evidence of','cheating','on'],
+  "「協定違反をしている証拠を突きつけられて」の部分を英語にするわけですが、when の後ろに必要な要素がないので「SV の省略」を考えて、when confronted「突きつけられると」にします。本来は when {it was} confronted です。be confronted with ～「～に直面する」です。", "confront は provide 型の動詞 (281ページ)。"),
+err_segs(243, ['We ', ('came up with',), ' the plan that we would ', ('lie',), ' in wait for him somewhere and ', ('bursting out',), ' on him ', ('all at once',), '.'],
+  2, 'burst out',
+  "▶ and を見て意識することは?\n③直前の and は等位接続詞で「対等な品詞」を結びます。もし③が正しいのならば、and の前に -ing がないといけませんが、存在しないので③がおかしいとわかります。we would lie ～ and burst out ～ と、原形を結んでいます。\n【補足】and を見たら、必ず並列を意識!\n\n和訳: 私たちは、どこかで彼を待ち伏せしていて、一斉に彼の前に飛び出すという案を思いついた。",
+  'bursting out => burst out'),
+]
+write('polaris2_batch24.json', items)
