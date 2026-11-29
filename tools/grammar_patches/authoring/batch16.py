@@ -1,0 +1,27 @@
+from common import *
+items = [
+X(152, "名詞節で不完全", "空所直後 I need ∅ to go on vacation ～ で、need の目的語が欠けた「不完全」です (間違っても need to go「行く必要がある」ではありません)。「名詞節で不完全」なので what を選びます (is の補語になっています)。", "お金だよ！　それが、今年の夏に休暇に出かけるために必要なものなんだ。", "今回のような“need to”もどきに注意!",
+  q="Money! That's ------- I need to go on vacation this summer.", c=["that","what","where","which"], a=1),
+X(153, "what I am「現在の私」のパターン", "what S is で「現在の S」となります。what S was なら「過去の S」で、今回は what it was ten years ago「10年前のそれ (その会社)」です。この what のカタマリは is の補語になっています。", "マスコミによると、その会社は10年前とは違っているということだ。",
+  q="According to the media, the company is not ------- it was ten years ago."),
+X(154, "whatever「たとえ何でも、それは」(名詞節の場合)", "前置詞 with の後ろには「名詞」がくるので、名詞節を作る②whatever と④whichever に絞れます。「たとえどんなものでも (何でも) 賛成する」という内容から、②が正解です (④だと「たとえどちらでも」となります)。ちなみに whatever の後ろ her sister tells her to do ∅ は目的語が欠けた「不完全」です。", "ジェーンはいつも、姉に命じられたことには何でも従う。",
+  q="Jane always agrees with ------- her sister tells her to do."),
+X(155, "関係代名詞 as を使った熟語", "as is often the case with him「彼にはよくあることだが」という熟語です。直訳は「彼に関して (with)、よくある (often) 事実だが (the case)」です。ちなみにこの as は擬似関係代名詞というもので、文法書にはいろいろ説明がありますが、最近の入試ではほぼこの as の熟語しか出ていません。", "彼にはよくあることだが、彼は昨晩パーティーで飲み過ぎた。", "関係代名詞 as は、この熟語だけ覚えよう!",
+  q="He drank too much at the party last night, as is often the ------- with him."),
+ORD(156, "what は「名詞節で不完全」", "心配なのは、私たちが携帯電話のせいでどんどん注意散漫になっていることだ。", "What [　　　　　　　　　] increasingly distracted because of cell phones.",
+  ['that','me','we','worries','is','are'], ['worries','me','is','that','we','are'],
+  "What ∅ worries me が文全体の主語で、worries の主語がない「不完全」になっています。is が文全体の動詞です。is 直後の that は接続詞で名詞節を作っています。that は接続詞なので、後ろの形は「完全」です。what 同様名詞節を作り、「こと」と訳しますが、後ろの形が what とは違います。", "この問題は名詞節を作る what と that が両方登場。"),
+ORD(157, "前置詞の目的語になる what 節", "その新入社員は、自分が何を期待されているか気づいていないようである。", "The new employee [　　　　　　　　　　　] of him.",
+  ['of','expect','what','seems','we','unaware'], ['seems','unaware','of','what','we','expect'],
+  "日本文「気づいていないようである」は seems unaware of で、of の後ろに来るべき名詞が、「what が作る名詞節」になっています。what we expect ∅ of him は他動詞 expect の目的語がない「不完全」です。", "expect 物 of 人「人に物を期待する」の語法。"),
+ORD(158, "whatever「たとえ何が〜でも」(副詞節の場合)", "二人の間に何があっても私は君の味方だ。", "I'll be [　　　　　　　　　　　　　].",
+  ['us','happens','your','whatever','between','on','side'], ['on','your','side','whatever','happens','between','us'],
+  "日本文「2人の間に何があっても」は whatever happens between us です (副詞節を作る whatever)。whatever ∅ happens ～ は主語がない「不完全」です。"),
+ORD(159, "however = no matter how", "どんなに一生懸命勉強しても、まったく進歩がないように思える。", "[　　　　　　　　　], I don't seem to make any progress.",
+  ['I','study','no','how','hard','matter'], ['no','matter','how','hard','I','study'],
+  "however は“However 形容詞・副詞 sv, SV.”の形になりますが、この However を分解して、No matter how としても同じです。", "however・no matter how の後ろには形容詞・副詞。"),
+ORD(160, "「なけなしの金」を表すには?", "彼は、なけなしの金をはたいて家族にケーキを買った。", "He spent [　　　　　　　　　　　　　　] a cake for his family.",
+  ['he','little','had','money','to buy','what'], ['what','little','money','he','had','to buy'],
+  "what he had「彼が持っているもの」でも文法的には正しいのですが、意味が漠然としてるので、what を what money に膨らませ、さらに little を置きます。what little money he had ∅ というカタマリが名詞節になっています (他動詞 spend の目的語)。", "to buy ～ は不定詞の副詞的用法 (目的 or 結果)。"),
+]
+write('polaris2_batch16.json', items)
