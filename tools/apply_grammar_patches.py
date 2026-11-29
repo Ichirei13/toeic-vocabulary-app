@@ -23,7 +23,7 @@ PATCH_DIR = ROOT / "tools" / "grammar_patches"
 BOOKS = {"sekai", "kin", "polaris2", "toplevel"}
 RAW_PATTERN = re.compile(r"(const RAW_GRAMMAR = )(\[.*?\])(;\s*\n\s*const KIN_PHASES)", re.DOTALL)
 # 選択肢が同じ語の並べ替えだけでも、本当に語順を問う 4 択問題（偽の 4 択ではない）。紙面で確かめたものだけ足す
-LEGIT_PERMUTATION_CHOICE_IDS = {2076, 2146, 2154}
+LEGIT_PERMUTATION_CHOICE_IDS = {2076, 2146, 2154, 2236}
 DUMMY_CHOICE = re.compile(r"^[①-④]$")
 
 

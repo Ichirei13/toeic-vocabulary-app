@@ -1,0 +1,171 @@
+[
+ {
+  "id": 2235,
+  "exp": "▶ abroad は副詞\n前置詞 about の後ろは動名詞なので、ⒷとⒹに絞ります。空所直後 abroad「外国に」の品詞は「副詞」なので、前置詞は不要です。go abroad「外国へ行く」、study abroad「留学する」は、英作文で重宝する表現です。同じ意味で overseas も副詞です (こちらはあまり狙われませんが念のため)。\n\n和訳: 最近ではたくさんの学生がいろいろな目的で海外に行こうと考えている。",
+  "th_title": "abroad は副詞",
+  "rule": {
+   "number": 296,
+   "title": "abroad は副詞",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "A lot of students these days think about ------- abroad for different purposes."
+ },
+ {
+  "id": 2236,
+  "exp": "▶ わがまま副詞 how\nhow は「わがまま副詞」なので、“how 形容詞・副詞”の語順になります。さらに how は後に SV が続きます。\n\n和訳: 次の日はビーチに行って、水の透明度を見て驚いた。",
+  "th_title": "わがまま副詞 how",
+  "rule": {
+   "number": 297,
+   "title": "わがまま副詞 how",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "I went to the beach the next day and was amazed when I saw how -------.",
+  "c": [
+   "clear the water was",
+   "clear was the water",
+   "the water was clear",
+   "was the water clear"
+  ]
+ },
+ {
+  "id": 2392,
+  "b": "polaris2",
+  "ch": 5,
+  "ch_title": "語法・名詞・代名詞",
+  "th_title": "わがまま副詞 too と so",
+  "v": [],
+  "q": "The computer is not ------- for the ordinary person in the street to understand.",
+  "c": [
+   "too a difficult thing",
+   "so a difficult thing",
+   "such a thing difficult",
+   "too difficult a thing"
+  ],
+  "a": 3,
+  "exp": "▶ わがまま副詞 too と so\ntoo も so も「わがまま副詞」なので、“too[so] 形容詞 a 名詞”の語順をとりますが、正しい形はⒹだけです (かつ、so・such は to 不定詞とペアにならない)。too ... to ～「とても…なので～できない／～するには…すぎる」です。\n【補足】such は“such a 形容詞 名詞”の語順。\n\n和訳: そのコンピューターはその辺にいる普通の人が理解するのに難しすぎるということはない。",
+  "rule": {
+   "number": 298,
+   "title": "わがまま副詞 too と so",
+   "category": "語法・名詞・代名詞"
+  }
+ },
+ {
+  "id": 2237,
+  "exp": "▶ enough の位置は?\n“形容詞・副詞 enough to ～”「～するほど形容詞・副詞だ」の形にします。この時点でⒶとⒸに絞れますが、文脈からⒶを選びます。short enough for me to read in an hour「私が1時間で読めるほど短い」です。今回は「意味上の主語」“for me”が入った形です。\n\n和訳: この物語は私が1時間で読めるくらいの短さだ。",
+  "th_title": "enough の位置は?",
+  "rule": {
+   "number": 299,
+   "title": "enough の位置は?",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "This story is ------- for me to read in an hour."
+ },
+ {
+  "id": 2238,
+  "exp": "▶ hard と hardly の区別\nhard「一生懸命」と hardly「ほとんど～ない」を区別しましょう。「どんなに一生懸命頑張っても」と考えて、hard を選びます。こういった問題では、hardly が答えになることが多いのですが、今回は裏をかいた問題です。空所直前の however は「複合関係副詞」で、「たとえどんなに～しても」という意味です。\n\n和訳: どんなに頑張っても、彼は絶対に昇進しないだろう。",
+  "th_title": "hard と hardly の区別",
+  "rule": {
+   "number": 300,
+   "title": "hard と hardly の区別",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "He'll never get a promotion, however ------- he tries."
+ },
+ {
+  "id": 2239,
+  "exp": "▶ almost は「ちょっと足りない」イメージ\nalmost+動詞で「もう少しで～しそう (でもしてない)」です。almost「ほとんど」は訳語よりも、「ちょっと足りない」というイメージが大事です。I was almost hit「もう少しでひかれそうだった (でもひかれてない)」となります。\n【補足】選択肢Ⓑ「概して」、Ⓒ「多かれ少なかれ」、Ⓓ「たいてい」\n\n和訳: 車を運転する人の中には、注意して運転しない人もいる。今朝、私はもう少しでひかれるところだった。",
+  "th_title": "almost は「ちょっと足りない」イメージ",
+  "rule": {
+   "number": 301,
+   "title": "almost は「ちょっと足りない」イメージ",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "Some drivers don't drive carefully. I was ------- hit by a car this morning."
+ },
+ {
+  "id": 2240,
+  "exp": "▶ nearly = almost\nnearly+動詞「もう少しで～しそう (でもしてない)」です (almost と同じ意味)。I nearly missed「もう少しで逃しそうだった (実際は逃してない)」となります。\n【補足】nearly・almost は「ちょっと足りない」!\n\n和訳: 今朝は起きるのがとても遅かったので、7時30分の電車を逃すところだった。",
+  "th_title": "nearly = almost",
+  "rule": {
+   "number": 302,
+   "title": "nearly = almost",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "I got up so late this morning that I ------- missed the 7:30 train."
+ },
+ {
+  "id": 2393,
+  "b": "polaris2",
+  "ch": 5,
+  "ch_title": "語法・名詞・代名詞",
+  "th_title": "「頻度の副詞」の位置",
+  "v": [],
+  "type": "input",
+  "q": "与えられた語句を用いて、6語の英文にしなさい。\nこのドアはふだんはロックしてあります。[ This door / kept ]",
+  "ans": "This door is usually kept locked.",
+  "exp": "▶ 「頻度の副詞」の位置\nThis door を主語にして「ドアがロックされている」という受動態にします。keep OC「O を C に保つ」の受動態“This door is kept locked.”です。最後に、頻度の副詞 usually「ふだん」を「not と同じ位置」に入れれば完成です (もちろん be 動詞の後に置きますね)。\n【補足】頻度の副詞は「not と同じ位置」!\n\n正解: This door is usually kept locked.",
+  "prompt": "6語の英文を入力",
+  "rule": {
+   "number": 303,
+   "title": "「頻度の副詞」の位置",
+   "category": "語法・名詞・代名詞"
+  }
+ },
+ {
+  "id": 2241,
+  "th_title": "an influential => influential a",
+  "rule": {
+   "number": 304,
+   "title": "an influential => influential a",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "I have Ⓐ<u>never</u> met Ⓑ<u>as an influential</u> teacher Ⓒ<u>as</u> the high school teacher Ⓓ<u>who</u> taught us mathematics.",
+  "c": [
+   "never",
+   "as an influential",
+   "as",
+   "who"
+  ],
+  "a": 1,
+  "fix": "as influential a",
+  "exp": "▶ わがまま副詞 as\nⒷ直前の as は「わがまま副詞」なので、“as 形容詞 a 名詞”の形に直します。\n【補足】わがまま副詞は4択・整序・正誤どこでも出る!\n\n和訳: 数学を教えてくれた高校の先生ほど、影響力のある先生に会ったことがない。"
+ },
+ {
+  "id": 2242,
+  "th_title": "hadn't hardly => had hardly",
+  "rule": {
+   "number": 305,
+   "title": "hadn't hardly => had hardly",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "The game Ⓐ<u>hadn't hardly</u> begun Ⓑ<u>before</u> it Ⓒ<u>started</u> Ⓓ<u>to rain</u>.",
+  "c": [
+   "hadn't hardly",
+   "before",
+   "started",
+   "to rain"
+  ],
+  "a": 0,
+  "fix": "had hardly",
+  "exp": "▶ hardly は否定語だから…\nⒶhadn't hardly に注目です。hardly「ほとんど～ない」は「否定語」なので、直前 hadn't と否定が重複してしまいます。hadn't を had に直して、全体を hardly ～ before ...「～するとすぐに…」の形にします。\n【補足】× not+hardly を直す問題は定番です。\n\n和訳: ゲームが始まるとすぐに雨が降り始めた。"
+ },
+ {
+  "id": 2243,
+  "th_title": "lately => late",
+  "rule": {
+   "number": 306,
+   "title": "lately => late",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "A high school Ⓐ<u>principal</u> told us that his students arrived Ⓑ<u>lately</u>, exhausted, and often Ⓒ<u>weren't</u> able Ⓓ<u>to concentrate</u>.",
+  "c": [
+   "principal",
+   "lately",
+   "weren't",
+   "to concentrate"
+  ],
+  "a": 1,
+  "fix": "late",
+  "exp": "▶ lately と late\nⒷlately は「最近」なので、この文で「最近到着した」では意味が通りません。late「遅く」を使って、arrived late「遅く着いた (遅刻した)」とします。\n\n和訳: 高校の校長は私たちに、自分の生徒たちが遅刻してきて、疲れていて、そしてしばしば集中することができないのだと言った。"
+ }
+]
