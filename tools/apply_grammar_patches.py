@@ -22,6 +22,8 @@ GRAMMAR_JS = ROOT / "data" / "grammar.js"
 PATCH_DIR = ROOT / "tools" / "grammar_patches"
 BOOKS = {"sekai", "kin", "polaris2", "toplevel"}
 RAW_PATTERN = re.compile(r"(const RAW_GRAMMAR = )(\[.*?\])(;\s*\n\s*const KIN_PHASES)", re.DOTALL)
+# 選択肢が同じ語の並べ替えだけでも、本当に語順を問う 4 択問題（偽の 4 択ではない）。紙面で確かめたものだけ足す
+LEGIT_PERMUTATION_CHOICE_IDS = {2076}
 DUMMY_CHOICE = re.compile(r"^[①-④]$")
 
 
@@ -65,7 +67,7 @@ def validate_question(q):
                 errs.append(f"{tag}: 選択肢がダミー（①〜④のみ）")
             if len(c) >= 3 and all(isinstance(x, str) for x in c):
                 bags = {tuple(sorted(x.lower().replace("[", "").replace("]", "").split())) for x in c}
-                if len(bags) == 1 and len(next(iter(bags))) >= 3:
+                if len(bags) == 1 and len(next(iter(bags))) >= 3 and qid not in LEGIT_PERMUTATION_CHOICE_IDS:
                     errs.append(f"{tag}: 選択肢が同じ語の並べ替えだけ（整序問題の偽 4 択）")
             if any(isinstance(x, str) and re.search(r"BY EAT|ERA EA|POSEN|PERS|RECRUIT|無断複製", x) for x in c):
                 errs.append(f"{tag}: 選択肢に OCR のゴミが混ざっている")

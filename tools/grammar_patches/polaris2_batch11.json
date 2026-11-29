@@ -1,0 +1,194 @@
+[
+ {
+  "id": 2076,
+  "exp": "▶ not の位置は?\n空所直前 should (助動詞) の後ろは原形がきて、try to の形にします。さらに to 不定詞の否定形は“not to ～”の形です。try not to ～「～しないように試みる」となります。\n\n和訳: 人の注意を引かないようにすべきだ。",
+  "th_title": "not の位置は?",
+  "rule": {
+   "number": 97,
+   "title": "not の位置は?",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "You should ------- attract attention."
+ },
+ {
+  "id": 2077,
+  "exp": "▶ 完了不定詞は「1つ前の時制」\nare reported「報道されている」は現在形ですが、「けがをした」のは「過去」と考え、完了不定詞 (to have p.p.) を選びます。完了不定詞は「主節より1つ前の時制」のときに使います。\n\n和訳: 不幸なことに、多くの子どもが交通事故でけがを負ったと報道されている。",
+  "th_title": "完了不定詞は「1つ前の時制」",
+  "rule": {
+   "number": 98,
+   "title": "完了不定詞は「1つ前の時制」",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "Unfortunately, many children are reported ------- injured in the traffic accident.",
+  "c": [
+   "to being",
+   "have being",
+   "to having been",
+   "to have been"
+  ]
+ },
+ {
+  "id": 2078,
+  "exp": "▶ 「言うまでもなく」を表すには?\nto say nothing of ～「～は言うまでもなく」という熟語です。同じ意味で、not to speak of ～、not to mention ～ があります。\n【補足】not to say「～とは言わないまでも」と区別しよう。\n\n和訳: 時間は言うまでもなく、お金を無駄にしすぎたよね。",
+  "th_title": "「言うまでもなく」を表すには?",
+  "rule": {
+   "number": 99,
+   "title": "「言うまでもなく」を表すには?",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "We have wasted too much money, to say ------- of time, haven't we?",
+  "c": [
+   "nothing",
+   "anything",
+   "regardless",
+   "not"
+  ]
+ },
+ {
+  "id": 2079,
+  "exp": "▶ 不定詞の慣用表現\nbe eager to ～「～したがる」という熟語です。enthusiastic は「熱狂的な・熱心な」という意味です (知らない人が多いのですが、基本単語ですから覚えておきましょう)。発音は「インスューズィアスティック」です。\n\n和訳: ニューヨークを訪れる人の多くは、ブロードウェイの芝居を見に行きたいと思っている。",
+  "th_title": "不定詞の慣用表現",
+  "rule": {
+   "number": 100,
+   "title": "不定詞の慣用表現",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "次の下線部に最も近い意味を表す選択肢を1つ選びなさい。\nMany visitors to New York are <u>eager to go</u> to Broadway plays.",
+  "c": [
+   "worried about going",
+   "lucky to go",
+   "enthusiastic about going",
+   "afraid to go"
+  ]
+ },
+ {
+  "id": 2080,
+  "exp": "▶ 後ろの「不完全」に気づけるか?\n空所直後 to listen to は、前置詞の to の後ろが「不完全」になっています。“S is ( ) to ～ (不完全)”の形なので、空所には「難易形容詞」を考えます。選択肢の中で難易形容詞は、Ⓑpleasant だけです。\n【補足】「難易形容詞」の後ろは「不完全」\n\n和訳: この音楽は聴き心地がよい。",
+  "th_title": "後ろの「不完全」に気づけるか?",
+  "rule": {
+   "number": 101,
+   "title": "後ろの「不完全」に気づけるか?",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "This music is ------- to listen to."
+ },
+ {
+  "id": 2356,
+  "b": "polaris2",
+  "ch": 2,
+  "ch_title": "仮定法・不定詞・動名詞",
+  "th_title": "完了不定詞を見抜けるか?",
+  "v": [],
+  "type": "order",
+  "q": "[　]内の語句を並べ替えなさい。（和訳: ポリネシア人はかなり昔にハワイに定住したと信じられている。）\nPolynesians [　　　　　　　　　　] long ago.",
+  "tokens": [
+   "believed to",
+   "have",
+   "are",
+   "settled in",
+   "Hawaii"
+  ],
+  "ans": [
+   "are",
+   "believed to",
+   "have",
+   "settled in",
+   "Hawaii"
+  ],
+  "exp": "▶ 完了不定詞を見抜けるか?\n「信じられている」のは「今」、「住んでいた」のは「過去」なので、完了不定詞の形で、be believed to have p.p. とします。settle in ～「～に定住する」です。\n【補足】完了不定詞は英作文でも重要。\n\n正解: are believed to have settled in Hawaii",
+  "rule": {
+   "number": 102,
+   "title": "完了不定詞を見抜けるか?",
+   "category": "仮定法・不定詞・動名詞"
+  }
+ },
+ {
+  "id": 2081,
+  "th_title": "「遅れないように」を表すには?",
+  "rule": {
+   "number": 103,
+   "title": "「遅れないように」を表すには?",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\nジョンは学校に遅れないように早起きした。\nJohn woke up [　　　　　　　　　　　　　].",
+  "tokens": [
+   "to",
+   "as",
+   "early",
+   "be",
+   "for",
+   "so",
+   "late",
+   "not",
+   "school"
+  ],
+  "ans": [
+   "early",
+   "so",
+   "as",
+   "not",
+   "to",
+   "be",
+   "late",
+   "for",
+   "school"
+  ],
+  "exp": "▶ 「遅れないように」を表すには?\n「遅れないように」➡「遅れないようにするために (目的)」と考えます。so as to ～「～するために」で、to ～ の直前に not を置けば OK です。\n\n正解: early so as not to be late for school"
+ },
+ {
+  "id": 2082,
+  "th_title": "so that を見て何を考える?",
+  "rule": {
+   "number": 104,
+   "title": "so that を見て何を考える?",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n人々は、自分たちが癌や心臓病のような致死の病から救われるために、クローンの存在を必要とするのだ。\nPeople [　　　　　　　　　　　　　　　　　　　　　　　　], such as cancer and heart disease.",
+  "tokens": [
+   "life-threatening",
+   "be",
+   "diseases",
+   "the existence",
+   "from",
+   "need",
+   "saved",
+   "so that",
+   "of clones",
+   "they can"
+  ],
+  "ans": [
+   "need",
+   "the existence",
+   "of clones",
+   "so that",
+   "they can",
+   "be",
+   "saved",
+   "from",
+   "life-threatening",
+   "diseases"
+  ],
+  "exp": "▶ so that を見て何を考える?\n日本文「救われるために」と、語群の so that から「目的」を考え、“SV so that sv (助動詞)”の形を作れば OK です。文の骨格は「人々は～クローンの存在を必要とするのだ」なので、People need the existence of clones から文を始めます。\n\n正解: need the existence of clones so that they can be saved from life-threatening diseases"
+ },
+ {
+  "id": 2083,
+  "th_title": "them => 削除",
+  "rule": {
+   "number": 105,
+   "title": "them => 削除",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "Some words the professor Ⓐ<u>used</u> Ⓑ<u>in</u> her lecture were Ⓒ<u>impossible</u> to translate Ⓓ<u>them</u>.",
+  "c": [
+   "used",
+   "in",
+   "impossible",
+   "them"
+  ],
+  "a": 3,
+  "fix": "削除 (them を取る)",
+  "exp": "▶ impossible に反応できるか?\nⒸimpossible は難易形容詞なので、“S is 難易 to ～ (不完全)”の形になります。文末の them (他動詞 translate の目的語) を削除すれば OK です。ちなみに、この文の主語は Some words (which) the professor used in her lecture です (関係代名詞 which が省略されています)。\n\n和訳: 教授が講義の中で使った言葉の中には翻訳不可能なものもあった。"
+ }
+]
