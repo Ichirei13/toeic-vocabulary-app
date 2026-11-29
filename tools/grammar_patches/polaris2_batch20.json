@@ -1,0 +1,113 @@
+[
+ {
+  "id": 2150,
+  "exp": "▶ scarcely は否定語\nscarcely「ほとんど～ない」は否定の意味なので、“not ～ any = no”の発想から anyone を選びます。このように not に限らず「否定語」の後ろには any がきます。ちなみに、not ～ any の語順 (any ～ not はアウト) が出ることもあります。\n【補足】scarcely[hardly]+any が狙われる!\n\n和訳: 会社には、警報機が鳴ったときに自分たちが何をするのかわかっている者はほとんどいなかった。",
+  "th_title": "scarcely は否定語",
+  "rule": {
+   "number": 195,
+   "title": "scarcely は否定語",
+   "category": "関係詞・比較"
+  },
+  "q": "Scarcely ------- in the office knew what they were supposed to do when the alarm went off."
+ },
+ {
+  "id": 2151,
+  "exp": "▶ not ～ either = neither\n空所後 Let's get hamburgers! から、中華も和食も否定しています。よって全体否定 not ～ either「(2つのうち) どちらも～ない」を選びます。“not ～ either = neither”と考えてください。\n【補足】“not ～ either = neither”\n\n和訳: A：今夜は中華料理屋と和食料理屋のどっちに行きたい？　B：どちらも好きじゃないなあ。ハンバーガーを買おうよ！",
+  "th_title": "not ～ either = neither",
+  "rule": {
+   "number": 196,
+   "title": "not ～ either = neither",
+   "category": "関係詞・比較"
+  },
+  "a": 3,
+  "q": "A: Do you want to go to a Chinese or Japanese restaurant tonight?\nB: I -------. Let's get hamburgers!"
+ },
+ {
+  "id": 2152,
+  "exp": "▶ 部分否定\n後半の judging from the one I have read から、「1冊は読んだ」ので、haven't read both of his novels「2冊とも読んだわけではない」と、「部分否定」の形にします。“not+全部”で「部分否定」です。\n【補足】“not+全部”=部分否定!\n\n和訳: 私は彼の小説を2冊とも読んだわけではないが、そのうち読んだ1冊から判断すると、彼はとても将来有望な作家だと思う。",
+  "th_title": "部分否定",
+  "rule": {
+   "number": 197,
+   "title": "部分否定",
+   "category": "関係詞・比較"
+  },
+  "q": "I haven't read ------- of his novels, but judging from the one I have read, I think he's a very promising writer."
+ },
+ {
+  "id": 2153,
+  "exp": "▶ not を使わない否定\nthe last 名詞 to ～「最も～しそうにない名詞だ」の形です。今回は to ～ の代わりに関係詞がきた形で、the last person (whom) we can trust です。「私たちが信用できるランキングで last」➡「1番信用できない」ということです。\n【補足】last は「○○ランキングでラスト」と考える!\n\n和訳: ビルは約束を守ったことがない。彼は私たちが決して信用できない人間だ。",
+  "th_title": "not を使わない否定",
+  "rule": {
+   "number": 198,
+   "title": "not を使わない否定",
+   "category": "関係詞・比較"
+  },
+  "q": "Bill has never kept his promises. He is the ------- person we can trust."
+ },
+ {
+  "id": 2376,
+  "b": "polaris2",
+  "ch": 4,
+  "ch_title": "関係詞・比較",
+  "th_title": "far from の言い換え",
+  "v": [],
+  "q": "This explanation is <u>far from</u> clear.\n（下線部に最も近い意味を表す選択肢を1つ選びなさい。）",
+  "c": [
+   "almost",
+   "always",
+   "very",
+   "hardly"
+  ],
+  "a": 3,
+  "exp": "▶ far from の言い換え\nfar from ～ は直訳「～からほど遠い」➡「決して～ではない」となりました。これに近いのは hardly「ほとんど～ない」です。\n\n和訳: この説明はまったくわかりやすくない。",
+  "rule": {
+   "number": 199,
+   "title": "far from の言い換え",
+   "category": "関係詞・比較"
+  }
+ },
+ {
+  "id": 2154,
+  "exp": "▶ 「まだ～してない」はどう表す?\nhave yet to ～「まだ～してない」の形です。have to「～しなければいけない」の真ん中に yet が割り込んで、have (yet) to ～「(まだ) ～しなければいけない状態」➡「まだ～していない」となりました。\n\n和訳: その若い俳優はかなり素質があるが、本格的な演技はまだ身に付いていない。",
+  "th_title": "「まだ～してない」はどう表す?",
+  "rule": {
+   "number": 200,
+   "title": "「まだ～してない」はどう表す?",
+   "category": "関係詞・比較"
+  },
+  "q": "The young actor has great potential but ------- about serious acting."
+ },
+ {
+  "id": 2155,
+  "exp": "▶ 修辞疑問\nWho would have thought of ～? の直訳は「いったい誰が～を思いついただろうか」➡「誰も思いつかなかった」となります。英語では「修辞疑問」と言いますが、古文の「反語」と同じです。\n\n和訳: 誰もそんな考えを思いつかなかっただろう。",
+  "th_title": "修辞疑問",
+  "rule": {
+   "number": 201,
+   "title": "修辞疑問",
+   "category": "関係詞・比較"
+  },
+  "q": "Who would have thought of such an idea?\n= ------- would have thought of such an idea."
+ },
+ {
+  "id": 2377,
+  "b": "polaris2",
+  "ch": 4,
+  "ch_title": "関係詞・比較",
+  "th_title": "否定の強調",
+  "v": [],
+  "q": "They were not in the ------- anxious about it.",
+  "c": [
+   "all",
+   "last",
+   "latest",
+   "least"
+  ],
+  "a": 3,
+  "exp": "▶ 否定の強調\nnot in the least「少しも～ない」という表現になります。直訳は「1番少しにおいて (in the least) も、～でない (not)」と、「否定を強調する」働きがあります。ほかに by no means「少しも～ない」も、否定を強調します。\n\n和訳: 彼らはそれについてまったくもって心配していなかった。",
+  "rule": {
+   "number": 202,
+   "title": "否定の強調",
+   "category": "関係詞・比較"
+  }
+ }
+]
