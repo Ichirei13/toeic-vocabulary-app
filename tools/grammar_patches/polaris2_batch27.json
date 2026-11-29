@@ -1,0 +1,197 @@
+[
+ {
+  "id": 2201,
+  "exp": "▶ 「残り1つ」をどう表す?\ntwo options と「2つある」ことを明示しています。One が1つめで、「残り1つ」は特定 (共通認識) できるため、the other を使います。\n\n和訳: 私たちに選択肢は2つある。1つはそのプロジェクトを進めることで、もう1つはもう一度ゼロから始めることだ。",
+  "th_title": "「残り1つ」をどう表す?",
+  "rule": {
+   "number": 258,
+   "title": "「残り1つ」をどう表す?",
+   "category": "関係詞・比較"
+  },
+  "q": "We have two options. One is to go ahead with the project and ------- is to start all over again.",
+  "c": [
+   "another",
+   "other",
+   "the other",
+   "the others"
+  ]
+ },
+ {
+  "id": 2202,
+  "exp": "▶ two を明示しないパターン\nKathy and her sister から「2人」だとわかります。one はそのうち1人で、「残りの1人」は特定 (共通認識) できるので、the other になります。難関大での問題は、今回のように two と明示しないことがよくあります。ちなみに、tell A from B「A と B を区別する」は重要熟語です。\n【補足】two を明示しないパターンが増えている!\n\n和訳: 「キャシーと妹ってすごく似てるわよね」「そうね、私なんて見分けがつかないわ」",
+  "th_title": "two を明示しないパターン",
+  "rule": {
+   "number": 259,
+   "title": "two を明示しないパターン",
+   "category": "関係詞・比較"
+  },
+  "q": "“Kathy and her sister are so alike.”\n“Yes, I can't tell one from -------.”"
+ },
+ {
+  "id": 2203,
+  "exp": "▶ another の用法\n「(世の中にたくさんある中の) もう1つの仕事」ということなので、another を選びます。「たくさんある中の1つ」は a・an を使いますね。another=“an + other”です。和訳のときは、another を「別の」とすると自然になることが多いです。\n\n和訳: 個人的な理由でケイコが仕事を辞めたらしいよ。彼女が別の仕事を見つけるのは難しいだろうね。",
+  "th_title": "another の用法",
+  "rule": {
+   "number": 260,
+   "title": "another の用法",
+   "category": "関係詞・比較"
+  },
+  "q": "I heard Keiko quit her job for personal reasons. It's going to be difficult for her to find ------- job."
+ },
+ {
+  "id": 2204,
+  "exp": "▶ another を使った慣用表現\nA is one thing and B is another (thing).「A と B は別物だ」の形です。「口に出すこと」は1つのこと (one thing)、「行動するのはもう1つ (another thing)」➡「それぞれ別のこと」ということです。Ⓒthe other だと、「口に出すこと」と「行動すること」しか存在しないことになってしまいます。\n【補足】× Ⓓthe another は、the と an が重複している。\n\n和訳: 言うことと行動することは全く別物である。",
+  "th_title": "another を使った慣用表現",
+  "rule": {
+   "number": 261,
+   "title": "another を使った慣用表現",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "To say it is one thing. To do it is quite -------."
+ },
+ {
+  "id": 2205,
+  "exp": "▶ 後ろに数量がきたら…\n“another 数量”「あと数量」にします。another の後ろは原則「単数形」ですが、数量の場合に限り「複数形」でも OK です。ある数量を「1セット (まとめて単数扱い)」と考えているからです。\n\n和訳: 彼らはその町が気に入ったので、もう数日間そこに滞在することを決めた。",
+  "th_title": "後ろに数量がきたら…",
+  "rule": {
+   "number": 262,
+   "title": "後ろに数量がきたら…",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "They liked the town and decided to stay there ------- few days.",
+  "c": [
+   "one more",
+   "other",
+   "more",
+   "another"
+  ]
+ },
+ {
+  "id": 2206,
+  "exp": "▶ 「〜な人もいる」を表すには?\n後半 others に注目です。「～な人もいるが、…な人もいる」という文にするためにⒶSome を選びます。今回の some は、代名詞ではなく形容詞です (発想はどちらも同じ)。\n\n和訳: ビルはコンピューターの専門家だという人もいるが、実業家だという人もいる。",
+  "th_title": "「〜な人もいる」を表すには?",
+  "rule": {
+   "number": 263,
+   "title": "「〜な人もいる」を表すには?",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "------- people say Bill is a computer expert, but others say he is a businessman."
+ },
+ {
+  "id": 2207,
+  "exp": "▶ it と one の区別\n「辞書をなくしたので、別の辞書を買う」という文脈から、空所には「不特定」を表す one が入ります。この「不特定」の感覚は「同種類」とも言え、「同じような辞書」というときに one を使うわけです。\n【補足】it だと「なくした辞書そのもの」を買うことになってしまう。\n\n和訳: 先週の金曜から自分の辞書が見あたらないので、私は来週の試験のために新しく買わなければならないかもしれない。",
+  "th_title": "it と one の区別",
+  "rule": {
+   "number": 264,
+   "title": "it と one の区別",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "As I haven't seen my dictionary since last Friday, I might have to buy ------- for the exam next week."
+ },
+ {
+  "id": 2208,
+  "exp": "▶ 前から修飾できるのは?\n空所直前 new に注目して、前から修飾できる one を選びます。one なので「不特定 (同種類)」のパソコンを表しています。Ⓐit は前置・後置修飾どちらも NG、Ⓒthat は後置修飾のみ OK です。\n【補足】it・one・that の「修飾」の違いに注意!\n\n和訳: もうパソコンが動かないから、新しいのを買わなくてはならない。",
+  "th_title": "前から修飾できるのは?",
+  "rule": {
+   "number": 265,
+   "title": "前から修飾できるのは?",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "My computer does not work anymore, so I should buy a new -------."
+ },
+ {
+  "id": 2209,
+  "exp": "▶ 前の名詞を受ける that・those\n空所には the interests を指すものが入ります。空所直後の of the citizens が後ろから修飾して「市民のそれら」となる、このパターンでは that がよく出るのですが、今回は複数形 (interests) なので those を選びます。\n【補足】実際の入試では that より those のほうが多い。\n\n和訳: 委員会メンバーの関心が、必ずしも市民のものと同じとは限らない。",
+  "th_title": "前の名詞を受ける that・those",
+  "rule": {
+   "number": 266,
+   "title": "前の名詞を受ける that・those",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "The interests of the committee members are not necessarily the same as ------- of the citizens."
+ },
+ {
+  "id": 2210,
+  "exp": "▶ 「〜する人々」を表すには?\nThose who ～「～する人々」の形を選びます。those の後ろから関係代名詞 who ～ が修飾した形です (those は後置修飾 OK ですね)。Those who ～ school が主語、assembled が動詞で、to ～ は不定詞の副詞的用法 (～するために) です。\n\n和訳: 彼の元教え子たちが、彼の70歳の誕生日を祝うために集まった。",
+  "th_title": "「〜する人々」を表すには?",
+  "rule": {
+   "number": 267,
+   "title": "「〜する人々」を表すには?",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "------- who had been his students at school assembled to celebrate his 70th birthday."
+ },
+ {
+  "id": 2211,
+  "exp": "▶ 2 vs. 3 の感覚\n前半に both「両方」とあるので、「2冊」読んだとわかります。Ⓑneither was (どちらも～なかった) を選べば文脈も自然につながります。Ⓐeither are については、「either は単数扱い」ですし、時制も合いません。ちなみに「3つ以上」には all・any・none ですね。\n\n和訳: 私はこれらの本をどちらも読んだけれど、私にはどちらも面白くなかった。",
+  "th_title": "2 vs. 3 の感覚",
+  "rule": {
+   "number": 268,
+   "title": "2 vs. 3 の感覚",
+   "category": "語法・名詞・代名詞"
+  },
+  "c": [
+   "either are",
+   "neither was",
+   "none was",
+   "some are"
+  ],
+  "q": "Although I read both of these books, ------- interesting to me."
+ },
+ {
+  "id": 2212,
+  "exp": "▶ 品詞に注意!\n空所直後 students を修飾するのは「形容詞」なので、ⒸMost を選びます。most の品詞は「形容詞・代名詞」です。almost は「副詞」なので名詞を修飾できません。また、ⒷEvery は直後に「単数名詞」がきます。この every+複数形のひっかけはよく出ます。× every people としないように注意してください。\n【補足】almost は「副詞」\n\n和訳: 大半の学生が、自分たちに割り当てられた部屋に満足している。",
+  "th_title": "品詞に注意!",
+  "rule": {
+   "number": 269,
+   "title": "品詞に注意!",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "------- students are satisfied with the room they are assigned."
+ },
+ {
+  "id": 2213,
+  "exp": "▶ most のひっかけ\n× Almost of ～ は NG ですね。「almost じゃなければ most を選ぶ」という問題があまりに多いので、勉強している人ほどすぐに most に飛びついてしまうひっかけ問題です。動詞は is なので、most はアウトです (この場合、Most = most friends なので複数扱い)。every も、× every of ～ の形はありません。\n【補足】almost・every に「代名詞」の用法はない!\n\n和訳: 私の友人の1人が来月アラスカを訪れる予定だ。",
+  "th_title": "most のひっかけ",
+  "rule": {
+   "number": 270,
+   "title": "most のひっかけ",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "------- of my friends is visiting Alaska next month."
+ },
+ {
+  "id": 2214,
+  "exp": "▶ イコールの of は省略可能\nall the students「生徒全員」の形を選びます。これは all of the students の of が省略された形です。「イコールの of は省略可能」ですが、それ以外の of は省略できないため、most などには of が必要です。\n\n和訳: スズキ教授が映画を見たいかどうか生徒に尋ねると、全員が手を挙げた。",
+  "th_title": "イコールの of は省略可能",
+  "rule": {
+   "number": 271,
+   "title": "イコールの of は省略可能",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "When Professor Suzuki asked them if they wanted to watch a movie, ------- the students raised their hands.",
+  "c": [
+   "almost",
+   "all",
+   "most",
+   "a lot"
+  ]
+ },
+ {
+  "id": 2215,
+  "exp": "▶ almost all the 名詞\n× almost 名詞の形はダメですが、almost all of the ～ なら OK です (もともと形容詞だった単語は修飾できる)。さらに、この of は「イコールの of」なので省略可能ですね。よって、almost all the students「ほとんどすべての学生」という形が正解です。\n【補足】“almost all {of} the 名詞”の形は頻出。\n\n和訳: この大学の学生はほぼ全員、卒業前に留学の機会が得られるらしい。",
+  "th_title": "almost all the 名詞",
+  "rule": {
+   "number": 272,
+   "title": "almost all the 名詞",
+   "category": "語法・名詞・代名詞"
+  },
+  "q": "I hear that ------- the students at this college are given opportunities to study abroad before they graduate.",
+  "c": [
+   "almost",
+   "almost all",
+   "any",
+   "most"
+  ]
+ }
+]
