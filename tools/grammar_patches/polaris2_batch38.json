@@ -1,0 +1,266 @@
+[
+ {
+  "id": 2404,
+  "b": "polaris2",
+  "ch": 6,
+  "ch_title": "前置詞・接続詞・構文",
+  "th_title": "to me => me",
+  "v": [],
+  "q": "He told Ⓐ<u>to me</u> that he Ⓑ<u>would</u> have to cancel his reservation Ⓒ<u>due to</u> his Ⓓ<u>sickness</u>.",
+  "c": [
+   "to me",
+   "would",
+   "due to",
+   "sickness"
+  ],
+  "a": 0,
+  "fix": "me (to を削除)",
+  "exp": "▶ tell の後ろは?\n文頭 He told に注目です。tell は“tell 人 that ～”のように直後に「人」をとるので、to は不要です。say 型 (後ろに“to 人”) との区別が狙われているわけです。\n【補足】tell 型と say 型の区別は、to の有無。\n\n和訳: 彼は私に病気のため、予約をキャンセルしなくてはならないと言った。",
+  "rule": {
+   "number": 363,
+   "title": "to me => me",
+   "category": "前置詞・接続詞・構文"
+  }
+ },
+ {
+  "id": 2290,
+  "th_title": "remind はどう使う?",
+  "rule": {
+   "number": 364,
+   "title": "remind はどう使う?",
+   "category": "前置詞・接続詞・構文"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\nそのエピソードを聞くと学生時代を思い出す。\nThe episode [　　　　　　　　　　].",
+  "tokens": [
+   "days",
+   "me",
+   "my",
+   "of",
+   "reminds",
+   "school"
+  ],
+  "ans": [
+   "reminds",
+   "me",
+   "of",
+   "my",
+   "school",
+   "days"
+  ],
+  "exp": "▶ remind はどう使う?\nreminds は tell 型なので、remind 人 of ～「人に～を思い出させる」の形をとります。of の後には名詞 my school days を置けば OK です。ちなみに remind が使われた文は、今回の日本文のように「～すると…を思い出す」とすれば自然な日本語になります。\n\n正解: reminds me of my school days"
+ },
+ {
+  "id": 2405,
+  "b": "polaris2",
+  "ch": 6,
+  "ch_title": "前置詞・接続詞・構文",
+  "th_title": "not talk => not to talk",
+  "v": [],
+  "q": "My mother Ⓐ<u>always</u> Ⓑ<u>warned</u> Ⓒ<u>me</u> Ⓓ<u>not talk</u> to strangers.",
+  "c": [
+   "always",
+   "warned",
+   "me",
+   "not talk"
+  ],
+  "a": 3,
+  "fix": "not to talk",
+  "exp": "▶ warn の語法\nⒷwarned に注目です。warn は tell 型の動詞なので、warn 人 to ～「人に～するように警告する」の形をとります。そのため、Ⓓnot talk の間に to を入れて、not to talk に直します。warn 人 not to ～「人に～しないように警告する」の形です。\n【補足】warn の語法は難しいが、センターでも出題済み。\n\n和訳: 私の母は、知らない人と話をしないよう、いつも私に注意していた。",
+  "rule": {
+   "number": 365,
+   "title": "not talk => not to talk",
+   "category": "前置詞・接続詞・構文"
+  }
+ },
+ {
+  "id": 2291,
+  "th_title": "say 型は“to 人”!",
+  "rule": {
+   "number": 366,
+   "title": "say 型は“to 人”!",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "Choose the ONE way to complete this sentence that would make it grammatically INCORRECT.\nHis teacher ------- him what to do.",
+  "c": [
+   "advised",
+   "asked",
+   "said",
+   "showed",
+   "told"
+  ],
+  "a": 2,
+  "exp": "▶ say 型は“to 人”!\n問題文は INCORRECT (不適切なもの) を選ぶよう指示しています。空所直後に「人 (him)」があるので、選択肢から「直後に人をとらない」say を選びます。say の基本形は“say to 人 that ～”ですね。advise 人 物 の形は受験レベルを超えているので、say の知識から問題を解けば OK です。\n\n和訳: 彼の先生は何をすべきか彼に [忠告した／尋ねた／示した／話した]。"
+ },
+ {
+  "id": 2292,
+  "exp": "▶ 「物が盗まれた」を表すには?\n“have 物 stolen”「物が盗まれた」の形にします。Ⓓはよく出ますが、× 人 is stolen. の形はありえませんね。ⒷとⒸは「私がカメラを盗んだ」となり、前半と文脈が合いません。\n【補足】日本語につられて、× 人 is stolen. としない!\n\n和訳: うかつだった。カメラを盗まれてしまった。",
+  "th_title": "「物が盗まれた」を表すには?",
+  "rule": {
+   "number": 367,
+   "title": "「物が盗まれた」を表すには?",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "I was careless, so I -------.",
+  "c": [
+   "had my camera stolen",
+   "stole my camera",
+   "was stealing my camera",
+   "was stolen my camera"
+  ]
+ },
+ {
+  "id": 2293,
+  "exp": "▶ 「〜を取り除く」を表すには?\n後半の文脈に合わせて、get rid of ～「～を取り除く」を選びます。ここでは「バイクを処分する・売り払う」くらいに意訳します (この意味は辞書にも載っています)。Ⓐget along ～「(生活を) 何とかやっていく」、Ⓑget away ～「～から離れる」、Ⓒget hold of ～「～を手に入れる」です。\n\n和訳: 彼はもうオートバイに乗らないので、なんでオートバイを処分しないのか理解できない。",
+  "th_title": "「〜を取り除く」を表すには?",
+  "rule": {
+   "number": 368,
+   "title": "「〜を取り除く」を表すには?",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "I just can't see why he doesn't ------- his motorcycle, since he never rides it any more."
+ },
+ {
+  "id": 2294,
+  "exp": "▶ fill の語法\nfill に注目です。fill は provide 型なので、fill A with B「A を B で満たす」の形をとります。受動態 be filled with ～「～で満たされている」の形もよく見かけますね。\n\n和訳: 重いものを持ち歩くのは嫌なので、カバンに本をいっぱい入れない。",
+  "th_title": "fill の語法",
+  "rule": {
+   "number": 369,
+   "title": "fill の語法",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "I don't like to carry heavy things, so I don't fill my bag ------- books."
+ },
+ {
+  "id": 2295,
+  "exp": "▶ 受動態のパターン\n空所の前後 was と with から、be faced with ～「～に直面している」という熟語を作ります。face は provide 型で、もともとの形は face A with B「A に B を直面させる」で、これが受動態になりました。\n【補足】provide 型は受動態でよく出てくる!\n\n和訳: 休暇から戻ると、山のようにたくさんの仕事に直面した。",
+  "th_title": "受動態のパターン",
+  "rule": {
+   "number": 370,
+   "title": "受動態のパターン",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "When I came back from my vacation, I was ------- with a mountain of work."
+ },
+ {
+  "id": 2296,
+  "exp": "▶ 「備え付けられている」を表すには?\nbe equipped with ～「～が備え付けられている」を選びます。equip は provide 型で、もともとの形 equip A with B「A に B を備え付ける」が受動態になっただけです。\n【補足】この熟語は理系の長文 (最新の機械の話) でよく使われる。\n\n和訳: 近頃作られるすべての車にはシートベルトが装備されている。",
+  "th_title": "「備え付けられている」を表すには?",
+  "rule": {
+   "number": 371,
+   "title": "「備え付けられている」を表すには?",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "All cars made nowadays are ------- seat belts.",
+  "c": [
+   "equipped with",
+   "set to",
+   "prepared for",
+   "built in",
+   "packed up",
+   "how"
+  ]
+ },
+ {
+  "id": 2297,
+  "th_title": "rob の受動態",
+  "rule": {
+   "number": 372,
+   "title": "rob の受動態",
+   "category": "前置詞・接続詞・構文"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n先週一人の友達が、金をとられたから少し貸してくれないかと僕に頼んできた。\nLast week, a friend of mine told me that he had been robbed [　　　　　　　　　　] I would lend him some.",
+  "tokens": [
+   "and",
+   "asked",
+   "his",
+   "if",
+   "me",
+   "money",
+   "of"
+  ],
+  "ans": [
+   "of",
+   "his",
+   "money",
+   "and",
+   "asked",
+   "me",
+   "if"
+  ],
+  "exp": "▶ rob の受動態\nrob 人 of 物「人から物を奪う」の受動態“人 is robbed of 物”の形になっています。and の後は、ask 人 if ～「人に～かどうかを尋ねる」の形です。この if は名詞節「～かどうか」です。\n\n正解: of his money and asked me if"
+ },
+ {
+  "id": 2298,
+  "th_title": "頻出形“have 物 stolen”",
+  "rule": {
+   "number": 373,
+   "title": "頻出形“have 物 stolen”",
+   "category": "前置詞・接続詞・構文"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\nジャックはかばんを盗まれ、重要な書類を全部失くした。ただし1語不要語がある。\nJack [　　　　　　　　　　　　] lost all his important documents.",
+  "tokens": [
+   "was",
+   "had",
+   "his",
+   "stolen",
+   "bag",
+   "and"
+  ],
+  "ans": [
+   "had",
+   "his",
+   "bag",
+   "stolen",
+   "and"
+  ],
+  "exp": "▶ 頻出形“have 物 stolen”\n日本文「かばんを盗まれ」から、“have 物 stolen”の形を使います。この問題は明らかに、× Jack was stolen his bag とひっかけさせる問題ですよね。不要語は was です。\n【補足】正解の文を5回、暗唱してみよう!\n\n正解: had his bag stolen and"
+ },
+ {
+  "id": 2299,
+  "th_title": "present はどう使う?",
+  "rule": {
+   "number": 374,
+   "title": "present はどう使う?",
+   "category": "前置詞・接続詞・構文"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n私達の感謝を伝えるためにこのささやかな贈り物を差し上げたいと思います。\nWe would like to [　　　　　　　　　　] gift to express our appreciation.",
+  "tokens": [
+   "this",
+   "you",
+   "small",
+   "present",
+   "with"
+  ],
+  "ans": [
+   "present",
+   "you",
+   "with",
+   "this",
+   "small"
+  ],
+  "exp": "▶ present はどう使う?\n動詞 present は provide 型の動詞なので、present 人 with 物「人に物を与える」の形をとります。地味に見える動詞ですが、意外と出ています。\n【補足】present を見たら、まずは「動詞では?」と考えよう。\n\n正解: present you with this small"
+ },
+ {
+  "id": 2300,
+  "th_title": "for assistance => with assistance",
+  "rule": {
+   "number": 375,
+   "title": "for assistance => with assistance",
+   "category": "前置詞・接続詞・構文"
+  },
+  "q": "I would like to Ⓐ<u>point to</u> a successful aid project called the Millennium Village Project. Under the project, a certain number of Ⓑ<u>the most impoverished</u> villages in Africa are chosen to provide them Ⓒ<u>for assistance</u> in integrated ways without the involvement of their Ⓓ<u>respective</u> national governments.",
+  "c": [
+   "point to",
+   "the most impoverished",
+   "for assistance",
+   "respective"
+  ],
+  "a": 2,
+  "fix": "with assistance",
+  "exp": "▶ provide の語法\nprovide 人 with 物「人に物を与える」の形から、Ⓒの for を with に直します。ちなみに、provide 物 for 人の形なら OK です。\n\n和訳: ミレニアムビレッジプロジェクトと呼ばれる好評の支援計画について言及したい。そのプロジェクトのもとでは、アフリカの一定数の最も貧しい村々が、各国の政府を介在させず統一された方法で援助を与えるのに選ばれる。"
+ }
+]
