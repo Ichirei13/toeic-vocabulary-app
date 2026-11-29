@@ -1,0 +1,182 @@
+[
+ {
+  "id": 2041,
+  "exp": "▶ 未来の仮定は?\n主節 Arthur would never change ～ から仮定法を考えます。“If s were to 原形, S would 原形”という未来の仮定のパターンです。\n【補足】If the sun were to ～ はお決まりのパターン!\n\n和訳: たとえ太陽が月の周りを回るようなことがあっても、アーサーは決して自分の態度を変えないだろう。",
+  "th_title": "未来の仮定は?",
+  "rule": {
+   "number": 52,
+   "title": "未来の仮定は?",
+   "category": "時制・助動詞"
+  }
+ },
+ {
+  "id": 2042,
+  "exp": "▶ 倒置を見抜こう!\n主節 I wouldn't have given から「仮定法過去完了」を考えます。今回は倒置のパターンで“Had s p.p.”を選びます。もとの文は If I had known that ～ です。\n\n和訳: アレックスがこの企画を完成させるのにこんなに長く時間がかかるとわかっていたら、彼に仕事を割り当てなかったのに。",
+  "th_title": "倒置を見抜こう!",
+  "rule": {
+   "number": 53,
+   "title": "倒置を見抜こう!",
+   "category": "時制・助動詞"
+  },
+  "q": "------- that Alex would have taken so long to get this project done, I wouldn't have given him the job.",
+  "c": [
+   "Was it known",
+   "Did I know",
+   "Have I known",
+   "Had I known"
+  ]
+ },
+ {
+  "id": 2346,
+  "b": "polaris2",
+  "ch": 1,
+  "ch_title": "時制・助動詞",
+  "th_title": "倒置&後置",
+  "v": [],
+  "q": "I would have applied, ------- known yesterday was the deadline.",
+  "c": [
+   "would I",
+   "because I have",
+   "I have",
+   "so have I",
+   "had I"
+  ],
+  "a": 4,
+  "exp": "▶ 倒置&後置\n主節 I would have applied から「仮定法過去完了」を考えます。選択肢に“if s had p.p.”がないので、「倒置」のパターンと考え、“had s p.p.”になっているものを選びます。倒置文が、主節の後ろに置かれたパターンです。ちなみに、空所の直前にあるコンマはなくても OK です (実際には、ないほうが多いです)。\n【補足】「倒置&後置」は長文でも狙われる。\n\n和訳: 昨日が締め切りだと知っていたら、申し込んだのに。",
+  "rule": {
+   "number": 54,
+   "title": "倒置&後置",
+   "category": "時制・助動詞"
+  }
+ },
+ {
+  "id": 2347,
+  "b": "polaris2",
+  "ch": 1,
+  "ch_title": "時制・助動詞",
+  "th_title": "典型的な倒置",
+  "v": [],
+  "q": "------- you have any further queries, please feel free to contact us at any time.",
+  "c": [
+   "Could",
+   "Might",
+   "Should",
+   "Would"
+  ],
+  "a": 2,
+  "exp": "▶ 典型的な倒置\n未来の仮定の倒置で、“Should s 原形, please ～”の形です。ちなみに後半は would 原形ではなく、命令文 (please) がくるのもよくあることです。should を使った仮定法は、最新の入試では「前半“倒置”+後半“命令文”」の形でしか出ていないくらいです。\n【補足】Should you ～, please ... はビジネス英語でも多用される。\n\n和訳: もしさらに質問がありましたら、いつでもお気軽に当社までご連絡ください。",
+  "rule": {
+   "number": 55,
+   "title": "典型的な倒置",
+   "category": "時制・助動詞"
+  }
+ },
+ {
+  "id": 2348,
+  "b": "polaris2",
+  "ch": 1,
+  "ch_title": "時制・助動詞",
+  "th_title": "日本文から仮定法に反応する!",
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n携帯電話がなければ、われわれの生活はもっと静かであろう。\nIf [　　　　　　　　　　　　　　].",
+  "tokens": [
+   "there",
+   "mobile",
+   "no",
+   "would",
+   "quieter",
+   "our lives",
+   "be",
+   "phones",
+   "were"
+  ],
+  "ans": [
+   "there",
+   "were",
+   "no",
+   "mobile",
+   "phones",
+   "our lives",
+   "would",
+   "be",
+   "quieter"
+  ],
+  "exp": "▶ 日本文から仮定法に反応する!\n「仮定法過去」の公式通り、“If s 過去形, S would 原形”の形を作れば OK です。ちなみにこの問題の if 節は There is 構文です。この問題のように「携帯電話がなければ」といった文は長文でもよく使われますし、英作文でも重宝するはずです。\n\n正解: there were no mobile phones our lives would be quieter",
+  "rule": {
+   "number": 56,
+   "title": "日本文から仮定法に反応する!",
+   "category": "時制・助動詞"
+  }
+ },
+ {
+  "id": 2349,
+  "b": "polaris2",
+  "ch": 1,
+  "ch_title": "時制・助動詞",
+  "th_title": "if がなくても慌てない!",
+  "v": [],
+  "type": "order",
+  "q": "2 つの［　］に入る語句を、順に 1 列に並べて文を完成させなさい。\n彼女の息子が怪我をしたと聞いていたら、容態を尋ねるために彼女に電話しただろうに。\n[　　　　　　] her son was hurt, I [　　　　　　　　] to ask after him.",
+  "tokens": [
+   "called her",
+   "had",
+   "have",
+   "heard",
+   "I",
+   "would"
+  ],
+  "ans": [
+   "Had",
+   "I",
+   "heard",
+   "would",
+   "have",
+   "called her"
+  ],
+  "exp": "▶ if がなくても慌てない!\n語群 would から仮定法を考えます。if がないので倒置だと判断します。仮定法過去完了の倒置“Had s p.p., S would have p.p.”の形にすれば OK です。\n文の完成形: Had I heard her son was hurt, I would have called her to ask after him.\n\n正解: Had I heard would have called her",
+  "rule": {
+   "number": 57,
+   "title": "if がなくても慌てない!",
+   "category": "時制・助動詞"
+  }
+ },
+ {
+  "id": 2350,
+  "b": "polaris2",
+  "ch": 1,
+  "ch_title": "時制・助動詞",
+  "th_title": "倒置&後置",
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\nあなたの住所を知っていたら、手紙を書くこともできたのですが。\nI [　　　　　　　　　　　　　　].",
+  "tokens": [
+   "address",
+   "could",
+   "had",
+   "have",
+   "known",
+   "I",
+   "written",
+   "your",
+   "you"
+  ],
+  "ans": [
+   "could",
+   "have",
+   "written",
+   "you",
+   "had",
+   "I",
+   "known",
+   "your",
+   "address"
+  ],
+  "exp": "▶ 倒置&後置\n日本文の内容から仮定法だと判断します。語群に if がないので、「倒置」、さらに文頭が“I”なので、「倒置して後置」のパターンです。“S could have p.p. had s p.p.”の形になります。今回はコンマがありませんが、これが普通の形です。こういった問題がパッと解ければ MARCH・国立レベルはクリアできますよ。\n【補足】「倒置&後置」のこの文を5回暗唱しておこう。\n\n正解: could have written you had I known your address",
+  "rule": {
+   "number": 58,
+   "title": "倒置&後置",
+   "category": "時制・助動詞"
+  }
+ }
+]

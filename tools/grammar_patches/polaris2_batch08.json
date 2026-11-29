@@ -1,0 +1,215 @@
+[
+ {
+  "id": 2043,
+  "exp": "▶ Otherwise で何を考える?\nOtherwise「もしそうでなければ」は、「if 節の代用表現」です。長い if 節が、otherwise という1つの単語に凝縮したイメージを持ってください。ran から過去の内容と判断して、過去の妄想を表す仮定法過去完了 (would have p.p.) を選びます。\n\n和訳: 私は駅まで走った。もし走っていなかったら、電車に乗り遅れていただろう。",
+  "th_title": "Otherwise で何を考える?",
+  "rule": {
+   "number": 59,
+   "title": "Otherwise で何を考える?",
+   "category": "時制・助動詞"
+  },
+  "q": "I ran to the station. Otherwise, I ------- the train."
+ },
+ {
+  "id": 2044,
+  "exp": "▶ without を2語で言うと?\nall living things would ～ から仮定法を予想します。今回は But for ～「～がなければ (= without)」のパターンです。ⒹIf they were not for は If it were not for なら正解です。\n\n和訳: もしも太陽と水がなければ、すべての命あるものは生きることができないだろう。",
+  "th_title": "without を2語で言うと?",
+  "rule": {
+   "number": 60,
+   "title": "without を2語で言うと?",
+   "category": "時制・助動詞"
+  },
+  "q": "------- the sun and water, all living things would not survive."
+ },
+ {
+  "id": 2045,
+  "exp": "▶ if 節の「完全消滅」\n1文目 I didn't go to class yesterday から、「車を借りる」ことは妄想 (現実には起きなかった) だとわかります。過去の妄想には「仮定法過去完了」を使うので、“助動詞の過去形+have p.p.”を選びます。\n【補足】「言ってくれれば (借りられたのに)」と if 節を補うと意味が通る!\n\n和訳: 「昨日は車が故障したから授業に行ってないんだ」「僕のを借りればよかったのに。使ってなかったんだよ」",
+  "th_title": "if 節の「完全消滅」",
+  "rule": {
+   "number": 61,
+   "title": "if 節の「完全消滅」",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "“I didn't go to class yesterday because my car broke down.”\n“You ------- mine. I wasn't using it.”"
+ },
+ {
+  "id": 2046,
+  "exp": "▶ if 節の「完全消滅」\nThe team played well, but they ( ) better ～「チームはうまくやった。けどもっと ( )」という内容に合うのはⒶcould've done です。「うまくやった。でも (仮の話だけど) もっとうまくやれただろうに」ということです。\n【補足】if 節「完全消滅」は超重要なので、2題連続で採用。\n\n和訳: 「昨夜の試合はどう思った?」「チームはよくやったよ。でも最初の20分はもっと力を出せるはずだったよね」",
+  "th_title": "if 節の「完全消滅」",
+  "rule": {
+   "number": 62,
+   "title": "if 節の「完全消滅」",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "“What did you think of last night's game?”\n“The team played well, but they ------- better in the first twenty minutes.”"
+ },
+ {
+  "id": 2047,
+  "exp": "▶ いつの妄想なのか?\nI wish に注目です。when I was a student から「昔に対する妄想」なので、I wish s had p.p.「(過去において) ～だったらなあ」の形にします。Ⓓhad been studied は受動態なのでアウトです。\n\n和訳: 学生の頃に海外留学をしていたらなあ。",
+  "th_title": "いつの妄想なのか?",
+  "rule": {
+   "number": 63,
+   "title": "いつの妄想なのか?",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "I wish I ------- abroad when I was a student."
+ },
+ {
+  "id": 2048,
+  "exp": "▶ wish は仮定法を考える\nI wish に注目です。I wish s could 原形「今～できればなあ」のパターンです。I wish の後には「if 節内の形」がきます (だから必ずしも助動詞の過去形を必要としません) から、この could は純粋に「できる」という意味です。\n【補足】could の後に go home ～ holiday が省略。\n\n和訳: A：正月休みには帰省するの？　B：できるといいんだけどね。でも街に残って仕事しないといけないんだ。",
+  "th_title": "wish は仮定法を考える",
+  "rule": {
+   "number": 64,
+   "title": "wish は仮定法を考える",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "A: Are you going home to your family for the New Year holiday?\nB: I wish I -------. But I have to stay in the city and work."
+ },
+ {
+  "id": 2049,
+  "exp": "▶ I wish の同意表現\n選択肢の中で意味が通るのはⒷIf only だけです。If only は「～さえすればなあ」と説明されますが、If only = I wish と考えたほうが実践的です (使い方も I wish と同じだからです)。今回は I had left とあるので、過去への妄想となります。ちなみに、ⒸIt's time の後ろは過去形しかきません。\n【補足】If only = I wish\n\n和訳: 会社を10分早く出ていたらよかったのに。",
+  "th_title": "I wish の同意表現",
+  "rule": {
+   "number": 65,
+   "title": "I wish の同意表現",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "------- I had left the office ten minutes earlier!",
+  "c": [
+   "If not",
+   "If only",
+   "It's time",
+   "Only when"
+  ]
+ },
+ {
+  "id": 2050,
+  "exp": "▶ 「〜がなかったら」を表すには?\n主節 I would have failed から仮定法過去完了と判断します。If it had not been for ～「あのとき～がなかったら」の倒置 Had it not been for ～ のパターンです。\n【補足】慣用表現も倒置になる!\n\n和訳: あなたの助けがなかったら、私は自分の間違いを見落としていたでしょう。",
+  "th_title": "「〜がなかったら」を表すには?",
+  "rule": {
+   "number": 66,
+   "title": "「〜がなかったら」を表すには?",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "------- it not been for your help, I would have failed to see my mistake."
+ },
+ {
+  "id": 2051,
+  "exp": "▶ as if を見て何を考える?\nas if に注目です。as if ～「まるで～のように」という決まり文句です。as if ～ の中は、仮定法がよく使われるので、Ⓒwere が正解です。仮定法なので「(実際は違うのに) まるでプロジェクトマネージャーのように」という意味になります。\n\n和訳: ギンズバーグさんは、まるでプロジェクトマネージャーのように話す。",
+  "th_title": "as if を見て何を考える?",
+  "rule": {
+   "number": 67,
+   "title": "as if を見て何を考える?",
+   "category": "仮定法・不定詞・動名詞"
+  }
+ },
+ {
+  "id": 2052,
+  "exp": "▶ If I were you の同意表現\n本来は if I were in your shoes「もし私があなたの立場ならば」という決まり文句です。shoe は「クツ」➡「立場」となりました (もちろん辞書に載っています)。これがシンプルに In your shoes になったのが今回の形です (if なし仮定法の「副詞句」のパターンです)。\n【補足】in your shoes はアドバイスするときの定番表現。\n\n和訳: 僕だったら、そんなことはしないね。",
+  "th_title": "If I were you の同意表現",
+  "rule": {
+   "number": 68,
+   "title": "If I were you の同意表現",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "In your -------, I wouldn't do such a thing.\n= If I were you, I wouldn't do such a thing."
+ },
+ {
+  "id": 2053,
+  "th_title": "「〜がなかったら」を表すには?",
+  "rule": {
+   "number": 69,
+   "title": "「〜がなかったら」を表すには?",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n氷河時代がなかったら、恐竜は絶滅しなかったかもしれない。\nIf [　　　　　　　] the ice age, dinosaurs might not have died out.",
+  "tokens": [
+   "had",
+   "been",
+   "it",
+   "for",
+   "not"
+  ],
+  "ans": [
+   "it",
+   "had",
+   "not",
+   "been",
+   "for"
+  ],
+  "exp": "▶ 「〜がなかったら」を表すには?\n日本文の「氷河時代がなかったら」から、If it had not been for ～「(過去において) ～がなかったら」を作れば OK です。\n\n正解: it had not been for"
+ },
+ {
+  "id": 2054,
+  "th_title": "if なし仮定法のパターン",
+  "rule": {
+   "number": 70,
+   "title": "if なし仮定法のパターン",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n伯父の経済的な援助がなければ、ローラは大学を卒業できなかっただろう。\nLaura couldn't [　　　　　　　　　　　　　　　　].",
+  "tokens": [
+   "financial support",
+   "from",
+   "graduated",
+   "have",
+   "her uncle's",
+   "university",
+   "without"
+  ],
+  "ans": [
+   "have",
+   "graduated",
+   "from",
+   "university",
+   "without",
+   "her uncle's",
+   "financial support"
+  ],
+  "exp": "▶ if なし仮定法のパターン\n日本文から仮定法を考え、Laura couldn't ～ without ～ という形でまとめます。\n【補足】graduate from ～「～を卒業する」\n\n正解: have graduated from university without her uncle's financial support"
+ },
+ {
+  "id": 2351,
+  "b": "polaris2",
+  "ch": 2,
+  "ch_title": "仮定法・不定詞・動名詞",
+  "th_title": "have => had",
+  "v": [],
+  "q": "I wish I Ⓐ<u>have</u> time to talk, but I’m afraid I’m Ⓑ<u>too</u> busy today. Ⓒ<u>Would</u> you mind Ⓓ<u>coming</u> back tomorrow?",
+  "c": [
+   "have",
+   "too",
+   "Would",
+   "coming"
+  ],
+  "a": 0,
+  "fix": "had",
+  "exp": "▶ I wish は「妄想」を表す\nI wish に注目です。仮定法を考えますが、少なくとも I wish の後ろに現在形 (have) がくることはありえないので、一瞬でⒶが解答になるとわかります。文脈から「今、時間があればなあ」となるので、I wish s 過去形の形にします。\n\n和訳: お話しする時間があればいいんですが、残念ながら今日は忙しいんです。明日また来ていただけますか?",
+  "rule": {
+   "number": 71,
+   "title": "have => had",
+   "category": "仮定法・不定詞・動名詞"
+  }
+ },
+ {
+  "id": 2055,
+  "th_title": "start => started",
+  "rule": {
+   "number": 72,
+   "title": "start => started",
+   "category": "仮定法・不定詞・動名詞"
+  },
+  "q": "It is high time you Ⓐ<u>start</u> to prepare Ⓑ<u>for</u> your Ⓒ<u>qualifying</u> examination to get a job Ⓓ<u>in</u> a bank.",
+  "c": [
+   "start",
+   "for",
+   "qualifying",
+   "in"
+  ],
+  "a": 0,
+  "fix": "started",
+  "exp": "▶ It is time の後ろは?\nIt is high time に注目です。It is time s 過去形のパターンです。この熟語では、絶対に過去形しかきませんので、迷うことなく一瞬で解いてください。また、今回のように time の前に high「とっくに」や about「そろそろ」がつくことがあります (high と about の意味の違いまでは問われません)。\n\n和訳: 銀行に就職するなら、とっくに資格試験の準備を始めるべき頃だよ。"
+ }
+]
