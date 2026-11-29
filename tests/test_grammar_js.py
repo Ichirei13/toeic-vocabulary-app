@@ -1,8 +1,22 @@
 import re
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+import apply_grammar_patches as agp  # noqa: E402
+
+# まだ直していない旧データの ID（ダミー選択肢・整序の偽 4 択）。直したら tests/known_unrepaired_ids.json から消す。
+# 完全に直し終えたら、このファイルと関連の処理ごと消す。
+KNOWN_UNREPAIRED = set(json.loads((ROOT / "tests" / "known_unrepaired_ids.json").read_text(encoding="utf-8")))
+BASE_IDS = {
+    "sekai": set(range(1, 142)),
+    "kin": set(range(1001, 1161)),
+    "polaris2": set(range(2001, 2335)),
+    "toplevel": set(range(3001, 3349)),
+}
+ID_RANGE = {"sekai": (1, 999), "kin": (1001, 1999), "polaris2": (2001, 2999), "toplevel": (3001, 3999)}
 
 
 def test_grammar_js_structure():
@@ -13,63 +27,42 @@ def test_grammar_js_structure():
     assert m is not None, "Could not match RAW_GRAMMAR in grammar.js"
 
     data = json.loads(m.group(1))
-    assert len(data) == 983, f"Expected 983 questions, got {len(data)}"
+    assert len(data) >= 983, f"問題数が減っています: {len(data)}"
 
-    books = set()
     ids = set()
-    counts = {"sekai": 0, "kin": 0, "polaris2": 0, "toplevel": 0}
-
+    by_book = {"sekai": set(), "kin": set(), "polaris2": set(), "toplevel": set()}
     for item in data:
-        assert "id" in item
         assert item["id"] not in ids, f"Duplicate ID found: {item['id']}"
         ids.add(item["id"])
-
-        assert "b" in item
         b = item["b"]
-        books.add(b)
-        counts[b] += 1
+        by_book[b].add(item["id"])
+        lo, hi = ID_RANGE[b]
+        assert lo <= item["id"] <= hi, f"{b} ID out of range: {item['id']}"
 
-        assert "q" in item and len(item["q"]) > 5
-        if b == "toplevel":
-            assert len(item["c"]) == 4, f"Toplevel item {item['id']} must have exactly 4 choices"
-            assert "-------" in item["q"], f"Toplevel item {item['id']} must contain blank '-------'"
+    # 既存の ID（学習記録のキー）は 1 つも消えない
+    for b, base in BASE_IDS.items():
+        assert base <= by_book[b], f"{b} の既存 ID が欠けています: {sorted(base - by_book[b])[:5]}"
+
+    # 形式ごとの検査（旧データで未修復のものだけ除く）
+    invalid = {item["id"] for item in data if agp.validate_question(item)}
+    assert invalid <= KNOWN_UNREPAIRED, f"新しく不正になった問題: {sorted(invalid - KNOWN_UNREPAIRED)[:10]}"
+    assert KNOWN_UNREPAIRED <= invalid, \
+        f"直ったのに known_unrepaired_ids.json に残っている ID: {sorted(KNOWN_UNREPAIRED - invalid)[:10]}"
+
+    toplevel = [item for item in data if item["b"] == "toplevel"]
+    for item in toplevel:
+        if item.get("type", "choice") == "choice":
             assert len(item["exp"]) > 30, f"Toplevel item {item['id']} must have a meaningful explanation"
-        else:
-            assert len(item["c"]) in [3, 4, 5]
-        assert "a" in item and 0 <= item["a"] < len(item["c"])
-        assert "ch" in item and "ch_title" in item
-        assert "th_title" in item
-        assert "exp" in item
+            if item["id"] <= 3348:
+                assert len(item["c"]) == 4 and "-------" in item["q"]
+        # 否定の指示がある問題には見出しタグを付ける
+        if "不適当" in item["q"] or "不適切" in item["q"]:
+            assert item["q"].startswith("【不適当なものを選択】"), f"Negative prompt missing header tag: {item['q']}"
 
-        # Verify ID range by book
-        if b == "sekai":
-            assert 1 <= item["id"] <= 141, f"Sekai ID out of range: {item['id']}"
-        elif b == "kin":
-            assert 1001 <= item["id"] <= 1160, f"Kin ID out of range: {item['id']}"
-        elif b == "polaris2":
-            assert 2001 <= item["id"] <= 2334, f"Polaris2 ID out of range: {item['id']}"
-        elif b == "toplevel":
-            assert 3001 <= item["id"] <= 3348, f"Toplevel ID out of range: {item['id']}"
-
-        # Verify choices are sanitized (no newlines with Japanese instructions or OCR noise)
-        for choice in item["c"]:
-            assert isinstance(choice, str)
-            assert "\n" not in choice or not re.search(r"[\u3040-\u30ff\u4e00-\u9fff]|BY EAT|ERA EA|POSEN|PERS", choice), \
-                f"Choice contains unclean newline or noise in item {item['id']}: {repr(choice)}"
-
-        # Verify negative selection questions have clear tag
-        if b == "toplevel" and ("不適当" in item["q"] or "不適切" in item["q"]):
-            assert item["q"].startswith("【不適当なものを選択】"), \
-                f"Negative prompt missing header tag: {item['q']}"
-
-    assert books == {"sekai", "kin", "polaris2", "toplevel"}
-    assert counts["sekai"] == 141
-    assert counts["kin"] == 160
-    assert counts["polaris2"] == 334
-    assert counts["toplevel"] == 348
+    assert {item["b"] for item in data} == {"sekai", "kin", "polaris2", "toplevel"}
 
     # Ensure malformed toplevel items were discarded
-    toplevel_questions = [item["q"] for item in data if item["b"] == "toplevel"]
+    toplevel_questions = [item["q"] for item in toplevel]
     assert not any("下線部を修正せずに日本語の意味" in q for q in toplevel_questions), "Malformed cloze rewrite leaked"
     assert not any("[ ]Lthisbook" in q for q in toplevel_questions), "Malformed reordering question leaked"
 

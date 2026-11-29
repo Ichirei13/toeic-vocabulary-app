@@ -67,6 +67,24 @@ def test_apply_patches_replaces_adds_and_sorts():
     assert out[1]["c"] == ["x", "y"]
 
 
+def test_patch_on_existing_id_keeps_unlisted_fields():
+    raw = [base(id=7, c=["a", "b"], a=0, rule={"number": 1})]
+    out = agp.apply_patches(raw, [{"id": 7, "exp": "新しい解説"}])
+    assert out[0]["exp"] == "新しい解説" and out[0]["ch_title"] == "時制" and out[0]["rule"] == {"number": 1}
+
+
+def test_patch_to_order_drops_old_choice_fields():
+    raw = [base(id=7, c=["a b", "b a"], a=0, fix="x")]
+    out = agp.apply_patches(raw, [{"id": 7, "type": "order", "tokens": ["a", "b"], "ans": ["a", "b"]}])
+    assert "c" not in out[0] and "a" not in out[0] and "fix" not in out[0]
+    assert agp.validate_question(out[0]) == []
+
+
+def test_six_choices_allowed():
+    assert agp.validate_question(base(c=list("abcdef"), a=4)) == []
+    assert agp.validate_question(base(c=list("abcdefg"), a=4)) != []
+
+
 def test_apply_patches_rejects_duplicate_in_patch():
     with pytest.raises(SystemExit):
         agp.apply_patches([], [base(id=5, c=["a", "b"], a=0), base(id=5, c=["a", "b"], a=0)])

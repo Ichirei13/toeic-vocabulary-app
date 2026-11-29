@@ -2,13 +2,15 @@
 """文法問題データ（data/grammar.js の RAW_GRAMMAR）に、問題単位の修正パッチを当てる。
 
 パッチは tools/grammar_patches/*.json（問題オブジェクトの配列）。
-  - 同じ id が grammar.js にあれば丸ごと置き換え、無ければ追加する
+  - 同じ id が grammar.js にあれば、パッチのフィールドで上書きする（書いていないフィールドは元のまま。
+    type が order / input のときは元の c / a / fix を消す）。無ければ追加する（全フィールドが要る）
   - 当てた後の全問題を validate_question() で検査し、1 件でも不正なら書き込まず終了する
   - KIN_PHASES など RAW_GRAMMAR 以外の部分は一切変えない
 
 使い方:
   python3 tools/apply_grammar_patches.py            # 当てて書き込む
   python3 tools/apply_grammar_patches.py --check    # 書き込まず、検査だけ（パッチ当て後の内容）
+  python3 tools/apply_grammar_patches.py --strict   # パッチ以外の問題に不正が残っていても失敗にする（仕上げ用）
 """
 import json
 import re
@@ -54,13 +56,17 @@ def validate_question(q):
     typ = q.get("type", "choice")
     if typ == "choice":
         c = q.get("c")
-        if not (isinstance(c, list) and 2 <= len(c) <= 5):
-            errs.append(f"{tag}: 選択肢は 2〜5 件")
+        if not (isinstance(c, list) and 2 <= len(c) <= 6):
+            errs.append(f"{tag}: 選択肢は 2〜6 件")
         else:
             if not all(isinstance(x, str) and x.strip() for x in c):
                 errs.append(f"{tag}: 空の選択肢がある")
             if all(isinstance(x, str) and DUMMY_CHOICE.match(x) for x in c):
                 errs.append(f"{tag}: 選択肢がダミー（①〜④のみ）")
+            if len(c) >= 3 and all(isinstance(x, str) for x in c):
+                bags = {tuple(sorted(x.lower().replace("[", "").replace("]", "").split())) for x in c}
+                if len(bags) == 1 and len(next(iter(bags))) >= 3:
+                    errs.append(f"{tag}: 選択肢が同じ語の並べ替えだけ（整序問題の偽 4 択）")
             if any(isinstance(x, str) and re.search(r"BY EAT|ERA EA|POSEN|PERS|RECRUIT|無断複製", x) for x in c):
                 errs.append(f"{tag}: 選択肢に OCR のゴミが混ざっている")
             a = q.get("a")
@@ -118,14 +124,23 @@ def load_patches(patch_dir=PATCH_DIR):
 
 
 def apply_patches(raw, patches):
-    """id で置き換え・追加し、id 昇順にそろえて返す。"""
+    """id で上書き・追加し、id 昇順にそろえて返す。"""
     by_id = {q["id"]: q for q in raw}
     seen = set()
     for p in patches:
         if p["id"] in seen:
             raise SystemExit(f"パッチ内で ID {p['id']} が重複しています")
         seen.add(p["id"])
-        by_id[p["id"]] = p
+        if p["id"] in by_id:
+            merged = dict(by_id[p["id"]])
+            merged.update(p)
+            if merged.get("type", "choice") != "choice":
+                for k in ("c", "a", "fix"):
+                    if k not in p:
+                        merged.pop(k, None)
+            by_id[p["id"]] = merged
+        else:
+            by_id[p["id"]] = p
     return [by_id[i] for i in sorted(by_id)]
 
 
@@ -134,12 +149,16 @@ def main(argv):
     text, m, raw = load_grammar_js()
     patches = load_patches() if PATCH_DIR.exists() else []
     merged = apply_patches(raw, patches)
-    errors = [e for q in merged for e in validate_question(q)]
+    patched_ids = {p["id"] for p in patches}
+    errors = [e for q in merged if q["id"] in patched_ids or "--strict" in argv for e in validate_question(q)]
+    leftover = [e for q in merged if q["id"] not in patched_ids for e in validate_question(q)]
     if errors:
         print(f"不正な問題が {len(errors)} 件あります（書き込みません）:")
         for e in errors[:50]:
             print("  -", e)
         return 1
+    if leftover:
+        print(f"注意: パッチ対象外の問題に、まだ不正が {len(leftover)} 件残っています（--strict で失敗にできます）")
     print(f"パッチ {len(patches)} 件を当てた結果: {len(merged)} 問（元は {len(raw)} 問）")
     if check_only:
         return 0

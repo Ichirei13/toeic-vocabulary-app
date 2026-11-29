@@ -442,12 +442,15 @@ test('生成物: version 4、列の長さが揃い、座標は整数、kinds の
   assert.strictEqual(new Set(g.id).size, n, 'id は一意');
 });
 
-test('生成物: qids が RAW_GRAMMAR の全問と過不足なく一致', () => {
+test('生成物: qids が、グラフを作った時点の 983 問（元の ID）と過不足なく一致', () => {
   const { g, raw } = loadArtifact();
-  assert.strictEqual(raw.length, 983);
+  // 多形式化（2026-11-29〜）で RAW_GRAMMAR は 983 問より増える。追加分（ポラリス2: 2335 以降、トップレベル: 3349 以降）は
+  // Sub-project 4 でグラフを作り直すまで、グラフには入らない。作り直したら、この限定を外して全問と一致を確かめる
+  const original = id => (id >= 1 && id <= 141) || (id >= 1001 && id <= 1160) || (id >= 2001 && id <= 2334) || (id >= 3001 && id <= 3348);
+  assert.ok(raw.length >= 983);
   assert.strictEqual(g.qids.length, 983);
   assert.strictEqual(new Set(g.qids).size, 983);
-  assert.deepStrictEqual([...g.qids].sort((a, b) => a - b), Array.from(raw, q => q.id).sort((a, b) => a - b));
+  assert.deepStrictEqual([...g.qids].sort((a, b) => a - b), Array.from(raw, q => q.id).filter(original).sort((a, b) => a - b));
   const qk = g.kinds.indexOf('question');
   g.id.forEach((id, i) => {
     if (g.kind[i] === qk) assert.strictEqual(id, 'q:' + g.qid[i]);

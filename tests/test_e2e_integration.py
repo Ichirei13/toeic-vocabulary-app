@@ -7,6 +7,8 @@ import sys
 
 import pytest
 
+from test_grammar_js import KNOWN_UNREPAIRED  # noqa: E402
+
 TOEIC_DIR = ROOT
 GRAMMAR_JS = TOEIC_DIR / "data" / "grammar.js"
 INDEX_HTML = TOEIC_DIR / "index.html"
@@ -20,7 +22,7 @@ def test_grammar_js_node_and_python_parsing():
     m_raw = re.search(r"const RAW_GRAMMAR = (\[.*?\]);\s*\n\s*const KIN_PHASES", content, re.DOTALL)
     assert m_raw is not None, "Could not match RAW_GRAMMAR in grammar.js"
     raw_data = json.loads(m_raw.group(1))
-    assert len(raw_data) == 983, f"Expected exactly 983 questions, got {len(raw_data)}"
+    assert len(raw_data) >= 983, f"問題数が減っています: {len(raw_data)}"
 
     m_phases = re.search(r"const KIN_PHASES = (\[.*?\]);\s*$", content, re.DOTALL)
     assert m_phases is not None, "Could not match KIN_PHASES in grammar.js"
@@ -35,7 +37,7 @@ def test_grammar_js_node_and_python_parsing():
     """
     res = subprocess.run(["node", "-e", node_script], capture_output=True, text=True, check=True)
     parsed = json.loads(res.stdout)
-    assert parsed["count"] == 983
+    assert parsed["count"] == len(raw_data)
     assert parsed["phases"] == 7
 
 
@@ -49,17 +51,17 @@ def test_book_filtering_and_counts():
     polaris2 = [q for q in data if q["b"] == "polaris2"]
     toplevel = [q for q in data if q["b"] == "toplevel"]
 
-    assert len(sekai) == 141
-    assert len(kin) == 160
-    assert len(polaris2) == 334
-    assert len(toplevel) == 348
-    assert len(sekai) + len(kin) + len(polaris2) + len(toplevel) == 983
+    # 既存の ID（学習記録のキー）は残り、教材ごとの範囲を超えない。件数は増えてよい
+    assert len(sekai) == 141 and len(kin) == 160
+    assert len(polaris2) >= 334 and len(toplevel) >= 348
+    assert len(sekai) + len(kin) + len(polaris2) + len(toplevel) == len(data)
 
-    # Check ID ranges
     assert [q["id"] for q in sekai] == list(range(1, 142))
     assert [q["id"] for q in kin] == list(range(1001, 1161))
-    assert [q["id"] for q in polaris2] == list(range(2001, 2335))
-    assert [q["id"] for q in toplevel] == list(range(3001, 3349))
+    assert set(range(2001, 2335)) <= {q["id"] for q in polaris2}
+    assert set(range(3001, 3349)) <= {q["id"] for q in toplevel}
+    assert all(2001 <= q["id"] <= 2999 for q in polaris2)
+    assert all(3001 <= q["id"] <= 3999 for q in toplevel)
 
 
 def test_all_questions_valid_fields_and_choices():
@@ -86,20 +88,17 @@ def test_all_questions_valid_fields_and_choices():
         # Question prompt
         assert isinstance(item["q"], str) and len(item["q"].strip()) > 5
 
-        # Choices
-        choices = item["c"]
-        assert isinstance(choices, list)
-        assert len(choices) in [3, 4, 5], f"Unexpected choice count in ID {qid}: {len(choices)}"
-        for c in choices:
-            assert isinstance(c, str) and len(c.strip()) > 0
-            # Ensure no leaked multiline OCR noise or instructions
-            assert "\n" not in c or not re.search(r"[\u3040-\u30ff\u4e00-\u9fff]|BY EAT|ERA EA|POSEN|PERS", c)
-            assert not re.search(r"BY EAT|ERA EA|POSEN|PERS", c)
-
-        # Answer index
-        ans = item["a"]
-        assert isinstance(ans, int)
-        assert 0 <= ans < len(choices), f"Invalid answer index {ans} for ID {qid} with {len(choices)} choices"
+        # 形式ごとの中身（choice は 2〜6 択、order / input は tokens・ans）は tools/apply_grammar_patches.py の検査に任せる。
+        # 未修復の旧データは test_grammar_js.py が一覧で管理している
+        typ = item.get("type", "choice")
+        assert typ in ("choice", "order", "input")
+        if typ == "choice" and item["id"] not in KNOWN_UNREPAIRED:
+            choices = item["c"]
+            assert len(choices) in [2, 3, 4, 5, 6], f"Unexpected choice count in ID {qid}: {len(choices)}"
+            for c in choices:
+                assert isinstance(c, str) and len(c.strip()) > 0
+                assert not re.search(r"BY EAT|ERA EA|POSEN|PERS", c)
+            assert isinstance(item["a"], int) and 0 <= item["a"] < len(choices), f"Invalid answer index for ID {qid}"
 
         # Explanation
         assert isinstance(item["exp"], str)
@@ -192,8 +191,14 @@ def test_status_sync_id_mapping_compatibility():
     data = json.loads(m_raw.group(1))
 
     # Verify that every single question ID in grammar.js has an exact 1-to-1 match in English_study mapping
+    # 2335 以降（ポラリス2の追加分）と 3349 以降（トップレベルの追加分）は、Vault 側の対応表がまだ知らない。
+    # Sub-project 4（Vault 同期）で対応表に足したら、この除外を外す
+    from test_grammar_js import BASE_IDS
+    base = set().union(*BASE_IDS.values())
     for item in data:
         pid = item["id"]
+        if pid not in base:
+            continue
         assert pid in pid_to_qid, f"toeic_practice ID {pid} not found in sync_status mapping"
         qid = pid_to_qid[pid]
         assert qid_to_pid.get(qid) == pid, f"QID {qid} does not round-trip to PID {pid}"

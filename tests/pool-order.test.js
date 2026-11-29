@@ -8,6 +8,8 @@ const assert = require('assert');
 const { chromium } = require('playwright');
 
 const ROOT = path.resolve(__dirname, '..');
+// 文法の総問題数。データが増えても追従するよう data/grammar.js から数える
+const GRAMMAR_TOTAL = new Function(fs.readFileSync(path.join(ROOT, 'data', 'grammar.js'), 'utf8') + '; return RAW_GRAMMAR.length;')();
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json', '.webmanifest': 'application/json', '.png': 'image/png' };
 
 function startServer() {
@@ -82,7 +84,7 @@ const test = (name, fn) => tests.push([name, fn]);
 test('grammar_default_is_shuffle_and_settings_unchanged', () => withPage({}, async page => {
   await openGrammar(page);
   const ids = await grammarIds(page);
-  assert.strictEqual(ids.length, 983);
+  assert.strictEqual(ids.length, GRAMMAR_TOTAL);
   assert.ok(!isAscending(ids), '初期値はシャッフル');
   assert.strictEqual(await activeOrder(page), 'shuffle');
   const s = await settings(page);
@@ -94,7 +96,7 @@ test('grammar_book_order_sorts_by_id_and_persists', () => withPage({}, async pag
   await openGrammar(page);
   await chooseOrder(page, 'book');
   const ids = await grammarIds(page);
-  assert.strictEqual(ids.length, 983);
+  assert.strictEqual(ids.length, GRAMMAR_TOTAL);
   assert.ok(isAscending(ids), '教材順は ID の順');
   assert.deepStrictEqual(ids.slice(0, 2), [1, 2]); // 世界一 → 金 → ポラリス2 → トップレベル
   assert.strictEqual((await settings(page)).grammarOrder, 'book');
@@ -156,7 +158,7 @@ test('vocab_book_order_and_independent_from_grammar', () => withPage({}, async p
 test('shuffle_session_saved_by_previous_version_is_restored', () => withPage({
   // 前の版で保存した続き（並び順の項目なし）
   toeic_settings: JSON.stringify({ app: 'grammar', grammarBook: 'all', grammarChapter: [], grammarWeakFilter: 'all', grammarRule: null }),
-  toeic_session: JSON.stringify({ grammar: { sig: JSON.stringify([983, 'all', [], null, 'all']), pool: [3, 1, 2], index: 1, score: 1, answered: 1 } }),
+  toeic_session: JSON.stringify({ grammar: { sig: JSON.stringify([GRAMMAR_TOTAL, 'all', [], null, 'all']), pool: [3, 1, 2], index: 1, score: 1, answered: 1 } }),
 }, async page => {
   await dismissNudge(page);
   assert.deepStrictEqual(await grammarIds(page), [3, 1, 2]);
@@ -166,11 +168,11 @@ test('shuffle_session_saved_by_previous_version_is_restored', () => withPage({
 test('switching_order_drops_saved_session', () => withPage({
   toeic_settings: JSON.stringify({ app: 'grammar', grammarBook: 'all', grammarChapter: [], grammarWeakFilter: 'all', grammarRule: null, grammarOrder: 'book' }),
   // シャッフルで保存した続きは、教材順のときは使わない
-  toeic_session: JSON.stringify({ grammar: { sig: JSON.stringify([983, 'all', [], null, 'all']), pool: [3, 1, 2], index: 1, score: 1, answered: 1 } }),
+  toeic_session: JSON.stringify({ grammar: { sig: JSON.stringify([GRAMMAR_TOTAL, 'all', [], null, 'all']), pool: [3, 1, 2], index: 1, score: 1, answered: 1 } }),
 }, async page => {
   await dismissNudge(page);
   const ids = await grammarIds(page);
-  assert.strictEqual(ids.length, 983);
+  assert.strictEqual(ids.length, GRAMMAR_TOTAL);
   assert.ok(isAscending(ids));
 }));
 
