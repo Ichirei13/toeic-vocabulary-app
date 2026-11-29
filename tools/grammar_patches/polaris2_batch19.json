@@ -1,0 +1,192 @@
+[
+ {
+  "id": 2143,
+  "exp": "▶ How come は語順に注意\nHow come SV?「なぜ SV なの？」という表現です。SV という語順で、かつ be 動詞を使ったⒶが正解です (空所直後が形容詞 angry なので)。本来は How did it come that SV?「どのように that ～ がやってきたの？」で、そこから did it・that が省略されたので、How come SV? となりました。\n【補足】How come SV? の「意味」と「語順」に注意。\n\n和訳: どうしてその子どもは怒っているの？",
+  "th_title": "How come は語順に注意",
+  "rule": {
+   "number": 186,
+   "title": "How come は語順に注意",
+   "category": "関係詞・比較"
+  },
+  "q": "How come ------- angry?"
+ },
+ {
+  "id": 2144,
+  "exp": "▶ 頻度を聞く\n「週に何回髪を洗うの？」から、How often「どれくらいの頻度で」を選びます。how は単独では (1語で使われると)「手段・様子 (どのように)」を聞く表現になりますが、How+α の形では「程度 (どのくらい)」を表します。この英文の質問内容はともかく、How often は重要な表現です。\n\n和訳: 週に何回髪を洗うの？",
+  "th_title": "頻度を聞く",
+  "rule": {
+   "number": 187,
+   "title": "頻度を聞く",
+   "category": "関係詞・比較"
+  },
+  "q": "How ------- do you wash your hair in a week?"
+ },
+ {
+  "id": 2145,
+  "exp": "▶ 「あとどれくらい?」はどう表す?\nHow soon ?「あとどれくらい？」が適切です。直訳「どれくらい (How) すぐに (soon)」➡「あとどれくらいで」となりました。ちなみに、How soon の返答には、in ten minutes「10分後」のように「経過の in」を使うことが多いです。\n【補足】How soon? → in ～ はセットでチェック!\n\n和訳: 映画はあとどのくらいで始まる？　コーヒー飲む時間はあるかな？",
+  "th_title": "「あとどれくらい?」はどう表す?",
+  "rule": {
+   "number": 188,
+   "title": "「あとどれくらい?」はどう表す?",
+   "category": "関係詞・比較"
+  },
+  "q": "How ------- does the movie start? Do we have time for some coffee?",
+  "c": [
+   "fast",
+   "quickly",
+   "soon",
+   "time"
+  ]
+ },
+ {
+  "id": 2146,
+  "exp": "▶ 疑問詞の位置\n「何が問題だと思う？」となるはずですが、この疑問文には、たとえば「○○が問題だと思う」のように答えますね。つまり「Yes・No では答えられない」ので、文頭に疑問詞 What を置いて、その後に do you think を続けます。\n【補足】「Yes・No で答えない」→「文頭は疑問詞」\n\n和訳: 「何が問題だと思いますか？」と先生は聞いたが、誰も答えなかった。",
+  "th_title": "疑問詞の位置",
+  "rule": {
+   "number": 189,
+   "title": "疑問詞の位置",
+   "category": "関係詞・比較"
+  },
+  "q": "“------- the problem?” asked the teacher, but nobody answered."
+ },
+ {
+  "id": 2147,
+  "th_title": "How => What",
+  "rule": {
+   "number": 190,
+   "title": "How => What",
+   "category": "関係詞・比較"
+  },
+  "q": "Terry Ⓐ<u>said to</u> Mary, “Ⓑ<u>How</u> do you Ⓒ<u>think of</u> organ transplantation from Ⓓ<u>a brain-dead donor</u>?”",
+  "c": [
+   "said to",
+   "How",
+   "think of",
+   "a brain-dead donor"
+  ],
+  "a": 1,
+  "fix": "What",
+  "exp": "▶ 意見を聞くときは?\n「～についてどう思う？」と意見を聞くときは、What do you think of ～? を使うので、ⒷHow を What に直します。日本語「どう」につられて How にしないように注意が必要です。この表現は会話でもよく使います。\n\n和訳: テリーはメアリーに、「脳死のドナーからの臓器移植についてどう思う？」と言った。"
+ },
+ {
+  "id": 2148,
+  "th_title": "「昔の日本の様子」はどう表す?",
+  "rule": {
+   "number": 191,
+   "title": "「昔の日本の様子」はどう表す?",
+   "category": "関係詞・比較"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\nその映画は昔の日本の様子を見せてくれる。ただし1語不要な語がある。\nThe film [　　　　　　　　　　　　　　].",
+  "tokens": [
+   "be",
+   "how",
+   "Japan",
+   "like",
+   "shows",
+   "to",
+   "used",
+   "what"
+  ],
+  "ans": [
+   "shows",
+   "what",
+   "Japan",
+   "used",
+   "to",
+   "be",
+   "like"
+  ],
+  "exp": "▶ 「昔の日本の様子」はどう表す?\nWhat is S like?「S ってどんな感じ？」を使います。今回は「間接疑問文」なので what S is like の語順で、さらに is ➡ used to be とすると、what S used to be like「S の昔の様子」となります。不要語は how です。\n\n正解: shows what Japan used to be like"
+ },
+ {
+  "id": 2374,
+  "b": "polaris2",
+  "ch": 4,
+  "ch_title": "関係詞・比較",
+  "th_title": "What is it like to ～? の応用",
+  "v": [],
+  "type": "order",
+  "q": "[　]内の語を並べ替えなさい。（和訳: 月の上を歩くのはどんな感じなんだろうか。）\nI wonder [　　　　　　　　] to walk on the moon.",
+  "tokens": [
+   "be",
+   "it",
+   "like",
+   "what",
+   "would"
+  ],
+  "ans": [
+   "what",
+   "it",
+   "would",
+   "be",
+   "like"
+  ],
+  "exp": "▶ What is it like to ～? の応用\nWhat is it like to ～?「～するってどんな感じ？」を利用しますが、「間接疑問文」なので what it is like to ～ の語順で、さらに is ➡ would be とすれば OK です (「月の上を歩くこと」はありえないので仮定法を表す would が使われています)。\n【補足】和訳を見て英作文できるようにしておこう。\n\n正解: what it would be like",
+  "rule": {
+   "number": 192,
+   "title": "What is it like to ～? の応用",
+   "category": "関係詞・比較"
+  }
+ },
+ {
+  "id": 2149,
+  "th_title": "who をどこに置く?",
+  "rule": {
+   "number": 193,
+   "title": "who をどこに置く?",
+   "category": "関係詞・比較"
+  },
+  "type": "order",
+  "q": "日本語の意味になるように、語句を並べ替えなさい。\n誰が、投票してくれると思いますか。\n[　　　　　　　　　　　　　] for you?",
+  "tokens": [
+   "you",
+   "do",
+   "will",
+   "vote",
+   "think",
+   "who"
+  ],
+  "ans": [
+   "who",
+   "do",
+   "you",
+   "think",
+   "will",
+   "vote"
+  ],
+  "exp": "▶ who をどこに置く?\n日本文「誰が～と思いますか」には、たとえば「彼がすると思う」のように答えますね。つまり「Yes・No では答えられない」ので、文頭に疑問詞を置きます。vote for ～「～に投票する」の for は、「気持ちが向かって」➡「賛成して」という意味です。\n\n正解: who do you think will vote"
+ },
+ {
+  "id": 2375,
+  "b": "polaris2",
+  "ch": 4,
+  "ch_title": "関係詞・比較",
+  "th_title": "疑問詞を強調する",
+  "v": [],
+  "type": "order",
+  "q": "[　]内の語を並べ替えなさい。（和訳: そんなに暗い部屋でいったい何をしていたの？）\n[　　　　　　　　　　] doing in such a dark room?",
+  "tokens": [
+   "have",
+   "on",
+   "what",
+   "you",
+   "earth",
+   "been"
+  ],
+  "ans": [
+   "what",
+   "on",
+   "earth",
+   "have",
+   "you",
+   "been"
+  ],
+  "exp": "▶ 疑問詞を強調する\n“疑問詞 on earth ～?”の形です。疑問詞の直後に on earth や in the world を置いて疑問詞を強調することができます。これ自体は単なる強調なので、「地球・世界」などの意味は一切なく「いったい全体」などと訳します。\n【補足】疑問詞直後の on earth は「いったい全体」\n\n正解: what on earth have you been",
+  "rule": {
+   "number": 194,
+   "title": "疑問詞を強調する",
+   "category": "関係詞・比較"
+  }
+ }
+]
