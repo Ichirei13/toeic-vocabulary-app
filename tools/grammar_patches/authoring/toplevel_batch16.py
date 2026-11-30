@@ -1,0 +1,330 @@
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from toplevel_common import TL_CHOICE, TL_INPUT, TL_ORDER, write_tl
+
+# 第 16 講 比較⑵（紙面 p.254〜273・解答 p.421〜424・復習テスト解答 p.451）
+# ■復習テスト (1)〜(8) は入試問題演習の再掲。(2) だけは既存 ID 3244 として収録済みのため、
+# 記録のキーを守って残し、dup で 3229 の再掲と印を付ける。ほかは登録しない。
+ORDER_JP = "日本文に合うように，[ ]内の語句を並べかえて正しい英文を完成させなさい。"
+ERROR_Q = "次の英文の下線部Ⓐ〜Ⓓのうち，文法的に誤っているものを選びなさい。\n"
+VERY_BEST_Q = "This is the ------- best book I've ever read."
+VERY_BEST_C = ["far", "most", "much", "very"]
+VERY_BEST_BODY = (
+    "最上級を強調するときは <the very 最上級>（まさに一番の）か <much[by far] the 最上級> の形を使います。"
+    "the と best の間に入れられるのは very なので (D) very が正解です。(A) far・(C) much は by far the best / much the best のように the の前に置き、"
+    "(B) most は best（good の最上級）と重ねて使えません。"
+)
+
+items = [
+    # ポイント【1】いろいろな比較級 — ■入試問題演習 1
+    TL_CHOICE(
+        None, 16, 1, 1,
+        ERROR_Q + "I often make noodles when I Ⓐ<u>am home</u> Ⓑ<u>on weekends</u>. The only problem is that my wife likes them Ⓒ<u>more soft</u> than I Ⓓ<u>would prefer</u>.",
+        ["am home", "on weekends", "more soft", "would prefer"], 3,
+        "1 音節の形容詞の比較級は -er（soft → softer）",
+        "soft のような 1 音節の短い形容詞は、more を付けずに語尾に -er を付けて比較級にします。than と組み合わせるので、(C) more soft を softer に直します。(A) am home（家にいる。home は副詞）、(B) on weekends（週末に）、(D) would prefer（〜の方を好む）はいずれも正しい形です。",
+        "週末家にいるとき，よくラーメンを作る。ただ問題なのは，妻は，私の好みよりもっと柔らかいのが好きだということだ。",
+        badge="誤り箇所選択",
+        fix="softer",
+    ),
+    TL_CHOICE(
+        "toplevel_ch16_02", 16, 2, 1,
+        "You are ------- to gain weight in summer than in winter because you tend to lose your appetite when it is hot.",
+        ["less likely", "less unlikely", "very likely", "very unlikely"], 1,
+        "less は not、than は「<」— less likely「〜しにくい」",
+        "後ろに than in winter があるので比較級が必要で、(C)(D) の very は比較級を作れません。less 〜 than は「…ほど〜でない」という否定の比較で、暑いと食欲がなくなるのだから「夏は冬より体重が増えにくい」となり、(A) less likely が正解です。(B) less unlikely は「冬より増えにくくない」＝「増えやすい」となり、理由の部分と矛盾します。",
+        "暑いときには食欲がなくなりがちなので，冬よりも夏の方が体重が増えにくい。",
+    ),
+    # ■入試問題演習 2
+    TL_CHOICE(
+        "toplevel_ch16_03", 16, 3, 1,
+        "Scientists have discovered a much ------- method to produce fuel from corn.",
+        ["easier", "easiest", "easy", "more easily"], 1,
+        "比較級を強調する much ＋ 比較級（easier）",
+        "much は比較級を強調して「ずっと〜」を表すので、直後には比較級が入ります。名詞 method を修飾する形容詞の比較級 (A) easier が正解です（比べる相手 than before などは省略）。(C) easy の原級は much で強調できず、(B) easiest は最上級で a much とは合わず、(D) more easily は副詞なので名詞を修飾できません。",
+        "科学者たちは，トウモロコシから燃料を作り出すずっと簡単な方法を発見した。",
+    ),
+    TL_CHOICE(
+        "toplevel_ch16_04", 16, 4, 1,
+        VERY_BEST_Q, VERY_BEST_C, 4,
+        "最上級の強調 <the very 最上級>",
+        VERY_BEST_BODY,
+        "これは私が今までに読んだ本の中でずば抜けて一番よい本です。",
+    ),
+    TL_CHOICE(
+        "toplevel_ch16_05", 16, 5, 1,
+        "I can't speak German, ------- write it.",
+        ["no less", "little less", "much less", "more less"], 3,
+        "否定文 ＋ much less 〜「まして〜ない」",
+        "前半が否定文（can't speak German）で、「話せない、ましてや書けない」と、より程度の高いことを否定するときは <否定文, much[still] less 〜> を使います。よって (C) much less が正解です。(A) no less は「〜にほかならない」、(B) little less・(D) more less はこの意味で使いません。",
+        "私はドイツ語が話せないし，書くこともできない。",
+    ),
+    TL_CHOICE(
+        "toplevel_ch16_06", 16, 6, 1,
+        "The gift itself is ------- less important than the heart of the presenter.",
+        ["more", "near", "such", "far"], 4,
+        "比較級の強調 far ＋ less important",
+        "less important（それほど重要でない）は比較級なので、強調するには much / far / even / still などを前に置きます。選択肢の中で比較級を強調できるのは (D) far（はるかに）です。(A) more は比較級と重ねられず、(B) near・(C) such は比較級を強調しません。",
+        "贈り物そのものよりも，贈る人の気持ちのほうがはるかに重要だ。",
+        note="直訳は「贈り物そのものは，贈る人の気持ちよりもずっと重要ではない」。",
+    ),
+    TL_CHOICE(
+        "toplevel_ch16_07", 16, 7, 1,
+        "The great difference between North and South became ------- greater.",
+        ["even", "less", "more", "most"], 1,
+        "比較級の強調 even ＋ greater「さらに一層」",
+        "greater は比較級なので、強調する語として (A) even（さらに・一層）が入ります。主語の difference 自体がすでに great（大きい）なので、「より一層大きくなった」と強調する even が自然です。(B) less・(C) more は比較級と重ねて使えず、(D) most は最上級を作る語です。",
+        "南北間の大きな格差が，より一層大きくなった。",
+    ),
+    TL_CHOICE(
+        None, 16, 8, 1,
+        "次の英文の下線部Ⓐ〜Ⓓのうち，誤っているものを選びなさい。誤りがない場合はⒺを選びなさい。\nThere were Ⓐ<u>much more people</u> than I Ⓑ<u>had expected</u> Ⓒ<u>standing</u> Ⓓ<u>in a long line</u> around the theater to buy an advance ticket.",
+        ["much more people", "had expected", "standing", "in a long line", "誤りなし"], 1,
+        "数えられる名詞の比較級の強調は many more ＋ 複数名詞",
+        "more people（より多くの人々）の more は many の比較級なので、強調するときは much ではなく many を使って many more people とします（数えられない名詞なら much more water）。よって (A) が誤りで、many more people に訂正します。(B) had expected は過去の時点より前の予想を表す過去完了、(C) standing は people を修飾する現在分詞、(D) in a long line は「長い列になって」で、いずれも正しい形です。",
+        "劇場の周りには，思っていたよりもずっと多くの人が前売り券を買おうと長い列を作っていた。",
+        badge="誤り箇所選択",
+        fix="many more people",
+    ),
+    # ■入試問題演習 3
+    TL_CHOICE(
+        "toplevel_ch16_09", 16, 9, 1,
+        "This car is superior ------- design to other cars.",
+        ["than", "to", "as", "in"], 4,
+        "ラテン比較級 <be superior to 〜>（than ではなく to）＋ in 〜「〜の点で」",
+        "superior（より優れている）はラテン語由来の比較級で、比べる相手は than ではなく to で表します（superior to other cars）。その to は空所の後ろにすでにあるので、空所には「〜の点で」を表す (D) in が入り、superior in design to other cars「デザインの点で他の車より優れている」となります。(A) than はラテン比較級と使わず、(B) to は 2 つ目になり、(C) as は意味が通りません。",
+        "この車は他の車よりデザインがいい。",
+    ),
+    TL_INPUT(
+        None, 16, 10, 1,
+        "次の 2 文がほぼ同じ意味になるように，空所に適当な 1 語を入れなさい。\nHe is two years older than I.\n＝ He is two years ------- to me.",
+        "senior",
+        "ラテン比較級 <be senior to 〜>「〜より年上だ」",
+        "older than と同じ「〜より年上だ」を、比べる相手を to で表すラテン比較級で言い換えると <be senior to 〜> になります。差を表す two years は senior の前に置きます。反対の「年下だ」は be junior to 〜 です。",
+        "彼は私より 2 歳年上だ。",
+        prompt="1語を入力",
+    ),
+    TL_CHOICE(
+        "toplevel_ch16_11", 16, 11, 1,
+        "I prefer going to the gym ------- watching TV at home.",
+        ["with", "at", "to", "from"], 3,
+        "<prefer A to B>「B より A を好む」",
+        "prefer はラテン比較級と同じく、比べる相手を to で表し <prefer A to B>（B より A の方を好む）となります。A が going to the gym、B が watching TV at home なので (C) to が正解です。(A) with・(B) at・(D) from はこの形では使いません。",
+        "家でテレビを見るよりもジムに行く方が好きです。",
+    ),
+    TL_CHOICE(
+        "toplevel_ch16_12", 16, 12, 1,
+        "On the weekend I prefer to watch TV at home rather than ------- to crowded shops.",
+        ["went", "goes", "to go", "gone"], 3,
+        "<prefer to do rather than (to) do>「〜するよりむしろ…する方を好む」",
+        "prefer の後に不定詞（to watch）がくるときは、比べる相手を to ではなく rather than で表し、<prefer to A rather than (to) B> の形にします。rather than の後は前の to watch と形をそろえて不定詞にするので (C) to go が正解です（to を省いた原形 go も可）。(A) went・(B) goes・(D) gone は形がそろいません。",
+        "週末には，混み合った店に行くより家でテレビを見るほうが好きだ。",
+    ),
+    TL_CHOICE(
+        "toplevel_ch16_13", 16, 13, 1,
+        "------- to her departure, Joyce checked over her luggage many times.",
+        ["Next", "Due", "Tune", "Prior"], 4,
+        "ラテン比較級 <prior to 〜>「〜より前に」",
+        "prior（より前の）はラテン比較級で、<prior to 〜>（〜より前に）＝ before 〜 として使います。prior to her departure で「出発の前に」となるので (D) Prior が正解です。(A) Next to は「〜の隣に」、(B) Due to は「〜が原因で」で意味が合わず、(C) Tune はこの形を作りません。",
+        "出発する前に，ジョイスは何回も荷物を確認した。",
+    ),
+    # ポイント【2】the ＋比較級 — ■入試問題演習 1
+    TL_INPUT(
+        None, 16, 14, 2,
+        "与えられた語句を用いて，9語の英文にしなさい。\n「2人の男のうち，背の高いほうが先に出て行った。」\n[ taller / went out first ]",
+        "The taller of the two men went out first.",
+        "<the 比較級 of the two>「2 つのうちで〜な方」",
+        "2 つ（2 人）のうちで比べて「〜な方」というときは、比較級に the を付けて <the 比較級 of the two 〜> とします。特定の 1 人に決まるので the が必要です。The taller of the two men を主語にして went out first を続けます。",
+        "2 人の男のうち，背の高いほうが先に出て行った。",
+        prompt="9語の英文を入力",
+    ),
+    TL_CHOICE(
+        None, 16, 15, 2,
+        "When we are told not to come, we become ------- eager to go.",
+        ["too far", "all the more", "too much", "to the utmost", "instead of it"], 2,
+        "<all the 比較級 for[because] 〜>「〜だからなおさら」",
+        "<all the 比較級> は「（その分）ますます・なおさら〜」を表し、the は「その分だけ」という意味の副詞です。ここでは理由が When we are told not to come（来ないでと言われると）で示され、「なおさら行きたくなる」となるので (B) all the more が正解です。(A) too far・(C) too much・(D) to the utmost・(E) instead of it は eager to go とこの意味でつながりません。",
+        "来ないでと言われると，その分だけなおさら行きたくなる。",
+    ),
+    TL_ORDER(
+        None, 16, 16, 2,
+        "[ ]内の語句を並べかえて正しい英文を完成させなさい。",
+        None,
+        "She [ ------- ].",
+        ["in hospital", "none the better", "she is", "a month", "but", "for it", "spent"],
+        ["spent", "a month", "in hospital", "but", "she is", "none the better", "for it"],
+        "<none the 比較級 for 〜>「〜だからといって少しも…ない」",
+        "前半は She spent a month in hospital（1 か月入院した）。後半は <none the 比較級 for 〜>（〜だからといって少しも…ない）を使い、she is none the better for it（入院したからといって少しもよくならない）とします。the は「その分だけ」、none はそれを否定して「その分だけ〜ということは全くない」となります。",
+        "彼女は 1 ヶ月入院したが，だからといってよくはならなかった。",
+    ),
+    TL_CHOICE(
+        "toplevel_ch16_17", 16, 17, 2,
+        "The more I knew him, the ------- I liked him.\n「知れば知るほど，彼が嫌いになった。」",
+        ["more", "most", "less", "least"], 3,
+        "<The 比較級 sv, the 比較級 SV> ＋ less「（好きの度合いが）減る」",
+        "<The 比較級 sv, the 比較級 SV>（〜すればするほど…）の形です。「嫌いになった」は「好きな度合いが少なくなった」と考え、like の程度を下げる比較級 less を使って the less I liked him とするので (C) less が正解です。(A) more では「好きになった」と逆の意味になり、(B) most・(D) least は最上級なので、この構文では使えません。",
+        "知れば知るほど，彼が嫌いになった。",
+    ),
+    TL_ORDER(
+        None, 16, 18, 2,
+        ORDER_JP,
+        "「年を取れば取るほど，十分に眠れなくなる。」",
+        "The older you get, [ ------- ] get enough sleep.",
+        ["difficult", "becomes", "more", "to", "it", "the"],
+        ["the", "more", "difficult", "it", "becomes", "to"],
+        "<The 比較級 sv, the 比較級 SV> ＋ 形式主語 it",
+        "後半は it becomes difficult to get enough sleep（十分に眠るのが難しくなる。it は形式主語で to 以下が真主語）が元の文です。<the 比較級 SV> にするため、比較級 more difficult を the と一緒に節の先頭に出して the more difficult it becomes to get enough sleep とします。",
+        "年を取れば取るほど，十分に眠れなくなる。",
+    ),
+    TL_ORDER(
+        None, 16, 19, 2,
+        ORDER_JP + "（1語不要）",
+        "「仕事は先延ばしにするほどやりたくなくなるものだ。」",
+        "The longer you put off your work, [ ------- ].",
+        ["it", "will", "to", "the", "inclined", "you", "not", "less", "be", "do"],
+        ["the", "less", "inclined", "you", "will", "be", "to", "do", "it"],
+        "<the less inclined S will be to do>「〜する気がますますなくなる」",
+        "後半の元の文は you will be less inclined to do it（それをする気が少なくなる）で、be inclined to do は「〜したい気がする」。<the 比較級 SV> にするため the less inclined を節の先頭に出して the less inclined you will be to do it とします。less がすでに否定の意味を持つので not が不要です。",
+        "仕事は先延ばしにするほどやりたくなくなるものだ。",
+    ),
+    # ポイント【3】no 比較級 than 〜 — ■入試問題演習 1
+    TL_INPUT(
+        None, 16, 20, 3,
+        "次の 2 文がほぼ同じ意味になるように，空所に適当な 1 語を入れなさい。\nIn winter, it is no less cold in Japan than in Scandinavian countries.\n＝ In winter, it is ------- cold in Japan as in Scandinavian countries.",
+        "as",
+        "<no less 〜 than ...> ＝ <as 〜 as ...>「…と同じくらい〜」",
+        "<no 比較級 than> は「差がゼロ」を表し、no less cold than 〜 は「〜より寒さが少ないということは全くない」＝「〜と同じくらい寒い」になります。これを原級で言い換えると as cold as 〜 なので、空所には as が入ります。",
+        "冬は，スカンジナビアの国々と同様に，日本もかなり寒い。",
+        prompt="1語を入力",
+    ),
+    TL_CHOICE(
+        "toplevel_ch16_21", 16, 21, 3,
+        "Your idea is ------- than mine. In fact it is slightly better.",
+        ["greater", "no better", "no worse", "worse"], 3,
+        "<no worse than 〜>「〜と同じくらい良い（劣ってはいない）」",
+        "<no 比較級 than> は「差がゼロ」＋「比較級と反対の意味」を強調します。no worse than mine は「僕のより悪いということは全くない」＝「僕のと同じくらい良い」で、後ろの In fact it is slightly better（実は少し優れている）とつながるので (C) no worse が正解です。(B) no better は「同じくらい悪い」となり後の文と合わず、(A) greater・(D) worse は後の文と矛盾します。",
+        "君のアイディアは僕のと同じくらい素晴らしい。実際，僕のより少しばかり優れている。",
+    ),
+    TL_CHOICE(
+        "toplevel_ch16_22", 16, 22, 3,
+        "There were ------- two dogs in each cage.",
+        ["any more than", "the less than", "no more than", "less not than"], 3,
+        "<no more than 数字>「たった〜（only）」",
+        "<no more than 数字> は「〜より多いということは全くない」から「たった〜しか」（＝ only）を表すので、(C) no more than が正解です。反対に no less than は「〜も（多くの）」（＝ as many as）を表します。(A) any more than は否定文で使い、(B) the less than・(D) less not than は英語として成り立ちません。",
+        "どの檻にも 2 匹しか犬がいない。",
+    ),
+    TL_CHOICE(
+        "toplevel_ch16_23", 16, 23, 3,
+        "The recent research has shown that between 1997 and 2000, the typical large company formed ------- fewer than 177 joint ventures with other companies. This development has led to growth in global trade and business.",
+        ["less", "no", "more", "bit"], 2,
+        "<no fewer than 数字>「〜も（多くの）」（＝ as many as）",
+        "<no fewer than 数字> は「〜より少ないということは全くない」から「〜も（多くの）」（＝ as many as）を表し、数の多さを強調します。177 件もの共同事業がその後の国際的な貿易の発展につながったという流れに合うので (B) no が正解です。(A) less・(C) more は fewer と重ねて使えず、(D) bit は a bit の形でないと使えません。",
+        "最近の調査では，1997 年から 2000 年までに代表的な大企業が他社と 177 件もの共同事業を行った。こうした展開は国際的な貿易とビジネスの発展につながっている。",
+    ),
+    TL_CHOICE(
+        None, 16, 24, 3,
+        "下線部を和訳した文として最も適切なものを選びなさい。\nAnd if rational examination revealed that we had been unfairly treated by the community, <u>philosophers recommended that we be no more bothered by the judgement than we would be if we had been approached by a confused person bent on proving that two and two amounted to five</u>.",
+        [
+            "2 足す 2 が 5 になることを証明しようと躍起になっている支離滅裂な人間が近づいてきた場合と全く同様に，その判断に対して思い悩む必要などないのだ，と哲学者たちは提唱した。",
+            "2 足す 2 が 5 になることを証明しようとする混乱した人に近づかれた場合よりも，その判断にもっと思い悩むべきだ，と哲学者たちは提唱した。",
+            "その判断に少しは悩むべきだが，2 足す 2 が 5 になることを証明しようとする人に近づかれたときほどではない，と哲学者たちは提唱した。",
+            "2 足す 2 が 5 になることを証明しようとする人に近づかれたら，もうその判断に悩まされることはないだろう，と哲学者たちは提唱した。",
+        ], 1,
+        "<no more 〜 than ...>「…と同様に〜でない」（クジラの構文）",
+        "be no more bothered by the judgement than we would be if ... は <A is no more B than C is (B)>（C が B でないのと同様に A も B でない）の形です。than 以下には「2 足す 2 が 5 だと証明しようと躍起になっている人に近づかれたら」という、明らかに思い悩む必要のない場面が置かれ、「それと同様にその判断に思い悩む必要は全くない」となるので (A) が正解です。recommend that S (should) 原形 の be にも注意。(B) は no more を「もっと」と読み、(C) は「ほどではない」と程度の差に読み違え、(D) は no more を「もう〜ない」と取り違えています。",
+        "そして，もし合理的に説明していくことで，わたしたちが社会から不当に扱われているということが判明したら，我々はその判断に対して思い悩む必要など全くないのだ。ちょうどそれは，2 足す 2 が 5 になることを証明しようと躍起になっている，支離滅裂な人間が近づいてきた場合と全く同様に，思い悩む必要などないのだ，と哲学者たちは提唱した。",
+        badge="英文和訳",
+        note="bent on 〜 は「〜に熱中している」。",
+    ),
+    # 【補足：自習用】最上級 — ■入試問題演習 1
+    TL_CHOICE(
+        "toplevel_ch16_25", 16, 25, 3,
+        "Diamonds are ------- all substances; they can be cut only by other diamonds.",
+        ["the hardest of", "more than hard", "harder of", "hardest"], 1,
+        "<the 最上級 of all 〜>「すべての〜の中で最も…」",
+        "all substances（すべての物質）の中で比べて一番であることを表すので、<the 最上級 of 複数名詞> の形で the hardest of all substances とする (A) が正解です。(D) hardest は the と of が欠け、(C) harder of は比較級なので「すべての中で」とは合わず、(B) more than hard は形が誤りです。",
+        "ダイヤモンドはあらゆる物質の中でもっとも堅い。だからダイヤモンドはダイヤモンドでしか切れない。",
+    ),
+    TL_CHOICE(
+        "toplevel_ch16_26", 16, 26, 3,
+        "This watch is the ------- expensive of all.",
+        ["best", "highest", "last", "least"], 4,
+        "<the least 原級>「最も〜でない」（little - less - least）",
+        "least は little の最上級で、<the least 原級> は「最も〜でない」という否定の最上級です。the least expensive of all で「すべての中で一番高くない」＝「一番安い」となるので (D) least が正解です。(A) best・(B) highest は expensive と重ねて使えず、(C) last は「最後の」で意味が合いません。",
+        "この時計が全ての中で一番安い。",
+    ),
+    TL_CHOICE(
+        "toplevel_ch16_27", 16, 27, 3,
+        "A: This is the second ------- building in our city.\nB: Where's the tallest building located?",
+        ["as tall", "much taller", "taller", "tallest"], 4,
+        "<the second 最上級>「2 番目に〜な」",
+        "「2 番目に〜な」は <the second 最上級> で表すので、the second tallest building「2 番目に高い建物」となる (D) tallest が正解です。B が「一番高い建物はどこ？」と聞き返していることからも、A が 2 番目の建物の話をしているとわかります。(A) as tall・(B) much taller・(C) taller は the second と組み合わせられません。",
+        "A：これはこの町で二番目に高い建物です。\nB：一番高い建物はどこにあるの？",
+    ),
+    TL_CHOICE(
+        None, 16, 28, 3,
+        ERROR_Q + "Tokyo, Ⓐ<u>which is</u> one of the biggest Ⓑ<u>city</u> in the world, is Ⓒ<u>larger</u> than any other Ⓓ<u>city</u> in Japan.",
+        ["which is", "city", "larger", "city"], 2,
+        "<one of the 最上級 ＋ 複数名詞>（cities）",
+        "<one of the 最上級> の後ろの名詞は「〜のうちの 1 つ」なので必ず複数形にします。よって (B) city が誤りで、cities に訂正します。後半の <比較級 than any other 単数名詞>（他のどの〜よりも）は any other の後が単数形なので、(D) city は正しい形です。(A) which is は非制限用法の関係代名詞、(C) larger は than と組み合わせる比較級で正しい形です。",
+        "東京は，世界の大都市のひとつで，日本のどの都市よりも大きい。",
+        badge="誤り箇所選択",
+        fix="cities",
+    ),
+    # ■入試問題演習 2
+    TL_CHOICE(
+        None, 16, 29, 3,
+        "次の英文の訳として最も適当なものを選びなさい。\nNothing is more important than honesty.",
+        ["正直者はばかをみる。", "正直であることほど大切なものはない。", "正直すぎるにも程がある。", "正直者は出世する。"], 2,
+        "<Nothing is 比較級 than A>「A ほど〜なものはない」（最上級の書き換え）",
+        "<Nothing is 比較級 than A> は「A より〜なものは何もない」＝「A ほど〜なものはない」で、意味の上では最上級（A が一番〜だ）を表します。than honesty（正直さより）と合わせて「正直であることほど大切なものはない」となる (B) が正解です。(A)(C)(D) はいずれも英文に無い内容です。",
+        "正直であることほど大切なものはない。",
+        badge="英文和訳",
+    ),
+    TL_ORDER(
+        None, 16, 30, 3,
+        ORDER_JP,
+        "「英語の本を読むことほど面白いことはない。」",
+        "[ ------- ] English books.",
+        ["nothing", "reading", "than", "is", "interesting", "more"],
+        ["Nothing", "is", "more", "interesting", "than", "reading"],
+        "<Nothing is 比較級 than A>「A ほど〜なものはない」",
+        "「〜ほど面白いことはない」は Nothing を主語にした <Nothing is 比較級 than A> で表し、Nothing is more interesting than reading English books とします。than の後は動名詞 reading で「読むこと」です。",
+        "英語の本を読むことほど面白いことはない。",
+    ),
+    TL_ORDER(
+        None, 16, 31, 3,
+        ORDER_JP,
+        "「子供達が心身ともに成長するのを見ることほど，素晴らしいことはありません。」",
+        "[ ------- ] in mind and body.",
+        ["exciting", "is", "children", "more", "grow", "seeing", "nothing", "than"],
+        ["Nothing", "is", "more", "exciting", "than", "seeing", "children", "grow"],
+        "<Nothing is 比較級 than A> ＋ 知覚動詞 <see O 原形>",
+        "「素晴らしいことはありません」から Nothing を主語にして Nothing is more exciting than 〜 とします。than の後には「子供達が成長するのを見ること」を、知覚動詞の <see O 原形>（O が〜するのを見る）を動名詞にした seeing children grow で置きます。",
+        "子供達が心身ともに成長するのを見ることほど，素晴らしいことはありません。",
+    ),
+    TL_ORDER(
+        None, 16, 32, 3,
+        ORDER_JP,
+        "「日本には，富士山ほど高い山は他にない。」",
+        "No [ ------- ].",
+        ["mountain", "Japan", "than", "Mt. Fuji", "higher", "other", "in", "is"],
+        ["other", "mountain", "in", "Japan", "is", "higher", "than", "Mt. Fuji"],
+        "<No other 単数名詞 is 比較級 than A>（最上級の書き換え）",
+        "文頭の No に注目して、<No other 単数名詞 is 比較級 than A>（A より〜な他の名詞はない）の形にします。No other mountain in Japan is higher than Mt. Fuji. で「日本には富士山ほど高い山は他にない」＝「富士山は日本で一番高い山だ」となります。other の後の名詞は単数形です。",
+        "日本には，富士山ほど高い山は他にない。",
+        note="紙面では in と is が文に示されていて，[ ] に入る語（other / mountain / Japan / higher / than / Mt. Fuji）を選ぶ形です。",
+    ),
+    # ■復習テスト (2)（既存 ID 3244。3229 と同じ問題なので dup 付き）
+    TL_CHOICE(
+        "toplevel_ch16_34", 16, 33, 3,
+        VERY_BEST_Q, VERY_BEST_C, 4,
+        "最上級の強調 <the very 最上級>",
+        VERY_BEST_BODY,
+        "これは私が今までに読んだ本の中でずば抜けて一番よい本です。",
+    ),
+]
+
+write_tl("toplevel_batch16.json", items)
