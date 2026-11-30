@@ -313,25 +313,51 @@ function replaceRecords(rawByKey, saveUndo, label) {
   }
 }
 
-// クラウド同期で苦手・出題済みの記録が変わると、苦手の絞り込み（苦手のみ・苦手+未・要復習）に合う問題も変わる。
-// まだ1問も解いていないときだけ、合う問題が変わっていれば出題し直す。
-// 解いている最中の画面は作り直さない（同期は回答のたびに走るので、進み具合が消えてしまう）
+// クラウド同期や別タブの保存で苦手・出題済み・ラベルが変わると、絞り込みに合う問題も変わる。
+// 問題が 0 問（未着手）だったときは出題し直し、解いている最中なら今表示中の問題まで（0..index）を維持して
+// 残りの未出題部分（index + 1 以降）だけを最新の条件で差し替える。
 function refreshPoolAfterRecordSync() {
   // 近い問題の出題中は作り直さない（その問題は苦手の絞り込みと関係がなく、作り直すと通常の続きも上書きされる）
   if (typeof nearDrillActive === 'function' && nearDrillActive()) return;
   const isGrammar = state.app === 'grammar';
-  if (isGrammar ? state.grammarWeakFilter === 'all' : state.weakFilter === 'all') return;
-  const untouched = isGrammar
-    ? state.grammarAnsweredCount === 0 && state.currentGrammarIndex === 0
-    : state.answeredCount === 0 && state.currentIndex === 0;
-  if (!untouched || state.reviewIndex !== null) return;
+  const weakFilter = isGrammar ? state.grammarWeakFilter : state.weakFilter;
+  const activeLabel = isGrammar ? state.grammarLabel : state.vocabLabel;
+  if (weakFilter === 'all' && !activeLabel) return;
 
   const pool = isGrammar ? state.grammarPool : state.pool;
-  const next = isGrammar ? filteredGrammar() : filteredWords();
+  const index = isGrammar ? state.currentGrammarIndex : state.currentIndex;
+  const answeredCount = isGrammar ? state.grammarAnsweredCount : state.answeredCount;
+
+  // 0 問表示かつ未着手のときだけ、最初から出題し直す
+  if (pool.length === 0 && index === 0 && answeredCount === 0 && state.reviewIndex === null) {
+    const next = isGrammar ? filteredGrammar() : filteredWords();
+    if (next.length === 0) return;
+    if (isGrammar) applyGrammarFilters(); else applyFilters();
+    return;
+  }
+
+  // すでに完了画面が出ているときは維持する
+  if (index >= pool.length) return;
+
+  const nextAll = isGrammar ? filteredGrammar() : filteredWords();
   const key = item => (isGrammar ? item.id : item.w);
-  const current = new Set(pool.map(key));
-  if (next.length === current.size && next.every(item => current.has(key(item)))) return;
-  if (isGrammar) applyGrammarFilters(); else applyFilters();
+  const fixed = pool.slice(0, index + 1);
+  const fixedKeys = new Set(fixed.map(key));
+  const nextRemaining = nextAll.filter(item => !fixedKeys.has(key(item)));
+
+  const currentRemaining = pool.slice(index + 1);
+  const currentKeys = new Set(currentRemaining.map(key));
+  if (nextRemaining.length === currentRemaining.length && nextRemaining.every(item => currentKeys.has(key(item)))) return;
+
+  const arrangedRemaining = isGrammar
+    ? arrangePool(nextRemaining, state.grammarOrder, (a, b) => StudyCore.compareGrammarBookOrder(a, b, GRAMMAR_BOOK_IDS))
+    : arrangePool(nextRemaining, state.vocabOrder, w => WORD_INDEX.get(w));
+  const updatedPool = fixed.concat(arrangedRemaining);
+
+  if (isGrammar) state.grammarPool = updatedPool;
+  else state.pool = updatedPool;
+  updateFilterSummary();
+  updateFooter();
 }
 
 // 書き換えた記録を読み込み直して画面に反映し、別のタブにも知らせる。
