@@ -73,6 +73,13 @@ def test_unknown_type_and_book():
     assert agp.validate_question(base(b="other", c=["a", "b"], a=0)) != []
 
 
+def test_seq_must_be_positive_integer_when_present():
+    assert agp.validate_question(base(b="toplevel", seq=1, c=["a", "b"], a=0)) == []
+    assert any("seq" in e for e in agp.validate_question(base(b="toplevel", seq=0, c=["a", "b"], a=0)))
+    assert any("seq" in e for e in agp.validate_question(base(b="toplevel", seq="1", c=["a", "b"], a=0)))
+    assert any("seq" in e for e in agp.validate_question(base(b="toplevel", seq=True, c=["a", "b"], a=0)))
+
+
 def test_apply_patches_replaces_adds_and_sorts():
     raw = [base(id=2, c=["a", "b"], a=0), base(id=1, c=["a", "b"], a=0)]
     patches = [base(id=2, c=["x", "y"], a=1), base(id=3, c=["p", "q"], a=0)]

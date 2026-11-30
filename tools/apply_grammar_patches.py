@@ -54,6 +54,8 @@ def validate_question(q):
         errs.append(f"{tag}: v がリストでない")
     if "badge" in q and not isinstance(q["badge"], str):
         errs.append(f"{tag}: badge が文字列でない")
+    if "seq" in q and (not isinstance(q["seq"], int) or isinstance(q["seq"], bool) or q["seq"] <= 0):
+        errs.append(f"{tag}: seq が正の整数ではない: {q.get('seq')!r}")
 
     typ = q.get("type", "choice")
     if typ == "choice":

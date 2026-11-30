@@ -105,3 +105,14 @@ test('compareGrammarBookOrder: 本順(kin→sekai→polaris2→toplevel) → ch 
     3001, 3002,       // toplevel は現状 rule.number(ポイント番号) ではなく id 順
   ]);
 });
+
+test('compareGrammarBookOrder: seq がある教材(toplevel等)は rule.number や id より seq を優先して並ぶ', () => {
+  const sample = [
+    { id: 3349, b: 'toplevel', ch: 1, seq: 5, rule: { number: 1 } },
+    { id: 3004, b: 'toplevel', ch: 1, seq: 4, rule: { number: 1 } },
+    { id: 3005, b: 'toplevel', ch: 1, seq: 6, rule: { number: 1 } },
+    { id: 3001, b: 'toplevel', ch: 1, seq: 1, rule: { number: 1 } },
+  ];
+  const sorted = sample.slice().sort((a, b) => Q.compareGrammarBookOrder(a, b, ['kin', 'sekai', 'polaris2', 'toplevel']));
+  assert.deepEqual(sorted.map(x => x.id), [3001, 3004, 3349, 3005]);
+});

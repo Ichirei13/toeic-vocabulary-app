@@ -171,9 +171,10 @@
     return { empty: false, ok };
   }
 
-  // 本ごとの問題順番号（ポラリス2は rule.number が問題通し番号、金の文法・トップレベルは別体系のため id を使う）
+  // 本ごとの問題順番号（seq 明示時は最優先、ポラリス2は rule.number、その他は id を使う）
   function grammarBookItemNumber(ex) {
     if (!ex || typeof ex !== 'object') return 0;
+    if (Number.isInteger(ex.seq)) return ex.seq;
     const book = ex.b || 'sekai';
     if (book === 'polaris2' && ex.rule && Number.isInteger(ex.rule.number)) {
       return ex.rule.number;
