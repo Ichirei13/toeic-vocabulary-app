@@ -71,12 +71,12 @@
   "type": "order",
   "q": "選択肢を並べ替えなさい。（和訳: フランクはとても恥ずかしがり屋なので、彼女を見た瞬間に、彼女のほうをちらりと見ることさえせずに部屋からダッシュで逃げた。）\nFrank was so shy that he dashed from the room [ ① ] he saw her [ ② ] much as [ ③ ].（①②③に入る語句を、順に1列に並べる）",
   "tokens": [
-   "the",
-   "moment",
-   "without",
-   "as",
    "a glance",
-   "in her direction"
+   "as",
+   "in her direction",
+   "moment",
+   "the",
+   "without"
   ],
   "ans": [
    "the",

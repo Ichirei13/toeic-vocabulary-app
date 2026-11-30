@@ -81,14 +81,18 @@ def validate_question(q):
         if not (isinstance(tokens, list) and len(tokens) >= 2 and all(isinstance(t, str) and t.strip() for t in tokens)):
             errs.append(f"{tag}: tokens は空でない文字列 2 件以上")
         else:
-            bank = sorted(norm_token(t) for t in tokens)
+            norm_tokens = [norm_token(t) for t in tokens]
+            bank = sorted(norm_tokens)
             answers = [q.get("ans")] + list(q.get("ansAlt", []))
             for i, ans in enumerate(answers):
                 label = "ans" if i == 0 else f"ansAlt[{i - 1}]"
                 if not (isinstance(ans, list) and ans and all(isinstance(t, str) for t in ans)):
                     errs.append(f"{tag}: {label} が文字列の配列でない")
                     continue
-                used = sorted(norm_token(t) for t in ans)
+                norm_ans = [norm_token(t) for t in ans]
+                if norm_tokens == norm_ans:
+                    errs.append(f"{tag}: tokens が {label} と同じ並び順（未シャッフル）です")
+                used = sorted(norm_ans)
                 # 不要語があってもよいので、正解の語がバンクに（個数込みで）含まれることだけ確かめる
                 remaining = list(bank)
                 for t in used:

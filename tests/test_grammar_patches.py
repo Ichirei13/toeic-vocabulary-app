@@ -47,6 +47,20 @@ def test_order_alt_answers_checked():
     assert any("ansAlt[0]" in e for e in agp.validate_question(q))
 
 
+def test_order_rejects_unshuffled_tokens():
+    q_same = base(type="order", tokens=["The", "moment", "without"], ans=["the", "moment", "without"])
+    assert any("同じ並び順" in e for e in agp.validate_question(q_same))
+    q_alt = base(
+        type="order",
+        tokens=["without", "the", "moment"],
+        ans=["the", "moment", "without"],
+        ansAlt=[["without", "the", "moment"]],
+    )
+    assert any("同じ並び順" in e for e in agp.validate_question(q_alt))
+    q_ok = base(type="order", tokens=["moment", "without", "the"], ans=["the", "moment", "without"])
+    assert agp.validate_question(q_ok) == []
+
+
 def test_input_variants():
     assert agp.validate_question(base(type="input", ans="goes")) == []
     assert agp.validate_question(base(type="input", ans=["goes", "does go"])) == []
@@ -75,7 +89,7 @@ def test_patch_on_existing_id_keeps_unlisted_fields():
 
 def test_patch_to_order_drops_old_choice_fields():
     raw = [base(id=7, c=["a b", "b a"], a=0, fix="x")]
-    out = agp.apply_patches(raw, [{"id": 7, "type": "order", "tokens": ["a", "b"], "ans": ["a", "b"]}])
+    out = agp.apply_patches(raw, [{"id": 7, "type": "order", "tokens": ["b", "a"], "ans": ["a", "b"]}])
     assert "c" not in out[0] and "a" not in out[0] and "fix" not in out[0]
     assert agp.validate_question(out[0]) == []
 

@@ -11,7 +11,7 @@ X(238, "接続詞の後に起きる「省略」", "文頭 If は接続詞なの�
 X(239, "名詞節を作る if", "ask 人 物「人に物を尋ねる」の形で、空所からは物扱い、つまり名詞節になります。名詞節を作る if「～かどうか」を選びます。確かに that も名詞節を作りますが、that は断定認識 (～ということ) を表します。ask「尋ねる」と相性がよいのは疑念を含む if の「～かどうか」という意味なんです。", "彼女に家まで送って行って欲しいか聞いた。", ans=1,
   q="I asked her ------- she wanted me to see her home."),
 ORD(240, "the moment は接続詞", "", "Frank was so shy that he dashed from the room [ ① ] he saw her [ ② ] much as [ ③ ].（①②③に入る語句を、順に1列に並べる）",
-  ['the','moment','without','as','a glance','in her direction'], ['the','moment','without','as','a glance','in her direction'],
+  ['a glance','as','in her direction','moment','the','without'], ['the','moment','without','as','a glance','in her direction'],
   "1つ目の空所直後が he saw という SV なので、その前には接続詞が必要です。the moment「～するとすぐに」が接続詞の働きをします。without as[so] much as ～ は「～さえしないで」という熟語です。\n文の完成形: Frank was so shy that he dashed from the room the moment he saw her without as much as a glance in her direction.",
   "without as[so] much as ～ は「～さえしないで」という熟語。", instr="選択肢を並べ替えなさい。（和訳: フランクはとても恥ずかしがり屋なので、彼女を見た瞬間に、彼女のほうをちらりと見ることさえせずに部屋からダッシュで逃げた。）"),
 ORD(241, "provided は接続詞", "所有できるだけの財力があるなら、自家用機での移動は便利だろう。", "[　　　　　　　　　　　　　　　　　　] can afford to have one.",
