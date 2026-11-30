@@ -116,3 +116,36 @@ def test_write_roundtrip_without_patches_is_identity():
     text, m, raw = agp.load_grammar_js()
     body = json.dumps(raw, ensure_ascii=False)
     assert text[: m.start(2)] + body + text[m.end(2):] == text
+
+
+def test_toplevel_common_builds_valid_existing_and_new_items(tmp_path, monkeypatch):
+    sys.path.insert(0, str(ROOT / "tools" / "grammar_patches" / "authoring"))
+    import toplevel_common as tc
+
+    monkeypatch.setattr(tc, "PATCH_DIR", tmp_path)
+    monkeypatch.setattr(tc, "ID_MAP_PATH", tmp_path / "toplevel_id_map.json")
+    monkeypatch.setattr(tc, "VAULT2ID", {"toplevel_ch01_01": 3001})
+    monkeypatch.setattr(tc, "_NEW", {})
+    existing = tc.TL_CHOICE(
+        "toplevel_ch01_01", ch=1, seq=1, point=1,
+        q="Fire fighters always ------- quickly whenever they are called.",
+        c=["arrive", "are arriving", "arrives", "have arrived"], ans=1,
+        heading="現在形は「昨日・今日・明日」", body="習慣・普遍の事実は現在形。",
+        trans="消防士は呼ばれればいつも迅速に到着するものだ。",
+    )
+    assert existing["id"] == 3001 and existing["seq"] == 1
+    merged = agp.apply_patches(agp.load_grammar_js()[2], [existing])
+    target = next(x for x in merged if x["id"] == 3001)
+    assert agp.validate_question(target) == []
+    new_q = tc.TL_ORDER(
+        "toplevel_ch01_05", ch=1, seq=5, point=1,
+        instr="日本文に合うように、[ ]内の語句を並べかえて正しい英文を完成させなさい。",
+        jp="「彼の仕事が何か知っていますか。」", frame="Do you [ ------- ] ?",
+        tokens=["does", "a", "what", "living", "he", "know", "for"],
+        ans=["know", "what", "he", "does", "for", "a", "living"],
+        heading="間接疑問文の語順", body="do you know の後ろは平叙文語順。",
+    )
+    assert new_q["id"] == 3349 and new_q["seq"] == 5
+    assert agp.validate_question(new_q) == []
+    tc.write_tl("toplevel_batch01.json", [existing, new_q], [(existing["id"], "toplevel_ch01_01", 1, 1), (new_q["id"], "toplevel_ch01_05", 1, 5)])
+    assert tc.new_id(1, 5) == 3349
