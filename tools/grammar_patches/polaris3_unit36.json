@@ -1,0 +1,239 @@
+[
+ {
+  "id": 4284,
+  "b": "polaris3",
+  "ch": 36,
+  "ch_title": "さまざまな語法(2)",
+  "th_title": "strike「印象を与える」",
+  "seq": 284,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nAt first, he struck me ( ) a difficult person.",
+  "c": [
+   "as",
+   "for",
+   "of",
+   "such"
+  ],
+  "a": 0,
+  "exp": "▶ strike「印象を与える」\n空所直前struck meに注目です。strike A as B「AにBという印象を与える」の形にします。V O as Cの形は原則「OをCとみなす」という意味になるのですが、strikeは数少ない例外で、S strike A as Bでは、S＝Bの関係になります。\n【補足】strike-struck-struckという変化。\n\n和訳: 初めは、彼は気難しい人という印象だった。",
+  "rule": {
+   "number": 284,
+   "title": "strike「印象を与える」",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4285,
+  "b": "polaris3",
+  "ch": 36,
+  "ch_title": "さまざまな語法(2)",
+  "th_title": "「似合う」という意味のsuit",
+  "seq": 285,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nA: Your new hairstyle looks great.\nB: You like it?\nA: Yes. ( )\nB: Thank you. That makes me so happy.",
+  "c": [
+   "It really suits you.",
+   "I got my hair cut last week.",
+   "But is it suitable for winter?",
+   "What made you decide to do it?"
+  ],
+  "a": 0,
+  "exp": "▶ 「似合う」という意味のsuit\n最後のThank you. につながるのは、Ⓐ It really suits you. です。物 suit 人「物が人に似合う」です。\n\n和訳: A：新しい髪型いいね。B：気に入った？ A：うん。君にすごく似合ってるよ。B：ありがとう。そう言ってくれてすごく嬉しい。",
+  "rule": {
+   "number": 285,
+   "title": "「似合う」という意味のsuit",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4286,
+  "b": "polaris3",
+  "ch": 36,
+  "ch_title": "さまざまな語法(2)",
+  "th_title": "「願う」の識別",
+  "seq": 286,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nI ( ) him a safe and prompt return.",
+  "c": [
+   "longed",
+   "hoped",
+   "wanted",
+   "wished"
+  ],
+  "a": 3,
+  "exp": "▶ 「願う」の識別\n空所直後him a safe and prompt returnは「人 物」というSVOOの形になっています。wishの特別な用法で、wish 人 物「人に物を祈る」という形があります（I wish you good luck.「幸運をお祈りします」でお馴染みですね）。wishは原則「仮定法」ですが、この形では「ありえること」を願って使います。\n【補足】hopeなどのまとめは271ページ。\n\n和訳: 私は彼が無事にすぐに戻って来ることを祈った。",
+  "rule": {
+   "number": 286,
+   "title": "「願う」の識別",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4287,
+  "b": "polaris3",
+  "ch": 36,
+  "ch_title": "さまざまな語法(2)",
+  "th_title": "appreciateの後ろは？",
+  "seq": 287,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nA: I am glad you enjoyed your stay here.\nB: I appreciate ( ) time for us all.",
+  "c": [
+   "you take",
+   "you to take",
+   "your taking",
+   "of your taking"
+  ],
+  "a": 2,
+  "exp": "▶ appreciateの後ろは？\n空所直前appreciateに注目します。appreciateの後ろには物がきます。よく出るのは、I'd appreciate it if ～「～していただけたらありがたいのですが」で、itがくることがポイントですが、今回は動名詞がきています。\n【補足】yourは動名詞の意味上の主語。\n\n和訳: A：ここでの滞在を楽しんでもらえて嬉しいです。B：私たちの世話をしていただいてありがとうございます。",
+  "rule": {
+   "number": 287,
+   "title": "appreciateの後ろは？",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4288,
+  "b": "polaris3",
+  "ch": 36,
+  "ch_title": "さまざまな語法(2)",
+  "th_title": "weather permitting「天気がよければ」をヒントにする",
+  "seq": 288,
+  "v": [],
+  "type": "choice",
+  "q": "下線部の誤りを直した例として正しいものはどれでしょうか。\nIf her schedule forgives, my boss prefers talking in person to calling someone on the phone.",
+  "c": [
+   "forgives→permits",
+   "prefers→prefers to",
+   "in person→with person",
+   "calling→call"
+  ],
+  "a": 0,
+  "exp": "▶ weather permitting「天気がよければ」をヒントにする\nforgive「許す」は「(やってしまったことを)勘弁する」です。ここでは「スケジュールが(これから)許すなら」なので、permit「(これからのことを)許可する」を使います。また、Ⓒin personは「自分自身で」という熟語（形式のin）です。talk withにするなら後ろは具体的な人（a personなど）にします。\n【補足】主節は、prefer -ing to -ingの形。下線部はⒶforgives Ⓑprefers Ⓒin person Ⓓcalling。\n\n和訳: スケジュールが許せば、ウチの上司は電話で話すよりも直接話すほうを好む。",
+  "rule": {
+   "number": 288,
+   "title": "weather permitting「天気がよければ」をヒントにする",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4289,
+  "b": "polaris3",
+  "ch": 36,
+  "ch_title": "さまざまな語法(2)",
+  "th_title": "注意すべきhope",
+  "seq": 289,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、その間違いを正しく直しなさい。\nⒶ<u>I hope our team to win</u> the baseball game Ⓑ<u>on Saturday</u> against our rivals Ⓒ<u>of</u> Ⓓ<u>many years</u>.",
+  "c": [
+   "I hope our team to win",
+   "on Saturday",
+   "of",
+   "many years"
+  ],
+  "a": 0,
+  "exp": "▶ 注意すべきhope\nhopeは「hope 人 to ～ の形はとらない」という知識が重要です。hopeとwantはことごとく語法が違うので注意が必要です。want 人 to ～ は存在しますが、×) hope 人 to ～ は存在しません（271ページ）。hope that ～ の形にします。\n【補足】hope 人 to ～ のひっかけは頻出。\n\n和訳: 土曜日の野球の試合で私たちのチームが長年ライバルのチームに勝ったらいいなと思っている。",
+  "fix": "I hope our team will win",
+  "rule": {
+   "number": 289,
+   "title": "注意すべきhope",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4290,
+  "b": "polaris3",
+  "ch": 36,
+  "ch_title": "さまざまな語法(2)",
+  "th_title": "congratulateの後ろは？",
+  "seq": 290,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、その間違いを正しく直しなさい。\nMy friends Ⓐ<u>congratulated</u> my birthday and Ⓑ<u>expressed</u> the wish that I Ⓒ<u>might have</u> Ⓓ<u>many more</u> happy birthdays.",
+  "c": [
+   "congratulated",
+   "expressed",
+   "might have",
+   "many more"
+  ],
+  "a": 0,
+  "exp": "▶ congratulateの後ろは？\ncongratulateの後ろには事柄ではなく人がきて、congratulate 人 on ～「～のことで人を祝う」となります。onは「意識の接触（～について）」です。細かいですが、congratulate oneself on ～「～で喜ぶ」という熟語もあります。\n【補足】ちなみに「おめでとう」はCongratulations!\n\n和訳: 友達が私の誕生日を祝ってくれて、私がさらに幸せな誕生日を迎えられますようにと言ってくれた。",
+  "fix": "congratulated me on",
+  "rule": {
+   "number": 290,
+   "title": "congratulateの後ろは？",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4291,
+  "b": "polaris3",
+  "ch": 36,
+  "ch_title": "さまざまな語法(2)",
+  "th_title": "worthのひっかけ問題",
+  "seq": 291,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内の語を並べ替えなさい。",
+  "tokens": [
+   "city",
+   "visiting",
+   "old",
+   "an",
+   "worth"
+  ],
+  "ans": [
+   "an",
+   "old",
+   "city",
+   "worth",
+   "visiting"
+  ],
+  "exp": "▶ worthのひっかけ問題\nan old city worth visiting で、cityの後ろからworthが修飾しています。前置詞worthの後ろには「純粋な名詞」がくるので、動名詞はそのまま使います。「（目的語をとるという）動詞の性質」はないのです。×) worth visiting an old city というミスに注意してください。\n【補足】worthの後は「目的語が不足」\n\n和訳: 奈良に行ったらどう？ 少なくとも一生で一度は訪れる価値がある古都だよ。\n\n正解: an old city worth visiting",
+  "rule": {
+   "number": 291,
+   "title": "worthのひっかけ問題",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4292,
+  "b": "polaris3",
+  "ch": 36,
+  "ch_title": "さまざまな語法(2)",
+  "th_title": "意外なsufferの語法",
+  "seq": 292,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、英語を並べ替えなさい。ただし、1語不要な語がある。\nウイルスにさらされたことのない人は、感染した場合、はるかにひどくなる。",
+  "tokens": [
+   "a virus",
+   "before",
+   "from",
+   "to",
+   "much more",
+   "have never been exposed",
+   "who",
+   "suffer"
+  ],
+  "ans": [
+   "who",
+   "have never been exposed",
+   "to",
+   "a virus",
+   "before",
+   "suffer",
+   "much more"
+  ],
+  "exp": "▶ 意外なsufferの語法\n主語はexpose A to B「AをBにさらす」の受動態を使います。ポイントは動詞sufferで、つい suffer from「～に苦しむ」という熟語を使ってしまいますが、これでは不要語が出なくなります。実はsufferには他動詞「(苦痛を)経験する」があり、しかも大半の辞書で他動詞が先にある（自動詞より重視されている）のです。\n【補足】much「はるかに」、more「よりひどく」\n\n和訳: ウイルスにさらされたことのない人は、感染した場合、はるかにひどくなる。\n\n正解: who have never been exposed to a virus before suffer much more",
+  "rule": {
+   "number": 292,
+   "title": "意外なsufferの語法",
+   "category": "語法② 動詞に関わる語法"
+  }
+ }
+]

@@ -1,0 +1,205 @@
+[
+ {
+  "id": 4253,
+  "b": "polaris3",
+  "ch": 32,
+  "ch_title": "rob型 / provide型",
+  "th_title": "「物が盗まれた」を表すには？",
+  "seq": 253,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nTransferring at Narita Airport, he ( ).",
+  "c": [
+   "was stolen his suitcase",
+   "had his suitcase stolen",
+   "got stolen his suitcase",
+   "let his suitcase stolen"
+  ],
+  "a": 1,
+  "exp": "▶ 「物が盗まれた」を表すには？\nhave 物 stolen「物が盗まれた」の形にします。×) 人 is stolen. は典型的なひっかけです。Ⓓのletは「許可」の意味も形もアウトです（letはCに p.p. はとらず、「原形」のみ。let O be p.p. という形はありますが、入試には出ていません）。\n【補足】「盗まれた」は英作文できるように！\n\n和訳: 成田空港で乗り換えたとき、彼はスーツケースを盗まれた。",
+  "rule": {
+   "number": 253,
+   "title": "「物が盗まれた」を表すには？",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4254,
+  "b": "polaris3",
+  "ch": 32,
+  "ch_title": "rob型 / provide型",
+  "th_title": "「銀行が強盗にあった」は？",
+  "seq": 254,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe bank was ( ) yesterday.",
+  "c": [
+   "pickpocketed",
+   "robbed",
+   "shoplifted",
+   "stolen"
+  ],
+  "a": 1,
+  "exp": "▶ 「銀行が強盗にあった」は？\n「銀行強盗をした」は、rob the bank {of money} です。the bank が人扱いで、of money は省略します（盗むのは「お金」に決まっているので）。今回は受動態で The bank was robbed. です。×) The bank was stolen. では「銀行自体がどこかに持っていかれた」となってしまいます。\n【補足】pickpocket「する」、shoplift「万引きする」\n\n和訳: 昨日、その銀行は強盗にあった。",
+  "rule": {
+   "number": 254,
+   "title": "「銀行が強盗にあった」は？",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4255,
+  "b": "polaris3",
+  "ch": 32,
+  "ch_title": "rob型 / provide型",
+  "th_title": "「～が積まれている」を表すには？",
+  "seq": 255,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nAll these trucks are ( ) with relief goods.",
+  "c": [
+   "discharged",
+   "loaded",
+   "lowered",
+   "mounted"
+  ],
+  "a": 1,
+  "exp": "▶ 「～が積まれている」を表すには？\nbe loaded with ～「～が積まれている」という熟語です。実は load は provide型で、load A with B「AにBを積む」が受動態 \"A is loaded with B\" になったのです。load は「積んで与える」→「積む」です（根底に provide と同じ意味がありますね）。\n【補足】「ダウンロード」は「(サーバーから情報を) 積め込む」\n\n和訳: これらすべてのトラックには救援物資が積んである。",
+  "rule": {
+   "number": 255,
+   "title": "「～が積まれている」を表すには？",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4256,
+  "b": "polaris3",
+  "ch": 32,
+  "ch_title": "rob型 / provide型",
+  "th_title": "inspire は provide 型",
+  "seq": 256,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe teacher's encouraging words ( ) all the students with new confidence.",
+  "c": [
+   "inspired",
+   "inherited",
+   "inhibited",
+   "implied"
+  ],
+  "a": 0,
+  "exp": "▶ inspire は provide 型\n\"V 人 with ～\" の形がとれるのは、inspire です。inspire は provide型で、inspire 人 with 感情・考え「人に感情・考えを与える」→「人に感情・考えを抱かせる」となります。ほかの選択肢は、Ⓑ inherit「相続する」、Ⓒ inhibit「抑制する」、Ⓓ imply「暗に示す」です。上の問題の load とこの inspire はかなり難しいので235ページのリストには載せませんでしたが、今後の超難問対策として、ここでチェックしておいてください。\n【補足】inhibit 人 from -ing「人に～させないようにする」\n\n和訳: 先生が励ましたことによって、生徒全員が新たな自信を持つことができた。",
+  "rule": {
+   "number": 256,
+   "title": "inspire は provide 型",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4257,
+  "b": "polaris3",
+  "ch": 32,
+  "ch_title": "rob型 / provide型",
+  "th_title": "「受け取った」をrelieveで表す",
+  "seq": 257,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、選択肢を並べ替えなさい。\nハシム［運転手］は、英語を話さなかったが、彼［フィリップ］からスーツケースを受け取って、ランドローバー［車種名］へと先導した。\nHassim, who [ ___ ___ ___ ], [ ___ ___ ___ ] his suitcase and led the way to the Landrover.",
+  "tokens": [
+   "English",
+   "him",
+   "no",
+   "of",
+   "relieved",
+   "spoke"
+  ],
+  "ans": [
+   "spoke",
+   "no",
+   "English",
+   "relieved",
+   "him",
+   "of"
+  ],
+  "exp": "▶ 「受け取った」をrelieveで表す\n動詞部分は選択肢relievedに注目してrelieve 人 of 物の形にします。relieved him of his suitcaseで、直訳「彼からスーツケースを奪った」→「彼からスーツケースを受け取った」となります。relieve本来の意味を知っていないと混乱する問題です。\n【補足】relieveは本来「奪う」\n\n正解: spoke no English relieved him of",
+  "rule": {
+   "number": 257,
+   "title": "「受け取った」をrelieveで表す",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4258,
+  "b": "polaris3",
+  "ch": 32,
+  "ch_title": "rob型 / provide型",
+  "th_title": "provideの語法に注意",
+  "seq": 258,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nThe annual car show will Ⓐ<u>take place in</u> Nagoya Ⓑ<u>over</u> the weekend. A shuttle bus service from the airport to the convention center will Ⓒ<u>be provided with</u> all those who have registered Ⓓ<u>in advance</u>.",
+  "c": [
+   "take place in",
+   "over",
+   "be provided with",
+   "in advance"
+  ],
+  "a": 2,
+  "exp": "▶ provideの語法に注意\nⒸbe provided withは、人 is provided with 物で使われるはずです。ところが、英文では人と物の位置が逆になっています。よって、withをforに変え、provide 物 for 人の受動態\"物 is provided for 人\"にします。\n【補足】\"provide 物 for 人\"に注意！\n\n和訳: 年に1度の自動車展示会が週末に名古屋で開催される。空港からコンベンションセンターまでのシャトルバスは、事前予約した人全員が利用できる。",
+  "fix": "be provided for",
+  "rule": {
+   "number": 258,
+   "title": "provideの語法に注意",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4259,
+  "b": "polaris3",
+  "ch": 32,
+  "ch_title": "rob型 / provide型",
+  "th_title": "意味を考えると…",
+  "seq": 259,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nDr. Crystal's Ⓐ<u>recently published</u> book is designed Ⓑ<u>in order to</u> provide a working knowledge Ⓒ<u>with</u> finance and Ⓓ<u>accounting</u>.",
+  "c": [
+   "recently published",
+   "in order to",
+   "with",
+   "accounting"
+  ],
+  "a": 2,
+  "exp": "▶ 意味を考えると…\nprovide 人 with 物「人に物を与える」の形に見えますが、今のままだと「役立つ知識（working knowledge）に finance and accounting を与える」となってしまいます。Ⓒwith を of に直し、「financeとaccountingに関する役立つ知識を与える」とします。「～について」というofです。\n【補足】単に \"provide O\" の形。\n\n和訳: クリスタル博士の最近出版された本は財務と会計に関する知識を与える意図がある。",
+  "fix": "of",
+  "rule": {
+   "number": 259,
+   "title": "意味を考えると…",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4260,
+  "b": "polaris3",
+  "ch": 32,
+  "ch_title": "rob型 / provide型",
+  "th_title": "confrontはprovide型",
+  "seq": 260,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部に最も近い意味を表す語句を、選択肢から一つ選びなさい。\nThe country is confronted with the effects associated with climate change, such as occasional floods, droughts, and food shortages.",
+  "c": [
+   "is crossed with",
+   "is acquainted with",
+   "is combined with",
+   "is faced with"
+  ],
+  "a": 3,
+  "exp": "▶ confrontはprovide型\nbe confronted with ～「～に直面している」という熟語なので、be faced with ～「～に直面している」を選びます。両方ともprovide型です。confront[face] A with B「AにBという事実を与える」→「AにBを直面させる」です。\n\n和訳: その国は、気候変動の影響によりときどき起こる洪水や干ばつ、食糧不足などに直面している。",
+  "rule": {
+   "number": 260,
+   "title": "confrontはprovide型",
+   "category": "語法② 動詞に関わる語法"
+  }
+ }
+]

@@ -1,0 +1,187 @@
+[
+ {
+  "id": 4072,
+  "b": "polaris3",
+  "ch": 10,
+  "ch_title": "動名詞(1)",
+  "th_title": "consider は「反復」のイメージ",
+  "seq": 72,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe company's new electric cars have been selling so well domestically that the company executives are already ( ) exporting them overseas.",
+  "c": [
+   "considering",
+   "expecting",
+   "hoping",
+   "promising"
+  ],
+  "a": 0,
+  "exp": "▶ consider は「反復」のイメージ\n空所直後exporting から、空所には -ing をとる動詞が入ります。consider は「頭の中でぐるぐる何度も反復して考える」イメージから、-ing をとります。expect、hope、promise はすべて「未来志向」で to ～ をとります。\n\n和訳: その企業の新しい電気自動車は国内での売れ行きがとても好調なので、企業の幹部たちはすでにそれらを海外に輸出することを検討している。",
+  "rule": {
+   "number": 72,
+   "title": "consider は「反復」のイメージ",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4073,
+  "b": "polaris3",
+  "ch": 10,
+  "ch_title": "動名詞(1)",
+  "th_title": "to -ing の形をとるものは？",
+  "seq": 73,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nAmong the public, there is a lot of ( ) to raising the sales tax to 10 percent.",
+  "c": [
+   "argument",
+   "rejection",
+   "opposition",
+   "refusal"
+  ],
+  "a": 2,
+  "exp": "▶ to -ing の形をとるものは？\n空所直後to raisingに注目です。この形になるのはⒸ opposition だけです。be opposed to -ing「～することに反対する」の動詞oppose が、名詞 opposition になっても、後ろにくる to -ing は変わりません。ちなみに、Ⓓ refusal は、動詞 refuse 同様、後ろには to ～ がきます。\n\n和訳: 国民の間には、消費税を10パーセントに上げることへの反対が多くある。",
+  "rule": {
+   "number": 73,
+   "title": "to -ing の形をとるものは？",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4074,
+  "b": "polaris3",
+  "ch": 10,
+  "ch_title": "動名詞(1)",
+  "th_title": "stop -ing vs. stop to ～",
+  "seq": 74,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nI ( ) a can of coffee while I was driving by the store yesterday.",
+  "c": [
+   "am stopping to buy",
+   "have stopped buying",
+   "stopped buying",
+   "stopped to buy"
+  ],
+  "a": 3,
+  "exp": "▶ stop -ing vs. stop to ～\nstop to ～「～するために立ち止まる・ちょっと立ち止まって～する」にします。この stop「立ち止まる」は自動詞、to ～は不定詞（副詞的用法）です。stop -ing「～することをやめる」だと、意味が合いません。\n\n和訳: 私は昨日その店の近くを運転していたとき、缶コーヒーを買うために立ち寄った。",
+  "rule": {
+   "number": 74,
+   "title": "stop -ing vs. stop to ～",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4075,
+  "b": "polaris3",
+  "ch": 10,
+  "ch_title": "動名詞(1)",
+  "th_title": "regret の後ろの形は？",
+  "seq": 75,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nジェーンはあの過ちを犯したことを後悔している。そして我々は皆その出来事から多くのことを学んだ。\nJane ( ) that mistake and we have all learned a lot from the incident.",
+  "c": [
+   "regrets to make",
+   "regrets to have made",
+   "regrets having made",
+   "is regretting to make"
+  ],
+  "a": 2,
+  "exp": "▶ regret の後ろの形は？\n日本文「過ちを犯したことを後悔している」から、having p.p.（完了動名詞）の形にします。完了動名詞は主節よりも「1つ前の時制」を表します。ただし、regret は「（過去のことを）後悔する」というのが本来の意味なので、regret -ing で使うこともよくあります。\n【補足】regret は、having p.p. でも -ing でも OK。",
+  "rule": {
+   "number": 75,
+   "title": "regret の後ろの形は？",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4076,
+  "b": "polaris3",
+  "ch": 10,
+  "ch_title": "動名詞(1)",
+  "th_title": "admit -ing の形",
+  "seq": 76,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[ ]内の語句を並べ替えなさい。ただし、不要な語句が1つある。\n先月、会社側は新潟湾地域の汚染問題の責任をしぶしぶ認めました。",
+  "tokens": [
+   "the firm",
+   "responsible",
+   "admitted",
+   "reluctantly",
+   "being",
+   "to",
+   "be",
+   "for",
+   "the pollution problem"
+  ],
+  "ans": [
+   "the firm",
+   "reluctantly",
+   "admitted",
+   "being",
+   "responsible",
+   "for",
+   "the pollution problem"
+  ],
+  "exp": "▶ admit -ing の形\n日本文「しぶしぶ認めました」から admit -ing の形にします。admit は「あれやこれや考えてしぶしぶ認める」という「反復」のイメージです。be responsible for ～「～に対して責任がある」という熟語が、動名詞になっています。\n【補足】不要語: to be\n\n正解: the firm reluctantly admitted being responsible for the pollution problem",
+  "rule": {
+   "number": 76,
+   "title": "admit -ing の形",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4077,
+  "b": "polaris3",
+  "ch": 10,
+  "ch_title": "動名詞(1)",
+  "th_title": "suggest は -ing をとる",
+  "seq": 77,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。誤りがない場合は⑥と答えなさい。\nⒶ<u>The government officials</u> Ⓑ<u>maintain that a complete ban on smoking</u> Ⓒ<u>will not work</u> Ⓓ<u>and suggest to strengthen the present system</u> Ⓔ<u>in a variety of ways</u>. Ⓕ<u>ALL CORRECT</u>",
+  "c": [
+   "The government officials",
+   "maintain that a complete ban on smoking",
+   "will not work",
+   "and suggest to strengthen the present system",
+   "in a variety of ways",
+   "ALL CORRECT"
+  ],
+  "a": 3,
+  "exp": "▶ suggest は -ing をとる\nsuggest は「頭の中で何度も反復した考えを提案する」というイメージで、-ing をとります。suggest -ing は早稲田・慶応ではたまに出ます。\n【補足】suggest は、suggest 型・say 型・後ろに -ing。\n\n和訳: 官僚たちは喫煙の全面禁止はうまくいかないと主張し、さまざまな方法で現在の制度を強化することを提案している。",
+  "fix": "and suggest strengthening the present system",
+  "rule": {
+   "number": 77,
+   "title": "suggest は -ing をとる",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4078,
+  "b": "polaris3",
+  "ch": 10,
+  "ch_title": "動名詞(1)",
+  "th_title": "forget の後ろの形は？",
+  "seq": 78,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nI began Ⓐ<u>to read</u> the novel after dinner and found Ⓑ<u>it</u> so interesting Ⓒ<u>that</u> I forgot Ⓓ<u>calling</u> her.",
+  "c": [
+   "to read",
+   "it",
+   "that",
+   "calling"
+  ],
+  "a": 3,
+  "exp": "▶ forget の後ろの形は？\nⒹが forget -ing「（過去に）～したのを忘れる」では、「本に夢中になって、電話したかどうか記憶がなくなった」になってしまいます。forget to ～「（これから）～するのを忘れる」を使い、「電話し忘れた」にすればOKです。\n【補足】begin は to も -ing も両方OK。\n\n和訳: 夕食が終わってその小説を読み始めたところ、とても面白かったので、彼女に電話するのを忘れてしまった。",
+  "fix": "to call",
+  "rule": {
+   "number": 78,
+   "title": "forget の後ろの形は？",
+   "category": "英文法② 準動詞"
+  }
+ }
+]

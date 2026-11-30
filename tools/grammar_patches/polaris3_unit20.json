@@ -1,0 +1,214 @@
+[
+ {
+  "id": 4148,
+  "b": "polaris3",
+  "ch": 20,
+  "ch_title": "倒置・強調構文・語順・省略",
+  "th_title": "第2文型の倒置",
+  "seq": 148,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nAfter the long walk in the August heat, so hot and sweaty ( ) that she took a shower as soon as she got home.",
+  "c": [
+   "has Sara been",
+   "Sara had been",
+   "Sara was",
+   "was Sara"
+  ],
+  "a": 3,
+  "exp": "▶ 第2文型の倒置\n“S is so ～ that ...”「Sはとても～なので…だ」はあまりに簡単な構文ですが、このSVCの文がCVSに倒置されたのが、問題文です。so hot and sweatyがCで、wasがV、SaraがSなのです。\n【補足】第2文型SVCの倒置はCVS（左右を入れ替えるだけ）。\n\n和訳: 8月の灼熱の中を長時間歩いた後、サラはとても火照って汗をかいていたので、家に着くとすぐにシャワーを浴びた。",
+  "rule": {
+   "number": 148,
+   "title": "第2文型の倒置",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4149,
+  "b": "polaris3",
+  "ch": 20,
+  "ch_title": "倒置・強調構文・語順・省略",
+  "th_title": "「～が添付してある」を表すには？",
+  "seq": 149,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\n( ) to this email is a copy of a newspaper article which you may enjoy reading.",
+  "c": [
+   "Attached",
+   "Attaching",
+   "Combined",
+   "Combining"
+  ],
+  "a": 0,
+  "exp": "▶ 「～が添付してある」を表すには？\n“Attached (to this email) is S.”「(このメールに) Sが添付してあります」という表現です。もともとは、S is attached to this email. で、それが倒置された形です。\n【補足】英文メールで頻出の表現。\n\n和訳: 楽しんで読んでもらえるかもしれない新聞記事のコピーをこのメールに添付してあります。",
+  "rule": {
+   "number": 149,
+   "title": "「～が添付してある」を表すには？",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4150,
+  "b": "polaris3",
+  "ch": 20,
+  "ch_title": "倒置・強調構文・語順・省略",
+  "th_title": "第5文型の倒置",
+  "seq": 150,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nWith his destructive lifestyle, Mozart made short ( ) could have been a long and prosperous life.",
+  "c": [
+   "it",
+   "that",
+   "what",
+   "which"
+  ],
+  "a": 2,
+  "exp": "▶ 第5文型の倒置\nmade直後に「形容詞（short）」がきているので、SVOCの倒置SVCOを考えます。つまり空所は「（Oになるべき）名詞節」を作る「関係代名詞what」が入ります。もとの文は、Mozart made what could ～ life short. です。\n【補足】makeの直後に形容詞がきたら、SVCO！\n\n和訳: 破滅的な生活を送ったせいで、モーツァルトは、長く繁栄した人生になったかもしれないが、短命に終わってしまった。",
+  "rule": {
+   "number": 150,
+   "title": "第5文型の倒置",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4151,
+  "b": "polaris3",
+  "ch": 20,
+  "ch_title": "倒置・強調構文・語順・省略",
+  "th_title": "whoを使った強調構文",
+  "seq": 151,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nWas ( ) you who sent me flowers?",
+  "c": [
+   "there",
+   "it",
+   "what",
+   "which"
+  ],
+  "a": 1,
+  "exp": "▶ whoを使った強調構文\nWas it you who ～「～は（本当に）あなたなの？」という、youを強調した、強調構文です。It is ～ that ... の形が有名ですが、強調するものが 人 の場合は、It is 人 who ～ でもOKです。\n\n和訳: 私に花を贈ってくれたのは、実はあなたなの？",
+  "rule": {
+   "number": 151,
+   "title": "whoを使った強調構文",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4152,
+  "b": "polaris3",
+  "ch": 20,
+  "ch_title": "倒置・強調構文・語順・省略",
+  "th_title": "省略の問題",
+  "seq": 152,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内の語を並べ替えなさい。",
+  "tokens": [
+   "it",
+   "to",
+   "which",
+   "write",
+   "on",
+   "nothing"
+  ],
+  "ans": [
+   "nothing",
+   "on",
+   "which",
+   "to",
+   "write",
+   "it"
+  ],
+  "exp": "▶ 省略の問題\n“前置詞＋関係代名詞＋to～”の形です。これは、“前置詞＋関係代名詞{S＋be} to ～”からS＋beが省略されたものと考えてください。直前の名詞（ここではnothing）を修飾しています。\n【補足】write it down on ～「～にそれを書く」\n\n和訳: 情報はとてもありがたいのですが、それを書き留めるものを現在持っておりません。\n\n正解: nothing on which to write it",
+  "rule": {
+   "number": 152,
+   "title": "省略の問題",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4153,
+  "b": "polaris3",
+  "ch": 20,
+  "ch_title": "倒置・強調構文・語順・省略",
+  "th_title": "文頭のOnly→Mの割り込み→倒置のパターン",
+  "seq": 153,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nⒶ<u>Only</u> through intensive and extensive research Ⓑ<u>can</u> a drug Ⓒ<u>to combat</u> the virus Ⓓ<u>being found</u>.",
+  "c": [
+   "Only",
+   "can",
+   "to combat",
+   "being found"
+  ],
+  "a": 3,
+  "exp": "▶ 文頭のOnly→Mの割り込み→倒置のパターン\n否定語Onlyの後に副詞句（through ～）が割り込み、倒置がくるはずです。よってⒷcanはOKですが、このcanをもとの位置に戻すと、a drug to combat the virus can being found. となってしまい、Ⓓが違うと判断できます。もしⒸを原形にすると、Ⓓを分詞と解釈して「発見されているウイルス」となり、意味が不自然です。\n【補足】倒置はもとに戻して考えてみる。\n\n和訳: 集中的で広範囲な研究を通してのみ、そのウイルスと戦う薬が発見可能だ。",
+  "fix": "be found",
+  "rule": {
+   "number": 153,
+   "title": "文頭のOnly→Mの割り込み→倒置のパターン",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4154,
+  "b": "polaris3",
+  "ch": 20,
+  "ch_title": "倒置・強調構文・語順・省略",
+  "th_title": "It was becauseを見たら…",
+  "seq": 154,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nⒶ<u>It was</u> Ⓑ<u>because of</u> his headache Ⓒ<u>why</u> Masato Ⓓ<u>didn't</u> come to the party.",
+  "c": [
+   "It was",
+   "because of",
+   "why",
+   "didn't"
+  ],
+  "a": 2,
+  "exp": "▶ It was becauseを見たら…\nIt was because ～ を見た瞬間に、強調構文“It is 副詞 that ...”を予想します。当然後ろにはthatが必要なので、Ⓒwhyをthatに直します。thatの代わりにwho・whichはOKですが、whyの形は存在しません。\n【補足】“It is 副詞 that ...”は強調構文！\n\n和訳: マサトがパーティーに来なかったのは頭痛が原因だった。",
+  "fix": "that",
+  "rule": {
+   "number": 154,
+   "title": "It was becauseを見たら…",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4155,
+  "b": "polaris3",
+  "ch": 20,
+  "ch_title": "倒置・強調構文・語順・省略",
+  "th_title": "代名詞は間にはさむ",
+  "seq": 155,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内の語を並べ替えなさい。",
+  "tokens": [
+   "called",
+   "company",
+   "for",
+   "him",
+   "in",
+   "the"
+  ],
+  "ans": [
+   "the",
+   "company",
+   "called",
+   "him",
+   "in",
+   "for"
+  ],
+  "exp": "▶ 代名詞は間にはさむ\ncall in ～「～を呼ぶ」という熟語は“動詞＋副詞”なので、目的語に代名詞がきたら、その間にはさまないといけません（代名詞は「旧情報」なので、文末に置くのを避けるわけです）。\n\n和訳: 「ジャックはどうしたの？ とても嬉しそうに見えるわ」「新しい仕事に応募して、その会社から面接に呼ばれたんだよ」\n\n正解: the company called him in for",
+  "rule": {
+   "number": 155,
+   "title": "代名詞は間にはさむ",
+   "category": "英文法③ 構造系"
+  }
+ }
+]

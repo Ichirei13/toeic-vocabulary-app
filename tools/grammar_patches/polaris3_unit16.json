@@ -1,0 +1,184 @@
+[
+ {
+  "id": 4117,
+  "b": "polaris3",
+  "ch": 16,
+  "ch_title": "比較(1)",
+  "th_title": "比較は「もとの形」を考える",
+  "seq": 117,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nI don't have as many friends as you ( ).",
+  "c": [
+   "are",
+   "be",
+   "do",
+   "doing"
+  ],
+  "a": 2,
+  "exp": "▶ 比較は「もとの形」を考える\n後半の as ... は、もともと as you have many friends なので、代動詞 do を使います。ちなみに、“many 名詞” や “much 名詞” の場合「名詞までまとめてはさむ」ので、as many friends as となっていることも大切です。\n\n和訳: 私にはあなたほど友達がいない。",
+  "rule": {
+   "number": 117,
+   "title": "比較は「もとの形」を考える",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4118,
+  "b": "polaris3",
+  "ch": 16,
+  "ch_title": "比較(1)",
+  "th_title": "「～さえできない」を表すには？",
+  "seq": 118,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nWhen I first read the article, I couldn't ( ) as understand what the title meant.",
+  "c": [
+   "as many",
+   "as much",
+   "so many",
+   "so much"
+  ],
+  "a": 3,
+  "exp": "▶ 「～さえできない」を表すには？\ncan't so much as 原形 「～さえできない」という熟語です。直訳は「原形ほどのこともできない」です。同じ発想の without so much as -ing「～さえしない」の形も重要です。\n\n和訳: 初めてその記事を読んだとき、タイトルが意味していることさえわからなかった。",
+  "rule": {
+   "number": 118,
+   "title": "「～さえできない」を表すには？",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4119,
+  "b": "polaris3",
+  "ch": 16,
+  "ch_title": "比較(1)",
+  "th_title": "than thisを補って考える",
+  "seq": 119,
+  "v": [],
+  "type": "choice",
+  "q": "次の下線部に最も近い意味を表す選択肢を1つ選びなさい。\nThe students couldn't care less about the lecture.",
+  "c": [
+   "were not able to understand",
+   "were totally indifferent to",
+   "were very careful when listening to",
+   "were very careless when listening to",
+   "were very eager to listen to"
+  ],
+  "a": 1,
+  "exp": "▶ than thisを補って考える\n比較級 less があるので、後ろに than this を補って考えます。couldn't care less about ～ {than this}「これ以上(than this)～に関して(about)、考えない(care less)ことなんて、仮の世界でもありえない(couldn't)」➡「～に関しては、一番考えない・どうでもいい」となります。\n【補足】下線部は couldn't care less about。be indifferent to ～「～に無関心な」\n\n和訳: 生徒はその講義にまったく関心を示さなかった。",
+  "rule": {
+   "number": 119,
+   "title": "than thisを補って考える",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4120,
+  "b": "polaris3",
+  "ch": 16,
+  "ch_title": "比較(1)",
+  "th_title": "evenは比較級の強調",
+  "seq": 120,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nFor even ( ) convenience, we are going to extend our business hours.",
+  "c": [
+   "great",
+   "greater",
+   "greatest",
+   "greatly"
+  ],
+  "a": 1,
+  "exp": "▶ evenは比較級の強調\n空所直前 even には「比較級を強調」する働きがあります。よって空所には比較級 greater が入ります。For even greater convenience {than now}「(今より)はるかにより大きな便利を求めて」ということです。\n【補足】比較級の強調 even は意外と問われる！\n\n和訳: さらに便利になるように、営業時間を延長する予定だ。",
+  "rule": {
+   "number": 120,
+   "title": "evenは比較級の強調",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4121,
+  "b": "polaris3",
+  "ch": 16,
+  "ch_title": "比較(1)",
+  "th_title": "比較級を使った倍数表現",
+  "seq": 121,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[ ]内の語句を並べ替えなさい。\nバス通学のほうが車での通学よりも、子どもが事故にあう可能性は20倍少ないようだ。",
+  "tokens": [
+   "20 times",
+   "to",
+   "likely",
+   "injured",
+   "less",
+   "be",
+   "in"
+  ],
+  "ans": [
+   "20 times",
+   "less",
+   "likely",
+   "to",
+   "be",
+   "injured",
+   "in"
+  ],
+  "exp": "▶ 比較級を使った倍数表現\n“X times 比較級 than A” 「AのX倍～だ」の形です。まずは be likely to ～「～する可能性がある」に、比較級 less をくっつけます。さらに less の前に 20 times を置いたイメージです。ちなみに、injure は他動詞「傷つける」なので、be injured「怪我をする」です。\n【補足】新傾向 “X times 比較級 than A” 「AのX倍～だ」\n\n正解: 20 times less likely to be injured in",
+  "rule": {
+   "number": 121,
+   "title": "比較級を使った倍数表現",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4122,
+  "b": "polaris3",
+  "ch": 16,
+  "ch_title": "比較(1)",
+  "th_title": "比較対象の省略",
+  "seq": 122,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nⒶ<u>Since</u> the new management took Ⓑ<u>over</u> the telephone company, profits have risen dramatically. Both the customers and the owners are pleased. Indeed, business Ⓒ<u>has never been</u> Ⓓ<u>best</u>.",
+  "c": [
+   "Since",
+   "over",
+   "has never been",
+   "best"
+  ],
+  "a": 3,
+  "exp": "▶ 比較対象の省略\n文末に「比較対象の省略」があることを見抜かないと、意味をなさない英文です。本来は、business has never been better {than now}「今より(than now)よい状態(better)は、これまでなかった(has never been)」➡「今が最高」ということです。\n\n和訳: 新しい経営陣は電話会社を買収したので、利益高は劇的に上昇した。得意先も株主も喜ぶ結果となった。実際、業績は過去最高である。",
+  "fix": "better",
+  "rule": {
+   "number": 122,
+   "title": "比較対象の省略",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4123,
+  "b": "polaris3",
+  "ch": 16,
+  "ch_title": "比較(1)",
+  "th_title": "比較の強調（応用）",
+  "seq": 123,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nⒶ<u>Improved</u> medical care is helping Ⓑ<u>much</u> more people to live longer and Ⓒ<u>healthier</u> lives than Ⓓ<u>before</u>.",
+  "c": [
+   "Improved",
+   "much",
+   "healthier",
+   "before"
+  ],
+  "a": 1,
+  "exp": "▶ 比較の強調（応用）\nmuchは比較級（ここではmore）を強調できるので、Ⓑは合っているように見えます。しかし（比較級の後に）「可算名詞」がきた場合、muchではなく例外的にmanyを使わないといけません（理由は以下の「英語の核心」で）。\n【補足】この問題は早稲田大学でも出ています。英語の核心（much）: muchはあくまで「比較級の強調」にすぎないのですが、ネイティブにとっては、much more people のつながり（不可算名詞につくmuchに見えてしまい、可算名詞peopleとのつながり）がどうしても受け入れられず、manyを使う用法が正しいものとして使われます。もちろん、不可算名詞がきた場合（例：much more money）ならOKです。\n\n和訳: 進歩した医療は、今までよりはるかに多くの人が、より長く、健康的な生活を送るのに役立っている。",
+  "fix": "many",
+  "rule": {
+   "number": 123,
+   "title": "比較の強調（応用）",
+   "category": "英文法③ 構造系"
+  }
+ }
+]

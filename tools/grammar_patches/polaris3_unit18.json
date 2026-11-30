@@ -1,0 +1,212 @@
+[
+ {
+  "id": 4132,
+  "b": "polaris3",
+  "ch": 18,
+  "ch_title": "疑問",
+  "th_title": "「どんな感じ?」を表すには?",
+  "seq": 132,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nI have never tried Thai food. I wonder ( ).",
+  "c": [
+   "how it is taste",
+   "how taste is it",
+   "what it tastes",
+   "what it tastes like"
+  ],
+  "a": 3,
+  "exp": "▶ 「どんな感じ?」を表すには?\nWhat is S like?「Sってどんな感じ？」から、be動詞isを一般動詞tastesにして、さらに「間接疑問」なので普通の語順にしたⒹが正解です。ちなみにⒶ how it is taste は、how it tastes「どんな味がするか」ならOKです。\n\n和訳: タイ料理は1度も食べたことがない。どんな味がするんだろう。",
+  "rule": {
+   "number": 132,
+   "title": "「どんな感じ?」を表すには?",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4133,
+  "b": "polaris3",
+  "ch": 18,
+  "ch_title": "疑問",
+  "th_title": "「あとどれくらい?」はどう表す?",
+  "seq": 133,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nI'd like to have a coffee over there before the drama starts. Would you tell me how ( ) it will start?",
+  "c": [
+   "long",
+   "fast",
+   "soon",
+   "quickly"
+  ],
+  "a": 2,
+  "exp": "▶ 「あとどれくらい?」はどう表す?\nhow soon「あとどれくらい？」が適切です。直訳「どれくらい（how）すぐに（soon）」➡「あとどれくらいで」となりました。ちなみに、How soonの返答には、たとえば、in ten minutes「10分後」のように「経過のin」を使うことが多いです。\n【補足】How soon? → in ～ はセットでチェック!\n\n和訳: ドラマが始まるまでにそこでコーヒーを飲みたいのですが。あとどのくらいで始まるか教えていただけますか？",
+  "rule": {
+   "number": 133,
+   "title": "「あとどれくらい?」はどう表す?",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4134,
+  "b": "polaris3",
+  "ch": 18,
+  "ch_title": "疑問",
+  "th_title": "疑問詞の位置",
+  "seq": 134,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\n( ) is the writer of this drama?",
+  "c": [
+   "Do you think who",
+   "Do you think whom",
+   "Who do you think",
+   "Whom do you think"
+  ],
+  "a": 2,
+  "exp": "▶ 疑問詞の位置\n「この劇を書いたのは誰だと思う？」に対しては、たとえば「彼だと思う」のように答えますね。つまり「Yes・Noで答えられない」ので、文頭に疑問詞Whoがきます。Ⓓは目的格のwhomがisの主語になっている点が間違いです。\n【補足】「Yes・Noで答えられない」→「疑問詞が先頭」\n\n和訳: この劇を書いた作家は誰だと思う？",
+  "rule": {
+   "number": 134,
+   "title": "疑問詞の位置",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4135,
+  "b": "polaris3",
+  "ch": 18,
+  "ch_title": "疑問",
+  "th_title": "whatとhowの区別",
+  "seq": 135,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\n( ) it in English?",
+  "c": [
+   "What do you say",
+   "How do you put",
+   "What do you speak",
+   "How do you talk"
+  ],
+  "a": 1,
+  "exp": "▶ whatとhowの区別\n空所直後itを考慮しながら、whatなら後ろは「不完全」、howなら後ろは「完全」がくる形を探すと、Ⓑが正しいとわかります。このputは「言う」という意味で、超難関レベルでは常識にしておかないといけません。\n【補足】put「言う」を辞書で確認しておこう!\n\n和訳: それは英語でどのように言うのですか？",
+  "rule": {
+   "number": 135,
+   "title": "whatとhowの区別",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4136,
+  "b": "polaris3",
+  "ch": 18,
+  "ch_title": "疑問",
+  "th_title": "間接疑問",
+  "seq": 136,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nⒶ<u>Examining</u> the language Ⓑ<u>can then</u> help to Ⓒ<u>explain why</u> Ⓓ<u>do people</u> laugh.",
+  "c": [
+   "Examining",
+   "can then",
+   "explain why",
+   "do people"
+  ],
+  "a": 3,
+  "exp": "▶ 間接疑問\nⒸexplainの直後why ～ は「間接疑問」なので、普通の語順になります。do people laughでは疑問文の語順になっているので、people laughに直します。\n【補足】間接疑問文の後ろは、「普通の語順」！\n\n和訳: 言語を研究することは、なぜ人が笑うかを説明するのに役立つだろう。",
+  "fix": "people",
+  "rule": {
+   "number": 136,
+   "title": "間接疑問",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4137,
+  "b": "polaris3",
+  "ch": 18,
+  "ch_title": "疑問",
+  "th_title": "「どんなものか」でlikeをどう使う?",
+  "seq": 137,
+  "v": [],
+  "type": "input",
+  "q": "与えられた単語を用いて、( )内に指定された語数で日本語を英語にせよ。\nそれはどんなものか見当がつかない。（8語）\n[ idea / like ]",
+  "ans": "I have no idea what it is like.",
+  "exp": "▶ 「どんなものか」でlikeをどう使う?\n日本文「それはどんなもの」から、What is S like?「Sってどんな感じ？」の形を利用します。今回は「間接疑問」なので、普通の語順“what S is like”とします。「見当がつかない」は、単純にI have no idea「わからない」でOKです（この場合、ideaの直後のof・aboutは省略して使うのが普通です）。\n\n正解: I have no idea what it is like.",
+  "rule": {
+   "number": 137,
+   "title": "「どんなものか」でlikeをどう使う?",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4138,
+  "b": "polaris3",
+  "ch": 18,
+  "ch_title": "疑問",
+  "th_title": "whyのほかの「なぜ?」",
+  "seq": 138,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[ ]内の語を並べ替えなさい。ただし、不要な語が1語ある。\nどうして昨日は会議に出席しなかったのですか。\n[ ] the meeting yesterday?",
+  "tokens": [
+   "attend",
+   "how",
+   "you",
+   "why",
+   "come",
+   "didn't"
+  ],
+  "ans": [
+   "how",
+   "come",
+   "you",
+   "didn't",
+   "attend"
+  ],
+  "exp": "▶ whyのほかの「なぜ?」\nHow come SV?「なぜSVなの？」を使います。本来はHow did it come that SV?「どのようにthat～がやってきたの？」で、そこからdid it・thatが省略されたので、How come SV?の語順になりました。\n【補足】How come SV?は「語順」に注意！\n\n正解: how come you didn't attend",
+  "rule": {
+   "number": 138,
+   "title": "whyのほかの「なぜ?」",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4139,
+  "b": "polaris3",
+  "ch": 18,
+  "ch_title": "疑問",
+  "th_title": "疑問詞の位置に注意",
+  "seq": 139,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[ ]内の語を並べ替えなさい。\nあとどれくらいここにいるべきだと思いますか。\n[ ] here?",
+  "tokens": [
+   "do",
+   "how",
+   "longer",
+   "much",
+   "should",
+   "stay",
+   "think",
+   "we",
+   "you"
+  ],
+  "ans": [
+   "how",
+   "much",
+   "longer",
+   "do",
+   "you",
+   "think",
+   "we",
+   "should",
+   "stay"
+  ],
+  "exp": "▶ 疑問詞の位置に注意\n日本文「あとどれくらい～だと思う？」には、「○○くらい」と答えますね。つまり「Yes・Noでは答えられない」ので、文頭に疑問詞を置きます。今回は、文頭にHow much longer「あとどれくらい（長く）」を使います。\n【補足】海外のレストランでも使うHow much longer～?\n\n正解: how much longer do you think we should stay",
+  "rule": {
+   "number": 139,
+   "title": "疑問詞の位置に注意",
+   "category": "英文法③ 構造系"
+  }
+ }
+]

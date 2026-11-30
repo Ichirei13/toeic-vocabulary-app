@@ -1,0 +1,197 @@
+[
+ {
+  "id": 4268,
+  "b": "polaris3",
+  "ch": 34,
+  "ch_title": "suggest型 / think型",
+  "th_title": "suggest型の頻出パターン",
+  "seq": 268,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nMany doctors strongly recommended ( ) at their baby's birth.",
+  "c": [
+   "fathers from being present",
+   "fathers who are present",
+   "for fathers to be present",
+   "that fathers be present"
+  ],
+  "a": 3,
+  "exp": "▶ suggest型の頻出パターン\nrecommend は suggest 型なので、that 以下が should 原形／原形 になります。今回は be 動詞が使われて、that fathers be present となります。この「いきなり be が出る」パターンは、妙にミスが増えるので、この英文で慣れておいてください。\n【補足】「いきなり be」はよく出る。\n\n和訳: 多くの医者は赤ちゃんの出生に立ち会うようにと父親に強く薦めている。",
+  "rule": {
+   "number": 268,
+   "title": "suggest型の頻出パターン",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4269,
+  "b": "polaris3",
+  "ch": 34,
+  "ch_title": "suggest型 / think型",
+  "th_title": "命令形容詞",
+  "seq": 269,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nIt is necessary that teachers ( ) a student's ability from multiple aspects.",
+  "c": [
+   "evaluating",
+   "evaluated",
+   "to evaluate",
+   "evaluate"
+  ],
+  "a": 3,
+  "exp": "▶ 命令形容詞\nnecessary は「命令形容詞」です。「必要（なんだから～しなさい）」というイメージです。suggest 型と同じで、that 以下が should 原形／原形になります。\n\n和訳: 教師は生徒の能力を複合的な見地から評価する必要がある。",
+  "rule": {
+   "number": 269,
+   "title": "命令形容詞",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4270,
+  "b": "polaris3",
+  "ch": 34,
+  "ch_title": "suggest型 / think型",
+  "th_title": "感情形容詞",
+  "seq": 270,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nIt is natural that he ( ) get angry.",
+  "c": [
+   "can",
+   "may",
+   "must",
+   "should"
+  ],
+  "a": 3,
+  "exp": "▶ 感情形容詞\nnatural「当然な」は「感情形容詞」なので、that 以下は“should 原形”になります。これは「感情の should」と呼ばれるもので、この場合は、原形はNGです。\n\n和訳: 彼が怒るのは当然だ。",
+  "rule": {
+   "number": 270,
+   "title": "感情形容詞",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4271,
+  "b": "polaris3",
+  "ch": 34,
+  "ch_title": "suggest型 / think型",
+  "th_title": "think型の熟語",
+  "seq": 271,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nI'm sick ( ) this hard work.",
+  "c": [
+   "at",
+   "in",
+   "of",
+   "along"
+  ],
+  "a": 2,
+  "exp": "▶ think型の熟語\nbe sick of ～「～にうんざりしている」という熟語です。このofは、「関連（～について）」を表しています。\n\n和訳: このきつい仕事にはうんざりだ。",
+  "rule": {
+   "number": 271,
+   "title": "think型の熟語",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4272,
+  "b": "polaris3",
+  "ch": 34,
+  "ch_title": "suggest型 / think型",
+  "th_title": "文脈を考える",
+  "seq": 272,
+  "v": [],
+  "type": "choice",
+  "q": "次の文において、間違っている箇所を1つ選び、その間違いを正しく直しなさい。誤りがない場合は⑤と答えなさい。\nThe leaders of Iran demanded that most sanctions Ⓐ<u>lift</u> before they Ⓑ<u>dismantle</u> part of their nuclear infrastructure and before international inspectors Ⓒ<u>verify</u> that the country Ⓓ<u>is beginning to meet</u> its commitments.",
+  "c": [
+   "lift",
+   "dismantle",
+   "verify",
+   "is beginning to meet",
+   "誤りなし"
+  ],
+  "a": 0,
+  "exp": "▶ 文脈を考える\ndemand は suggest 型です。Ⓐlift（原形）は正しく見えますが、「制裁（sanctions）は解除（lift）される」なので、受動態にしないといけません。最近の問題では、原形だけでなく、能動・受動までチェックが必要です。\n【補足】lift「（余分なものを）持ち上げる」「解除する」\n\n和訳: イランの指導者達は、彼らが核関連施設の一部を撤去し、イランが約束を果たし始めていることを国際査察団が確認する前に、大半の制裁解除を要求した。",
+  "fix": "(should) be lifted",
+  "rule": {
+   "number": 272,
+   "title": "文脈を考える",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4273,
+  "b": "polaris3",
+  "ch": 34,
+  "ch_title": "suggest型 / think型",
+  "th_title": "essentialに反応する！",
+  "seq": 273,
+  "v": [],
+  "type": "choice",
+  "q": "次の文において、間違っている箇所を1つ選び、その間違いを正しく直しなさい。\nIt is essential that Ⓐ<u>all applications and transcripts</u> Ⓑ<u>are filed</u> Ⓒ<u>no later than July 1</u>; if you fail to do so by the deadline, you will not be accepted Ⓓ<u>by the university</u> no matter Ⓔ<u>how smart you are.</u>",
+  "c": [
+   "all applications and transcripts",
+   "are filed",
+   "no later than July 1",
+   "by the university",
+   "how smart you are."
+  ],
+  "a": 1,
+  "exp": "▶ essentialに反応する！\nessential「重要な」は「命令形容詞」なので、that 以下が should 原形／原形になります。Ⓑare filed ➡ (should) be filed に直せばOKです（このfileは他動詞で「提出する」）。\n\n和訳: 7月1日までに、応募書類と成績証明書を必ず提出してください。期限が守れない場合には、どんなに優秀でも我が大学に入学を許可することはできません。",
+  "fix": "(should) be filed",
+  "rule": {
+   "number": 273,
+   "title": "essentialに反応する！",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4274,
+  "b": "polaris3",
+  "ch": 34,
+  "ch_title": "suggest型 / think型",
+  "th_title": "complainはthink型",
+  "seq": 274,
+  "v": [],
+  "type": "input",
+  "q": "次の日本文の意味になるように、与えられた語を用いて8語で英文にしなさい。\n彼はよく眠れないとこぼした。\n[complained / unable / well]",
+  "ans": [
+   "He complained he was unable to sleep well.",
+   "He complained of being unable to sleep well.",
+   "He complained about being unable to sleep well."
+  ],
+  "exp": "▶ complainはthink型\ncomplainはthink型なので、complain of[about] ～／complain that ～を考えます。of[about]の場合は後ろに動名詞を使い、of being unable to sleep well とすればOKです。また、that節の場合はthatを省略して、complained {that} he was unable to sleep well となります。\n【補足】紙面の of[about] は of と about のどちらも可。\n\n正解: He complained he was unable to sleep well. / He complained of being unable to sleep well. / He complained about being unable to sleep well.",
+  "rule": {
+   "number": 274,
+   "title": "complainはthink型",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4275,
+  "b": "polaris3",
+  "ch": 34,
+  "ch_title": "suggest型 / think型",
+  "th_title": "think型のひっかけ問題",
+  "seq": 275,
+  "v": [],
+  "type": "choice",
+  "q": "次の文において、間違っている箇所を1つ選び、その間違いを正しく直しなさい。\nMy parents never thought Ⓐ<u>of</u> me capable Ⓑ<u>of</u> doing an Ⓒ<u>advanced</u> degree Ⓓ<u>in</u> physics.",
+  "c": [
+   "of",
+   "of",
+   "advanced",
+   "in"
+  ],
+  "a": 0,
+  "exp": "▶ think型のひっかけ問題\nⒶの直後me capableに注目します。think of ～「～と思う」やthink of O as C「OをCとみなす」の形はありますが、今回は後ろにOC（capableは形容詞）がきています。この場合は、ofを削除して“think OC”「OがCだと思う」という知覚動詞の形にします。\n\n和訳: 私の両親は、私が物理学で上級学位を取れると思ったことなどない。",
+  "fix": "削除",
+  "rule": {
+   "number": 275,
+   "title": "think型のひっかけ問題",
+   "category": "語法② 動詞に関わる語法"
+  }
+ }
+]

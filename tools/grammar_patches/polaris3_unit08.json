@@ -1,0 +1,225 @@
+[
+ {
+  "id": 4055,
+  "b": "polaris3",
+  "ch": 8,
+  "ch_title": "不定詞(1)",
+  "th_title": "struggleはtoをとる",
+  "seq": 55,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe museum was, as expected, extremely crowded with tourists (　　) the Mona Lisa.",
+  "c": [
+   "struggled with seeing",
+   "struggling to see",
+   "to struggle seeing",
+   "struggle for seeing"
+  ],
+  "a": 1,
+  "exp": "▶ struggleはtoをとる\nstruggle は「（これから）～しようともがく」という意味で、to ～をとります。try と同じようなイメージを持てばOKです。ちなみに、struggling 以下は、直前 tourists を修飾しています。\n\n和訳: その博物館は予想通り、モナ・リザを見ようと必死な観光客でかなり混み合っていた。",
+  "rule": {
+   "number": 55,
+   "title": "struggleはtoをとる",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4056,
+  "b": "polaris3",
+  "ch": 8,
+  "ch_title": "不定詞(1)",
+  "th_title": "manageはプラスイメージ",
+  "seq": 56,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nWe managed (　　) the old house by advertising it in the paper.",
+  "c": [
+   "having sold",
+   "having to sell",
+   "to have sold",
+   "to sell"
+  ],
+  "a": 3,
+  "exp": "▶ manageはプラスイメージ\n空所直前managedに注目です。manage to ～「何とか～する」の形になります。実はmanageは、succeedと同じ意味で、「積極的」なイメージからtoをとります。\n【補足】manage to ～ ≒ succeed in -ing\n\n和訳: 私たちはその古い家を新聞で宣伝することで何とか売ることができた。",
+  "rule": {
+   "number": 56,
+   "title": "manageはプラスイメージ",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4057,
+  "b": "polaris3",
+  "ch": 8,
+  "ch_title": "不定詞(1)",
+  "th_title": "be to構文",
+  "seq": 57,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nEnclosed you will find a document which (　　) back to us after you sign it.",
+  "c": [
+   "is being sent",
+   "is sent",
+   "is to be sent",
+   "will send"
+  ],
+  "a": 2,
+  "exp": "▶ be to構文\nyou will find、after you sign it（副詞節内なので、見た目が現在形でも、内容は未来）から、未来を表すbe to構文を選びます。ちなみにこの英文は、find O enclosedからenclosedを文頭に出して「同封物」を強調する用法です。\n【補足】Enclosedから始まる文はビジネスで多用される。\n\n和訳: 署名後してから、こちらに返送されることになっている文書が同封されています。",
+  "rule": {
+   "number": 57,
+   "title": "be to構文",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4058,
+  "b": "polaris3",
+  "ch": 8,
+  "ch_title": "不定詞(1)",
+  "th_title": "「結果」用法",
+  "seq": 58,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe participant remembered some important business and walked out of the room, (　　) again that day.",
+  "c": [
+   "be never seen to",
+   "never seen to be",
+   "never to be seen",
+   "seen never to be"
+  ],
+  "a": 2,
+  "exp": "▶ 「結果」用法\n空所直前で文は完成しているので、空所以降は副詞的要素となるはずです。副詞的用法の、Ⓒ never to be seenが正解です。SV, never to ～「SVして、二度と～しなかった」となります。\n\n和訳: 参加者はある重要な仕事を思い出して部屋を出ていき、その日はもう現れなかった。",
+  "rule": {
+   "number": 58,
+   "title": "「結果」用法",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4059,
+  "b": "polaris3",
+  "ch": 8,
+  "ch_title": "不定詞(1)",
+  "th_title": "形容詞的用法は「VOの関係」に注意",
+  "seq": 59,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[　]内の語を並べ替えなさい。\n私はルームメイトを探している。",
+  "tokens": [
+   "for",
+   "room",
+   "share",
+   "someone",
+   "the",
+   "to",
+   "with"
+  ],
+  "ans": [
+   "for",
+   "someone",
+   "to",
+   "share",
+   "the",
+   "room",
+   "with"
+  ],
+  "exp": "▶ 形容詞的用法は「VOの関係」に注意\ntoは形容詞的用法で直前someoneを修飾しています。もともとはshare the room with someoneという形で、ここからsomeoneが前に出たイメージです。このような「VOの関係（今回は前置詞withの目的語）」に注意してください。×) someone to share with the roomでは、もとの関係を無視したメチャクチャな英語なんです。\n【補足】形容詞的用法は「もとの形」を考える。\n\n正解: for someone to share the room with",
+  "rule": {
+   "number": 59,
+   "title": "形容詞的用法は「VOの関係」に注意",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4060,
+  "b": "polaris3",
+  "ch": 8,
+  "ch_title": "不定詞(1)",
+  "th_title": "efforts の後に to がくるけど…",
+  "seq": 60,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[　]内の語を並べ替えなさい。\n最近、ロボットを人間の役に立てようという真剣な取り組みがなされている。",
+  "tokens": [
+   "been",
+   "have",
+   "into",
+   "made",
+   "put",
+   "robots",
+   "to"
+  ],
+  "ans": [
+   "have",
+   "been",
+   "made",
+   "to",
+   "put",
+   "robots",
+   "into"
+  ],
+  "exp": "▶ efforts の後に to がくるけど…\neffort to ～「～する取り組み」です（形容詞的用法で、名詞とto不定詞が「同格関係」にあります）。本来ならば real efforts to put robots ～ が長い主語なのですが、to以下が長いのでこの修飾部分だけを後ろに置いた形です。\n【補足】“SV＋Sの修飾部分”というよく出る構文。\n\n正解: have been made to put robots into",
+  "rule": {
+   "number": 60,
+   "title": "efforts の後に to がくるけど…",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4061,
+  "b": "polaris3",
+  "ch": 8,
+  "ch_title": "不定詞(1)",
+  "th_title": "「逃す手はない」をどう表すか？",
+  "seq": 61,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[　]内の語を並べ替えなさい。\nこのチャンスを逃す手はない、と僕らのクラスのほぼ全員が感じた。",
+  "tokens": [
+   "a",
+   "chance",
+   "for",
+   "good",
+   "is",
+   "this",
+   "to",
+   "too",
+   "us"
+  ],
+  "ans": [
+   "this",
+   "is",
+   "too",
+   "good",
+   "a",
+   "chance",
+   "for",
+   "us",
+   "to"
+  ],
+  "exp": "▶ 「逃す手はない」をどう表すか？\n日本文「このチャンスを逃す手はない」は、語群のtoo・toを使って「これはよいチャンス過ぎて逃せない」と考え、too good a chance for us to miss にします。わがまま副詞tooなので、その後の語順も大事です（189ページ）。for usは、to不定詞の「意味上の主語」です。\n【補足】そっくりな文が早稲田の英作文でも出ています。\n\n正解: this is too good a chance for us to",
+  "rule": {
+   "number": 61,
+   "title": "「逃す手はない」をどう表すか？",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4062,
+  "b": "polaris3",
+  "ch": 8,
+  "ch_title": "不定詞(1)",
+  "th_title": "「結果」用法",
+  "seq": 62,
+  "v": [],
+  "type": "input",
+  "q": "与えられた語を用いて、10語の英文にしなさい。\n彼は息子を偉大なピアニストに育てあげた。\n[brought / be / great]",
+  "ans": "He brought up his son to be a great pianist.",
+  "exp": "▶ 「結果」用法\nbring up 人「人を育てる」は簡単ですね。ここではその後にtoを続けて、「育てたその結果～する」とします。grow up to ～「成長してその結果～する」という形が有名なので、そこから類推する問題です。ちなみに、「偉大なピアニスト」は「たくさんいるうちの1人」なので、冠詞はaになります。\n\n正解: He brought up his son to be a great pianist.",
+  "rule": {
+   "number": 62,
+   "title": "「結果」用法",
+   "category": "英文法② 準動詞"
+  }
+ }
+]

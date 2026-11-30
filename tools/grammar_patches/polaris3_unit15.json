@@ -1,0 +1,180 @@
+[
+ {
+  "id": 4110,
+  "b": "polaris3",
+  "ch": 15,
+  "ch_title": "関係詞(2)",
+  "th_title": "whatは「名詞節で後ろが不完全」",
+  "seq": 110,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nAccording to Jeremy Bentham, a legal reformer and philosopher, human actions should be judged by ( ) he called the greatest happiness principle.",
+  "c": [
+   "how",
+   "that",
+   "what",
+   "which"
+  ],
+  "a": 2,
+  "exp": "▶ whatは「名詞節で後ろが不完全」\n前置詞byの後に、whatが作る名詞節がきた形です。callは、call OCの形をとるので、what he called φ the greatest happiness principleで、callの目的語が欠けています。直訳は「彼が～と呼ぶところのもの」です。\n【補足】whatが「膨らんでいく」イメージ！\n\n和訳: 法改正者であり哲学者のジェレミー・ベンサムによると、人間の行動は彼が呼ぶところの最大幸福の原理によって判断されるべきだ。",
+  "rule": {
+   "number": 110,
+   "title": "whatは「名詞節で後ろが不完全」",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4111,
+  "b": "polaris3",
+  "ch": 15,
+  "ch_title": "関係詞(2)",
+  "th_title": "however・no matter howの語順",
+  "seq": 111,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nI never forget to check my email after coming home from work ( ).",
+  "c": [
+   "how much I am tired",
+   "how much tired I am",
+   "no matter how tired am I",
+   "no matter how tired I am"
+  ],
+  "a": 3,
+  "exp": "▶ however・no matter howの語順\n複合関係副詞howeverは、“However 形容詞・副詞 sv, SV”の形になりますが、このHoweverを分解して、No matter howとしても同じです。この文は“No matter how 形容詞・副詞 sv”が、主節の後ろにきています。\n【補足】however・no matter howの後ろには形容詞・副詞。\n\n和訳: 私はどんなに疲れていても、仕事から帰宅した後にEメールを確認するのを決して欠かさない。",
+  "rule": {
+   "number": 111,
+   "title": "however・no matter howの語順",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4112,
+  "b": "polaris3",
+  "ch": 15,
+  "ch_title": "関係詞(2)",
+  "th_title": "名詞節を作る「複合関係形容詞」",
+  "seq": 112,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nIt's vital that nobody can tell that you are a bodyguard. You have to be able to blend in completely with ( ) situation you are in.",
+  "c": [
+   "however",
+   "whatever",
+   "whenever",
+   "wherever"
+  ],
+  "a": 1,
+  "exp": "▶ 名詞節を作る「複合関係形容詞」\nwhat you are in「あなたが入っているもの」➡ what situation you are in「あなたが入っているもの、つまりその状況」➡ whatever situation you are in「あなたが入っている状況がどんなものであれ、それ」となります。\n\n和訳: 重要なのはあなたがボディガードだと誰にも見抜かれないことだ。あなたはどんな状況にいようとそこに完璧に溶け込めるようにならなければならない。",
+  "rule": {
+   "number": 112,
+   "title": "名詞節を作る「複合関係形容詞」",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4113,
+  "b": "polaris3",
+  "ch": 15,
+  "ch_title": "関係詞(2)",
+  "th_title": "関係代名詞asは「文の内容」を受ける",
+  "seq": 113,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nMr. Jones must be from Ireland, ( ) is obvious from his way of speech.",
+  "c": [
+   "as",
+   "but",
+   "so",
+   "what"
+  ],
+  "a": 0,
+  "exp": "▶ 関係代名詞asは「文の内容」を受ける\nAs is often the case with ~「～によくあることだが」という熟語は有名ですが、これは関係代名詞asで、「(which同様)主節の内容を先行詞にする」ことができます。これとまったく同じ発想が今回のasです。直前の文を先行詞にしています。Mr. Jones must be from Irelandをasに代入するとイメージがわきます。\n【補足】whichと違って、as節は文頭に出てもOK。\n\n和訳: ジョーンズ氏はきっとアイルランド出身だ。それは話し方から明らかだ。",
+  "rule": {
+   "number": 113,
+   "title": "関係代名詞asは「文の内容」を受ける",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4114,
+  "b": "polaris3",
+  "ch": 15,
+  "ch_title": "関係詞(2)",
+  "th_title": "関係代名詞whatを使う",
+  "seq": 114,
+  "v": [],
+  "type": "input",
+  "q": "与えられた語を用いて、( )内に指定された語数で日本語を英語にしなさい。\n彼は自分が正しいと思うことをするだけの勇気がある。（11語）\n[ enough / what / thinks ]",
+  "ans": [
+   "He is brave enough to do what he thinks is right.",
+   "He is courageous enough to do what he thinks is right."
+  ],
+  "exp": "▶ 関係代名詞whatを使う\nもし「正しいこと」であればwhat is rightですが、今回の問題文は「彼は自分が正しいと思うこと」なので、what he thinks is rightとします。what he thinks {that} φ is rightで、isの主語がない「不完全」な形です。「～するだけの勇気がある」は、braveの後ろにenough to ～ を置きます。\n\n正解: He is brave enough to do what he thinks is right. / He is courageous enough to do what he thinks is right.",
+  "rule": {
+   "number": 114,
+   "title": "関係代名詞whatを使う",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4115,
+  "b": "polaris3",
+  "ch": 15,
+  "ch_title": "関係詞(2)",
+  "th_title": "関係形容詞whichも「膨れる」だけ",
+  "seq": 115,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[ ]内の語を並べ替えなさい。\n弊社のサービスセンターは1月31日をもって閉鎖し、以降は技術サポートをご利用いただくことができません。",
+  "tokens": [
+   "after",
+   "assistance",
+   "date",
+   "no",
+   "technical",
+   "which",
+   "will"
+  ],
+  "ans": [
+   "after",
+   "which",
+   "date",
+   "technical",
+   "assistance",
+   "will",
+   "no"
+  ],
+  "exp": "▶ 関係形容詞whichも「膨れる」だけ\n関係形容詞whichも、whatと同じ発想です。「関係代名詞whichが膨れただけ」です。after which sv「その後にsvする」➡ after which date sv「その後、つまりその後の日付にsvする」となります。ただ、whichは本来「形容詞節」なので、膨れたところで「形容詞節」のままです（whatは名詞節）。\n【補足】関係形容詞はwhatとwhichの2つ。\n\n正解: after which date technical assistance will no",
+  "rule": {
+   "number": 115,
+   "title": "関係形容詞whichも「膨れる」だけ",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4116,
+  "b": "polaris3",
+  "ch": 15,
+  "ch_title": "関係詞(2)",
+  "th_title": "「何節か?」という視点を常に意識",
+  "seq": 116,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。誤りがない場合は⑤と答えなさい。\nⒶ<u>According to</u> the President, Ⓑ<u>part of which</u> makes the United States Ⓒ<u>different</u> is that it welcomes criticism, just as it welcomes the responsibilities that Ⓓ<u>come with</u> global leadership.",
+  "c": [
+   "According to",
+   "part of which",
+   "different",
+   "come with",
+   "誤りなし"
+  ],
+  "a": 1,
+  "exp": "▶ 「何節か?」という視点を常に意識\nⒷpart of whichは“名詞＋前置詞＋関係代名詞”の形ですが(99ページ)、あくまでこれは「形容詞節」を作ります。part of which makes the United States different までが主語（名詞節）を作ると考え、whatを使います。\n【補足】先行詞the Presidentにwhichを使うのも変。\n\n和訳: 大統領によると、アメリカ合衆国を差別化しているものは、アメリカ合衆国が、世界の指導的立場を担うのにともなう責任を歓迎するのと同じように批判を歓迎しているということだ。",
+  "fix": "what",
+  "rule": {
+   "number": 116,
+   "title": "「何節か?」という視点を常に意識",
+   "category": "英文法③ 構造系"
+  }
+ }
+]

@@ -1,0 +1,145 @@
+[
+ {
+  "id": 4017,
+  "b": "polaris3",
+  "ch": 3,
+  "ch_title": "助動詞(1)",
+  "th_title": "will は「100% 必ず～する」",
+  "seq": 17,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nI don't know where their wedding is going to be held, but if they decide on Kyoto, I definitely ( ) go.",
+  "c": [
+   "may",
+   "might",
+   "need",
+   "will"
+  ],
+  "a": 3,
+  "exp": "▶ will は「100% 必ず～する」\n空所直前 definitely「確実に」と合うのは Ⓓ will です。will を「～だろう」とだけ覚えているとミスしてしまいますね。また、need は助動詞の場合「肯定文では使えない（否定文・疑問文で使う）」という知識も重要です。\n\n和訳: どこで彼らの結婚式が開かれるのか知らないが、京都でやるなら、絶対に行く。",
+  "rule": {
+   "number": 17,
+   "title": "will は「100% 必ず～する」",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4018,
+  "b": "polaris3",
+  "ch": 3,
+  "ch_title": "助動詞(1)",
+  "th_title": "would の判別",
+  "seq": 18,
+  "v": [],
+  "type": "choice",
+  "q": "次の英文の下線部と同じ用法の語を含む文を1つ選びなさい。\nHe would always go fishing whenever he spent time in the countryside.",
+  "c": [
+   "You said that you would try to solve the problem again.",
+   "She would often visit galleries when she took a trip.",
+   "I suppose his sister would have been about 30 when she got married.",
+   "She would not do so if she knew the truth."
+  ],
+  "a": 1,
+  "exp": "▶ would の判別\n見出しの would は「過去の習慣」です。直後の always もヒントになります。それぞれの選択肢は次の通りです。Ⓐ 君は、その問題をもう一度解決しようとするつもりだって言ってたよ。（時制の一致）／Ⓑ 彼女は旅行に行くとよく画廊に行ったものだ。（過去の習慣）／Ⓒ 結婚したとき、確か彼のお姉さんは30歳くらいだったと思う。（過去への推量「～だったろう」）／Ⓓ その事実を知っていれば、彼女はそうしないだろう。（仮定法）\n【補足】超定番（紙面の印）。選択肢Ⓒの用法はかなり稀な用法。\n\n和訳: 彼は田舎で過ごすときはいつも釣りに行ったものだ。",
+  "rule": {
+   "number": 18,
+   "title": "would の判別",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4019,
+  "b": "polaris3",
+  "ch": 3,
+  "ch_title": "助動詞(1)",
+  "th_title": "could ＝ was able to ではない！",
+  "seq": 19,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nBarbara started to run faster and ( ) up with him a few minutes later.",
+  "c": [
+   "can catch",
+   "can have caught",
+   "could catch",
+   "was able to catch"
+  ],
+  "a": 3,
+  "exp": "▶ could ＝ was able to ではない！\ncould は「（やろうと思えば）できた」、was able to は「（ある場面で一度だけ）できた」という使い分けが必要です。今回は「（その場面で一度だけ）追いつくことができた」なので、was able to を使います。could は仮定法の名残で「やろうと思えば」が入っています。\n【補足】この使い分けは英作文で頻出！\n\n和訳: バーバラはさらに走る足を速め、数分後には彼に追いつくことができた。",
+  "rule": {
+   "number": 19,
+   "title": "could ＝ was able to ではない！",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4020,
+  "b": "polaris3",
+  "ch": 3,
+  "ch_title": "助動詞(1)",
+  "th_title": "would ＝ used to ではない！",
+  "seq": 20,
+  "v": [],
+  "type": "choice",
+  "q": "次の英文の下線部を修正せずに日本語の意味を表すことができる場合は○を、修正が必要な場合は×を書きなさい。さらに、修正が必要なとき、下線部を書き換える候補として最も適切なものを選択肢から選びなさい。\n子どもの頃はお菓子が好きでした。\nWhen I was a child, I would like sweets.",
+  "c": [
+   "used to",
+   "could",
+   "should"
+  ],
+  "a": 0,
+  "exp": "▶ would ＝ used to ではない！\nwould に「過去の状態」の用法はありません。直後に状態動詞 like がきているので、見出しの英文は間違いです。used to なら、後ろに状態動詞をともない「～だった」となります。ちなみに、動作動詞がきた場合は「過去の習慣（よく～したものだ）」になりますね。\n【補足】判定は × （下線部 would は修正が必要）。",
+  "rule": {
+   "number": 20,
+   "title": "would ＝ used to ではない！",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4021,
+  "b": "polaris3",
+  "ch": 3,
+  "ch_title": "助動詞(1)",
+  "th_title": "will ＝ be going to ではない！",
+  "seq": 21,
+  "v": [],
+  "type": "choice",
+  "q": "次の英文の下線部を修正せずに日本語の意味を表すことができる場合は○を、修正が必要な場合は×を書きなさい。さらに、修正が必要なとき、下線部を書き換える候補として最も適切なものを選択肢から選びなさい。\n（予期せず電話の呼び出し音が鳴ったとき、同室の人に向かって）私が出ましょう。\nI'm going to answer it.",
+  "c": [
+   "I’ll",
+   "I used to",
+   "I need"
+  ],
+  "a": 0,
+  "exp": "▶ will ＝ be going to ではない！\nwill は「主観表現」で、「その場で思ったこと」に使います。一方、be going to は「客観表現」で、「前から決まっていた予定」などに使います。問題文についている「予期せず」という表現は、明らかにこの違いを狙っているわけです。「予期せず」なので「あらかじめ決まっていた」場合に使う be going to はアウトです。\n【補足】判定は × （下線部 be going to は修正が必要）。",
+  "rule": {
+   "number": 21,
+   "title": "will ＝ be going to ではない！",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4022,
+  "b": "polaris3",
+  "ch": 3,
+  "ch_title": "助動詞(1)",
+  "th_title": "used to を使った表現",
+  "seq": 22,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nⒶ<u>The same man</u> Ⓑ<u>who is used to be</u> Ⓒ<u>a member of a street gang</u> is now a good father Ⓓ<u>to three children</u>.",
+  "c": [
+   "The same man",
+   "who is used to be",
+   "a member of a street gang",
+   "to three children"
+  ],
+  "a": 1,
+  "exp": "▶ used to を使った表現\nⒷbe used to 原形は「～するために使われる（to～は不定詞の副詞的用法）」という意味になってしまいます。「過去の状態」を表す used to 原形に直します。文全体は「昔はチンピラ、今はいいパパ」という「対比」になっていますね。\n\n和訳: かつて街のチンピラのメンバーだった男が今や3人の子供を持つ良い父親だ。",
+  "fix": "who used to be",
+  "rule": {
+   "number": 22,
+   "title": "used to を使った表現",
+   "category": "英文法① 動詞関連"
+  }
+ }
+]

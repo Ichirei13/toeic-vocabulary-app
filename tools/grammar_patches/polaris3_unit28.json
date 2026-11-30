@@ -1,0 +1,220 @@
+[
+ {
+  "id": 4222,
+  "b": "polaris3",
+  "ch": 28,
+  "ch_title": "第4文型の語法",
+  "th_title": "awardはgive型",
+  "seq": 222,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nJason was ( ) a medal for his outstanding academic achievement.",
+  "c": [
+   "praised",
+   "deserved",
+   "honored",
+   "awarded"
+  ],
+  "a": 3,
+  "exp": "▶ awardはgive型\nawardはgive型の動詞で、award 人 物「人に物を与える・授与する」の形をとります。今回は受動態、人 is awarded 物「人が物を授与される」です。第4文型（SVOO）の受動態は、直後に名詞がきてもOKですね。\n【補足】deserve「値する」、honor「称える」\n\n和訳: ジェイソンは、きわめてすぐれた学業成績でメダルを授与された。",
+  "rule": {
+   "number": 222,
+   "title": "awardはgive型",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4223,
+  "b": "polaris3",
+  "ch": 28,
+  "ch_title": "第4文型の語法",
+  "th_title": "\"do 人 物\"のパターン",
+  "seq": 223,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nEmily! Don't be afraid of the dog. He is really well-behaved and won't do you any ( ).",
+  "c": [
+   "bite",
+   "harm",
+   "hurt",
+   "wound"
+  ],
+  "a": 1,
+  "exp": "▶ \"do 人 物\"のパターン\ndo 人 物「人に物を与える」の形です。この形で、doの目的語になれる名詞は限られていて、選択肢の中ではⒷharm「害」だけです。\n\n和訳: エミリー！ その犬を怖がらないで。本当に行儀もよくて何も危害を加えたりしないから。",
+  "rule": {
+   "number": 223,
+   "title": "\"do 人 物\"のパターン",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4224,
+  "b": "polaris3",
+  "ch": 28,
+  "ch_title": "第4文型の語法",
+  "th_title": "justiceに反応する！",
+  "seq": 224,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nメアリーは魅力的な子なのに、この写真は彼女らしく写っていないね。\nMary is an attractive girl, but this picture doesn't ( ) her justice.",
+  "c": [
+   "come",
+   "do",
+   "go",
+   "make"
+  ],
+  "a": 1,
+  "exp": "▶ justiceに反応する！\n\"V 人 物\" の形で、justiceを目的語にとれるのは、give型のdoです。do 人 justice「人に公平を与える」➡「人を公平にあつかう・正当に評価する」です。今回はかなり意訳されて、「写真は彼女に（本来の魅力をそのまま伝えるような）公平さを与えていない」➡「彼女らしく写っていない」となっています。",
+  "rule": {
+   "number": 224,
+   "title": "justiceに反応する！",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4225,
+  "b": "polaris3",
+  "ch": 28,
+  "ch_title": "第4文型の語法",
+  "th_title": "「時間がかかる」を表すには？",
+  "seq": 225,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nWhat everyone hates most about driving in big cities is the time(　　)to find a parking space.",
+  "c": [
+   "it makes",
+   "that makes",
+   "it takes",
+   "that takes"
+  ],
+  "a": 2,
+  "exp": "▶ 「時間がかかる」を表すには？\nIt takes 人 時間 to do〜「人が〜するのに時間がかかる」の形で、問題文は the time {which} it takes to 〜 と関係代名詞が省略されています。また、今回は、It takes {人} 時間 to 〜 と人が省略されています（「一般的な人や前後から誰かわかる場合」はよく省略されます）。\n【補足】take 人 時間 の直訳は「人から時間を奪う」\n\n和訳: 大都市の運転で誰もが一番嫌なのは、駐車場を見つけるのにかかる時間だ。",
+  "rule": {
+   "number": 225,
+   "title": "「時間がかかる」を表すには？",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4226,
+  "b": "polaris3",
+  "ch": 28,
+  "ch_title": "第4文型の語法",
+  "th_title": "buyはgive型",
+  "seq": 226,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[ ]内の語を並べ替えなさい。ただし、不要な語が1語ある。\nジェインは3日間働けばそのコンピュータが買える。（1語不要）",
+  "tokens": [
+   "buy",
+   "computer",
+   "days'",
+   "if",
+   "Jane",
+   "the",
+   "three",
+   "will",
+   "work"
+  ],
+  "ans": [
+   "Three",
+   "days'",
+   "work",
+   "will",
+   "buy",
+   "Jane",
+   "the",
+   "computer"
+  ],
+  "exp": "▶ buyはgive型\n「3日働くことが、ジェインにコンピュータを与える」というgive型の形を考え、\"buy 人 物\"「人に物を買い与える」を使います。最初は、日本文「〜働けば」から、ifを使うことを考えるでしょうが、それでは語群の語句が足りないことから、発想を変える必要があります。\n【補足】不要語: if\n\n正解: Three days' work will buy Jane the computer",
+  "rule": {
+   "number": 226,
+   "title": "buyはgive型",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4227,
+  "b": "polaris3",
+  "ch": 28,
+  "ch_title": "第4文型の語法",
+  "th_title": "damageに注意！",
+  "seq": 227,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nAccording to some scientists, jogging is not always Ⓐ<u>good for</u> us because Ⓑ<u>running on</u> hard road surfaces can Ⓒ<u>damage to</u> joints, Ⓓ<u>especially</u> our knees and ankles.",
+  "c": [
+   "good for",
+   "running on",
+   "damage to",
+   "especially"
+  ],
+  "a": 2,
+  "exp": "▶ damageに注意！\nⒸdamage は、動詞の場合 \"damage 物\"「物を傷つける」で使います。もしくはdamageを「名詞」と考え、(do 人 物から)\"do 物 to 人\"の形にします。紙面の解答には「do damage to[damage]」と並んで載っています。\n\n和訳: 一部の科学者によると、ジョギングは硬い道路上を走ることで、特にひざや足首の関節を痛めることがあるので、必ずしもいいわけではないということだ。",
+  "fix": "do damage to",
+  "rule": {
+   "number": 227,
+   "title": "damageに注意！",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4228,
+  "b": "polaris3",
+  "ch": 28,
+  "ch_title": "第4文型の語法",
+  "th_title": "saveはtake型",
+  "seq": 228,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[ ]内の語句を並べ替えなさい。\n私を迎えに来るお手間をとらせないために駅からタクシーに乗ります。\nI'll get a taxi from the station [____ ____] you [____ ____ ____ ____ ____].",
+  "tokens": [
+   "me",
+   "of",
+   "picking",
+   "save",
+   "the trouble",
+   "to",
+   "up"
+  ],
+  "ans": [
+   "to",
+   "save",
+   "the trouble",
+   "of",
+   "picking",
+   "me",
+   "up"
+  ],
+  "exp": "▶ saveはtake型\nsaveはtake型の動詞で、save 人 手間「人から手間を奪う」➡「人の手間が省ける」の形になります。ちなみに、saveの目的語は入試問題のほとんどがthe trouble of 〜の形で出ます。\n【補足】pick me upの語順に注意 (142ページ)。「the trouble」は紙面で1つのチップになっている。\n\n正解: to save the trouble of picking me up",
+  "rule": {
+   "number": 228,
+   "title": "saveはtake型",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4229,
+  "b": "polaris3",
+  "ch": 28,
+  "ch_title": "第4文型の語法",
+  "th_title": "「借りる」を表すには？",
+  "seq": 229,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の最後の日本語を表すのに最も適切なものを選べ。\nJanice lent Susan $6.00 yesterday. Today she gave Janice a five-dollar bill, and said, \"Thanks. あなたにまだ1ドルの借りがあります。\"",
+  "c": [
+   "I still owe you $1.00.",
+   "I borrowed $1.00 from you, yet.",
+   "I still lent you $1.00.",
+   "I'll pay you back $1.00, already."
+  ],
+  "a": 0,
+  "exp": "▶ 「借りる」を表すには？\noweはtake型の動詞で、owe 人 お金「人からお金を（一時的に）奪う」➡「人からお金を借りている」となります。oweは「借りている」なので現在形で使ってOKです（Ⓑのborrowedは過去形なのでアウト）。\n【補足】owe は take 型、lend は give 型。\n\n和訳: ジャニスは昨日スーザンに6ドル貸した。今日、彼女は5ドル返してくれて、「ありがとう。あなたにまだ1ドルの借りがあります」と言った。",
+  "rule": {
+   "number": 229,
+   "title": "「借りる」を表すには？",
+   "category": "語法① 文型に関わる語法"
+  }
+ }
+]

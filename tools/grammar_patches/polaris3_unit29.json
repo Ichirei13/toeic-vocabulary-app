@@ -1,0 +1,152 @@
+[
+ {
+  "id": 4230,
+  "b": "polaris3",
+  "ch": 29,
+  "ch_title": "第5文型の語法(1)",
+  "th_title": "let OCの形を意識",
+  "seq": 230,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nNobody will willingly let one of these temples, built six centuries ago, ( ) into decay.",
+  "c": [
+   "falling",
+   "fell",
+   "fallen",
+   "fall"
+  ],
+  "a": 3,
+  "exp": "▶ let OCの形を意識\nletを見てSVOCを予想し、one of these temple がs'、( )がv'と考えます（コンマではさまれた built ～ago は、直前 one of these temples を説明している）。letは超純粋な使役動詞なので、何があってもv'には「原形」しかとりません。\n【補足】letだけは絶対に「原形のみ」\n\n和訳: 600年前に建立された、ここの寺のひとつでも老朽化させたいとは誰も思っていない。",
+  "rule": {
+   "number": 230,
+   "title": "let OCの形を意識",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4231,
+  "b": "polaris3",
+  "ch": 29,
+  "ch_title": "第5文型の語法(1)",
+  "th_title": "知覚動詞feel",
+  "seq": 231,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nShe felt her heart ( ) with great joy.",
+  "c": [
+   "beat",
+   "beaten",
+   "to beat",
+   "to be beating"
+  ],
+  "a": 0,
+  "exp": "▶ 知覚動詞feel\nfelt を見てSVOCを予想し、her heart が s'、( )が v' と考えます。「心臓がbeatする」という能動関係が自然なので、原形beat「鼓動する」を選びます。使役・知覚動詞は、v'にto～がくることは絶対にありませんね（-ing・p.p. はOKです）。\n\n和訳: 彼女は大きな喜びで心臓が鼓動するのを感じた。",
+  "rule": {
+   "number": 231,
+   "title": "知覚動詞feel",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4232,
+  "b": "polaris3",
+  "ch": 29,
+  "ch_title": "第5文型の語法(1)",
+  "th_title": "speakは自動詞！",
+  "seq": 232,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe noise is so loud that I can hardly hear myself ( ).",
+  "c": [
+   "speak",
+   "spoke",
+   "spoken",
+   "to speak"
+  ],
+  "a": 0,
+  "exp": "▶ speakは自動詞！\nhearを見てSVOCを予想します。myselfがs'、( )がv'で、「私がspeakする」という能動関係から、原形speakを選びます。make oneself heardや、make oneself understoodに慣れてしまい、ついノリでspokenを選びがちですが、speakは原則「自動詞」で、×) 人 is spoken にはなりません。\n【補足】難問ではなく、こういう問題が合否を分けます。\n\n和訳: 騒音があまりに大きいので私は自分の話している声がほとんど聞こえない。",
+  "rule": {
+   "number": 232,
+   "title": "speakは自動詞！",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4233,
+  "b": "polaris3",
+  "ch": 29,
+  "ch_title": "第5文型の語法(1)",
+  "th_title": "「目撃する」のcatch",
+  "seq": 233,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nSatoshi was angry because he ( ) me reading his diary.",
+  "c": [
+   "considered",
+   "caught",
+   "criticized",
+   "accused"
+  ],
+  "a": 1,
+  "exp": "▶ 「目撃する」のcatch\n空所直後 me が s'、reading が v' になっているので、catch 人 -ing「人が～しているのを目撃する」の形です。catch「目撃する」は知覚動詞ですが、「一部（途中）の姿だけを見かける」ことから、「途中・一部を表す-ing」をとります。ちなみに consider OCの場合、Cに「形容詞・名詞」がきます。\n【補足】criticize 人 for ～ / accuse 人 of ～ の形。\n\n和訳: サトシは僕が彼の日記を読んでいるのを目撃して怒った。",
+  "rule": {
+   "number": 233,
+   "title": "「目撃する」のcatch",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4234,
+  "b": "polaris3",
+  "ch": 29,
+  "ch_title": "第5文型の語法(1)",
+  "th_title": "使役動詞let",
+  "seq": 234,
+  "v": [],
+  "type": "input",
+  "q": "与えられた単語を用いて、( )内に指定された語数で日本語を英語にせよ。\n私に宿題を見せてください。（8語）\n[Let / have / look / your]",
+  "ans": "Let me have a look at your homework.",
+  "exp": "▶ 使役動詞let\nLet に注目して、SVOCの形を作ります。今回のhaveは使役動詞ではなく、have a look at ～「～を見る」という熟語に使います。Let me have a look at ～「私に～を見せて」とします。\n【補足】用法の狭いletから考えるのが定石。\n\n正解: Let me have a look at your homework.",
+  "rule": {
+   "number": 234,
+   "title": "使役動詞let",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4235,
+  "b": "polaris3",
+  "ch": 29,
+  "ch_title": "第5文型の語法(1)",
+  "th_title": "「どうして」をどう表す？",
+  "seq": 235,
+  "v": [],
+  "type": "input",
+  "q": "与えられた単語を用いて、( )内に指定された語数で日本語を英語にせよ。\n彼がどうしてあんなことをしたのか私にはわからない。（10語）\n[ see / what / do ]",
+  "ans": "I don't see what made him do such a thing.",
+  "exp": "▶ 「どうして」をどう表す？\n「どうして～したのか」は、使役動詞makeを使って、what made OCにします。what made him do ～ で、直訳「何が彼に～させたの？」→「なぜ彼は～したの？」です。ちなみに今回は、seeが知覚動詞ではなく「わかる」の意味で使われています。\n【補足】What makes OC?「なぜOはCなんだ?」\n\n正解: I don't see what made him do such a thing.",
+  "rule": {
+   "number": 235,
+   "title": "「どうして」をどう表す？",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4236,
+  "b": "polaris3",
+  "ch": 29,
+  "ch_title": "第5文型の語法(1)",
+  "th_title": "知覚動詞hear",
+  "seq": 236,
+  "v": [],
+  "type": "input",
+  "q": "与えられた単語を用いて、( )内に指定された語数で日本語を英語にせよ。\n「止まれ」と言ったのが、君には聞こえなかったのか。（6語）\n[ Didn't / me / “Stop” ]",
+  "ans": "Didn't you hear me say “Stop”?",
+  "exp": "▶ 知覚動詞hear\n知覚動詞hearを使って、hear OCの形を作ります。hear me say「私が言うのを聞く」となります。ちなみに、「言う」には今回のように目的語に「発言」そのものがくる場合、sayを使います（254ページ参照）。\n\n正解: Didn't you hear me say “Stop”?",
+  "rule": {
+   "number": 236,
+   "title": "知覚動詞hear",
+   "category": "語法① 文型に関わる語法"
+  }
+ }
+]

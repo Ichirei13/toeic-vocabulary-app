@@ -1,0 +1,191 @@
+[
+ {
+  "id": 4094,
+  "b": "polaris3",
+  "ch": 13,
+  "ch_title": "分詞(2)",
+  "th_title": "分詞構文の基本",
+  "seq": 94,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nUnexpectedly ( ) behind, the young brothers were at a loss about where to go.",
+  "c": [
+   "had left",
+   "having left",
+   "leaving",
+   "left"
+  ],
+  "a": 3,
+  "exp": "▶ 分詞構文の基本\n“( ）～, SV” という形から、分詞構文の問題と判断します。the young brothers が主語なので、それを空所の前に引きずり出して復元するイメージです。「the young brothers は leave される」という受動関係なので、p.p. を選びます。\n文頭 Unexpectedly は副詞なので、無視して OK です。\n【補足】leave ～ behind「～を置き去りにする」\n\n和訳: 突然置き去りにされて、弟たちはどこに行けばいいのかわからず困っていた。",
+  "rule": {
+   "number": 94,
+   "title": "分詞構文の基本",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4095,
+  "b": "polaris3",
+  "ch": 13,
+  "ch_title": "分詞(2)",
+  "th_title": "分詞構文と感情動詞 embarrass",
+  "seq": 95,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nExtremely ( ), Mr. Smith ran out of the conference room.",
+  "c": [
+   "embarrass",
+   "embarrassing",
+   "embarrassed",
+   "embarrassment"
+  ],
+  "a": 2,
+  "exp": "▶ 分詞構文と感情動詞 embarrass\n“( ）～, SV” という形から、分詞構文の問題です（また文頭に Extremely という副詞がありますが）。Mr. Smith が主語なので、空所の前に補います。「Mr. Smith は恥ずかしい思いをさせられる」という受動関係なので、p.p. を選びます。\n【補足】embarrass「恥ずかしい思いをさせる」\n\n和訳: とても恥ずかしくて、スミスさんは会議室から走って出て行った。",
+  "rule": {
+   "number": 95,
+   "title": "分詞構文と感情動詞 embarrass",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4096,
+  "b": "polaris3",
+  "ch": 13,
+  "ch_title": "分詞(2)",
+  "th_title": "分詞構文の「否定」と「完了形」",
+  "seq": 96,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\n( ), I can't really say whether I like him or not.",
+  "c": [
+   "Never having met him",
+   "Never meeting him",
+   "Never to have met him",
+   "Never to meet him"
+  ],
+  "a": 0,
+  "exp": "▶ 分詞構文の「否定」と「完了形」\n“( ）～, SV” という形から、分詞構文の問題です。正解のⒶ Never having met him は、分詞構文の否定形 “not[never] -ing” の形で、かつ、having p.p. という完了形になっています。\n\n和訳: 彼に会ったことがないので、本当に彼のことが好きかどうかわからない。",
+  "rule": {
+   "number": 96,
+   "title": "分詞構文の「否定」と「完了形」",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4097,
+  "b": "polaris3",
+  "ch": 13,
+  "ch_title": "分詞(2)",
+  "th_title": "頻出の分詞構文の慣用表現",
+  "seq": 97,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\n( ) that a number of topics being presented at the conference are of great relevance to our own work, I would encourage as many staff members as possible to attend.",
+  "c": [
+   "Give",
+   "Given",
+   "Giving",
+   "Having been given"
+  ],
+  "a": 1,
+  "exp": "▶ 頻出の分詞構文の慣用表現\ngiven {that} ～「～を考慮すると」という分詞構文を使った慣用表現です（辞書で given と引くと載っているくらいよく使われます）。直訳「～を（考える材料として）与えられると」→「～を考慮すると」となりました。\n【補足】given 名詞、given that sv、どっちも OK。\n\n和訳: 会議で提示されている多くの議題が私たち自身の仕事に大いに関わりがあることを考慮し、できるだけ多くの社員に参加を促そうと思う。",
+  "rule": {
+   "number": 97,
+   "title": "頻出の分詞構文の慣用表現",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4098,
+  "b": "polaris3",
+  "ch": 13,
+  "ch_title": "分詞(2)",
+  "th_title": "分詞構文は副詞のカタマリ",
+  "seq": 98,
+  "v": [],
+  "type": "input",
+  "q": "日本語に合う英文になるように、( ）内に与えられた文字で始まる単語を書きなさい。\n「いつでもうちのキッチンを使っていいよ」と言ったが、そんなこと言わなきゃよかったとすぐに思った。\n'You may use my kitchen whenever you want to,' I said, immediately (r        ) my words.",
+  "ans": "regretting",
+  "exp": "▶ 分詞構文は副詞のカタマリ\n'You may ～ to,' I said までで文は完成しています。immediately 以下は余分なカタマリなので、分詞構文と判断します。「そんなこと言わなきゃよかったと思った」→「自分の言葉を後悔した」と考えて、regret「後悔する」を分詞構文にすればOKです。\n\n正解: regretting",
+  "rule": {
+   "number": 98,
+   "title": "分詞構文は副詞のカタマリ",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4099,
+  "b": "polaris3",
+  "ch": 13,
+  "ch_title": "分詞(2)",
+  "th_title": "主節の真ん中に割り込んだ分詞構文",
+  "seq": 99,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nThe Great Wall of China, Ⓐ<u>designing</u> specifically Ⓑ<u>as</u> a defense against invaders, has large watchtowers that Ⓒ<u>could</u> themselves be Ⓓ<u>called</u> buildings.",
+  "c": [
+   "designing",
+   "as",
+   "could",
+   "called"
+  ],
+  "a": 0,
+  "exp": "▶ 主節の真ん中に割り込んだ分詞構文\nThe Great Wall of China が主語、has が動詞です。Ⓐdesigning 以下は SV の間にはさまれた「余分なカタマリ」→「分詞構文」です。考え方は同じで、主語を designing の前に引きずり出し、「城は設計される」と判断して p.p. に直します。\n\n和訳: 特に侵略者に対しての防衛として設計された万里の長城には、それだけで建築物と呼ばれてもいいような大きな監視塔がある。",
+  "fix": "designed",
+  "rule": {
+   "number": 99,
+   "title": "主節の真ん中に割り込んだ分詞構文",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4100,
+  "b": "polaris3",
+  "ch": 13,
+  "ch_title": "分詞(2)",
+  "th_title": "主節の後ろにきた分詞構文",
+  "seq": 100,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nHeavy snow Ⓐ<u>disturbed</u> most air travel for nearly a week, Ⓑ<u>forced</u> airlines to call Ⓒ<u>off</u> thousands Ⓓ<u>of</u> flights.",
+  "c": [
+   "disturbed",
+   "forced",
+   "off",
+   "of"
+  ],
+  "a": 1,
+  "exp": "▶ 主節の後ろにきた分詞構文\nHeavy snow が主語、disturbed が動詞です。Ⓑforced の直前で文は完成しているので、forced 以下は「余分なカタマリ」→「分詞構文」です。主語を forced の前に引きずり出すと「雪は force する」ので、-ing に直します。\n【補足】force O to ～「Oに無理矢理～させる」\n\n和訳: ひどい雪が原因で、ほぼ1週間ほとんどの空の便がストップしており、航空会社は、何千もの便を欠航にせざるを得なかった。",
+  "fix": "forcing",
+  "rule": {
+   "number": 100,
+   "title": "主節の後ろにきた分詞構文",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4101,
+  "b": "polaris3",
+  "ch": 13,
+  "ch_title": "分詞(2)",
+  "th_title": "分詞構文の主語は主節の主語と一緒",
+  "seq": 101,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nⒶ<u>Driving</u> Ⓑ<u>across</u> the Golden Gate Bridge, the storm that Ⓒ<u>had been expected</u> for days made the Ⓓ<u>newly-paved</u> road slippery and hazardous.",
+  "c": [
+   "Driving",
+   "across",
+   "had been expected",
+   "newly-paved"
+  ],
+  "a": 0,
+  "exp": "▶ 分詞構文の主語は主節の主語と一緒\nこのままでは「storm が drive する」になってしまいます。代名詞の意味上の主語を置く we driving は従来正しいとされていますが、現実的には使われないので when や while を使います。\n【補足】紙面の別解: [were driving]（When we were driving）\n\n和訳: 私たちがゴールデン・ゲート・ブリッジを車で通りすぎようとしていると、数日前から予測されていた嵐がやってきて、新しく舗装された道路が滑りやすく危険な状態になった。",
+  "fix": "When we drove",
+  "rule": {
+   "number": 101,
+   "title": "分詞構文の主語は主節の主語と一緒",
+   "category": "英文法② 準動詞"
+  }
+ }
+]

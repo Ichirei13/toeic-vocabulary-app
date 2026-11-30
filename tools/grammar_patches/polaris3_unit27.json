@@ -1,0 +1,248 @@
+[
+ {
+  "id": 4212,
+  "b": "polaris3",
+  "ch": 27,
+  "ch_title": "第1〜第3文型の語法",
+  "th_title": "arise は自動詞",
+  "seq": 212,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nA very great part of the suffering in this world ( ) words.",
+  "c": [
+   "arises",
+   "arises from",
+   "raises from",
+   "raising",
+   "rises"
+  ],
+  "a": 1,
+  "exp": "▶ arise は自動詞\narise は自動詞です。空所直後 words とつなげるためには前置詞が必要で、arises from words「言葉から生じる」となります。raise は「他動詞」なので直後に名詞が必要です。\n【補足】arise＝rise と考える。\n\n和訳: 世の中の苦しみの大部分は言葉が原因で生じる。",
+  "rule": {
+   "number": 212,
+   "title": "arise は自動詞",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4213,
+  "b": "polaris3",
+  "ch": 27,
+  "ch_title": "第1〜第3文型の語法",
+  "th_title": "seat は他動詞",
+  "seq": 213,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe hostess, ( ) at the end of the table, was all smiles.",
+  "c": [
+   "having seated",
+   "be seated",
+   "seated",
+   "seating"
+  ],
+  "a": 2,
+  "exp": "▶ seat は他動詞\nseat は「他動詞」で、「～を座らせる」という意味です。be seated「座らされる」➡「座る」でよく使われます。今回は過去分詞 seated が（being が省略された）分詞構文で使われています。\n\n和訳: 主催の女性は、テーブルの端に座って、満面の笑みを浮かべていた。",
+  "rule": {
+   "number": 213,
+   "title": "seat は他動詞",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4214,
+  "b": "polaris3",
+  "ch": 27,
+  "ch_title": "第1〜第3文型の語法",
+  "th_title": "dress はどう使う？",
+  "seq": 214,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nShe ( ) herself in very fashionable clothes.",
+  "c": [
+   "is usually worn",
+   "usually dresses",
+   "is usually dressed",
+   "usually wears"
+  ],
+  "a": 1,
+  "exp": "▶ dress はどう使う？\n空所直後に「再帰代名詞（herself）」がきているので、他動詞 dress「服を着せる」をそのまま使います。dress herself「彼女自身に服を着せる」で、in は「着用」を表します。dress には自動詞の用法もありますが、入試では他動詞が狙われます。また、wear は他動詞ですが、目的語には「服」がきます。\n\n和訳: 彼女はいつもとてもおしゃれな服を着ている。",
+  "rule": {
+   "number": 214,
+   "title": "dress はどう使う？",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4215,
+  "b": "polaris3",
+  "ch": 27,
+  "ch_title": "第1〜第3文型の語法",
+  "th_title": "「～に着く」の区別",
+  "seq": 215,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe subway station can be ( ) in ten minutes from my house.",
+  "c": [
+   "gotten",
+   "arrived",
+   "reached",
+   "taken"
+  ],
+  "a": 2,
+  "exp": "▶ 「～に着く」の区別\n他動詞 reach を選んで、受動態 can be reached とします（reach はこのように受動態でよく使われます）。「～に着く」は、reach・arrive at・get to の3つが狙われますのですべてチェックをしておきましょう。ちなみにこの can be reached の形は意外とよく目にするので、慣れておいてください。\n\n和訳: 私の家から10分で地下鉄の駅に着くことができる。",
+  "rule": {
+   "number": 215,
+   "title": "「～に着く」の区別",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4216,
+  "b": "polaris3",
+  "ch": 27,
+  "ch_title": "第1〜第3文型の語法",
+  "th_title": "attend の用法",
+  "seq": 216,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nI have some urgent business to attend ( ).",
+  "c": [
+   "to",
+   "with",
+   "at",
+   "for"
+  ],
+  "a": 0,
+  "exp": "▶ attend の用法\nattend は他動詞「出席する」が有名ですが、今回は attend to ～「～に注意を払う・～に対応する」です。urgent business to attend to「対応すべき緊急の仕事」で、不定詞（形容詞的用法）が後ろから修飾しています。ちなみに、attend の「注意を向ける」という意味は、名詞 attention「注意」でおなじみですね。\n【補足】attend to ≒ pay attention to「注意を払う」\n\n和訳: 処理しなくてはいけない緊急の仕事がいくつかある。",
+  "rule": {
+   "number": 216,
+   "title": "attend の用法",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4217,
+  "b": "polaris3",
+  "ch": 27,
+  "ch_title": "第1〜第3文型の語法",
+  "th_title": "lie と lay の区別",
+  "seq": 217,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nAs soon as I got home from work, I Ⓐ<u>had myself lain</u> on the sofa and took a short nap, Ⓑ<u>for I had no energy</u> and felt as though I was Ⓒ<u>coming down with</u> a cold or maybe something Ⓓ<u>still worse</u>.",
+  "c": [
+   "had myself lain",
+   "for I had no energy",
+   "coming down with",
+   "still worse"
+  ],
+  "a": 0,
+  "exp": "▶ lie と lay の区別\nⒶhad myself lain は、have OC の形になっています。ただ、lain は自動詞（lie）の過去分詞なので、受動関係では使えません。自動詞 lie の過去形 lay か、他動詞 lay の過去形 laid を使って、laid myself とします。\n\n和訳: 仕事から帰るとすぐソファーに横になって少しだけ寝た。というのもまったく元気がなく、風邪をひいたかもっと悪い病気にでもなったような気がしたからだ。",
+  "fix": "laid myself",
+  "rule": {
+   "number": 217,
+   "title": "lie と lay の区別",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4218,
+  "b": "polaris3",
+  "ch": 27,
+  "ch_title": "第1〜第3文型の語法",
+  "th_title": "grow up と bring up の区別",
+  "seq": 218,
+  "v": [],
+  "type": "choice",
+  "q": "One of the five choices is not correct in English. Mark the number of the incorrect item on your answer sheet.",
+  "c": [
+   "He has grown up into a fine young man.",
+   "He was grown up by his grandmother.",
+   "He grew up by himself.",
+   "He grew up on a diet of fish and chips.",
+   "He is grown up now."
+  ],
+  "a": 1,
+  "exp": "▶ grow up と bring up の区別\n（was grown up → was brought up）\ngrow up「育つ」は「自動詞」なので、受動態にはなりません。Ⓔも一見受動態に見えますが、これは“be＋自動詞のp.p.”で「完了」を表します。\n【補足】bring up・raise・rear「（人を）育てる」は「他動詞」\n\n和訳: Ⓐ 彼は成長して素敵な若者になった。\nⒸ 彼は1人で成長した。\nⒹ 彼はフィッシュアンドチップスを食べて育った。\nⒺ 彼はもう大人になった。",
+  "rule": {
+   "number": 218,
+   "title": "grow up と bring up の区別",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4219,
+  "b": "polaris3",
+  "ch": 27,
+  "ch_title": "第1〜第3文型の語法",
+  "th_title": "face は他動詞",
+  "seq": 219,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nGraduates Ⓐ<u>leaving university</u> this year are Ⓑ<u>facing with the toughest competition</u> for jobs Ⓒ<u>in decades</u>. There are Ⓓ<u>an average of 48 candidates</u> chasing every vacancy.",
+  "c": [
+   "leaving university",
+   "facing with the toughest competition",
+   "in decades",
+   "an average of 48 candidates"
+  ],
+  "a": 1,
+  "exp": "▶ face は他動詞\nface「直面する・向かい合う」は「他動詞」なので、Ⓑfacing with の with を削除するか、be faced with ～「～に直面して」を利用して、faced with ～ とします。\n【補足】難関大では他動詞 faceがよく出る。 [別解: faced with the toughest competition]\n\n和訳: 今年大学を出ていく卒業生はこの数十年で最も激しい就職競争に直面している。1つの求人に対し平均48人の志望者がその座を追い求めているのだ。",
+  "fix": "facing the toughest competition",
+  "rule": {
+   "number": 219,
+   "title": "face は他動詞",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4220,
+  "b": "polaris3",
+  "ch": 27,
+  "ch_title": "第1〜第3文型の語法",
+  "th_title": "There is 構文の頻出パターン",
+  "seq": 220,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nⒶ<u>According to</u> a science journal, Ⓑ<u>there will be</u> Ⓒ<u>no seafood leaving</u> Ⓓ<u>to catch by 2050</u>.",
+  "c": [
+   "According to",
+   "there will be",
+   "no seafood leaving",
+   "to catch by 2050"
+  ],
+  "a": 2,
+  "exp": "▶ There is 構文の頻出パターン\n“There is 名詞 分詞” の形ですが、文脈から「魚介類が leave される」となるはずなので、seafood left に直します。問題文は、No seafood to catch will be left by 2050. が There is 構文になったものです。\n\n和訳: 科学論文によると、2050年までには捕まえることができる魚介類は残っていないだろう。",
+  "fix": "seafood left",
+  "rule": {
+   "number": 220,
+   "title": "There is 構文の頻出パターン",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4221,
+  "b": "polaris3",
+  "ch": 27,
+  "ch_title": "第1〜第3文型の語法",
+  "th_title": "seem 型は直後に「形容詞」",
+  "seq": 221,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nHe remained Ⓐ<u>silence</u> when Ⓑ<u>questioned by</u> the police, Ⓒ<u>which</u> puzzled his friends who believed he Ⓓ<u>was innocent</u>.",
+  "c": [
+   "silence",
+   "questioned by",
+   "which",
+   "was innocent"
+  ],
+  "a": 0,
+  "exp": "▶ seem 型は直後に「形容詞」\nⒶ直前の remained に注目です。remain は seem 型なので、直後に「形容詞」がきます。よって、Ⓐsilence（名詞）➡ silent（形容詞）に直せばOKです。He＝silent（「静かな」状態）ですね（彼が「静かさ」ではありません）。\n【補足】seem 型は直後の「品詞」が狙われる。\n\n和訳: 彼は警察に質問されたとき、何も答えなかったので、彼の無実を信じていた友人は当惑した。",
+  "fix": "silent",
+  "rule": {
+   "number": 221,
+   "title": "seem 型は直後に「形容詞」",
+   "category": "語法① 文型に関わる語法"
+  }
+ }
+]

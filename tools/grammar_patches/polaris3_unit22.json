@@ -1,0 +1,339 @@
+[
+ {
+  "id": 4168,
+  "b": "polaris3",
+  "ch": 22,
+  "ch_title": "接続詞",
+  "th_title": "the moment は接続詞",
+  "seq": 168,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe ( ) I saw him, I wanted to hide myself from him.",
+  "c": [
+   "moment",
+   "momentum",
+   "monument",
+   "memorandum",
+   "most"
+  ],
+  "a": 0,
+  "exp": "▶ the moment は接続詞\nThe ( ) sv, SV. の形から、The ( ) の形で1つの接続詞になる、the moment「〜するとすぐに」を選びます。マニアックな問題に見えるかもしれませんが、難関大であればよく出るので必ずチェックを。\n【補足】the minute / the instant も同じ意味。\n\n和訳: 私は彼を見た瞬間、彼から隠れたいと思った。",
+  "rule": {
+   "number": 168,
+   "title": "the moment は接続詞",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4169,
+  "b": "polaris3",
+  "ch": 22,
+  "ch_title": "接続詞",
+  "th_title": "意外な従属接続詞",
+  "seq": 169,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部に最も近い意味を表す選択肢を1つ選びなさい。\nDirectly he had said it, Jackson realized his mistake.",
+  "c": [
+   "By the time",
+   "As soon as",
+   "Long after",
+   "Since"
+  ],
+  "a": 1,
+  "exp": "▶ 意外な従属接続詞\ndirectly「〜するとすぐに」は、本来は副詞ですが、接続詞の用法もあります。少しマニアックな問題ですが、これは古い問題ではなく、2015年に出ているので採用しました。\n\n和訳: ジャクソンはそれを言うとすぐに自分の間違いに気付いた。",
+  "rule": {
+   "number": 169,
+   "title": "意外な従属接続詞",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4170,
+  "b": "polaris3",
+  "ch": 22,
+  "ch_title": "接続詞",
+  "th_title": "if と同じ意味を表す接続詞",
+  "seq": 170,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\n( ) the doctors admit their fault right now, no one will attack them anymore.",
+  "c": [
+   "Provide that",
+   "Provide with",
+   "Provided that",
+   "Provided with"
+  ],
+  "a": 2,
+  "exp": "▶ if と同じ意味を表す接続詞\nprovided {that}「もし〜なら」で、ifと同じ働きをします。ifと同じsuppose、supposing、provided、providingの4つは何度も暗唱して必ず覚えてください。suppose は「原形」のまま使います（-ed ではありません）。\n【補足】suppose・supposing と provided・providing！\n\n和訳: 医者たちが今すぐに自分たちの過ちを認めれば、誰もこれ以上彼らを責めないだろう。",
+  "rule": {
+   "number": 170,
+   "title": "if と同じ意味を表す接続詞",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4171,
+  "b": "polaris3",
+  "ch": 22,
+  "ch_title": "接続詞",
+  "th_title": "as 〜 as を使う接続詞",
+  "seq": 171,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe company can label its watches Swiss-made ( ) at least 50 percent of their parts come from Switzerland.",
+  "c": [
+   "as well as",
+   "as much as",
+   "as many as",
+   "as long as"
+  ],
+  "a": 3,
+  "exp": "▶ as 〜 as を使う接続詞\n選択肢はすべて as 〜 as の形ですが、この中で接続詞として使うのは、Ⓓ as long as「〜する限り（時間内は）」だけです。選択肢以外であれば、as far as「〜する限り（距離・程度）」と as soon as「〜するとすぐに」があります。\n【補足】as 〜 as を使う接続詞は3つだけ。\n\n和訳: 企業は、時計の部品の少なくとも半分以上がスイス由来のものである限り、その時計をスイス製と表示することができる。",
+  "rule": {
+   "number": 171,
+   "title": "as 〜 as を使う接続詞",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4172,
+  "b": "polaris3",
+  "ch": 22,
+  "ch_title": "接続詞",
+  "th_title": "unless の正しい意味は？",
+  "seq": 172,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部に最も近い意味を表す選択肢を1つ選びなさい。\nIn most states in the USA, the speed limit is 120 kilometers per hour on a freeway. In Japan, the speed limit is 60 kilometers per hour unless it is marked differently.",
+  "c": [
+   "less than when",
+   "more than when",
+   "other than when",
+   "higher than when"
+  ],
+  "a": 2,
+  "exp": "▶ unless の正しい意味は？\nSV unless sv. の正しい意味は「原則的にSVだ。ただしsvの場合は除く」です。svの部分を「除外」するイメージです。まさにこのイメージを問う、すばらしい問題です。Ⓒ other than when「〜のとき以外・〜の場合を除いて」が正解です。\n【補足】it is marked differently は「別の方法で表記される」。\n\n和訳: 大半のアメリカの州では、制限速度は高速道路で時速120kmだ。日本では、特に断りがない限り制限速度は時速60kmだ。",
+  "rule": {
+   "number": 172,
+   "title": "unless の正しい意味は？",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4173,
+  "b": "polaris3",
+  "ch": 22,
+  "ch_title": "接続詞",
+  "th_title": "in case は接続詞",
+  "seq": 173,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nDon't let your child use your personal computer ( ) he messes up the important files that you have been piling up.",
+  "c": [
+   "in case",
+   "or",
+   "so that",
+   "until"
+  ],
+  "a": 0,
+  "exp": "▶ in case は接続詞\nin case は接続詞で「〜する場合は・〜するといけないから」という意味になります。in case は「余計なものがつかない」のがポイントで、×) in a case、×) in case S not V、×) in case S will V に注意してください。\n\n和訳: 作ってきた大事なファイルを台無しにされるといけないから、子供にパソコンを使わせないようにしてね。",
+  "rule": {
+   "number": 173,
+   "title": "in case は接続詞",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4174,
+  "b": "polaris3",
+  "ch": 22,
+  "ch_title": "接続詞",
+  "th_title": "「譲歩のas」のヒントは？",
+  "seq": 174,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nMy father, curious and alert ( ) he was to new technology, does not appear to have investigated the operating system of the machine.",
+  "c": [
+   "as",
+   "if",
+   "what",
+   "while"
+  ],
+  "a": 0,
+  "exp": "▶ 「譲歩のas」のヒントは？\n全体の構造は My father が主語、does not 〜 が動詞です。コンマではさまれた挿入部分は、「形容詞（ ）sv」という特殊な語順ですが、この形をとるのはⒶas だけです。「X as sv, SV.」「Xだけれども、SVだ」の形で使います。\n【補足】「変な語順」→「譲歩のas」\n\n和訳: 父は新しい科学技術に興味があり敏感だったが、その機械のオペレーティング・システムを調べたことはないようだ。",
+  "rule": {
+   "number": 174,
+   "title": "「譲歩のas」のヒントは？",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4175,
+  "b": "polaris3",
+  "ch": 22,
+  "ch_title": "接続詞",
+  "th_title": "whether to 〜 という形",
+  "seq": 175,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nAfter studying all afternoon, the students debated ( ) abandon their books for a movie or return to the library in the evening.",
+  "c": [
+   "whether to",
+   "either",
+   "not yet",
+   "about to"
+  ],
+  "a": 0,
+  "exp": "▶ whether to 〜 という形\n空所直前 debated「議論する」は他動詞なので、直後には名詞がきます。空所以降を名詞のカタマリにするのは、Ⓐwhether to「〜すべきかどうか」です。how to 〜 などと同様に、whether to 〜 の形もあり、名詞句を作ります。\n\n和訳: 午後中ずっと勉強した後、学生たちは本を読むのをやめて映画に行くか、夜に図書館に戻ってくるか話し合った。",
+  "rule": {
+   "number": 175,
+   "title": "whether to 〜 という形",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4176,
+  "b": "polaris3",
+  "ch": 22,
+  "ch_title": "接続詞",
+  "th_title": "接続詞where",
+  "seq": 176,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[ ]内の語句を並べ替えなさい。\n女性が子どもを産むかどうかを決める自由があるところでは、出生率は下がる。",
+  "tokens": [
+   "are free",
+   "determine",
+   "to",
+   "where",
+   "whether",
+   "women"
+  ],
+  "ans": [
+   "where",
+   "women",
+   "are free",
+   "to",
+   "determine",
+   "whether"
+  ],
+  "exp": "▶ 接続詞where\nwhere には接続詞「〜するところで」の用法があります。Where there's a will, there's a way.「意志があれば、道は見つかる（精神一到何事か成らざらん）」という有名なことわざで使われています。また、whether は名詞節を作って、他動詞 determine の目的語になっています。\n\n正解: where women are free to determine whether",
+  "rule": {
+   "number": 176,
+   "title": "接続詞where",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4177,
+  "b": "polaris3",
+  "ch": 22,
+  "ch_title": "接続詞",
+  "th_title": "名詞節を作る that",
+  "seq": 177,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[ ]内の語を並べ替えなさい。\nその実験はおそらく大失敗するだろう。",
+  "tokens": [
+   "experiment",
+   "fail",
+   "is",
+   "probability",
+   "that",
+   "the",
+   "will"
+  ],
+  "ans": [
+   "probability",
+   "is",
+   "that",
+   "the",
+   "experiment",
+   "will",
+   "fail"
+  ],
+  "exp": "▶ 名詞節を作る that\nThe probability が主語、is が動詞、that は補語になる名詞節を作ります。直訳「可能性としてはSVだ」→「おそらくSVだろう」となります。似たものに、The fact is that 〜「実はSVだ」などがあります。\n\n正解: probability is that the experiment will fail",
+  "rule": {
+   "number": 177,
+   "title": "名詞節を作る that",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4178,
+  "b": "polaris3",
+  "ch": 22,
+  "ch_title": "接続詞",
+  "th_title": "名詞節の if を使う条件は？",
+  "seq": 178,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nI Ⓐ<u>had a long talk</u> with my teacher Ⓑ<u>about</u> Ⓒ<u>if</u> I should Ⓓ<u>go to college</u>.",
+  "c": [
+   "had a long talk",
+   "about",
+   "if",
+   "go to college"
+  ],
+  "a": 2,
+  "exp": "▶ 名詞節の if を使う条件は？\nⒸ if は about の後なので、名詞節になると考えますが、「名詞節を作る if」にはいろいろ制限があって、「他動詞の目的語にしかなれない（つまり前置詞の目的語にはなれない）」ので、万能な whether に直します。\n【補足】名詞節の if は制限アリ、whether は万能。\n\n和訳: 私は先生と、私が大学に行くべきかどうかに関して長時間、話し合った。",
+  "fix": "whether",
+  "rule": {
+   "number": 178,
+   "title": "名詞節の if を使う条件は？",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4179,
+  "b": "polaris3",
+  "ch": 22,
+  "ch_title": "接続詞",
+  "th_title": "接続詞の後に起きる「省略」",
+  "seq": 179,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nSmart kids Ⓐ<u>will be able to wrap up</u> college Ⓑ<u>in three years</u> — instead of four — Ⓒ<u>by taking more credits</u> Ⓓ<u>per semester</u> if Ⓔ<u>approving by</u> schools.",
+  "c": [
+   "will be able to wrap up",
+   "in three years",
+   "by taking more credits",
+   "per semester",
+   "approving by"
+  ],
+  "a": 4,
+  "exp": "▶ 接続詞の後に起きる「省略」\nⒺ直前 if に注目です。if の後ろには sv がないので、省略を考えて、「主節の主語（Smart kids）と be 動詞（are）」を補ってみます（if {they are} approving by schools）。「子供は学校から許可される」ので、approving を p.p. に直します。\n\n和訳: 頭のいい子なら、学校に認可されれば、学期ごとにより多くの単位を取ることで大学を4年ではなく、3年で修了できるだろう。",
+  "fix": "approved by",
+  "rule": {
+   "number": 179,
+   "title": "接続詞の後に起きる「省略」",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4180,
+  "b": "polaris3",
+  "ch": 22,
+  "ch_title": "接続詞",
+  "th_title": "and を見て意識することは？",
+  "seq": 180,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nⒶ<u>In general</u>, when a society has many groups Ⓑ<u>that</u> are usually recognized as Ⓒ<u>distinct</u>, it tends to have less Ⓓ<u>racially</u> and ethnic conflict and less inequality than when it has only two groups.",
+  "c": [
+   "In general",
+   "that",
+   "distinct",
+   "racially"
+  ],
+  "a": 3,
+  "exp": "▶ and を見て意識することは？\nⒹ racially の直後 and は「等位接続詞」です。and は「対等なもの」を結ぶはずなのに、racially and ethnic conflict では品詞が一致しません。ethnic と一緒に conflict を修飾する「形容詞」にします。\n【補足】and を見たら、必ず並列を意識！\n\n和訳: 一般的に、たいてい異なるものとして認識される集団が社会に数多く存在しているときのほうが、社会に存在する集団が2つだけのときよりも、人種や民族の紛争は少なく、格差も広がらない傾向がある。",
+  "fix": "racial",
+  "rule": {
+   "number": 180,
+   "title": "and を見て意識することは？",
+   "category": "英文法④ 品詞系"
+  }
+ }
+]

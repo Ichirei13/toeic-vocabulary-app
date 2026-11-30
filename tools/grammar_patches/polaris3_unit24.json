@@ -1,0 +1,209 @@
+[
+ {
+  "id": 4188,
+  "b": "polaris3",
+  "ch": 24,
+  "ch_title": "代名詞",
+  "th_title": "後ろに数量がきたら…",
+  "seq": 188,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe farm already has ten cows, but it is buying ( ) five cows in order to expand its business.",
+  "c": [
+   "another",
+   "each",
+   "other",
+   "others"
+  ],
+  "a": 0,
+  "exp": "▶ 後ろに数量がきたら…\n\"another 数量\"「あと数量」にします。anotherの後ろは原則「単数形」ですが、数量の場合は「複数形」がきてもOKです。ある数量を「1セット」と考えるからです。\n\n和訳: その農場にはすでに10頭の牛がいるが、業務拡大のためにさらに5頭買おうとしている。",
+  "rule": {
+   "number": 188,
+   "title": "後ろに数量がきたら…",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4189,
+  "b": "polaris3",
+  "ch": 24,
+  "ch_title": "代名詞",
+  "th_title": "「2つ」を表すのは?",
+  "seq": 189,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\n( ) of the two candidates could win in the electoral district.",
+  "c": [
+   "Some",
+   "Every",
+   "All",
+   "Either"
+  ],
+  "a": 3,
+  "exp": "▶ 「2つ」を表すのは?\n空所後two candidatesに注目です。「2つ」に使うⒹEitherを選びます。allは「3つ以上」に使います（bothなら正解です）。everyも「3つ以上」に使いますし、そもそも「代名詞の用法がない」ので×) every of ～ の形は存在しません。someは「後ろにtwo」とあるので、「2つのうち、いくつか」となってしまい、これは変ですね。\n【補足】everyに代名詞用法はない！\n\n和訳: その2人の立候補者のどちらかがその選挙区での当選者になるだろう。",
+  "rule": {
+   "number": 189,
+   "title": "「2つ」を表すのは?",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4190,
+  "b": "polaris3",
+  "ch": 24,
+  "ch_title": "代名詞",
+  "th_title": "eachの用法",
+  "seq": 190,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\n( ) of the three girls participated in the international exchange program.",
+  "c": [
+   "Every",
+   "Any",
+   "Both",
+   "Each"
+  ],
+  "a": 3,
+  "exp": "▶ eachの用法\n空所後the three girlsに注目して、「2つ以上」に使えるⒹ Eachを選びます。everyは「3つ以上」に使えますが、「代名詞」の用法がないのでアウトです。anyも「3つ以上」に使いますが、肯定文では「誰でも」という意味なので文脈からアウトです。\n【補足】eachは「2つ以上」に使う。\n\n和訳: その3人の女の子全員が国際交流プログラムに参加した。",
+  "rule": {
+   "number": 190,
+   "title": "eachの用法",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4191,
+  "b": "polaris3",
+  "ch": 24,
+  "ch_title": "代名詞",
+  "th_title": "most・almostの用法",
+  "seq": 191,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\n( ) students will spend a few months studying abroad.",
+  "c": [
+   "Almost",
+   "Almost every",
+   "Most",
+   "Most of"
+  ],
+  "a": 2,
+  "exp": "▶ most・almostの用法\n空所直後studentsを修飾する、形容詞Mostを選びます。mostの品詞は「形容詞・代名詞」です。almostは「副詞」なので名詞修飾不可です。ちなみに、Ⓑ Almost every自体はOKなのですが、everyの後は必ず「単数名詞」がこないといけません。Ⓓ Most ofは後ろに「特定名詞（theなど）」が必要ですね。\n【補足】「部分のofの後ろには、「特定名詞」が必要。\n\n和訳: ほとんどの生徒が数か月の留学をするだろう。",
+  "rule": {
+   "number": 191,
+   "title": "most・almostの用法",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4192,
+  "b": "polaris3",
+  "ch": 24,
+  "ch_title": "代名詞",
+  "th_title": "「もう一方」ということは…",
+  "seq": 192,
+  "v": [],
+  "type": "input",
+  "q": "与えられた語を用いて、（　）内に指定された語数で日本語を英語にしなさい。\nもう一方のほうがデザインがモダンだ。（8語）\n[ one / modern / design ]",
+  "ans": "The other one is more modern in design.",
+  "exp": "▶ 「もう一方」ということは…\n日本文「もう一方」とは、「2つあるうちのもう一方」ということですから、oneに対しての、the otherを使います。2つあるうち「もう1つ」は、「特定（共通認識）」できるので、theがつきます。また、2つを比較しているので、moreを忘れてはいけません。in designは「範囲のin（～において）」です。\n【補足】隠れたtwoを読み取る！\n\n正解: The other one is more modern in design.",
+  "rule": {
+   "number": 192,
+   "title": "「もう一方」ということは…",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4193,
+  "b": "polaris3",
+  "ch": 24,
+  "ch_title": "代名詞",
+  "th_title": "なぜdifferentではダメなのか?",
+  "seq": 193,
+  "v": [],
+  "type": "input",
+  "q": "与えられた語を用いて、（　）内に指定された語数で日本語を英語にしなさい。\n彼は違う道を通って家に帰ったかもしれない。（8語）\n[ may / home / way ]",
+  "ans": "He may have gone home by another way.",
+  "exp": "▶ なぜdifferentではダメなのか?\n日本文「違う道」には、another wayを使います。たくさんある道の中で、「もう1つ別の道」です。differentを使うと、冠詞aが必要になって、指定語数と合いません。anotherには冠詞が含まれていますね。「～を通って」には、「経由のby」を使います。in another wayだとwayが「道」ではなく「方法」の意味になってしまい、この問題の答えとしては不適切です。\n\n正解: He may have gone home by another way.",
+  "rule": {
+   "number": 193,
+   "title": "なぜdifferentではダメなのか?",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4194,
+  "b": "polaris3",
+  "ch": 24,
+  "ch_title": "代名詞",
+  "th_title": "each otherは「代名詞」",
+  "seq": 194,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nⒶ<u>To get along</u>, we must Ⓑ<u>listen each other</u> and Ⓒ<u>try to understand</u> Ⓓ<u>other points of view</u>.",
+  "c": [
+   "To get along",
+   "listen each other",
+   "try to understand",
+   "other points of view"
+  ],
+  "a": 1,
+  "exp": "▶ each otherは「代名詞」\neach other「お互い」は、「代名詞」なので、前置詞toを間にはさんで、listen to each other「お互い（の話）を聞く」とします。「お互いに」と覚えてしまうだけに、副詞だと思い込みやすいので、そこを狙った問題です。\n\n和訳: うまく付き合っていくために、私たちはお互いの言葉に耳を傾けて、相手の見解を理解しようとしなくてはならない。",
+  "fix": "listen to each other",
+  "rule": {
+   "number": 194,
+   "title": "each otherは「代名詞」",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4195,
+  "b": "polaris3",
+  "ch": 24,
+  "ch_title": "代名詞",
+  "th_title": "oneが受けるのは?",
+  "seq": 195,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nWhenever we can't find Ⓐ<u>food</u> in the refrigerator, my brother and I take Ⓑ<u>turns</u> going to the Ⓒ<u>convenience</u> store to get Ⓓ<u>one</u>.",
+  "c": [
+   "food",
+   "turns",
+   "convenience",
+   "one"
+  ],
+  "a": 3,
+  "exp": "▶ oneが受けるのは?\nⒹoneは、文脈からⒶfoodを受けています。foodは（種類に言及しない限り、普段は）野菜・果物・肉などの「食べ物（というもの全体）」を指す「ひとまとめ名詞」です。oneで受けられるのは「可算名詞」だけです。\n【補足】oneが受けるのは「可算名詞」のみ!\n\n和訳: 冷蔵庫に食べ物がないときはいつでも、兄と私が交代で食べ物を買いにコンビニに行く。",
+  "fix": "some",
+  "rule": {
+   "number": 195,
+   "title": "oneが受けるのは?",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4196,
+  "b": "polaris3",
+  "ch": 24,
+  "ch_title": "代名詞",
+  "th_title": "品詞に注意！",
+  "seq": 196,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nIn her new novel, she Ⓐ<u>included</u> Ⓑ<u>almost</u> her Ⓒ<u>co-workers’</u> names in Ⓓ<u>one way or another</u>.",
+  "c": [
+   "included",
+   "almost",
+   "co-workers’",
+   "one way or another"
+  ],
+  "a": 1,
+  "exp": "▶ 品詞に注意！\nalmost her coworker's namesに注目です。almostは「副詞」なので、名詞を修飾することはできません。形容詞関係の単語に限っては修飾できるので、almost all {of} ～ か、most of ～ の形にします。\n【補足】most・almostは「品詞」を意識する。\n\n和訳: 彼女は新しい小説の中で、何らかの方法で自分の同僚の名前をほぼすべて盛り込んでいる。",
+  "fix": "almost all of",
+  "rule": {
+   "number": 196,
+   "title": "品詞に注意！",
+   "category": "英文法④ 品詞系"
+  }
+ }
+]

@@ -1,0 +1,230 @@
+[
+ {
+  "id": 4001,
+  "b": "polaris3",
+  "ch": 1,
+  "ch_title": "時制(1)",
+  "th_title": "現在形は「現在・過去・未来」の動作に使う",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "Choose the ONE way to fill in the blank in the following sentence that is NOT grammatically appropriate.\nI usually report to my supervisor (        ).",
+  "c": [
+   "before noon",
+   "during lunchtime",
+   "every evening",
+   "momentarily",
+   "on Sundays"
+  ],
+  "a": 3,
+  "exp": "▶ 現在形は「現在・過去・未来」の動作に使う\nusuallyや動詞 report という「現在形」に注目です。Ⓓ momentarily は「一時的に（= for a short time）」という意味で、現在形が持つ「現在・過去・未来」のニュアンスと合いません。\n\n和訳: 私は通常［Ⓐ 午前に、Ⓑ 昼休みに、Ⓒ 毎晩、Ⓔ 日曜に］上司に報告する。",
+  "rule": {
+   "number": 1,
+   "title": "現在形は「現在・過去・未来」の動作に使う",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4002,
+  "b": "polaris3",
+  "ch": 1,
+  "ch_title": "時制(1)",
+  "th_title": "「職業」を聞く会話表現",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nA：What do you do for a living?\nB：(        )",
+  "c": [
+   "We have a sofa and a coffee table.",
+   "Never been so busy before.",
+   "My wife provides for me.",
+   "Yogurt and fresh fruits keep me fit."
+  ],
+  "a": 2,
+  "exp": "▶ 「職業」を聞く会話表現\nWhat do you do?「お仕事は何ですか？」です（今回のように for a living「生活のために」がついて、より意味をはっきりさせることもあります）。Ⓒ My wife provides for me.「妻に養ってもらっています」だけが文脈に合います。\n【補足】provide for ～「～を養う」\n\n和訳: A：お仕事は何をされているんですか？\nB：妻に養ってもらっています。",
+  "rule": {
+   "number": 2,
+   "title": "「職業」を聞く会話表現",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4003,
+  "b": "polaris3",
+  "ch": 1,
+  "ch_title": "時制(1)",
+  "th_title": "現在進行形を使う場面",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe police (        ) the murder case at the moment.",
+  "c": [
+   "are investigating",
+   "investigate",
+   "investigates",
+   "is investigating"
+  ],
+  "a": 0,
+  "exp": "▶ 現在進行形を使う場面\nat the moment「ちょうど今」に注目です。この意味がわかれば現在進行形を選ぶとわかるでしょう。さらに、police は「複数扱いする名詞」なので、動詞は are を使います（people と同じ使い方です）。\n\n和訳: 警察は目下、殺人事件の捜査中だ。",
+  "rule": {
+   "number": 3,
+   "title": "現在進行形を使う場面",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4004,
+  "b": "polaris3",
+  "ch": 1,
+  "ch_title": "時制(1)",
+  "th_title": "現在進行形が「予定」を表す",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nA：What a lot of food in the refrigerator! What's going on?\nB：Don't you remember? We (        ) a party tomorrow evening.",
+  "c": [
+   "are having",
+   "had",
+   "have",
+   "would have"
+  ],
+  "a": 0,
+  "exp": "▶ 現在進行形が「予定」を表す\n文末 tomorrow evening から「未来」を表すものを選びます。現在進行形で「未来の予定」を表せますが、これは「招待客に知らせている、食材を買って準備している」など、何らかの形でその予定がすでに「進行」しているときに使います。\n\n和訳: A：冷蔵庫にいっぱい食べ物があるね！ どうしたの？\nB：覚えてないの？ 明日の夕方パーティーがあるんだよ。",
+  "rule": {
+   "number": 4,
+   "title": "現在進行形が「予定」を表す",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4005,
+  "b": "polaris3",
+  "ch": 1,
+  "ch_title": "時制(1)",
+  "th_title": "every time は従属接続詞",
+  "seq": 5,
+  "v": [],
+  "type": "order",
+  "q": "[　]内の語句を並べ替えなさい。",
+  "tokens": [
+   "an",
+   "earthquake",
+   "every",
+   "time",
+   "more",
+   "people",
+   "there",
+   "is",
+   "will",
+   "come",
+   "to"
+  ],
+  "ans": [
+   "every",
+   "time",
+   "there",
+   "is",
+   "an",
+   "earthquake",
+   "more",
+   "people",
+   "will",
+   "come",
+   "to"
+  ],
+  "exp": "▶ every time は従属接続詞\nevery time は接続詞で、“(Every time sv), SV.” の形を作ります。さらに「時・条件を表す副詞節の中では未来のことも現在形を使う」から、every time there is an earthquake more people will come to とわかります。\n【補足】every time は接続詞！\n\n和訳: 地震が起きるたびに、より多くの人が自然の力の強大さを痛感するようになると私は考える。\n\n正解: every time there is an earthquake more people will come to",
+  "rule": {
+   "number": 5,
+   "title": "every time は従属接続詞",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4006,
+  "b": "polaris3",
+  "ch": 1,
+  "ch_title": "時制(1)",
+  "th_title": "as soon as の品詞は？",
+  "seq": 6,
+  "v": [],
+  "type": "order",
+  "q": "[　]内の語句を並べ替えなさい。",
+  "tokens": [
+   "call",
+   "as",
+   "soon",
+   "as",
+   "have",
+   "him",
+   "he",
+   "me",
+   "gets"
+  ],
+  "ans": [
+   "have",
+   "him",
+   "call",
+   "me",
+   "as",
+   "soon",
+   "as",
+   "he",
+   "gets"
+  ],
+  "exp": "▶ as soon as の品詞は？\nas soon as は接続詞で、主節の have him call me「彼が私に電話するようにする」は have OC の形です。\n【補足】主節は can で未来を表している。\n\n和訳: あなたは友達のジョージに電話したのだが、ジョージのお母さんが出て、まだジョージは家に帰ってきてないと言われたのでこう言った。「フロイドです。彼が学校から帰ってきたら、すぐに僕に電話するように言ってくださいますか？　緊急の用事なんです」\n\n正解: have him call me as soon as he gets",
+  "rule": {
+   "number": 6,
+   "title": "as soon as の品詞は？",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4007,
+  "b": "polaris3",
+  "ch": 1,
+  "ch_title": "時制(1)",
+  "th_title": "進行形にできない動詞",
+  "seq": 7,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nI Ⓐ<u>am agreeing</u> with the idea Ⓑ<u>that</u> doctors and nurses Ⓒ<u>should do</u> everything they can do Ⓓ<u>to help</u> patients.",
+  "c": [
+   "am agreeing",
+   "that",
+   "should do",
+   "to help"
+  ],
+  "a": 0,
+  "exp": "▶ 進行形にできない動詞\nagree「賛成する」は、「5秒ごとに中断・再開できない」ので「進行形にできない動詞」です。「賛成する」とは、自分の考えなので、5秒ごとに変えることはできませんよね。\n【補足】agree を丸暗記するのではなく、その場で考える！\n\n和訳: 医者と看護師は患者を救うために、できることのすべてをするべきだという考えには賛成だ。",
+  "fix": "agree",
+  "rule": {
+   "number": 7,
+   "title": "進行形にできない動詞",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4008,
+  "b": "polaris3",
+  "ch": 1,
+  "ch_title": "時制(1)",
+  "th_title": "時・条件を表す副詞節の中では？",
+  "seq": 8,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nThe majority of Ⓐ<u>contracts</u> give the publisher Ⓑ<u>the right to edit</u> a book after it Ⓒ<u>was</u> done.",
+  "c": [
+   "contracts",
+   "the right to edit",
+   "was"
+  ],
+  "a": 2,
+  "exp": "▶ 時・条件を表す副詞節の中では？\nafter から副詞節になります。「未来のことも現在形を使う」ので、現在形 is に直します。ちなみに、今回は「主節が現在形(give)」になっていますが、これは、「権利を与える」のは「過去・現在・未来」に通用することだからです。\n\n和訳: 多くの契約では、本が出版された後に編集する権利は出版社に与えられている。",
+  "fix": "is",
+  "rule": {
+   "number": 8,
+   "title": "時・条件を表す副詞節の中では？",
+   "category": "英文法① 動詞関連"
+  }
+ }
+]

@@ -1,0 +1,220 @@
+[
+ {
+  "id": 4102,
+  "b": "polaris3",
+  "ch": 14,
+  "ch_title": "関係詞(1)",
+  "th_title": "“SV＋Sの修飾要素”のパターン",
+  "seq": 102,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nSomething took place ( ) she could not have imagined happening.",
+  "c": [
+   "and",
+   "though",
+   "when",
+   "which"
+  ],
+  "a": 3,
+  "exp": "▶ “SV＋Sの修飾要素”のパターン\nimagined -ingと考えれば「完全」に見えますが、これでは「彼女が起こることを想像した」という不自然な文になってしまいます。今回はimagine OC「Oが～するのを想像する」と考え、「Oがない不完全」と判断します。ちなみに、先行詞はSomethingです（主語を修飾する要素が後置されています）。\n\n和訳: 彼女が想像しえなかったことが起こった。",
+  "rule": {
+   "number": 102,
+   "title": "“SV＋Sの修飾要素”のパターン",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4103,
+  "b": "polaris3",
+  "ch": 14,
+  "ch_title": "関係詞(1)",
+  "th_title": "whereをとる「意外な先行詞」",
+  "seq": 103,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThis is the point ( ) opinions are divided.",
+  "c": [
+   "when",
+   "where",
+   "why",
+   "which"
+  ],
+  "a": 1,
+  "exp": "▶ whereをとる「意外な先行詞」\n空所直後opinions are dividedという「完全（受動態は完全文です）」が、the pointを修飾します。先行詞point「点」は、場所扱いでwhereを使います。ほかにも意外な先行詞としてはcase「場合・ケース」、situation「状況」があり、このときもwhereです。\n\n和訳: ここが意見の分かれ目だ。",
+  "rule": {
+   "number": 103,
+   "title": "whereをとる「意外な先行詞」",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4104,
+  "b": "polaris3",
+  "ch": 14,
+  "ch_title": "関係詞(1)",
+  "th_title": "名詞＋前置詞＋関係代名詞のパターン",
+  "seq": 104,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nHe's working on a research project the success ( ) could change the way we travel in the future.",
+  "c": [
+   "by which",
+   "from which",
+   "of which",
+   "which"
+  ],
+  "a": 2,
+  "exp": "▶ 名詞＋前置詞＋関係代名詞のパターン\n関係代名詞でつなぐ前は、He's working on a research project.＋The success of it could～でした。itがwhichになって、「whichだけ前に出す／of whichを前に出す」というのもアリですが、the success of which丸ごと前に出すことがよくあり、それが問題文の形となりました（今回はもともと先頭にありますが）。\n【補足】the success of whichで「1つのカタマリ」！\n\n和訳: 彼はある研究計画に取り掛かっている。その研究の成功によって将来の旅行の仕方が変わるかもしれない。",
+  "rule": {
+   "number": 104,
+   "title": "名詞＋前置詞＋関係代名詞のパターン",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4105,
+  "b": "polaris3",
+  "ch": 14,
+  "ch_title": "関係詞(1)",
+  "th_title": "前置詞＋関係代名詞の発展問題",
+  "seq": 105,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nI was looking for a knife ( ) to cut up some cardboard boxes.",
+  "c": [
+   "to which",
+   "which",
+   "in which",
+   "at which",
+   "with which"
+  ],
+  "a": 4,
+  "exp": "▶ 前置詞＋関係代名詞の発展問題\n前置詞＋関係代名詞の後ろは「完全」な文として、SVがくるのが原則ですが、to不定詞が続くこともあります（長文でよく見かけます）。今回の英文ではwith which {I was} to cut up ～ と、もともとbe to構文だったものから「主語＋be動詞」が省略され、with which to ～になりました。\n【補足】with which toでも「形容詞節」になることは変わらない！\n\n和訳: 私はダンボールを切るためのナイフを探していた。",
+  "rule": {
+   "number": 105,
+   "title": "前置詞＋関係代名詞の発展問題",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4106,
+  "b": "polaris3",
+  "ch": 14,
+  "ch_title": "関係詞(1)",
+  "th_title": "allとthatはよくセットで使われる",
+  "seq": 106,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内の語を並べ替えなさい。",
+  "tokens": [
+   "all",
+   "is",
+   "that",
+   "wanted"
+  ],
+  "ans": [
+   "all",
+   "that",
+   "is",
+   "wanted"
+  ],
+  "exp": "▶ allとthatはよくセットで使われる\nAll that is wantedは、先行詞Allを、関係代名詞thatが修飾しています。「望まれることのすべては～だ」→「望んでいるのは～だけだ」となります。ちなみに、thatを接続詞と考え、That all is wantedとすると、形はOKですが、「すべてが望まれているという事実は（欲求を発見すること）」となり、後半と文脈が合いません。\n【補足】解答ページでは文頭が All\n\n和訳: 望んでいるのは、根本的な人間の欲求を発見することだけだ。\n\n正解: all that is wanted",
+  "rule": {
+   "number": 106,
+   "title": "allとthatはよくセットで使われる",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4107,
+  "b": "polaris3",
+  "ch": 14,
+  "ch_title": "関係詞(1)",
+  "th_title": "前置詞＋関係代名詞",
+  "seq": 107,
+  "v": [],
+  "type": "order",
+  "q": "選択肢を並べ替えなさい。",
+  "tokens": [
+   "member",
+   "committee",
+   "a",
+   "which",
+   "of",
+   "is"
+  ],
+  "ans": [
+   "committee",
+   "of",
+   "which",
+   "a",
+   "member",
+   "is"
+  ],
+  "exp": "▶ 前置詞＋関係代名詞\n英文の構文は、The committee of which I am a memberまでが主語、isが動詞です。of whichの後ろは、I am a memberという「完全（SVC）」ですね。\n\n和訳: 私が会員の委員会はイベント企画委員会だ。\n\n正解: committee of which a member is",
+  "rule": {
+   "number": 107,
+   "title": "前置詞＋関係代名詞",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4108,
+  "b": "polaris3",
+  "ch": 14,
+  "ch_title": "関係詞(1)",
+  "th_title": "補足説明には“コンマ＋which”",
+  "seq": 108,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[ ]内の語句を並べ替えなさい。\n研究調査団は猿人の化石を発見したが、彼らの測定によればそれは約700万年前のものである。",
+  "tokens": [
+   "around",
+   "determined",
+   "seven million years old",
+   "which",
+   "is",
+   "they"
+  ],
+  "ans": [
+   "which",
+   "they",
+   "determined",
+   "is",
+   "around",
+   "seven million years old"
+  ],
+  "exp": "▶ 補足説明には“コンマ＋which”\n日本文「化石を発見したが，彼らの測定によればそれは～」と後半で説明を加えているので、「非制限用法（コンマ＋which）」で補足説明にします。また、which they determined {that} φ is ～ は、接続詞thatが省略され、「isの主語がない不完全」です。\n\n正解: which they determined is around seven million years old",
+  "rule": {
+   "number": 108,
+   "title": "補足説明には“コンマ＋which”",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4109,
+  "b": "polaris3",
+  "ch": 14,
+  "ch_title": "関係詞(1)",
+  "th_title": "関係代名詞thatが使えないケース",
+  "seq": 109,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。誤りがない場合は⑤と答えなさい。\nⒶ<u>Few</u> of Thomas Jefferson's phrases appear to Ⓑ<u>have had</u> more significance for the law and life of the United States Ⓒ<u>than</u> those in Ⓓ<u>that</u> he expressed his hope for a separation of church and state.",
+  "c": [
+   "Few",
+   "have had",
+   "than",
+   "that",
+   "誤りなし"
+  ],
+  "a": 3,
+  "exp": "▶ 関係代名詞thatが使えないケース\nⒸthan直後thoseはThomas Jefferson's phrasesを指し、in which以下で「そのフレーズの中で（彼は～を表現した）」となります。前置詞＋関係代名詞thatの形はNGです。in that ～「～だから」という熟語と考えても意味が変です。\n【補足】全体は「than ～ より重要なものはほとんどない」の形です。\n\n和訳: トーマス・ジェファーソンの言葉のうち、政教分離への願いを表したもの以上にアメリカの法律と生活で重要なものはほとんどなかったように思われる。",
+  "fix": "which",
+  "rule": {
+   "number": 109,
+   "title": "関係代名詞thatが使えないケース",
+   "category": "英文法③ 構造系"
+  }
+ }
+]

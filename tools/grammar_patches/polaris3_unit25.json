@@ -1,0 +1,187 @@
+[
+ {
+  "id": 4197,
+  "b": "polaris3",
+  "ch": 25,
+  "ch_title": "形容詞",
+  "th_title": "形容詞の語順",
+  "seq": 197,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\n( ) students called on their teacher yesterday.",
+  "c": [
+   "Young five Japanese",
+   "Japanese young five",
+   "Five young Japanese",
+   "Five Japanese young"
+  ],
+  "a": 2,
+  "exp": "▶ 形容詞の語順\nfive・young・Japanese を手がかりに探す場合、最初は「日本人」から探し、その中から「若い」人を判断し、最後に若者を「５人」選ぶはずです。認識上では“five ← young ← Japanese”です。また、絶対に切っても切り離せない概念ほど名詞にくっつくので、「Japanese students は絶対、数字は絶対に先頭」でも解けます。\n【補足】「ヒトの認識は“左←右”」、「英語の語順は“左→右”」！\n\n和訳: 昨日、５人の若い日本人学生が先生のもとを訪ねた。",
+  "rule": {
+   "number": 197,
+   "title": "形容詞の語順",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4198,
+  "b": "polaris3",
+  "ch": 25,
+  "ch_title": "形容詞",
+  "th_title": "文構造を確認する",
+  "seq": 198,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nX：Are ( ) tables in the non-smoking area? There are just two of us.\nY：Sorry, they are all taken. Would you like to wait for one to become available?",
+  "c": [
+   "available",
+   "possible",
+   "some of",
+   "there any"
+  ],
+  "a": 3,
+  "exp": "▶ 文構造を確認する\nThere is構文が疑問文になっているだけです。慣れている人ほど、ついtablesとセットで使われることが多いavailable「空いている」に飛びついてしまう、ひっかけ問題です。\n【補足】必ず「文構造」を確認するように！\n\n和訳: X：禁煙席は空いていますか？ ２人だけなんですが。\nY：申し訳ございませんが、ただいま満席でございます。空くまでお待ちいただけますか？",
+  "rule": {
+   "number": 198,
+   "title": "文構造を確認する",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4199,
+  "b": "polaris3",
+  "ch": 25,
+  "ch_title": "形容詞",
+  "th_title": "人を主語にするavailable",
+  "seq": 199,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nWe need to get together to discuss this problem. Could you let me know when you are ( )?",
+  "c": [
+   "acceptable",
+   "available",
+   "possible",
+   "convenient"
+  ],
+  "a": 1,
+  "exp": "▶ 人を主語にするavailable\nⒷavailable「都合がつく」を選びます。available は「人がスタンバイOK」➡「人の都合がつく・予定が空いている」となります。物ばかりに使われていたavailableが、最近の入試では“人 is available”の形で出題が増えています。\n【補足】possible・convenientは「人を主語にしない」\n\n和訳: 私たちはこの問題について話し合うために集まる必要があります。いつなら空いているか教えてもらえますか？",
+  "rule": {
+   "number": 199,
+   "title": "人を主語にするavailable",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4200,
+  "b": "polaris3",
+  "ch": 25,
+  "ch_title": "形容詞",
+  "th_title": "「２年ごとに」をどう表す？",
+  "seq": 200,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe parade is held once ( ) two years.",
+  "c": [
+   "at",
+   "on",
+   "for",
+   "every"
+  ],
+  "a": 3,
+  "exp": "▶ 「２年ごとに」をどう表す？\nevery two years「２年ごとに」という形です。everyの後は単数形がくるのが原則ですが、この“every 数字＋複数形”「～ごとに」では「数字＋複数形」を1セット（単数）と考えるのでOKです。ここでは「２年1セットで、その都度（every）」➡「２年ごとに」ということです。\n\n和訳: そのパレードは２年に１度開かれます。",
+  "rule": {
+   "number": 200,
+   "title": "「２年ごとに」をどう表す？",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4201,
+  "b": "polaris3",
+  "ch": 25,
+  "ch_title": "形容詞",
+  "th_title": "「信頼できる」はどう表す？",
+  "seq": 201,
+  "v": [],
+  "type": "input",
+  "q": "[ ]内の語を適切な形に書き直しなさい。ただし、“-ed”と“-ing”のつくものを不可とします。\nWhat I really need is a [depend] and trustworthy babysitter.",
+  "ans": "dependable",
+  "exp": "▶ 「信頼できる」はどう表す？\ndepend を「形容詞」に変えます（trustworthy と共に、名詞 babysitter を修飾するので）。and 直後の trustworthy「信頼できる」から、同じようなプラスの意味を予想して、dependable「頼りになる」にします。語尾の“-able”は「可能・受動」の意味なので、「頼りにされることができる」となります。\n【補足】dependentは「依存している（能動）」\n\n和訳: 私が本当に必要としているのは頼りになって信頼できるベビーシッターだ。\n\n正解: dependable",
+  "rule": {
+   "number": 201,
+   "title": "「信頼できる」はどう表す？",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4202,
+  "b": "polaris3",
+  "ch": 25,
+  "ch_title": "形容詞",
+  "th_title": "ハイフンで形容詞化",
+  "seq": 202,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nLocal police have arrested a Ⓐ<u>16-years-old</u> high school student Ⓑ<u>who</u> they say admitted Ⓒ<u>to having participated in</u> a number of robberies Ⓓ<u>over</u> the last several years.",
+  "c": [
+   "16-years-old",
+   "who",
+   "to having participated in",
+   "over"
+  ],
+  "a": 0,
+  "exp": "▶ ハイフンで形容詞化\nⒶ16-years-old は「ハイフンで形容詞化」されているので、複数のsは不要です（形容詞を複数形にすることはできない）。これ以外でよく出るのは a two-week vacation「２週間の休暇」と a three-story house「３階建ての家」です。\n【補足】ちなみに「四つ葉のクローバー」は a four-leaf clover\n\n和訳: 地方警察は、過去数年に渡って数多くの強盗に加わっていたと認めたらしい16歳の高校生を逮捕した。",
+  "fix": "16-year-old",
+  "rule": {
+   "number": 202,
+   "title": "ハイフンで形容詞化",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4203,
+  "b": "polaris3",
+  "ch": 25,
+  "ch_title": "形容詞",
+  "th_title": "fewはnumberを修飾しない",
+  "seq": 203,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、直しなさい。\nⒶ<u>Only</u> Ⓑ<u>a few number of priests</u> Ⓒ<u>are allowed</u> to wear Ⓓ<u>the blue and gold robe</u> at the ceremony.",
+  "c": [
+   "Only",
+   "a few number of priests",
+   "are allowed",
+   "the blue and gold robe"
+  ],
+  "a": 1,
+  "exp": "▶ fewはnumberを修飾しない\na few は「少数の～」で、number「数」を修飾することはありません（「数」という言葉が重複してしまう）。a small number of ～「わずかな～」に直します。もしくは、単に a few ～ としてもOKです。\n【補足】「たくさんの」は a large number of ～ 。別解: a few priests\n\n和訳: ごくわずかな司祭だけが、その儀式で青と金色のローブを身にまとうことを許されている。",
+  "fix": "a small number of priests",
+  "rule": {
+   "number": 203,
+   "title": "fewはnumberを修飾しない",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4204,
+  "b": "polaris3",
+  "ch": 25,
+  "ch_title": "形容詞",
+  "th_title": "eitherの意外な意味",
+  "seq": 204,
+  "v": [],
+  "type": "input",
+  "q": "日本語の意味になるように、空所に最も適切な1語を入れなさい。\n通りの両側に木が植わっています\nThere are trees on ( ) side of the street.",
+  "ans": [
+   "either",
+   "each"
+  ],
+  "exp": "▶ eitherの意外な意味\n日本文「両側」につられて both を入れた場合、空所直後は sides でないといけません。「単数扱い」をする either／each が正解です。ちなみに、either は「どちらかの」という意味ですが、「ペアになる単語（side・end など）」がくると「両方」という意味になります（もちろん辞書にも載っている、普通の用法です）。\n【補足】日本語より、英語を注視！\n\n正解: either / each",
+  "rule": {
+   "number": 204,
+   "title": "eitherの意外な意味",
+   "category": "英文法④ 品詞系"
+  }
+ }
+]

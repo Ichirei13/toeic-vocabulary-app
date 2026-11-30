@@ -1,0 +1,197 @@
+[
+ {
+  "id": 4031,
+  "b": "polaris3",
+  "ch": 5,
+  "ch_title": "仮定法(1)",
+  "th_title": "仮定法の「混合文」",
+  "seq": 31,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nIf he ( ) his homework yesterday, he would not be so busy today.",
+  "c": [
+   "has finished",
+   "had finished",
+   "were finished",
+   "should finish"
+  ],
+  "a": 1,
+  "exp": "▶ 仮定法の「混合文」\n主節 he would not be ～ から「仮定法過去」の公式かと思いきや、If節最後に yesterday があります。これは前半が仮定法過去完了、後半が仮定法過去という「混合文」なので、Ⓑ had finished が正解です。\n\n和訳: もし彼が昨日宿題を終わらせていたら、今日はそんなに忙しくないだろうに。",
+  "rule": {
+   "number": 31,
+   "title": "仮定法の「混合文」",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4032,
+  "b": "polaris3",
+  "ch": 5,
+  "ch_title": "仮定法(1)",
+  "th_title": "if節内の助動詞は何を表す？",
+  "seq": 32,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nEven if I ( ) it all again, I ( ) change a thing.",
+  "c": [
+   "can do – will not",
+   "can do – would not",
+   "could do – will not",
+   "could do – would not"
+  ],
+  "a": 3,
+  "exp": "▶ if節内の助動詞は何を表す？\n何の変哲もない「仮定法過去の公式（If s 過去形, S would 原形）」に見えますが、よくよく考えてみると、今回のようにif節内に助動詞の過去形がくるパターンというのはほとんどみかけません。もちろん「仮定法の目印としての助動詞の過去形は主節にくる」ので、今回の could は単に「できる」という意味になります。\n\n和訳: もし私がそれをもう一度最初からできるとしても、何も変えないだろう。",
+  "rule": {
+   "number": 32,
+   "title": "if節内の助動詞は何を表す？",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4033,
+  "b": "polaris3",
+  "ch": 5,
+  "ch_title": "仮定法(1)",
+  "th_title": "典型的な倒置のパターン",
+  "seq": 33,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\n( ) you have any questions about your credit card bill, don't hesitate to contact one of our representatives.",
+  "c": [
+   "Should",
+   "Could",
+   "Would",
+   "Ought"
+  ],
+  "a": 0,
+  "exp": "▶ 典型的な倒置のパターン\n未来の仮定の倒置で、“Should s 原形，命令文”の形です。ビジネスなどでもこの倒置はよく使われます。今回のように主節は“would 原形”ではなく、命令文がくることがほとんどです。\n【補足】紙面の印: 超定番。傍注「shouldの仮定法は「倒置＋命令文」の形が頻出！」\n\n和訳: クレジットカードの請求書について質問がございましたら、担当者までお気軽にお問い合わせください。",
+  "rule": {
+   "number": 33,
+   "title": "典型的な倒置のパターン",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4034,
+  "b": "polaris3",
+  "ch": 5,
+  "ch_title": "仮定法(1)",
+  "th_title": "倒置＆後置",
+  "seq": 34,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe president argued that some lands owned by the government would be managed more effectively ( ) transferred to private companies.",
+  "c": [
+   "before being",
+   "if they have",
+   "were they to be",
+   "when having"
+  ],
+  "a": 2,
+  "exp": "▶ 倒置＆後置\nsome lands owned by the government would be managed から仮定法を考えます。ifに相当するのが、were they to beで倒置になっています。もともとは、if they were to be transferred to ～ です。\n【補足】傍注「倒置直前にコンマは不要！」\n\n和訳: 大統領は、政府の所有しているいくつかの土地は、もし民間企業に移行されたらもっと有効に使われるだろうと主張した。",
+  "rule": {
+   "number": 34,
+   "title": "倒置＆後置",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4035,
+  "b": "polaris3",
+  "ch": 5,
+  "ch_title": "仮定法(1)",
+  "th_title": "日本文から仮定法を考える",
+  "seq": 35,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[　　]内の語句を並べ替えなさい。\n2005年に出版されたカズオ・イシグロの『わたしを離さないで』は、もし歴史が違った経緯をたどったならば存在したかもしれない架空の世界を描くSF小説である。",
+  "tokens": [
+   "an imaginary",
+   "existed",
+   "had",
+   "might",
+   "if history",
+   "presenting",
+   "world",
+   "taken",
+   "have",
+   "which"
+  ],
+  "ans": [
+   "presenting",
+   "an imaginary",
+   "world",
+   "which",
+   "might",
+   "have",
+   "existed",
+   "if history",
+   "had",
+   "taken"
+  ],
+  "exp": "▶ 日本文から仮定法を考える\n日本文「もし歴史が～ならば」から仮定法だとわかります。仮定法過去完了の公式通りでOKです。presenting ～ は、直前 a science fiction novel を修飾しています。\n【補足】紙面の印: 超定番\n\n正解: presenting an imaginary world which might have existed if history had taken",
+  "rule": {
+   "number": 35,
+   "title": "日本文から仮定法を考える",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4036,
+  "b": "polaris3",
+  "ch": 5,
+  "ch_title": "仮定法(1)",
+  "th_title": "仮定法の「混合文」",
+  "seq": 36,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nUnfortunately it rained so hard and our flight was Ⓐ<u>cancelled</u> yesterday. If there Ⓑ<u>were</u> no such trouble at the airport, we Ⓒ<u>would</u> be enjoying Ⓓ<u>ourselves</u> travelling in Italy now.",
+  "c": [
+   "cancelled",
+   "were",
+   "would",
+   "ourselves"
+  ],
+  "a": 1,
+  "exp": "▶ 仮定法の「混合文」\n1文目 yesterday から、「トラブル（飛行機のキャンセル）」は「過去」の話だとわかります。Ⓑwere を had been に直します（仮定法過去完了）。ちなみに、Ⓒwould は文末 now から、このままでOKです（混合文）。\n\n和訳: 残念なことに、昨日雨が非常に激しく降ったため、私たちが乗る予定だった便が欠航となった。もし空港でそのようなトラブルがなかったら、私たちは今頃イタリアを旅行して楽しんでいただろう。",
+  "fix": "had been",
+  "rule": {
+   "number": 36,
+   "title": "仮定法の「混合文」",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4037,
+  "b": "polaris3",
+  "ch": 5,
+  "ch_title": "仮定法(1)",
+  "th_title": "後置される倒置の文",
+  "seq": 37,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[　　]内の語句を並べ替えなさい。\nもう少しだけ辛抱強かったら、その賞を取れたかもしれないのに。",
+  "tokens": [
+   "been",
+   "had",
+   "have won",
+   "might",
+   "that prize",
+   "you"
+  ],
+  "ans": [
+   "might",
+   "have won",
+   "that prize",
+   "had",
+   "you",
+   "been"
+  ],
+  "exp": "▶ 後置される倒置の文\n日本文から仮定法だとわかりますが、語群に if がないので「倒置」を考えます。文頭は You なので、「倒置＆後置」のパターンです。“S might have p.p. had s p.p.” の形になります。今回もコンマはありませんね。\n【補足】傍注「「倒置＆後置」は下線部和訳でも頻出！」\n\n正解: might have won that prize had you been",
+  "rule": {
+   "number": 37,
+   "title": "後置される倒置の文",
+   "category": "英文法① 動詞関連"
+  }
+ }
+]

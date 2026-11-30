@@ -1,0 +1,183 @@
+[
+ {
+  "id": 4205,
+  "b": "polaris3",
+  "ch": 26,
+  "ch_title": "副詞",
+  "th_title": "わがまま副詞how",
+  "seq": 205,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe success of the team depends on ( ) hard the members practice.",
+  "c": [
+   "how",
+   "what",
+   "that",
+   "too"
+  ],
+  "a": 0,
+  "exp": "▶ わがまま副詞how\n空所直後に hard があるので、この形をとる「わがまま副詞」を考えます。“how 形容詞・副詞 sv” の形です。how はわがまま副詞であり、かつ「節を作る（後ろに sv がくる）」のが特徴です。Ⓓ too もわがまま副詞ではありますが、sv はともないません。\n\n和訳: チームが成功するかどうかは、メンバーがどのくらい一生懸命練習するかにかかっている。",
+  "rule": {
+   "number": 205,
+   "title": "わがまま副詞how",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4206,
+  "b": "polaris3",
+  "ch": 26,
+  "ch_title": "副詞",
+  "th_title": "quiteはsuch型",
+  "seq": 206,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nIt's ( ) a long time since I started to teach at this school.",
+  "c": [
+   "much",
+   "pretty",
+   "quite",
+   "so"
+  ],
+  "a": 2,
+  "exp": "▶ quiteはsuch型\n“quite a 形容詞 名詞” の形です。この語順は such が有名ですが、quite・what も同じ語順をとります。ちなみに、Ⓓ so は「わがまま副詞」なので “so long a time” になるはずです。\n【補足】such・quite・what は同じ形！\n\n和訳: 私がこの学校で教鞭をとってからとても長い月日が過ぎた。",
+  "rule": {
+   "number": 206,
+   "title": "quiteはsuch型",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4207,
+  "b": "polaris3",
+  "ch": 26,
+  "ch_title": "副詞",
+  "th_title": "nearlyは「ちょっと足りない」イメージ",
+  "seq": 207,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe thief was ( ) captured by the police but managed to escape.",
+  "c": [
+   "scarcely",
+   "hardly",
+   "nearly",
+   "rarely"
+  ],
+  "a": 2,
+  "exp": "▶ nearlyは「ちょっと足りない」イメージ\nnearly＋動詞で「もう少しで～しそう（でもしていない）」となります。nearly「ほとんど」は訳語よりも、「ちょっと足りない」というイメージが大事です。The thief was nearly captured「泥棒はもう少しで逮捕されそうだった（でもされてない）」となり、後半の managed to escape「何とか逃亡した」ともつながります。\n【補足】scarcely・hardly「ほとんど～ない」、rarely「めったに～ない」\n\n和訳: その泥棒は警察に逮捕されそうだったが、何とか逃亡した。",
+  "rule": {
+   "number": 207,
+   "title": "nearlyは「ちょっと足りない」イメージ",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4208,
+  "b": "polaris3",
+  "ch": 26,
+  "ch_title": "副詞",
+  "th_title": "On the contraryの本当の意味",
+  "seq": 208,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nGender sensitivity is not about setting women against men. ( ), it benefits members of both sexes.",
+  "c": [
+   "By contrast",
+   "However",
+   "On the contrary",
+   "On the other hand"
+  ],
+  "a": 2,
+  "exp": "▶ On the contraryの本当の意味\n１文目「～ということではない」に対して、２文目でさらに「男女ともにプラスになる」と、意見を強めています。“否定文. On the contrary ～” で、「…でない。（とんでもない）それどころかむしろ～だ」となります。\n【補足】By contrast / On the other hand は「一方」\n\n和訳: 性差に配慮することは、女性と男性を対立させることではない。むしろ、男性と女性の両方のためになることだ。",
+  "rule": {
+   "number": 208,
+   "title": "On the contraryの本当の意味",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4209,
+  "b": "polaris3",
+  "ch": 26,
+  "ch_title": "副詞",
+  "th_title": "downtownの品詞は？",
+  "seq": 209,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nⒶ<u>As you know</u>, Ⓑ<u>I'm from</u> a big city. My high school Ⓒ<u>was</u> Ⓓ<u>in downtown</u>.",
+  "c": [
+   "As you know",
+   "I'm from",
+   "was",
+   "in downtown"
+  ],
+  "a": 3,
+  "exp": "▶ downtownの品詞は？\ndowntown「繁華街に」は「副詞」なので、直前に前置詞 in は不要です。ちなみに、downtown は、「下町」という意味ではなく、「繁華街」です。\n\n和訳: あなたも知ってる通り、私は大都市の出身なの。私の高校は繁華街にあったわ。",
+  "fix": "downtown",
+  "rule": {
+   "number": 209,
+   "title": "downtownの品詞は？",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4210,
+  "b": "polaris3",
+  "ch": 26,
+  "ch_title": "副詞",
+  "th_title": "頻度の副詞の位置",
+  "seq": 210,
+  "v": [],
+  "type": "order",
+  "q": "［ ］内の語句を並べ替えなさい。",
+  "tokens": [
+   "be",
+   "gets",
+   "seem",
+   "seldom",
+   "that",
+   "the type",
+   "to"
+  ],
+  "ans": [
+   "seem",
+   "to",
+   "be",
+   "the type",
+   "that",
+   "seldom",
+   "gets"
+  ],
+  "exp": "▶ 頻度の副詞の位置\nポイントは seldom「めったに～ない」の位置ですが、これは「頻度の副詞」なので、not と同じ位置（つまり一般動詞の前）におきます。the type that seldom gets sick「めったに病気にかからないタイプ」となります（you seldom seem ～ では意味が変です）。\n【補足】「頻度の副詞」は「notと同じ位置」\n\n和訳: あなたは、病気にめったにかからなさそうですね。\n\n正解: seem to be the type that seldom gets",
+  "rule": {
+   "number": 210,
+   "title": "頻度の副詞の位置",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4211,
+  "b": "polaris3",
+  "ch": 26,
+  "ch_title": "副詞",
+  "th_title": "enoughはどこから修飾する？",
+  "seq": 211,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nIt Ⓐ<u>is clear to</u> me that John is Ⓑ<u>enough experienced</u> to be given Ⓒ<u>more responsibility</u> Ⓓ<u>for product development</u>.",
+  "c": [
+   "is clear to",
+   "enough experienced",
+   "more responsibility",
+   "for product development"
+  ],
+  "a": 1,
+  "exp": "▶ enoughはどこから修飾する？\nenoughは「後ろから」修飾します。“形容詞・副詞 enough to ～”「～するほど形容詞・副詞だ」の形です（experienced「経験を積んだ」は「形容詞」）。ちなみに、enoughが名詞を修飾する場合は、前からも（後ろからも）修飾できます（たとえば、enough money）。\n【補足】enoughはとにかく「後ろから」\n\n和訳: ジョンには製品開発の責任を与えられるくらい経験があることは明らかだ。",
+  "fix": "experienced enough",
+  "rule": {
+   "number": 211,
+   "title": "enoughはどこから修飾する？",
+   "category": "英文法④ 品詞系"
+  }
+ }
+]

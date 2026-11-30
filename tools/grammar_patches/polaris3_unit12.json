@@ -1,0 +1,185 @@
+[
+ {
+  "id": 4087,
+  "b": "polaris3",
+  "ch": 12,
+  "ch_title": "分詞(1)",
+  "th_title": "分詞の形容詞的用法",
+  "seq": 87,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe success of our ongoing project depends on the people ( ).",
+  "c": [
+   "concern",
+   "concerned",
+   "concerning",
+   "concerns"
+  ],
+  "a": 1,
+  "exp": "▶ 分詞の形容詞的用法\npeople concerned「利害関係者」という意味です。concern は「関係させる」という意味で、people concerned で「関係させられた人」➡「関係者」となります。\n\n和訳: 現在進行中の私たちの計画の成功は利害関係者にかかっている。",
+  "rule": {
+   "number": 87,
+   "title": "分詞の形容詞的用法",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4088,
+  "b": "polaris3",
+  "ch": 12,
+  "ch_title": "分詞(1)",
+  "th_title": "terrifyの意味は？",
+  "seq": 88,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部に最も近い意味を表す選択肢を1つ選びなさい。\nI was terrified by something that I saw last night.",
+  "c": [
+   "extremely frightened",
+   "truly irritated",
+   "somewhat puzzled",
+   "calmed down"
+  ],
+  "a": 0,
+  "exp": "▶ terrifyの意味は？\nterrify ≒ frighten「怖がらせる」です。主語は I で、「私は怖がらされていた」から p.p. の形になっています。\n\n和訳: 私は昨夜見たものにぞっとした。",
+  "rule": {
+   "number": 88,
+   "title": "terrifyの意味は？",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4089,
+  "b": "polaris3",
+  "ch": 12,
+  "ch_title": "分詞(1)",
+  "th_title": "surpriseとlocateの使い方",
+  "seq": 89,
+  "v": [],
+  "type": "choice",
+  "q": "正しい英文を1つ選びなさい。",
+  "c": [
+   "It was surprised that the airport is located in the center of the city.",
+   "It was surprising that the airport is locating in the center of the city.",
+   "I was surprised that the airport is located in the center of the city.",
+   "I was surprising that the airport is locating in the center of the city."
+  ],
+  "a": 2,
+  "exp": "▶ surpriseとlocateの使い方\nsurprise「驚かせる」は、「(人を) 驚かせるような」なら -ing、「(人が) 驚かせられている」なら p.p. になります。また、locate は「置く」という意味で、受動態 be located「置かれている」➡「位置している」となります。\n【補足】locate「置く」は出題急増中。\n\n和訳: 空港が市の中心にあることに私は驚いた。",
+  "rule": {
+   "number": 89,
+   "title": "surpriseとlocateの使い方",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4090,
+  "b": "polaris3",
+  "ch": 12,
+  "ch_title": "分詞(1)",
+  "th_title": "感情動詞の例外",
+  "seq": 90,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nGordon looked out across the city and ( ) at the majestic parliament building to his left.",
+  "c": [
+   "amazed",
+   "delighted",
+   "astonished",
+   "marveled"
+  ],
+  "a": 3,
+  "exp": "▶ 感情動詞の例外\n空所直前 and は、Gordon looked ～ and ( ) ～ の形で、動詞を結んでいます。Ⓐ amazed、Ⓑ delighted、Ⓒ astonished はすべて他動詞で「～させる」という意味です。この場合、「人がその気持ちにさせられる」で、be p.p. の形になるはずです。今回は感情動詞の例外、自動詞 marvel を選びます。\n【補足】自動詞の感情動詞は marvel と fear！\n\n和訳: ゴードンは街を見渡して、彼の左にあった荘厳な国会議事堂に感嘆した。",
+  "rule": {
+   "number": 90,
+   "title": "感情動詞の例外",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4091,
+  "b": "polaris3",
+  "ch": 12,
+  "ch_title": "分詞(1)",
+  "th_title": "with OC「Oが Cのままで」",
+  "seq": 91,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[ ]内の語句を並べ替えなさい。\nお母さんはしばらくの間家にいないから、妹の面倒を見なくちゃいけないよ。",
+  "tokens": [
+   "a",
+   "away",
+   "being",
+   "for",
+   "from",
+   "home",
+   "your mother",
+   "with"
+  ],
+  "ans": [
+   "with",
+   "your mother",
+   "being",
+   "away",
+   "from",
+   "home",
+   "for",
+   "a"
+  ],
+  "exp": "▶ with OC「Oが Cのままで」\n文の後半は you should take という SV なので、その前は「副詞のカタマリ」になります。今回は「付帯状況の with」の形 with OC にします。your mother が O、being away ～が C です。\n\n正解: with your mother being away from home for a",
+  "rule": {
+   "number": 91,
+   "title": "with OC「Oが Cのままで」",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4092,
+  "b": "polaris3",
+  "ch": 12,
+  "ch_title": "分詞(1)",
+  "th_title": "感情動詞は「～させる」",
+  "seq": 92,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nJohn had planned Ⓐ<u>to live quietly</u> in the countryside, but Ⓑ<u>by the middle of last year</u> he was already beginning Ⓒ<u>to get boring</u> with Ⓓ<u>rural solitude</u>.",
+  "c": [
+   "to live quietly",
+   "by the middle of last year",
+   "to get boring",
+   "rural solitude"
+  ],
+  "a": 2,
+  "exp": "▶ 感情動詞は「～させる」\nⒸto get boring に注目です。主語は he なので「彼は退屈させられる」という受動関係から、p.p. に直さないといけません。\n【補足】超定番\n\n和訳: ジョンは田舎で静かに生活を送る計画を立てたが、彼は昨年半ばまでにはすでに田舎の辺ぴな場所に飽き始めていた。",
+  "fix": "to get bored",
+  "rule": {
+   "number": 92,
+   "title": "感情動詞は「～させる」",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4093,
+  "b": "polaris3",
+  "ch": 12,
+  "ch_title": "分詞(1)",
+  "th_title": "-ingの代用形容詞",
+  "seq": 93,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nⒶ<u>The examples of</u> the ways Ⓑ<u>people reduce food waste</u> in various countries that you gave Ⓒ<u>in your presentation</u> were Ⓓ<u>very impressing</u>.",
+  "c": [
+   "The examples of",
+   "people reduce food waste",
+   "in your presentation",
+   "very impressing"
+  ],
+  "a": 3,
+  "exp": "▶ -ingの代用形容詞\nⒹvery impressing に注目です。The examples が主語で、「例は印象を与えるような」という意味なので、理屈の上では正しいわけですが、impressing は実際には使われず、その代わりに impressive という形容詞を使います。\n\n和訳: あなたがプレゼンの中で示した様々な国で食品の無駄を減らす方法の例は、とても印象的だった。",
+  "fix": "very impressive",
+  "rule": {
+   "number": 93,
+   "title": "-ingの代用形容詞",
+   "category": "英文法② 準動詞"
+  }
+ }
+]

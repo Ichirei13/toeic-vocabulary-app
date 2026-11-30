@@ -1,0 +1,179 @@
+[
+ {
+  "id": 4261,
+  "b": "polaris3",
+  "ch": 33,
+  "ch_title": "thank型 / persuade型 / prevent型",
+  "th_title": "“V 人 for ～”の形をとる動詞は？",
+  "seq": 261,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe talks broke down, with each side ( ) the other for failing to negotiate in good faith.",
+  "c": [
+   "blamed",
+   "blaming",
+   "complained",
+   "complaining"
+  ],
+  "a": 1,
+  "exp": "▶ “V 人 for ～”の形をとる動詞は？\nblame 人 for ～「～で人を責める」という語法です。空所部分はwith OC「OがCのままで」の形なので、分詞blamingになっています。ちなみに、文頭The talksから、each sideは「（話し合う）両者」、the otherは「話し相手」のことです。\n【補足】Ⓒcomplainはofをとる（147ページ）。\n\n和訳: どちらの側も、誠意を持った交渉ができなかったのは相手のせいだとして、話し合いは決裂した。",
+  "rule": {
+   "number": 261,
+   "title": "“V 人 for ～”の形をとる動詞は？",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4262,
+  "b": "polaris3",
+  "ch": 33,
+  "ch_title": "thank型 / persuade型 / prevent型",
+  "th_title": "punishの語法から類推する",
+  "seq": 262,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe boy had to repaint the school as punishment ( ) writing on the walls.",
+  "c": [
+   "as",
+   "for",
+   "in",
+   "to"
+  ],
+  "a": 1,
+  "exp": "▶ punishの語法から類推する\n空所直前punishmentに注目です。punish 人 for ～「～で人を罰する」の形を考え、punishment for ～「～に対する罰」とします。thank型の動詞が「名詞」になって出題されたわけです。\n\n和訳: その少年は、壁に落書きをした罰として学校を塗り直さなくてはならなかった。",
+  "rule": {
+   "number": 262,
+   "title": "punishの語法から類推する",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4263,
+  "b": "polaris3",
+  "ch": 33,
+  "ch_title": "thank型 / persuade型 / prevent型",
+  "th_title": "persuade型の動詞",
+  "seq": 263,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nAt first I protested, but my wife ( ) me into buying a new car.",
+  "c": [
+   "spoke",
+   "said",
+   "talked",
+   "took"
+  ],
+  "a": 2,
+  "exp": "▶ persuade型の動詞\ntalk 人 into -ing「人を説得して～させる」の形です。talkは原則「自動詞」ですが、persuade型のときだけは直後に人がきます。speakは「自動詞」なので直後に名詞はNG、sayはsay型なので“say to 人 that ～”の形をとります（詳しくは229ページ）。\n\n和訳: 当初、私は反対したのだが、妻に説き伏せられて新車を買った。",
+  "rule": {
+   "number": 263,
+   "title": "persuade型の動詞",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4264,
+  "b": "polaris3",
+  "ch": 33,
+  "ch_title": "thank型 / persuade型 / prevent型",
+  "th_title": "preserveの意味から前置詞を予想する",
+  "seq": 264,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nExtinction is generally considered a bad thing. There are four basic reasons why we should preserve species and populations ( ) extinction — even mosquitoes.",
+  "c": [
+   "by",
+   "from",
+   "into",
+   "of"
+  ],
+  "a": 1,
+  "exp": "▶ preserveの意味から前置詞を予想する\npreserve 人 from -ing「人が～することから守る」の形です（今回は、-ing部分に名詞extinctionがきています）。この語法を知らなくても、preserve「保存する・守る」という意味から、keepと同じ語法ではないかと類推したいところです。\n【補足】fromの「分離」の感覚が重要！\n\n和訳: 絶滅というのは、一般的によくないことだと思われている。それには、たとえ蚊であっても、絶滅から種を守り、個体群を維持しなければならない4つの根本的な理由がある。",
+  "rule": {
+   "number": 264,
+   "title": "preserveの意味から前置詞を予想する",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4265,
+  "b": "polaris3",
+  "ch": 33,
+  "ch_title": "thank型 / persuade型 / prevent型",
+  "th_title": "criticizeの語法",
+  "seq": 265,
+  "v": [],
+  "type": "choice",
+  "q": "One of the five choices is not correct in English. Mark the number of the incorrect item.",
+  "c": [
+   "Critics of the government say it has been too slow.",
+   "Certain authors criticize that the government has been too slow.",
+   "Criticism has come from certain authors that the government has been too slow.",
+   "Certain authors criticize the government for being too slow.",
+   "The government has been criticized by certain authors for being too slow."
+  ],
+  "a": 1,
+  "exp": "▶ criticizeの語法\ncriticizeはthank型で、criticize 人 for ～「～で人を非難する」の形をとります。×) criticize that ～ の形はとりません。\n【補足】Ⓒは「同格のthat」が主語Criticismを説明。\n\n和訳: Ⓐ政府を批判する人々は、政府が遅すぎると言う。Ⓒ政府が遅すぎるという批判が、一部の作家から来ている。Ⓓ一部の作家らは、遅すぎるという理由で政府を批判している。Ⓔ政府は、遅すぎることで一部の作家らから批判されてきた。",
+  "rule": {
+   "number": 265,
+   "title": "criticizeの語法",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4266,
+  "b": "polaris3",
+  "ch": 33,
+  "ch_title": "thank型 / persuade型 / prevent型",
+  "th_title": "keepをどう使う？",
+  "seq": 266,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、英語を並べ替えなさい。ただし、1語不要な語がある。\n処理しなければならない急用があります。明日の会議には出席できないでしょう。",
+  "tokens": [
+   "keep",
+   "unable",
+   "me",
+   "attending",
+   "will",
+   "from"
+  ],
+  "ans": [
+   "will",
+   "keep",
+   "me",
+   "from",
+   "attending"
+  ],
+  "exp": "▶ keepをどう使う？\nkeepに注目して、keep 人 from -ing「人が～するのを妨げる」の形を作ります。意訳「Sによって人は～できない」を普段から意識していれば、日本文「～できない」からprevent型の予想は簡単です。\n【補足】keepは、keep OC・prevent型・keep -ingの語法。\n\n正解: will keep me from attending",
+  "rule": {
+   "number": 266,
+   "title": "keepをどう使う？",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4267,
+  "b": "polaris3",
+  "ch": 33,
+  "ch_title": "thank型 / persuade型 / prevent型",
+  "th_title": "ban「禁止する」",
+  "seq": 267,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部と最も近い内容を表す語を1つ選びなさい。\nUsing mobile phones in class has been banned in our school.",
+  "c": [
+   "approved",
+   "prohibited",
+   "provided",
+   "respected"
+  ],
+  "a": 1,
+  "exp": "▶ ban「禁止する」\nban≒prohibit「禁止する」です。両方ともprevent型で、ban[prohibit] 人 from -ing「人が～するのを禁じる」の形でよく使われます。ほかの選択肢は、Ⓐ approve「認める」、Ⓒ provide「与える」、Ⓓ respect「尊敬する」です。\n【補足】ban「禁止する」は英字新聞の見出しでも多用される。\n\n和訳: 授業中に携帯電話を使うことは、我々の学校では禁止されている。",
+  "rule": {
+   "number": 267,
+   "title": "ban「禁止する」",
+   "category": "語法② 動詞に関わる語法"
+  }
+ }
+]

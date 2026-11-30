@@ -1,0 +1,201 @@
+[
+ {
+  "id": 4276,
+  "b": "polaris3",
+  "ch": 35,
+  "ch_title": "さまざまな語法(1)",
+  "th_title": "「言う」は形から解く!",
+  "seq": 276,
+  "v": [],
+  "type": "choice",
+  "q": "次の中から文法的に正しくない文を1つ選びなさい。",
+  "c": [
+   "The article says nothing relevant to the problem.",
+   "She spoke, 'Quiet, please' to the audience.",
+   "Please tell me another story.",
+   "He always talks in his sleep."
+  ],
+  "a": 1,
+  "exp": "▶ 「言う」は形から解く!\nspeak は原則「自動詞」なので、Ⓑのように直後に 'Quiet, please' のようなセリフはきません（直接発言がくるのは say です）。重要なことは、Ⓐの say nothing、Ⓒの tell 人 物、Ⓓの talk が自動詞ということです。\n\n和訳: Ⓐ その問題に関係があることは記事には書かれていない。\nⒷ 彼女は聴衆に「お静かに」と言った。\nⒸ ほかの話をしてください。\nⒹ 彼はいつも寝言を言う。",
+  "rule": {
+   "number": 276,
+   "title": "「言う」は形から解く!",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4277,
+  "b": "polaris3",
+  "ch": 35,
+  "ch_title": "さまざまな語法(1)",
+  "th_title": "「貸す」という意味のlet",
+  "seq": 277,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nShe ( ) the house to one of her friends while she lived abroad.",
+  "c": [
+   "borrowed",
+   "lend",
+   "let",
+   "rent"
+  ],
+  "a": 2,
+  "exp": "▶ 「貸す」という意味のlet\n空所直後の the house から、rent が正解と思いきや、Ⓓ rent は時制がアウトです（rented ならOK）。let には「(家・土地を)貸す」という意味があるので、これを使います。たとえば、a house to let で「貸家」となります。言うまでもなく let は、let-let-let という無変化動詞ですね。\n【補足】貸家の張り紙は、To Let（英）、For rent（米）\n\n和訳: 彼女は海外に住んでいる間、友達の1人に家を貸した。",
+  "rule": {
+   "number": 277,
+   "title": "「貸す」という意味のlet",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4278,
+  "b": "polaris3",
+  "ch": 35,
+  "ch_title": "さまざまな語法(1)",
+  "th_title": "blameの応用問題",
+  "seq": 278,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nPlease don't ( ) your problems on me.",
+  "c": [
+   "blame",
+   "insist",
+   "locate",
+   "refer"
+  ],
+  "a": 0,
+  "exp": "▶ blameの応用問題\n空所直後が your problems on me になっています。blame は、blame 人 for ～「人を～のことで責める」（thank型）ばかりが有名ですが、blame ～ on 人「人を～のことで責める・～を人のせいにする」という形もあります。「影響のon」で、「人の上になすりつける」イメージです。\n\n和訳: あなたの問題を私のせいにしないで。",
+  "rule": {
+   "number": 278,
+   "title": "blameの応用問題",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4279,
+  "b": "polaris3",
+  "ch": 35,
+  "ch_title": "さまざまな語法(1)",
+  "th_title": "suspectの語法",
+  "seq": 279,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nHe was suspected ( ) stolen the car.",
+  "c": [
+   "for being",
+   "from having",
+   "of having",
+   "to being"
+  ],
+  "a": 2,
+  "exp": "▶ suspectの語法\nsuspect 人 of ～「～のことで人を疑う」が受動態になっています。この of は「～について」という意味です。suspect は、doubt との違いがよく問われますが（そのときは suspect that ～ の形）、今回の語法も重要です。\n\n和訳: 彼は車を盗んだと嫌疑をかけられた。",
+  "rule": {
+   "number": 279,
+   "title": "suspectの語法",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4280,
+  "b": "polaris3",
+  "ch": 35,
+  "ch_title": "さまざまな語法(1)",
+  "th_title": "「判決」関連の語法",
+  "seq": 280,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nAt the end of his trial he was ( ) murder.",
+  "c": [
+   "condemned to",
+   "convicted of",
+   "judged of",
+   "sentenced to"
+  ],
+  "a": 1,
+  "exp": "▶ 「判決」関連の語法\nconvict 人 of 罪名「人に罪名の有罪判決を下す」です。Ⓐの condemn は、condemn 人 for 罪名「人に罪名の有罪判決を下す」の形、Ⓓの sentence は、sentence 人 to 刑罰名「人に刑罰名を宣告する」の形をとります。Ⓒの judge「判決を下す」は意味だけでOKです。\n【補足】murder「殺人」\n\n和訳: 裁判の終わりに、彼は殺人犯だという有罪判決が下された。",
+  "rule": {
+   "number": 280,
+   "title": "「判決」関連の語法",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4281,
+  "b": "polaris3",
+  "ch": 35,
+  "ch_title": "さまざまな語法(1)",
+  "th_title": "形はOK、意味がNG",
+  "seq": 281,
+  "v": [],
+  "type": "choice",
+  "q": "次の文において、間違っている箇所を1つ選び、その間違いを正しく直しなさい。\nAbout 70 percent of caregivers are Ⓐ<u>told</u> to experience back Ⓑ<u>pains</u> due to Ⓒ<u>constantly</u> lifting the Ⓓ<u>elderly</u> between beds and wheelchairs and Ⓔ<u>performing</u> other daily activities.",
+  "c": [
+   "told",
+   "pains",
+   "constantly",
+   "elderly",
+   "performing"
+  ],
+  "a": 0,
+  "exp": "▶ 形はOK、意味がNG\nⒶは、tell 人 to ～「～するように言う（指示する）」の受動態で、形はOKです。しかし「痛みを経験するように指示される」では意味が変です。S is said to ～「～すると言われている」にします（これは語法的には特殊ですが、有名ですね）。\n\n和訳: 約70%の介護士が、絶えずベッドと車いすの間でお年寄りを抱えて移動したり、ほかの日々の仕事をこなしたりするのが原因で腰痛を経験していると言われている。",
+  "fix": "said",
+  "rule": {
+   "number": 281,
+   "title": "形はOK、意味がNG",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4282,
+  "b": "polaris3",
+  "ch": 35,
+  "ch_title": "さまざまな語法(1)",
+  "th_title": "can tell は「わかる」",
+  "seq": 282,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、英語を並べ替えなさい。\n私は彼の振る舞いから、彼が本気でやるつもりだったということがわかった。",
+  "tokens": [
+   "that",
+   "from",
+   "he",
+   "way",
+   "acted",
+   "tell",
+   "the"
+  ],
+  "ans": [
+   "tell",
+   "from",
+   "the",
+   "way",
+   "he",
+   "acted",
+   "that"
+  ],
+  "exp": "▶ can tell は「わかる」\ntell は原則「直後に人がくる」のですが、tell that ～「～だとわかる」という形もあります（この意味の場合、can といっしょに使うのが普通です）。今回は、tell と that 節の間に from the way he acted が割り込んでいます（the way sv「svの仕方」）。mean business は、「仕事を意味する」➡「本気でやる」です。\n\n正解: tell from the way he acted that",
+  "rule": {
+   "number": 282,
+   "title": "can tell は「わかる」",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4283,
+  "b": "polaris3",
+  "ch": 35,
+  "ch_title": "さまざまな語法(1)",
+  "th_title": "「濡れ衣」の意味を考える",
+  "seq": 283,
+  "v": [],
+  "type": "input",
+  "q": "次の英文の空所に、与えられた文字で始まる適切な語を入れると、下の日本語にほぼ相当する意味になります。与えられた文字も含めて、その語を書きなさい。\n彼らは動物虐待の濡れ衣を着せられた。\nThey were wrongly (a　　　) of being cruel to animals.",
+  "ans": "accused",
+  "exp": "▶ 「濡れ衣」の意味を考える\n空所直後の of に注目です。日本文「濡れ衣を着せられた」とは「(身に覚えのない罪で)非難された」ということです。accuse 人 of ～「～で人を責める」の受動態を使います。ほかにも「責める」には、blame 人 for ～（blame ～ on 人）や charge 人 with ～があります。\n【補足】blameはforとonをとる（255ページ）。\n\n正解: accused",
+  "rule": {
+   "number": 283,
+   "title": "「濡れ衣」の意味を考える",
+   "category": "語法② 動詞に関わる語法"
+  }
+ }
+]

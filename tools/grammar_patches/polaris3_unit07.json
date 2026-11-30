@@ -1,0 +1,247 @@
+[
+ {
+  "id": 4046,
+  "b": "polaris3",
+  "ch": 7,
+  "ch_title": "受動態",
+  "th_title": "前置詞が残る受動態",
+  "seq": 46,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nYou can avoid ( ) keeping yourself well informed and taking a few safety precautions.",
+  "c": [
+   "to be taking advantage of",
+   "being taken advantage of by",
+   "to taking advantage of by",
+   "being taken advantage by"
+  ],
+  "a": 1,
+  "exp": "▶ 前置詞が残る受動態\ntake advantage of ～ 「～を利用する」という熟語はこれで1つの動詞扱いなので、受動態は be taken advantage of by ～ となります。空所直前 avoid は直後に -ing をとるので（72 ページ参照）、being で始めます。\n\n和訳: 情報をよく仕入れるようにし、少し安全対策を取ることで利用されるのを避けることができる。",
+  "rule": {
+   "number": 46,
+   "title": "前置詞が残る受動態",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4047,
+  "b": "polaris3",
+  "ch": 7,
+  "ch_title": "受動態",
+  "th_title": "受動態の後ろに名詞はこない",
+  "seq": 47,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nHe repents of ( ) his studies in his school days.",
+  "c": [
+   "being neglected",
+   "having neglected",
+   "having been neglected",
+   "neglecting in"
+  ],
+  "a": 1,
+  "exp": "▶ 受動態の後ろに名詞はこない\n「怠けた」のは過去のことなので、having p.p. という動名詞の「完了形」を選びます（74 ページ参照）。受動態は「目的語を主語の位置に変えた文」なので、be p.p. の直後に名詞がくるⒶやⒸは形からしてアウトです。この「be p.p. の後ろに名詞はこない」という知識はいろいろなところで役立ちます（もちろん SVOO や SVOC の場合は受動態にしても名詞が残ることがあります）。\n【補足】形から考えると、解くスピードもアップします。\n\n和訳: 彼は学生時代に勉強を怠けたことを後悔している。",
+  "rule": {
+   "number": 47,
+   "title": "受動態の後ろに名詞はこない",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4048,
+  "b": "polaris3",
+  "ch": 7,
+  "ch_title": "受動態",
+  "th_title": "使役動詞の受動態",
+  "seq": 48,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe company president was made ( ) suddenly by the committee members.",
+  "c": [
+   "resign",
+   "to resign",
+   "resigning",
+   "having designed"
+  ],
+  "a": 1,
+  "exp": "▶ 使役動詞の受動態\n空所直前 was made は、使役動詞 make が受動態になっているので、to ～ を選べばOKです。間違っても原形 resign を選ばないようにしてください。\n【補足】使役・知覚の受動態に「原形」はこない！\n\n和訳: その会社の社長は突然、委員会のメンバーに辞任させられた。",
+  "rule": {
+   "number": 48,
+   "title": "使役動詞の受動態",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4049,
+  "b": "polaris3",
+  "ch": 7,
+  "ch_title": "受動態",
+  "th_title": "知覚動詞の受動態 (ひっかけ)",
+  "seq": 49,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nScientists reported that monkeys had been seen ( ) some simple tools just as human beings do.",
+  "c": [
+   "use",
+   "have used",
+   "using",
+   "used",
+   "to using"
+  ],
+  "a": 2,
+  "exp": "▶ 知覚動詞の受動態 (ひっかけ)\n空所直前 been seen に注目です。知覚動詞の受動態は、原形の代わりに to 原形 がきますが、選択肢にその形はありません。C に -ing がきたときは、そのまま -ing を使います。もとの文は They had seen monkeys using ～ です。\n\n和訳: 科学者は、サルが人間と同じように単純な道具を使っているところを見たと報告した。",
+  "rule": {
+   "number": 49,
+   "title": "知覚動詞の受動態 (ひっかけ)",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4050,
+  "b": "polaris3",
+  "ch": 7,
+  "ch_title": "受動態",
+  "th_title": "S survive O「Sは Oより長生きする」の受動態",
+  "seq": 50,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[ ]内の語を正しく並べ替えなさい。\nジャックは両親より先に亡くなりました。",
+  "tokens": [
+   "by",
+   "his",
+   "Jack",
+   "parents",
+   "survived",
+   "was"
+  ],
+  "ans": [
+   "Jack",
+   "was",
+   "survived",
+   "by",
+   "his",
+   "parents"
+  ],
+  "exp": "▶ S survive O「Sは Oより長生きする」の受動態\n日本文から「ジャックより両親のほうが長生き」なので、“両親 survive ジャック” という文を考え、さらにこれを受動態にした文が正解になります。×) His parents was survived by Jack. は、意味以前に、複数主語＋was が変なので、元の文を考えなくても解けてしまうのですが、survive の受動態に慣れる問題としてチェックしておいてください。\n\n正解: Jack was survived by his parents",
+  "rule": {
+   "number": 50,
+   "title": "S survive O「Sは Oより長生きする」の受動態",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4051,
+  "b": "polaris3",
+  "ch": 7,
+  "ch_title": "受動態",
+  "th_title": "be followed by は和訳しない！",
+  "seq": 51,
+  "v": [],
+  "type": "input",
+  "q": "次の英文の空所に、与えられた文字で始まる適切な語を入れると、下の日本語にほぼ相当する意味になります。与えられた文字も含めて、その語を書きなさい。\n稲妻が光り、雷鳴がとどろいた。\nThere was a flash of lightning (f ) by a crash of thunder.",
+  "ans": "followed",
+  "exp": "▶ be followed by は和訳しない！\nA is followed by B.「A→Bの順番」なので、A flash of lightning was followed by a crash of thunder.「稲妻の光 (A flash of lightning)→雷鳴 (a crash of thunder)」です。さらにこれが There is 構文になったのが問題文です（There is 構文の詳細は 198 ページ）。\n【補足】be followed by は「矢印 (→)」で解決！\n\n正解: followed",
+  "rule": {
+   "number": 51,
+   "title": "be followed by は和訳しない！",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4052,
+  "b": "polaris3",
+  "ch": 7,
+  "ch_title": "受動態",
+  "th_title": "accompanyの語法",
+  "seq": 52,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[ ]内の語を正しく並べ替えなさい。\n今度のコンサートでは、国際的名ピアニストがそのオペラ歌手の伴奏をします。",
+  "tokens": [
+   "accompanied",
+   "an",
+   "at",
+   "be",
+   "by",
+   "internationally",
+   "pianist",
+   "recognized",
+   "will"
+  ],
+  "ans": [
+   "will",
+   "be",
+   "accompanied",
+   "by",
+   "an",
+   "internationally",
+   "recognized",
+   "pianist",
+   "at"
+  ],
+  "exp": "▶ accompanyの語法\naccompanyは単に訳語を覚えるのではなく、「サブ accompany メイン」「サブは メインに付き添う」と押さえてください。今回は受動態で、「オペラ歌手（メイン）is accompanied by ピアニスト（サブ）」の形です。\n【補足】長文では「サブとメインを把握する」ことが大事。\n\n正解: will be accompanied by an internationally recognized pianist at",
+  "rule": {
+   "number": 52,
+   "title": "accompanyの語法",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4053,
+  "b": "polaris3",
+  "ch": 7,
+  "ch_title": "受動態",
+  "th_title": "be to blame「責められるべき」",
+  "seq": 53,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[ ]内の語句を並べ替えなさい。\n事故のため彼の乗った飛行機は3時間遅れてしまった。",
+  "tokens": [
+   "being",
+   "blame",
+   "for",
+   "his airplane",
+   "three hours",
+   "to"
+  ],
+  "ans": [
+   "to",
+   "blame",
+   "for",
+   "his airplane",
+   "being",
+   "three hours"
+  ],
+  "exp": "▶ be to blame「責められるべき」\nbe to構文に blame が使われた熟語です。よくよく考えてみると、「主語は責められるべき」なのですから、× ) be to be blamed となるのが筋ですが、大昔の名残で（受動態を意識しなかった）、この熟語は能動態 blame で使われます。辞書によっては受動態の形も載っていますが、出題されることはありません。\n【補足】his airplane は being の意味上の主語。\n\n正解: to blame for his airplane being three hours",
+  "rule": {
+   "number": 53,
+   "title": "be to blame「責められるべき」",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4054,
+  "b": "polaris3",
+  "ch": 7,
+  "ch_title": "受動態",
+  "th_title": "hurtのp.p.は？",
+  "seq": 54,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nⒶ<u>A few</u> people were Ⓑ<u>badly</u> Ⓒ<u>hurted</u> in the accident Ⓓ<u>the other</u> day.",
+  "c": [
+   "A few",
+   "badly",
+   "hurted",
+   "the other"
+  ],
+  "a": 2,
+  "exp": "▶ hurtのp.p.は？\n他動詞 hurt「～を傷つける」は、「人がケガをした」というときは「人がケガをさせられた」という受動態で使いますが、これは無変化 (hurt-hurt-hurt) です。hurted は存在しない単語です。\n【補足】costも無変化で、たまに狙われます。\n\n和訳: 先日、数人がその事故で重傷を負った。",
+  "fix": "hurt",
+  "rule": {
+   "number": 54,
+   "title": "hurtのp.p.は？",
+   "category": "英文法① 動詞関連"
+  }
+ }
+]

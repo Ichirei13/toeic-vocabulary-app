@@ -1,0 +1,283 @@
+[
+ {
+  "id": 4156,
+  "b": "polaris3",
+  "ch": 21,
+  "ch_title": "前置詞",
+  "th_title": "forは「方向性」",
+  "seq": 156,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nIt started raining, so Kiyomi made ( ) the nearest shelter.",
+  "c": [
+   "for",
+   "out",
+   "to",
+   "up"
+  ],
+  "a": 0,
+  "exp": "▶ forは「方向性」\nmake for ～「～に向かう」という熟語です。forは本来「方向性（～に向かって）」の意味です。ほかの選択肢で重要なのは、make up「（話を）でっちあげる・仲直りする」（「仲直りする」は「壊れた関係を作り上げる」がもとの意味）と、make out「理解する」です。\n【補足】電車の表示に“For ○○”とあるので見てみよう。\n\n和訳: 雨が降り出したので、キヨミは一番近くの雨宿りできるところに向かった。",
+  "rule": {
+   "number": 156,
+   "title": "forは「方向性」",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4157,
+  "b": "polaris3",
+  "ch": 21,
+  "ch_title": "前置詞",
+  "th_title": "「おごる」を表すには？",
+  "seq": 157,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThis is ( ) the house. You don't have to pay.",
+  "c": [
+   "on",
+   "through",
+   "at",
+   "in"
+  ],
+  "a": 0,
+  "exp": "▶ 「おごる」を表すには？\n“物 is on 人”「物は人のおごり」の形です。onは「接触」➡「心の接触」➡「依存」となりました。「依存（～に頼って）」なので、This is on the house.「これはお店（the house）に頼っていいよ」➡「お店のおごり（お店のサービス）」ということです。海外旅行で耳にするかもしれません。\n\n和訳: これは店からのサービスです。お代は結構です。",
+  "rule": {
+   "number": 157,
+   "title": "「おごる」を表すには？",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4158,
+  "b": "polaris3",
+  "ch": 21,
+  "ch_title": "前置詞",
+  "th_title": "live onから類推する",
+  "seq": 158,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nJohn preyed ( ) dishonest companies.",
+  "c": [
+   "for",
+   "of",
+   "on",
+   "toward"
+  ],
+  "a": 2,
+  "exp": "▶ live onから類推する\nprey on ～「～を捕食する・～を食い物にする」という熟語です。live on ～「～に頼って暮らす（依存のon）」➡「～を常食とする」という熟語で、live➡prey「捕食する」に変わるイメージです。依存のonに「影響のon」も含まれたイメージになります。\n\n和訳: ジョンは不誠実な会社を食い物にした。",
+  "rule": {
+   "number": 158,
+   "title": "live onから類推する",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4159,
+  "b": "polaris3",
+  "ch": 21,
+  "ch_title": "前置詞",
+  "th_title": "経由のby",
+  "seq": 159,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nI haven't met Patricia, but I know her ( ) sight.",
+  "c": [
+   "in",
+   "on",
+   "by",
+   "at"
+  ],
+  "a": 2,
+  "exp": "▶ 経由のby\nknow 人 by sight「人の顔（だけ）は知っている」という熟語です。これは「経由」のbyで、「人のことを、顔（sight）を経由して知っている」➡「顔（だけ）は知っている」になります。ちなみに、“know 人 by name”なら「人の名前は知っている」になります。\n\n和訳: パトリシアには会ったことはないが、顔なら知っている。",
+  "rule": {
+   "number": 159,
+   "title": "経由のby",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4160,
+  "b": "polaris3",
+  "ch": 21,
+  "ch_title": "前置詞",
+  "th_title": "「～という意見だ」を表すには？",
+  "seq": 160,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe director of the division is ( ) the opinion that they should give up the enormous project.",
+  "c": [
+   "of",
+   "on",
+   "by",
+   "to"
+  ],
+  "a": 0,
+  "exp": "▶ 「～という意見だ」を表すには？\nbe of the opinion that ～「～という意見を持っている」という熟語です。このofは「所有（～を持っている）」を表し、直訳「that ～ という意見（opinion）を持っている（of）、状態だ（be）」となります（thatは同格）。\n\n和訳: 課長は彼らがその大きな計画をあきらめるべきだという意見だ。",
+  "rule": {
+   "number": 160,
+   "title": "「～という意見だ」を表すには？",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4161,
+  "b": "polaris3",
+  "ch": 21,
+  "ch_title": "前置詞",
+  "th_title": "「～後」を表すには？",
+  "seq": 161,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThey've just become seniors, so they'll graduate ( ) one more year.",
+  "c": [
+   "for",
+   "from",
+   "in",
+   "since"
+  ],
+  "a": 2,
+  "exp": "▶ 「～後」を表すには？\n「経過（～後）」のinです。graduate in one more year「あと1年で卒業する」となります。graduate from ～「～から卒業する」に慣れすぎてⒷを選ぶミスが多いのですが、fromの後ろには「卒業する対象（学校など）」がきます。この場合のfromは「分離（～から）」です。\n【補足】自動詞graduateの後に、単にin～が続いた形。\n\n和訳: 彼らも4年生になった。だからあと1年すれば卒業だ。",
+  "rule": {
+   "number": 161,
+   "title": "「～後」を表すには？",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4162,
+  "b": "polaris3",
+  "ch": 21,
+  "ch_title": "前置詞",
+  "th_title": "overの意外な意味",
+  "seq": 162,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThey were fighting ( ) where to go for dinner.",
+  "c": [
+   "around",
+   "at",
+   "during",
+   "on",
+   "over"
+  ],
+  "a": 4,
+  "exp": "▶ overの意外な意味\n「～について」という意味のoverを選びます。overは「上を覆う」イメージから、「1つの話題を覆う」➡「～について（あれやこれや）」となりました。think over ～「～について（あれやこれや）考える」と同じ発想です（think of ～ よりも、think overのほうが「いろいろ考える」ニュアンスが出ます）。\n【補足】overは「上を覆う」イメージ。\n\n和訳: 彼らは夕食にどこに行くかということでけんかしていた。",
+  "rule": {
+   "number": 162,
+   "title": "overの意外な意味",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4163,
+  "b": "polaris3",
+  "ch": 21,
+  "ch_title": "前置詞",
+  "th_title": "groundsにも気をつける",
+  "seq": 163,
+  "v": [],
+  "type": "input",
+  "q": "日本語に合う英文になるように、空所に適切な語を入れなさい。\nあなたはどういう根拠でそれが正しいとおっしゃるのですか。\n( )  ( ) grounds do you say that is true?",
+  "ans": "On what",
+  "exp": "▶ groundsにも気をつける\non ～ grounds「～という理由で」の形を使って、On what grounds ～?「どんな理由で～なの？」とします。「依存のon」と考えてもOKですが、辞書では「根拠・土台」と細かく示されています（be based on ～「～を土台にして」などで使います）。on ～ grounds「～という根拠（grounds）に依存（on）して」➡「～という根拠に基づいて・～という理由で」となりました。\n【補足】groundは「地面」→「土台」→「根拠」\n\n正解: On what",
+  "rule": {
+   "number": 163,
+   "title": "groundsにも気をつける",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4164,
+  "b": "polaris3",
+  "ch": 21,
+  "ch_title": "前置詞",
+  "th_title": "onの意外な用法",
+  "seq": 164,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nLast week, scientists Ⓐ<u>from</u> the Department of Environmental Protection reported Ⓑ<u>of</u> their website that they Ⓒ<u>had</u> found large Ⓓ<u>amounts</u> of oil.",
+  "c": [
+   "from",
+   "of",
+   "had",
+   "amounts"
+  ],
+  "a": 1,
+  "exp": "▶ onの意外な用法\nⒷofをon（依存）に直して、reported on their website that ～「～をウェブサイトという手段に依存して報告した」➡「～をウェブサイト上で報告した」とします。on the Internet「インターネット上で」と同じ感覚です。\n【補足】まあ偶然「ネット上」の「上」がonになりますが…\n\n和訳: 先週、環境保護局の科学者が、大量の石油が見つかったとウェブサイト上で報告した。",
+  "fix": "on",
+  "rule": {
+   "number": 164,
+   "title": "onの意外な用法",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4165,
+  "b": "polaris3",
+  "ch": 21,
+  "ch_title": "前置詞",
+  "th_title": "格関係に要注意！",
+  "seq": 165,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nⒶ<u>Because</u> university is a considerable investment Ⓑ<u>in</u> time and money, it is important to think about what you want to get out Ⓒ<u>of</u> the experience before you even Ⓓ<u>begin</u>. Is university really for everybody?",
+  "c": [
+   "Because",
+   "in",
+   "of",
+   "begin"
+  ],
+  "a": 1,
+  "exp": "▶ 格関係に要注意！\ninvest in ～「～に投資する」では文脈に合いません。investment of time and money「時間とお金を投資すること」という目的格のofに直します。\n【補足】「目的格のof」は長文でよく狙われる。\n\n和訳: 大学に行くということは時間とお金をかなりつぎこむことになるので、入学していないうちからでさえ、その経験から何を得たいのかを考えておくことは大事なことである。大学は本当に万人向けなのだろうか。",
+  "fix": "of",
+  "rule": {
+   "number": 165,
+   "title": "格関係に要注意！",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4166,
+  "b": "polaris3",
+  "ch": 21,
+  "ch_title": "前置詞",
+  "th_title": "「年齢」を表す表現",
+  "seq": 166,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nThe rooms are inhabited Ⓐ<u>by</u> boys Ⓑ<u>from</u> twelve to sixteen years Ⓒ<u>in</u> age. The majority Ⓓ<u>of</u> those boys have already Ⓔ<u>reached</u> the stage of caring for comfort and decoration.",
+  "c": [
+   "by",
+   "from",
+   "in",
+   "of",
+   "reached"
+  ],
+  "a": 2,
+  "exp": "▶ 「年齢」を表す表現\n“of＋抽象名詞 ＝ 形容詞”のパターンで、of interest ＝ interestingなどは常識ですが、今回はof age ＝ oldのパターンです。～ years of age「～歳」です。\n【補足】of ageを使って自分の年齢を言ってみよう。\n\n和訳: その部屋には12歳から16歳までの男の子が住んでいる。大部分の男の子たちはすでに住みやすさと装飾を気に入っている。",
+  "fix": "of",
+  "rule": {
+   "number": 166,
+   "title": "「年齢」を表す表現",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4167,
+  "b": "polaris3",
+  "ch": 21,
+  "ch_title": "前置詞",
+  "th_title": "「きっと」はどう表す？",
+  "seq": 167,
+  "v": [],
+  "type": "input",
+  "q": "日本語に合う英文になるよう、次の空所に適切な前置詞を1語入れ、日本語で示された意味になるようにしなさい。\nきっと、彼らは時間通りに終えるだろう。\nTen ( ) one they will finish on time.",
+  "ans": "to",
+  "exp": "▶ 「きっと」はどう表す？\nten to one「十中八九・きっと」という熟語です。このtoは「対立（～に対して）」です（face to face は「顔に対して顔」➡「面と向かって」ですね）。もともとは「10対1」ですから、そこから「圧倒的な大差で（ほぼ間違いなく）」➡「十中八九・きっと」となりました。\n【補足】ten to one は会話で便利な表現です。\n\n正解: to",
+  "rule": {
+   "number": 167,
+   "title": "「きっと」はどう表す？",
+   "category": "英文法④ 品詞系"
+  }
+ }
+]

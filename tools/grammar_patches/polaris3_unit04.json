@@ -1,0 +1,217 @@
+[
+ {
+  "id": 4023,
+  "b": "polaris3",
+  "ch": 4,
+  "ch_title": "助動詞(2)",
+  "th_title": "「～だったにちがいない」を表すには？",
+  "seq": 23,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nAfter Bill's long illness, you ( ) surprised to see him playing soccer in the park yesterday.",
+  "c": [
+   "could have",
+   "might be",
+   "would have",
+   "must have been"
+  ],
+  "a": 3,
+  "exp": "▶ 「～だったにちがいない」を表すには？\nmust have p.p. 「～だったにちがいない」の形にします。Ⓐ could have p.p.には仮定法以外に「過去への推量（～したはずだ）≒ may have p.p.」という形も存在するのですが、せめてbe動詞がないとsurprisedと合いませんね。\n\n和訳: ビルは長い間病気だったので、君は昨日彼が公園でサッカーをしているところを見て驚いたにちがいない。",
+  "rule": {
+   "number": 23,
+   "title": "「～だったにちがいない」を表すには？",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4024,
+  "b": "polaris3",
+  "ch": 4,
+  "ch_title": "助動詞(2)",
+  "th_title": "助動詞を使った会話の決まり文句",
+  "seq": 24,
+  "v": [],
+  "type": "choice",
+  "q": "AとBの対話における応答文として、最も適切なものを選択肢から1つ選びなさい。\nA: Happy birthday!\nB: What is this?\nA: It's a present. Go ahead, open it.\nB: ( )",
+  "c": [
+   "Oh, you don't give it.",
+   "I can't say it.",
+   "You shouldn't have bothered.",
+   "Yes, it's to open."
+  ],
+  "a": 2,
+  "exp": "▶ 助動詞を使った会話の決まり文句\nYou shouldn't have bothered.「そんな気を使わなくてよかったのに」は、プレゼントをもらったときに言う、会話の決まり文句です。直訳は「頭を悩ませる必要なかったのに」です（このbotherは自動詞「悩む」です）。\n【補足】botheredを省略して(You shouldn't have.)もOK。\n\n和訳: A：誕生日おめでとう！\nB：これ何？\nA：プレゼントだよ。さあ、開けてみて。\nB：気を使わなくてよかったのに。",
+  "rule": {
+   "number": 24,
+   "title": "助動詞を使った会話の決まり文句",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4025,
+  "b": "polaris3",
+  "ch": 4,
+  "ch_title": "助動詞(2)",
+  "th_title": "very wellは、ただの「強調」",
+  "seq": 25,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nWhat is acceptable in one society could very well ( ) you in jail in another.",
+  "c": [
+   "arrest",
+   "enter",
+   "plan",
+   "put"
+  ],
+  "a": 3,
+  "exp": "▶ very wellは、ただの「強調」\n問題自体はput ～ in jail「～を刑務所に入れる」という意味で解けてしまいますが、注目すべきはcould very wellの形です。may well同様、very wellはただの強調です。推量could「ありえる」を強調しているわけです。\n【補足】could very well「十分～ありえる」\n\n和訳: ある社会で受け入れられていることが、別の社会では刑務所行きになることが十分ありえる。",
+  "rule": {
+   "number": 25,
+   "title": "very wellは、ただの「強調」",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4026,
+  "b": "polaris3",
+  "ch": 4,
+  "ch_title": "助動詞(2)",
+  "th_title": "dare (to) ～「あえて～する」",
+  "seq": 26,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nWhat nobody would ( ) suggest is that women be told to stay at home.",
+  "c": [
+   "dare",
+   "fear",
+   "hope",
+   "wish"
+  ],
+  "a": 0,
+  "exp": "▶ dare (to) ～「あえて～する」\n空所直前にwouldがあり、さらに空所直後には原形suggestがきています。この特殊な形をとれるのは、Ⓐdareだけです。dareには（need同様）助動詞と一般動詞があります。かつ、一般動詞のときは（needと違って）直後のtoを省略できるという特殊な動詞です。助動詞と一般動詞の中間の性質ともいえます。\n【補足】dareの発音は「デア」\n\n和訳: 誰もあえて口にはしないだろうが、女性は家にいるよう言われるべきだ。",
+  "rule": {
+   "number": 26,
+   "title": "dare (to) ～「あえて～する」",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4027,
+  "b": "polaris3",
+  "ch": 4,
+  "ch_title": "助動詞(2)",
+  "th_title": "「～だったかもしれない」を表すには？",
+  "seq": 27,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[　]内の語を並べ替えなさい。\nルームメイトが、私の買ってきたケーキを食べてしまったのかもしれない。",
+  "tokens": [
+   "bought",
+   "cake",
+   "eaten",
+   "have",
+   "I",
+   "might",
+   "roommate",
+   "the"
+  ],
+  "ans": [
+   "roommate",
+   "might",
+   "have",
+   "eaten",
+   "the",
+   "cake",
+   "I",
+   "bought"
+  ],
+  "exp": "▶ 「～だったかもしれない」を表すには？\n日本文「食べてしまったのかもしれない」からmight have eatenにします。may ≒ mightなので、may have p.p. ≒ might have p.p. です。the cake {which} I boughtの部分は関係代名詞の省略が起こっています。ちなみに、may have p.p. より might have p.p. のほうが圧倒的に出題率が高いです。\n【補足】may ≒ might\n\n正解: roommate might have eaten the cake I bought",
+  "rule": {
+   "number": 27,
+   "title": "「～だったかもしれない」を表すには？",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4028,
+  "b": "polaris3",
+  "ch": 4,
+  "ch_title": "助動詞(2)",
+  "th_title": "cannotを使った熟語",
+  "seq": 28,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[　]内の語を並べ替えなさい。\nやる価値のあることは、どんなに早くやっても早すぎることはない。",
+  "tokens": [
+   "worth",
+   "cannot",
+   "doing",
+   "done",
+   "be"
+  ],
+  "ans": [
+   "worth",
+   "doing",
+   "cannot",
+   "be",
+   "done"
+  ],
+  "exp": "▶ cannotを使った熟語\ncannot[can't] ～ too ... で「いくら…してもしすぎることはない」という熟語です。tooは「あまりに～すぎる」で、直訳は「あまりに早くしすぎることはありえない」です。ちなみにWhat is worth doingが全体の主語です。\n\n正解: worth doing cannot be done",
+  "rule": {
+   "number": 28,
+   "title": "cannotを使った熟語",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4029,
+  "b": "polaris3",
+  "ch": 4,
+  "ch_title": "助動詞(2)",
+  "th_title": "ought to have p.p.「～すべきだったのに」",
+  "seq": 29,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nI Ⓐ<u>ought to</u> Ⓑ<u>phone</u> Ned Ⓒ<u>this afternoon</u>, but I Ⓓ<u>forgot</u>.",
+  "c": [
+   "ought to",
+   "phone",
+   "this afternoon",
+   "forgot"
+  ],
+  "a": 1,
+  "exp": "▶ ought to have p.p.「～すべきだったのに」\n「電話すべきだったのに、忘れた」という内容からought to have p.p.を使います。\n\n和訳: ネッドに今日の午後電話すべきだったのに、忘れてた。",
+  "fix": "have phoned",
+  "rule": {
+   "number": 29,
+   "title": "ought to have p.p.「～すべきだったのに」",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4030,
+  "b": "polaris3",
+  "ch": 4,
+  "ch_title": "助動詞(2)",
+  "th_title": "動詞の形に注目",
+  "seq": 30,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。誤りがない場合は⑤と答えなさい。\nⒶ<u>Barring</u> a Ⓑ<u>recession</u>, consumers Ⓒ<u>might have</u> loosen their Ⓓ<u>purse strings</u> gradually.",
+  "c": [
+   "Barring",
+   "recession",
+   "might have",
+   "purse strings",
+   "誤りなし"
+  ],
+  "a": 2,
+  "exp": "▶ 動詞の形に注目\nⒸmight haveに注目です。might have p.p.「～だったかもしれない」の形になるはずですが、直後にあるのはloosen「緩める」という「動詞の原形」です（-enで終わっているので過去分詞に見える、というひっかけ問題です）。might haveをmightに直せばOKです。\n\n和訳: 不景気を防ぐため、消費者たちは次第に財布のひもを緩めるかもしれない。",
+  "fix": "might",
+  "rule": {
+   "number": 30,
+   "title": "動詞の形に注目",
+   "category": "英文法① 動詞関連"
+  }
+ }
+]

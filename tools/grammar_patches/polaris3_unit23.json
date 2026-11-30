@@ -1,0 +1,171 @@
+[
+ {
+  "id": 4181,
+  "b": "polaris3",
+  "ch": 23,
+  "ch_title": "冠詞・名詞",
+  "th_title": "theは「共通認識」",
+  "seq": 181,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nA : Excuse me, Miss. Do you have the time?\nB : Yes, ( )",
+  "c": [
+   "I'm free this afternoon.",
+   "it's a quarter to three.",
+   "the dead line is September 3rd.",
+   "the train will leave at 3 p.m."
+  ],
+  "a": 1,
+  "exp": "▶ theは「共通認識」\nDo you have the time?「今、何時ですか？」への返答を選びます。Ⓑ it's a quarter to three.「3時15分前（2時45分）」は「3時に向かって15分」ということです。このtoは「方向・到達」を表します。\n【補足】It is 分 to 時間.「○時○分前」は、toがポイント。\n\n和訳: A：すみません。今、時間わかりますか？\nB：はい。3時15分前です。",
+  "rule": {
+   "number": 181,
+   "title": "theは「共通認識」",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4182,
+  "b": "polaris3",
+  "ch": 23,
+  "ch_title": "冠詞・名詞",
+  "th_title": "目に見えないものは数えない",
+  "seq": 182,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nI turned off the TV before ( ) finished, it was too depressing to watch.",
+  "c": [
+   "news was",
+   "news were",
+   "the news was",
+   "the news were"
+  ],
+  "a": 2,
+  "exp": "▶ 目に見えないものは数えない\nnewsは「目に見えない（ので具体的なイメージができない）」ため数えません。ここではtoo depressingだと言っているので、どんなニュースか特定できて「そのニュース」としないと文脈に合わないので、theが必要になります。\n\n和訳: そのニュースは見ているとあまりに気が滅入るものだったので、ニュースが終わる前にテレビを消した。",
+  "rule": {
+   "number": 182,
+   "title": "目に見えないものは数えない",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4183,
+  "b": "polaris3",
+  "ch": 23,
+  "ch_title": "冠詞・名詞",
+  "th_title": "equipmentは「設備ひとまとめ」",
+  "seq": 183,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nI was having trouble with the music system in my house because ( ) faulty.",
+  "c": [
+   "equipment was",
+   "equipments were",
+   "the equipment was",
+   "the equipments were"
+  ],
+  "a": 2,
+  "exp": "▶ equipmentは「設備ひとまとめ」\nequipmentは「設備ひとまとめ／設備一式」という意味なので数えません。また、このequipmentはthe music systemを受けているので、特定化するためにtheが必要です。不可算名詞equipmentは最近一気に出題が増えています。\n【補足】最新傾向「equipmentは不可算名詞」\n\n和訳: 故障していたので、家にあるオーディオセットに手こずっていた。",
+  "rule": {
+   "number": 183,
+   "title": "equipmentは「設備ひとまとめ」",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4184,
+  "b": "polaris3",
+  "ch": 23,
+  "ch_title": "冠詞・名詞",
+  "th_title": "a carに要注意！",
+  "seq": 184,
+  "v": [],
+  "type": "choice",
+  "q": "英文 (a〜d) のうち、文法的に正しく意味の最も近い2文を選びなさい。（当てはまる2文の組み合わせを選びなさい）\na. We went to Osaka in a car.\nb. We went to Osaka by car.\nc. We went to Osaka in car.\nd. We went to Osaka by a car.",
+  "c": [
+   "a と b",
+   "a と c",
+   "a と d",
+   "b と c",
+   "b と d",
+   "c と d"
+  ],
+  "a": 0,
+  "exp": "▶ a carに要注意！\nby car ≒ in a car「車を使って」です。「手段のby」では常に抽象的に交通手段を考えるので冠詞は不要です。in a car は、「aがつくことで具体的な車」がイメージされ、実際に「車の中に入る」のでinが使われます。\n\n和訳: 私たちは車で大阪に行った。",
+  "rule": {
+   "number": 184,
+   "title": "a carに要注意！",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4185,
+  "b": "polaris3",
+  "ch": 23,
+  "ch_title": "冠詞・名詞",
+  "th_title": "「電車を乗り換える」を表すには？",
+  "seq": 185,
+  "v": [],
+  "type": "input",
+  "q": "与えられた語を用いて、12語の英文にしなさい。\n大学まで来るのに何回電車を乗り換えますか。\n[ many / get ]",
+  "ans": [
+   "How many times do you change trains to get to the college?",
+   "How many times do you change trains to get to the university?"
+  ],
+  "exp": "▶ 「電車を乗り換える」を表すには？\nchange trains「電車を乗り換える」がポイントです。英語の世界では、今乗ってきた電車と、これから乗る電車の両方を考えるので、複数のsが必要です。与えられた語句のgetから、つい get on a train「電車に乗る」を考えるかもしれませんが、これは get to the college「大学に着く」に使います。\n\n正解: How many times do you change trains to get to the college? / How many times do you change trains to get to the university?",
+  "rule": {
+   "number": 185,
+   "title": "「電車を乗り換える」を表すには？",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4186,
+  "b": "polaris3",
+  "ch": 23,
+  "ch_title": "冠詞・名詞",
+  "th_title": "furnitureの本当の意味は？",
+  "seq": 186,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。誤りがない場合は⑤と答えなさい。\nⒶ<u>All it took</u> to make the office Ⓑ<u>more comfortable</u> and efficient was Ⓒ<u>to move</u> the Ⓓ<u>furnitures</u> around.",
+  "c": [
+   "All it took",
+   "more comfortable",
+   "to move",
+   "furnitures",
+   "誤りなし"
+  ],
+  "a": 3,
+  "exp": "▶ furnitureの本当の意味は？\nfurnitureは「家具ひとまとめ／家具一式」という意味なので、複数のsは不要です。\n【補足】bedやtableなどをまとめたものがfurniture。\n\n和訳: 職場を快適で効率的にするのに必要だったのは、その辺の家具を動かすことだけだった [その辺の家具を動かすだけで職場は快適で効率的になった]。",
+  "fix": "furniture",
+  "rule": {
+   "number": 186,
+   "title": "furnitureの本当の意味は？",
+   "category": "英文法④ 品詞系"
+  }
+ },
+ {
+  "id": 4187,
+  "b": "polaris3",
+  "ch": 23,
+  "ch_title": "冠詞・名詞",
+  "th_title": "paperは「紙」以外に…",
+  "seq": 187,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nAfter her death, Ⓐ<u>her paper</u> — including Ⓑ<u>unpublished articles</u> and correspondence — were deposited Ⓒ<u>at the library</u>.",
+  "c": [
+   "her paper",
+   "unpublished articles",
+   "at the library"
+  ],
+  "a": 0,
+  "exp": "▶ paperは「紙」以外に…\nⒶher paperは、unpublished articles「出版されていない記事」などから、「論文・レポート」という意味です。「論文」は「切ったらダメ」→「数える」名詞です。動詞 were から、複数の論文があったことになります。また including ～「～を含めて」からも、複数の論文があったとわかります。\n【補足】paperは意味で可算・不可算を判別。\n\n和訳: 彼女の死後、未出版の記事や文書を含む彼女の論文は図書館に保管された。",
+  "fix": "her papers",
+  "rule": {
+   "number": 187,
+   "title": "paperは「紙」以外に…",
+   "category": "英文法④ 品詞系"
+  }
+ }
+]

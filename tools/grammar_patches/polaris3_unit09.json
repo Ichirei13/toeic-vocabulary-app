@@ -1,0 +1,221 @@
+[
+ {
+  "id": 4063,
+  "b": "polaris3",
+  "ch": 9,
+  "ch_title": "不定詞(2)",
+  "th_title": "不定詞の否定形",
+  "seq": 63,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nYou should be careful ( ) when you use this tool.",
+  "c": [
+   "not burning yourself",
+   "not to burn you",
+   "not burning you",
+   "not to burn yourself"
+  ],
+  "a": 3,
+  "exp": "▶ 不定詞の否定形\nto～の否定形“not to ～”です。また、「主語と目的語が同じ人の場合」、再帰代名詞（oneself）を使います。「～しないように（目的の否定）」にするときは、so as not toやin order not toを使うのが原則ですが、carefulという単語がある場合は、not to～だけで十分だということも一応頭の隅に入れておいてください。\n\n和訳: この道具を使うときは火傷しないように注意するべきだ。",
+  "rule": {
+   "number": 63,
+   "title": "不定詞の否定形",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4064,
+  "b": "polaris3",
+  "ch": 9,
+  "ch_title": "不定詞(2)",
+  "th_title": "so ... as to ～ の意味",
+  "seq": 64,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe wind was not ( ) to prevent us from sky-diving.",
+  "c": [
+   "as strong",
+   "as strong as",
+   "so strong",
+   "so strong as"
+  ],
+  "a": 3,
+  "exp": "▶ so ... as to ～ の意味\nso ... as to ～「結果（とても…なので～）・程度（～なくらい…だ）」の形です。特に今回のような「否定文」の場合は、「程度」で後ろから意味をとったほうがわかりやすくなります。\n【補足】「離れる」場合は「結果・程度」\n\n和訳: スカイダイビングができなくなるほどには、風は強くなかった。",
+  "rule": {
+   "number": 64,
+   "title": "so ... as to ～ の意味",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4065,
+  "b": "polaris3",
+  "ch": 9,
+  "ch_title": "不定詞(2)",
+  "th_title": "“so that s v (助動詞)”の形",
+  "seq": 65,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nTatsuya went home early today ( ) he could prepare dinner for his wife.",
+  "c": [
+   "so that",
+   "as for",
+   "as such",
+   "in order to"
+  ],
+  "a": 0,
+  "exp": "▶ “so that s v (助動詞)”の形\n“so that s v (助動詞)”で「目的（～するために）」です。目的は「これから～するために」ということなので、「これから」の動作を示す助動詞が必要になります（助動詞はすべて「これから」の意味を含みますよね）。ちなみに、SV, so that ～ はSVで文が一度切れて、「結果（SVだ。そしてその結果～だ）」になります。\n\n和訳: タツヤは妻の夕食の準備をするために今日は早く家に帰った。",
+  "rule": {
+   "number": 65,
+   "title": "“so that s v (助動詞)”の形",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4066,
+  "b": "polaris3",
+  "ch": 9,
+  "ch_title": "不定詞(2)",
+  "th_title": "まぎらわしい熟語",
+  "seq": 66,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部に最も近い意味を表す選択肢を1つ選びなさい。\nMany great scientists or philosophers worthy of the name have at one time or another been regarded as daydreamers, not to say \"mad\".",
+  "c": [
+   "though they were never called",
+   "to say nothing of",
+   "though it was too much to say",
+   "resisting being called"
+  ],
+  "a": 2,
+  "exp": "▶ まぎらわしい熟語\nnot to say ～「～とは言わないまでも」という熟語です。これに一番近いのは、Ⓒ though it was too much to say「～と言うには言い過ぎだが」です。ちなみに、Ⓑ to say nothing ofは「～は言うまでもなく」という熟語です。\n【補足】下線部は not to say（紙面で下線が引かれている）\n\n和訳: その名に値する多くの科学者や哲学者はいつだったか、「常軌を逸している」とは言わないまでも空想家と考えられてきた。",
+  "rule": {
+   "number": 66,
+   "title": "まぎらわしい熟語",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4067,
+  "b": "polaris3",
+  "ch": 9,
+  "ch_title": "不定詞(2)",
+  "th_title": "後ろの「不完全」に気づけるか？",
+  "seq": 67,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nOur boss is ( ) to get along with.",
+  "c": [
+   "ability",
+   "impossible",
+   "incapable",
+   "unable"
+  ],
+  "a": 1,
+  "exp": "▶ 後ろの「不完全」に気づけるか？\n空所直後to get along withは、前置詞withの後ろが「不完全」になっています。“S is ( ) to ～（不完全）”の形なので、空所には「難易形容詞」が入ります。選択肢の中で難易形容詞は、Ⓑ impossibleだけです。Ⓓには、後ろの形が「完全」がこないといけません。\n【補足】「難易形容詞」の後ろは「不完全」\n\n和訳: 私たちの上司と付き合っていくのは無理だ。",
+  "rule": {
+   "number": 67,
+   "title": "後ろの「不完全」に気づけるか？",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4068,
+  "b": "polaris3",
+  "ch": 9,
+  "ch_title": "不定詞(2)",
+  "th_title": "不定詞の意味上の主語",
+  "seq": 68,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nⒶ<u>Over the course of time</u>, it will probably be Ⓑ<u>indispensable of</u> the government to make Ⓒ<u>certain adjustments</u> in the details of the new economic plan which was recently Ⓓ<u>unveiled</u> by the Prime Minister.",
+  "c": [
+   "Over the course of time",
+   "indispensable of",
+   "certain adjustments",
+   "unveiled"
+  ],
+  "a": 1,
+  "exp": "▶ 不定詞の意味上の主語\nit will probably be indispensableのitは仮主語、to make ～ が真主語です。そのtoの前に置く「（to 不定詞の）意味上の主語」は“for 人”の形で表しますね。\n\n和訳: 時間がたつにつれ、総理大臣が最近発表した新しい経済計画の詳細を、政府はある程度調整することが、おそらく必要になってくるだろう。",
+  "fix": "for",
+  "rule": {
+   "number": 68,
+   "title": "不定詞の意味上の主語",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4069,
+  "b": "polaris3",
+  "ch": 9,
+  "ch_title": "不定詞(2)",
+  "th_title": "完了不定詞を無理に使わない",
+  "seq": 69,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nIreland was the first nation Ⓐ<u>to pass</u> a law intended to Ⓑ<u>have reduced</u> the use of plastic bags. In 2002, Ⓒ<u>all</u> plastic grocery bags had a tax Ⓓ<u>imposed on</u> them.",
+  "c": [
+   "to pass",
+   "have reduced",
+   "all",
+   "imposed on"
+  ],
+  "a": 1,
+  "exp": "▶ 完了不定詞を無理に使わない\nⒷhave reducedの完了不定詞(to have p.p.)は、「主節より1つ前の時制」を表しますが、今回は単純に「これから減らす（ことを意図された）」なので、“to 原形”でOKです。\n\n和訳: アイルランドは、ビニール袋の使用を減らすことを目的とした法律を可決した初めての国だった。2002年に、すべてのレジ袋に税が課された。",
+  "fix": "reduce",
+  "rule": {
+   "number": 69,
+   "title": "完了不定詞を無理に使わない",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4070,
+  "b": "polaris3",
+  "ch": 9,
+  "ch_title": "不定詞(2)",
+  "th_title": "不定詞を使った熟語",
+  "seq": 70,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nI was Ⓐ<u>deep</u> in conversation with my friend, but Ⓑ<u>keeping</u> an eye on my daughter, Ⓒ<u>who</u> I noticed was so Ⓓ<u>eagerly</u> to play on a swing.",
+  "c": [
+   "deep",
+   "keeping",
+   "who",
+   "eagerly"
+  ],
+  "a": 3,
+  "exp": "▶ 不定詞を使った熟語\nbe eager to ～「～したがる」という熟語です。副詞eagerly「熱心に」を形容詞eager「熱心な」に直します。\n\n和訳: 私は友人との会話に熱中していたが、娘から目を離さないようにしていた。娘はブランコで遊びたがっているのだと気づいたからだ。",
+  "fix": "eager",
+  "rule": {
+   "number": 70,
+   "title": "不定詞を使った熟語",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4071,
+  "b": "polaris3",
+  "ch": 9,
+  "ch_title": "不定詞(2)",
+  "th_title": "pleasureはpleasantと同じ語法",
+  "seq": 71,
+  "v": [],
+  "type": "choice",
+  "q": "次の中から文法的に正しくない文を選びなさい。",
+  "c": [
+   "Grammar is a pleasure to study.",
+   "Hawaii is a pleasure to live.",
+   "Opera is a pleasure to conduct.",
+   "Pizza is a pleasure to make."
+  ],
+  "a": 1,
+  "exp": "▶ pleasureはpleasantと同じ語法\n難易形容詞pleasantの名詞形がpleasureで、「“S is pleasant to ～（不完全）”と同じ語法では？」と考えればOKです。“S is a pleasure to ～（不完全）”の形になっていないⒷを選びます（liveは自動詞なので、live inならOK）。\n\n和訳: Ⓐ 文法は勉強するのが楽しい。／Ⓒ オペラは指揮をするのが楽しい。／Ⓓ ピザは作るのが楽しい。",
+  "rule": {
+   "number": 71,
+   "title": "pleasureはpleasantと同じ語法",
+   "category": "英文法② 準動詞"
+  }
+ }
+]

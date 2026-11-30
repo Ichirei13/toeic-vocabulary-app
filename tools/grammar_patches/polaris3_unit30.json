@@ -1,0 +1,235 @@
+[
+ {
+  "id": 4237,
+  "b": "polaris3",
+  "ch": 30,
+  "ch_title": "第5文型の語法(2)",
+  "th_title": "leave OC「OをCのままにする」",
+  "seq": 237,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入れるのに、文法的に不適切なものを1つ選びなさい。\nDon't leave the door ( ).",
+  "c": [
+   "ajar",
+   "closed",
+   "half-open",
+   "open",
+   "opened"
+  ],
+  "a": 4,
+  "exp": "▶ leave OC「OをCのままにする」\n「開いている」という状態は「形容詞」open なので、動詞のopenedはここでは使いません。一方、be closed は「閉められる（動作）・閉められている（状態）」両方を表します。\n【補足】ajar「半開き」は知らないので消去法で。\n\n和訳: ドアを［Ⓐ 半開きの／Ⓑ 閉めた／Ⓒ 半開きの／Ⓓ 開けた］ままにするな。",
+  "rule": {
+   "number": 237,
+   "title": "leave OC「OをCのままにする」",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4238,
+  "b": "polaris3",
+  "ch": 30,
+  "ch_title": "第5文型の語法(2)",
+  "th_title": "get O p.p. の形に注意",
+  "seq": 238,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nJim was embarrassed when he got his bag ( ) between the doors on the train.",
+  "c": [
+   "to catch",
+   "catch",
+   "to be caught",
+   "caught"
+  ],
+  "a": 3,
+  "exp": "▶ get O p.p. の形に注意\ngot から SVOC を考え、his bag が s'、( ) が v' と考えます。「バッグが catch される（はさまれる）」という受動関係なので、過去分詞（caught）を選びます。能動のときは“get O to ～”の形ですが、受動のときは×) get O to be p.p. になりません。\n【補足】get OCの「受動関係」はto不要！\n\n和訳: 電車のドアにバッグがはさまってしまって、ジムは恥ずかしかった。",
+  "rule": {
+   "number": 238,
+   "title": "get O p.p. の形に注意",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4239,
+  "b": "polaris3",
+  "ch": 30,
+  "ch_title": "第5文型の語法(2)",
+  "th_title": "determineの語法",
+  "seq": 239,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nShe never stopped trying because she was ( ) to succeed.",
+  "c": [
+   "decorated",
+   "defective",
+   "determined",
+   "disappointed"
+  ],
+  "a": 2,
+  "exp": "▶ determineの語法\nbe determined to ～「～を決心している」です。もともとは determine 人 to ～「人に～するように決心させる」で、それが受動態 “人 is determined to ～” になりました。ほかの選択肢は、Ⓐ decorate「飾る」、Ⓑ defective「欠点のある（形容詞）」、Ⓓ disappoint「失望させる」です。\n【補足】toは「未来志向」→「これから～する」というニュアンス！\n\n和訳: 彼女は決して挑戦をやめない。成功すると心に決めているからだ。",
+  "rule": {
+   "number": 239,
+   "title": "determineの語法",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4240,
+  "b": "polaris3",
+  "ch": 30,
+  "ch_title": "第5文型の語法(2)",
+  "th_title": "helpの語法",
+  "seq": 240,
+  "v": [],
+  "type": "choice",
+  "q": "空所に入る最も適切なものを選択肢から1つ選びなさい。\nThis project helped me to learn more about the students I am teaching, and taught me more about how I can help each of my students ( ) about becoming better writers using their current writing abilities.",
+  "c": [
+   "grow exciting",
+   "grew excited",
+   "grow excited",
+   "grow to excite"
+  ],
+  "a": 2,
+  "exp": "▶ helpの語法\n“help 人 原形” の形です。grow excited は「ワクワクさせられた」です。\n【補足】helpのまとめは226ページで。\n\n和訳: このプロジェクトによって、私は自分が教えている学生についてより多くのことがわかった。さらに私がどのように彼らの力になることで、学生1人1人が自分の今の作文力を使って、今より書くのが上手になることにワクワクするのかもわかったのだ。",
+  "rule": {
+   "number": 240,
+   "title": "helpの語法",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4241,
+  "b": "polaris3",
+  "ch": 30,
+  "ch_title": "第5文型の語法(2)",
+  "th_title": "leaveに反応する！",
+  "seq": 241,
+  "v": [],
+  "type": "order",
+  "q": "［ ］内の語を並べ替えなさい。",
+  "tokens": [
+   "much",
+   "left",
+   "he",
+   "though",
+   "unsaid"
+  ],
+  "ans": [
+   "though",
+   "he",
+   "left",
+   "much",
+   "unsaid"
+  ],
+  "exp": "▶ leaveに反応する！\neven though の後は、left に注目して leave OC の形を作ります。he left much unsaid で、直訳「彼は、多くのことを言われないままにした」➡「彼は多くを語らなかった」となります。\n【補足】touchは「心に触れる」➡「感動させる」\n\n和訳: 彼は多くは語らなかったが、彼が言わんとすることに私は心を動かされた。\n\n正解: though he left much unsaid",
+  "rule": {
+   "number": 241,
+   "title": "leaveに反応する！",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4242,
+  "b": "polaris3",
+  "ch": 30,
+  "ch_title": "第5文型の語法(2)",
+  "th_title": "getの後ろは？",
+  "seq": 242,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、［ ］内の語句を並べ替えなさい。\nこのような景気の悪いときに事業を始めるのはとても難しい。",
+  "tokens": [
+   "in",
+   "get",
+   "these",
+   "started",
+   "hard",
+   "to",
+   "a business"
+  ],
+  "ans": [
+   "to",
+   "get",
+   "a business",
+   "started",
+   "in",
+   "these",
+   "hard"
+  ],
+  "exp": "▶ getの後ろは？\n語群getから、SVOCを予想し、get a business started「事業を始める」とします。「仕事がstartされる」という受動関係なので、過去分詞startedを使います。get started a business というミスが多いのですが、get p.p. という受動態の後ろに名詞（a business）がくるのはNGですね。\n【補足】受動態の後ろに「名詞OK」は、第4・第5文型だけ。\n\n和訳: このような景気の悪いときに事業を始めるのはとても難しい。\n\n正解: to get a business started in these hard",
+  "rule": {
+   "number": 242,
+   "title": "getの後ろは？",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4243,
+  "b": "polaris3",
+  "ch": 30,
+  "ch_title": "第5文型の語法(2)",
+  "th_title": "help 原形 の形",
+  "seq": 243,
+  "v": [],
+  "type": "order",
+  "q": "［ ］内の語句を並べ替えなさい。",
+  "tokens": [
+   "be passing by",
+   "change",
+   "helped",
+   "just happened",
+   "to",
+   "who"
+  ],
+  "ans": [
+   "who",
+   "just happened",
+   "to",
+   "be passing by",
+   "helped",
+   "change"
+  ],
+  "exp": "▶ help 原形 の形\nhappen to ～「偶然～する」、pass by「通りかかる」、help {to} 原形「～するのに役立つ」がポイントです。語群にtoは1つしかないので、helpの後のtoは「省略」します。\n【補足】happen toは「単発」ニュアンス。\n\n和訳: ここに来る途中でタイヤがパンクしたが、偶然通りかかったタクシーの運転手がタイヤの交換を手伝ってくれた。\n\n正解: who just happened to be passing by helped change",
+  "rule": {
+   "number": 243,
+   "title": "help 原形 の形",
+   "category": "語法① 文型に関わる語法"
+  }
+ },
+ {
+  "id": 4244,
+  "b": "polaris3",
+  "ch": 30,
+  "ch_title": "第5文型の語法(2)",
+  "th_title": "regard O as C「OをCとみなす」",
+  "seq": 244,
+  "v": [],
+  "type": "order",
+  "q": "［ ］内の語を並べ替えなさい。",
+  "tokens": [
+   "as",
+   "belonging",
+   "Japanese",
+   "many",
+   "regard",
+   "themselves",
+   "to",
+   "who"
+  ],
+  "ans": [
+   "many",
+   "Japanese",
+   "who",
+   "regard",
+   "themselves",
+   "as",
+   "belonging",
+   "to"
+  ],
+  "exp": "▶ regard O as C「OをCとみなす」\nregard O as Cの形にします。asの後は形容詞がよくきますが、今回のように-ingがくることもたまにあります。いずれにせよ「補語」的なものがくるわけです（-ingを形容詞的に使っているイメージです）。\n【補足】regard型の動詞は226ページで。\n\n和訳: 自分たちが中流階級に属していると思っている日本人は大勢いる。\n\n正解: many Japanese who regard themselves as belonging to",
+  "rule": {
+   "number": 244,
+   "title": "regard O as C「OをCとみなす」",
+   "category": "語法① 文型に関わる語法"
+  }
+ }
+]

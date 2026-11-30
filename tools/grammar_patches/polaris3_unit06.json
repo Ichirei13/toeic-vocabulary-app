@@ -1,0 +1,217 @@
+[
+ {
+  "id": 4038,
+  "b": "polaris3",
+  "ch": 6,
+  "ch_title": "仮定法(2)",
+  "th_title": "if節の完全消滅",
+  "seq": 38,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nI am disappointed with the result because we ( ) the game against their team last night.",
+  "c": [
+   "could have won",
+   "could win",
+   "should be winning",
+   "should win"
+  ],
+  "a": 0,
+  "exp": "▶ if節の完全消滅\n前半I am disappointed with the result「結果にがっかりだ」とあるので、because以下は「勝てなかった」となるはずですが、選択肢はどれもwinを肯定で使っています。ということはwinを妄想「勝てただろうに」の形にすればいいのです。過去の妄想（仮定法過去完了）なので“助動詞の過去形＋have p.p.”です。\n【補足】「本来ならば（勝てたのに）」とif節を補ってみる！\n\n和訳: 結果にはがっかりだよ。だって昨夜、あのチームに勝てたはずだったから。",
+  "rule": {
+   "number": 38,
+   "title": "if節の完全消滅",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4039,
+  "b": "polaris3",
+  "ch": 6,
+  "ch_title": "仮定法(2)",
+  "th_title": "wishは仮定法を考える",
+  "seq": 39,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nI wish I ( ) to Germany to see a soccer game at the World Cup last year.",
+  "c": [
+   "could go",
+   "would go",
+   "could have gone",
+   "must have gone"
+  ],
+  "a": 2,
+  "exp": "▶ wishは仮定法を考える\nI wishに注目です。I wish s could have p.p.「あのとき〜できたらなあ」のパターンです。I wishの後には「if節内の形」がきます（だから必ずしも助動詞の過去形を必要としません）が、今回はcouldがありますね。これは「仮定法の目印のcould」ではなく、単純に「できる」という意味を加えているだけです。\n【補足】類題は仮定法(1)の問題32番。\n\n和訳: 去年、サッカーのワールドカップを見にドイツに行けてたらなぁ。",
+  "rule": {
+   "number": 39,
+   "title": "wishは仮定法を考える",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4040,
+  "b": "polaris3",
+  "ch": 6,
+  "ch_title": "仮定法(2)",
+  "th_title": "as if ～ の発展問題",
+  "seq": 40,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nIt ( ) a car accident last night.",
+  "c": [
+   "permitted that he had",
+   "looked for him to have",
+   "seemed as if he had",
+   "appeared him to have"
+  ],
+  "a": 2,
+  "exp": "▶ as if ～ の発展問題\nIt seems as if sv「まるでsvのように見える」です。今回はas if ～ がseemの補語の位置にきていますが、この形はよく使われます。ほかにもlook as if sv「まるでsvのように見える」という形もあります。\n\n和訳: 彼はまるで、昨夜車の事故を起こしたようだった。",
+  "rule": {
+   "number": 40,
+   "title": "as if ～ の発展問題",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4041,
+  "b": "polaris3",
+  "ch": 6,
+  "ch_title": "仮定法(2)",
+  "th_title": "What if sv? という形",
+  "seq": 41,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\n( ) if someone were to ask if I would give up my hospital bed because there were others with greater claim to it?",
+  "c": [
+   "Only",
+   "Even",
+   "What",
+   "As"
+  ],
+  "a": 2,
+  "exp": "▶ What if sv? という形\nWhat if sv?「もしsvしたら、どうなる？」という意味です。What {would happen/would I do} if sv?「もしsvしたら何が起こる・どうする？」から省略が起きたイメージです。なぜか最近出題が急増している表現です（仮定法だけでなく、直説法でも使える表現です）。ちなみに後半のasは名詞節「〜かどうか」です。\n【補足】ask直後のifは「名詞節を作る接続詞」\n\n和訳: もし私が誰かに、ほかにもっと必要としている人がいるから病院のベッドを譲ってくれるかと尋ねられたら、どうするのだろう？",
+  "rule": {
+   "number": 41,
+   "title": "What if sv? という形",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4042,
+  "b": "polaris3",
+  "ch": 6,
+  "ch_title": "仮定法(2)",
+  "th_title": "ifなし仮定法のパターン",
+  "seq": 42,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[ ]内の語を並べ替えなさい。\n私なら漫画を読んでいるところを人に見られたら恥ずかしく思うよ。",
+  "tokens": [
+   "be",
+   "embarrassed",
+   "feel",
+   "seen",
+   "to"
+  ],
+  "ans": [
+   "feel",
+   "embarrassed",
+   "to",
+   "be",
+   "seen"
+  ],
+  "exp": "▶ ifなし仮定法のパターン\n日本文とwouldから、仮定法を考えます。語群にifがないので「ifなし仮定法」のパターンと判断します。今回は「不定詞がif節の代わり」で、to be seen reading comic books「もし漫画を読んでいるところを人に見られたならば」となります。\n\n正解: feel embarrassed to be seen",
+  "rule": {
+   "number": 42,
+   "title": "ifなし仮定法のパターン",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4043,
+  "b": "polaris3",
+  "ch": 6,
+  "ch_title": "仮定法(2)",
+  "th_title": "「～がなければ」を表すには？",
+  "seq": 43,
+  "v": [],
+  "type": "input",
+  "q": "与えられた日本語の意味になるように英文を完成させなさい。その際、( )の中の語すべてを必要に応じて適当な形に変えて使い、適宜単語を補うこと。\nそのスキャンダルがなければ、与党は２年前、選挙に勝たなかっただろう。\nIf it (be) the scandal, the ruling party (win) the election 2 years ago.",
+  "ans": "If it had not been for the scandal, the ruling party would not have won the election 2 years ago.",
+  "exp": "▶ 「～がなければ」を表すには？\n日本文が「過去の妄想」なので、仮定法過去完了の形にします。「そのスキャンダルがなければ」はIf it had not been for the scandalです。「なければ」という日本語につられて、×) If it were not forにしないように注意してください。\n【補足】partyは「人の集まり」→「政党」\n\n正解: If it had not been for the scandal, the ruling party would not have won the election 2 years ago.",
+  "rule": {
+   "number": 43,
+   "title": "「～がなければ」を表すには？",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4044,
+  "b": "polaris3",
+  "ch": 6,
+  "ch_title": "仮定法(2)",
+  "th_title": "A＋名詞 would ～ のパターン",
+  "seq": 44,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[ ]内の語を並べ替えなさい。\nもう少し慎重だったら、彼女はずいぶん苦労しないですんだのに。",
+  "tokens": [
+   "care",
+   "have",
+   "her",
+   "little",
+   "more",
+   "spared",
+   "would"
+  ],
+  "ans": [
+   "little",
+   "more",
+   "care",
+   "would",
+   "have",
+   "spared",
+   "her"
+  ],
+  "exp": "▶ A＋名詞 would ～ のパターン\n日本文「～だったら、…しないですんだのに」と、語群wouldから仮定法を予想します。文頭Aから、A＋名詞 would ～ の形にすればOKです。「苦労しない」にはsparedを使い spare 人 手間「人の手間が省ける」の形にします（209ページ参照）。\n\n正解: little more care would have spared her",
+  "rule": {
+   "number": 44,
+   "title": "A＋名詞 would ～ のパターン",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4045,
+  "b": "polaris3",
+  "ch": 6,
+  "ch_title": "仮定法(2)",
+  "th_title": "I wishの同意表現",
+  "seq": 45,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、選択肢を並べ替えなさい。（空所は2つ。1つ目の空所に1語、2つ目の空所に残りの6語が入るので、7語を空所に入れる順に並べなさい）\n父がそれほど若いうちに仕事を辞めてしまうことさえなかったならなぁ。\nIf [ ] my father had [ ]!",
+  "tokens": [
+   "had",
+   "young",
+   "so",
+   "his",
+   "not",
+   "retirement",
+   "only"
+  ],
+  "ans": [
+   "only",
+   "not",
+   "had",
+   "his",
+   "retirement",
+   "so",
+   "young"
+  ],
+  "exp": "▶ I wishの同意表現\n日本文「ならなぁ」と、文頭Ifから、If onlyの形にします。If onlyは「～さえすればなぁ」と訳されることがほとんどですが、「意味も使い方もI wishと同じ」と考えたほうが、何もかもスッキリします。「昔に対する妄想」なので、If onlyの後ろは“s had p.p.”の形です。\n\n正解: only not had his retirement so young",
+  "rule": {
+   "number": 45,
+   "title": "I wishの同意表現",
+   "category": "英文法① 動詞関連"
+  }
+ }
+]

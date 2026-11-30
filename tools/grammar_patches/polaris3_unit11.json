@@ -1,0 +1,208 @@
+[
+ {
+  "id": 4079,
+  "b": "polaris3",
+  "ch": 11,
+  "ch_title": "動名詞(2)",
+  "th_title": "動名詞の意味上の主語",
+  "seq": 79,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nSeveral factors led to the workers ( ) stress in their jobs.",
+  "c": [
+   "being experienced",
+   "experienced",
+   "experiencing",
+   "have experienced"
+  ],
+  "a": 2,
+  "exp": "▶ 動名詞の意味上の主語\n英文全体の構造は、“原因 lead to 結果”の形です。前置詞toの後に、動名詞experiencingがくるところですが、その前に動名詞の意味上の主語the workersが置かれています。動名詞の意味上の主語は、所有格が基本ですが、今回のように前置詞や他動詞の後は（他動詞などにつられて）目的格になることもあります。\n\n和訳: いくつかの要因がもとで、労働者たちは、仕事でストレスを感じていた。",
+  "rule": {
+   "number": 79,
+   "title": "動名詞の意味上の主語",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4080,
+  "b": "polaris3",
+  "ch": 11,
+  "ch_title": "動名詞(2)",
+  "th_title": "前置詞+-ingの熟語",
+  "seq": 80,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nI sprained my ankle ( ) getting out of the car.",
+  "c": [
+   "of",
+   "in",
+   "at",
+   "with"
+  ],
+  "a": 1,
+  "exp": "▶ 前置詞+-ingの熟語\n選択肢の中で、“前置詞＋-ing”の形で意味が通るのは、Ⓑ inだけです。in -ing「〜するときに」という熟語です。直訳「〜すること (-ing) の中において (in)」➡「〜するときに」となりました。\n\n和訳: 車を降りるときに、足首をくじいた。",
+  "rule": {
+   "number": 80,
+   "title": "前置詞+-ingの熟語",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4081,
+  "b": "polaris3",
+  "ch": 11,
+  "ch_title": "動名詞(2)",
+  "th_title": "notではなくno！",
+  "seq": 81,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThere is ( ) when you will meet Mr. Right.",
+  "c": [
+   "not to tell",
+   "not telling",
+   "no having told",
+   "no telling"
+  ],
+  "a": 3,
+  "exp": "▶ notではなくno！\nThere is no -ing「〜できない」という熟語です。動名詞の否定形はnot -ingですが、この熟語は本来There is no {way of} -ing「〜する方法がない」だったので、その名残でnoになります。ちなみに、今回のtellは「言う」➡「わかる」で、There is no telling 〜「〜はわからない」となります。\n【補足】この熟語は“There is no telling 〜”の形で出る！\n\n和訳: あなたがライトさんに会うのがいつになるかはわかりません。",
+  "rule": {
+   "number": 81,
+   "title": "notではなくno！",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4082,
+  "b": "polaris3",
+  "ch": 11,
+  "ch_title": "動名詞(2)",
+  "th_title": "need -ingのときは「不完全」",
+  "seq": 82,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe boy has a high fever and needs ( ) after.",
+  "c": [
+   "being looked",
+   "to look",
+   "looking",
+   "to looking"
+  ],
+  "a": 2,
+  "exp": "▶ need -ingのときは「不完全」\n空所直前needsに注目です。need -ing「〜する必要がある」の形になります。この熟語では、needの直後にくる動名詞は純粋な名詞とみなされ、目的語をとることが許されません（だからlooking afterで終わっているのです）。また、純粋な名詞であるがゆえに、受動態にすることもありません（よってⒶの形はアウトです）。\n【補足】needs to be looked afterなら OK。\n\n和訳: その男の子は高熱を出していて、看病が必要だ。",
+  "rule": {
+   "number": 82,
+   "title": "need -ingのときは「不完全」",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4083,
+  "b": "polaris3",
+  "ch": 11,
+  "ch_title": "動名詞(2)",
+  "th_title": "「〜するべきだったのに」を表すには…",
+  "seq": 83,
+  "v": [],
+  "type": "input",
+  "q": "2つの英文がほぼ同じ意味になるように、空所に適する語を入れなさい。\n(a) \"I should have come back home earlier,\" said Sara.\n(b) Sara ( ) ( ) coming back home earlier.",
+  "ans": "regretted not",
+  "exp": "▶ 「〜するべきだったのに」を表すには…\nshould have p.p.「〜するべきだったのに」なので、動詞はregret -ing「〜したのを後悔する」を使います。意味を考慮してnotを入れます。regret not -ing「〜しなかったことを後悔する」です。\n\n和訳: (a)「もっと早く家に帰るべきだったのに」とサラは言った。\n(b) サラはもっと早く家に帰らなかったことを後悔した。\n\n正解: regretted not",
+  "rule": {
+   "number": 83,
+   "title": "「〜するべきだったのに」を表すには…",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4084,
+  "b": "polaris3",
+  "ch": 11,
+  "ch_title": "動名詞(2)",
+  "th_title": "動名詞の意味上の主語",
+  "seq": 84,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[ ]内の語句を並べ替えなさい。\nみんな私に内緒でパーティーを準備してくれていたのに、その計画に気付いてしまって申し訳なく感じた。",
+  "tokens": [
+   "anybody",
+   "being",
+   "prepared",
+   "the",
+   "party",
+   "was",
+   "without"
+  ],
+  "ans": [
+   "the",
+   "party",
+   "was",
+   "being",
+   "prepared",
+   "without",
+   "anybody"
+  ],
+  "exp": "▶ 動名詞の意味上の主語\n全体は“Since sv, SV.”の形になります。the party was being preparedは「受動態が進行形になっている」形です。その後ろにwithout anybodyを置きますが、このanybodyは動名詞tellingの「意味上の主語」です。\n\n正解: the party was being prepared without anybody",
+  "rule": {
+   "number": 84,
+   "title": "動名詞の意味上の主語",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4085,
+  "b": "polaris3",
+  "ch": 11,
+  "ch_title": "動名詞(2)",
+  "th_title": "動名詞の慣用表現",
+  "seq": 85,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[ ]内の語を並べ替えなさい。ただし、不要な語が1語ある。\nこんな企画にやたらとお金をつぎ込んでも無意味なように思われる。",
+  "tokens": [
+   "be",
+   "there",
+   "no",
+   "appears",
+   "is",
+   "to"
+  ],
+  "ans": [
+   "There",
+   "appears",
+   "to",
+   "be",
+   "no"
+  ],
+  "exp": "▶ 動名詞の慣用表現\nまずThere is no sense {in} -ing「〜しても無駄だ」という熟語です。直訳「〜することにおいて (in) 意味 (sense) がない」➡「〜しても無駄」となりました。今回はis➡appears to beに変わっただけです。\n\n正解: There appears to be no",
+  "rule": {
+   "number": 85,
+   "title": "動名詞の慣用表現",
+   "category": "英文法② 準動詞"
+  }
+ },
+ {
+  "id": 4086,
+  "b": "polaris3",
+  "ch": 11,
+  "ch_title": "動名詞(2)",
+  "th_title": "話題を提供する慣用表現",
+  "seq": 86,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nⒶ<u>In a way</u> he is one of the most brilliant people I have ever Ⓑ<u>run into</u>, especially when Ⓒ<u>it comes to</u> Ⓓ<u>be able</u> to discuss world affairs.",
+  "c": [
+   "In a way",
+   "run into",
+   "it comes to",
+   "be able"
+  ],
+  "a": 3,
+  "exp": "▶ 話題を提供する慣用表現\nwhen it comes to -ing「〜することになると」という熟語です。このtoは前置詞なので、直後は動名詞になります。ちなみに、長文でこの熟語が出ると、新しい話題に入る目印となります。\n\n和訳: 彼は、特に世界情勢について語ることができるということにかけては、私が出会ってきた中で最も優秀な人のうちの1人だと一応は言える。",
+  "fix": "being able",
+  "rule": {
+   "number": 86,
+   "title": "話題を提供する慣用表現",
+   "category": "英文法② 準動詞"
+  }
+ }
+]

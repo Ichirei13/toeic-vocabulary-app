@@ -1,0 +1,215 @@
+[
+ {
+  "id": 4245,
+  "b": "polaris3",
+  "ch": 31,
+  "ch_title": "tell型 / say型",
+  "th_title": "remindの語法",
+  "seq": 245,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nCan you ( ) to go to the dentist tomorrow? I forgot my appointment last week and don't want to forget to go again.",
+  "c": [
+   "remember",
+   "remember me",
+   "remind",
+   "remind me"
+  ],
+  "a": 3,
+  "exp": "▶ remindの語法\nremind 人 to ～「人に～を思い出させる」の形を選びます。remember to ～「忘れずに～する」は形自体はOKですが、歯医者に行くのが文の主語と同じ（you）になってしまい、後半の文脈と合いません。\n\n和訳: 明日、私が歯医者に行くことを思い出させてくれる？ 先週、予約を忘れてしまって、だからまた忘れてしまうのは嫌なので。",
+  "rule": {
+   "number": 245,
+   "title": "remindの語法",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4246,
+  "b": "polaris3",
+  "ch": 31,
+  "ch_title": "tell型 / say型",
+  "th_title": "informの後ろは？",
+  "seq": 246,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nMary informed ( ) her safe arrival in Los Angeles.",
+  "c": [
+   "her parents",
+   "to her parents",
+   "her parents of",
+   "to her parents of"
+  ],
+  "a": 2,
+  "exp": "▶ informの後ろは？\ninform は tell 型の動詞で、inform 人 of ～「人に～を知らせる」の形になります。\n\n和訳: メアリーはロサンゼルスに無事に到着したと両親に伝えた。",
+  "rule": {
+   "number": 246,
+   "title": "informの後ろは？",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4247,
+  "b": "polaris3",
+  "ch": 31,
+  "ch_title": "tell型 / say型",
+  "th_title": "assureはtell型",
+  "seq": 247,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nHis tactics worried him terribly, though he kept on trying to ( ) himself that the project was taking its proper course.",
+  "c": [
+   "assume",
+   "help",
+   "assure",
+   "talk"
+  ],
+  "a": 2,
+  "exp": "▶ assureはtell型\n「V 人 that ～」の形になっているので、tell型のassureを選びます。assure 人 that ～「人に～を納得させる」です。Ⓓtalkは原則「自動詞」なので、直後に人はきませんし、that節をとることはありません（詳しくは254ページ）。\n【補足】assume「思う・引き受ける・（態度を）とる」\n\n和訳: 彼はそのプロジェクトは正しい方向へ進んでいると自分に納得させようとし続けたが、自分のやり方にひどく心配になった。",
+  "rule": {
+   "number": 247,
+   "title": "assureはtell型",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4248,
+  "b": "polaris3",
+  "ch": 31,
+  "ch_title": "tell型 / say型",
+  "th_title": "suggestの用法に注意！",
+  "seq": 248,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe president of our company suggested ( ) business with that major hotel chain.",
+  "c": [
+   "us to do",
+   "to us to do",
+   "we do",
+   "we did"
+  ],
+  "a": 2,
+  "exp": "▶ suggestの用法に注意！\nsuggestはsay型で、suggest to 人 that ～「人に～と伝える」の形をとります（今回はto人が省略）。また、「sayはto不定詞をとらないから、say型のsuggestもto不定詞をとらないだろうな」と連想して、Ⓐ・Ⓑを削除すれば無理に暗記する必要もなくなります。suggestの後にくる原形doについては246ページで。\n【補足】suggestはsay型・suggest型に属している。\n\n和訳: わが社の社長はあの大手ホテルチェーンと業務提携することを提案した。",
+  "rule": {
+   "number": 248,
+   "title": "suggestの用法に注意！",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4249,
+  "b": "polaris3",
+  "ch": 31,
+  "ch_title": "tell型 / say型",
+  "th_title": "persuadeはtell型だから…",
+  "seq": 249,
+  "v": [],
+  "type": "input",
+  "q": "1語加えると正しい文になる。それを加えて、正しい文に直しなさい。\nPersuaded our enthusiasm, Bob gladly contributed time and money to the scheme.",
+  "ans": "Persuaded of our enthusiasm, Bob gladly contributed time and money to the scheme.",
+  "exp": "▶ persuadeはtell型だから…\n文頭Persuadedという受動態の後に名詞（enthusiasm）がくるはずがありません。persuade 人 of ～「人に～を説得する・納得させる」の受動態「人 is persuaded of ～」を分詞構文にした形にします（文頭Beingは省略）。\n\n和訳: ボブは我々の熱意に説得され、喜んで時間もお金もその計画にささげた。\n\n正解: Persuaded of our enthusiasm, Bob gladly contributed time and money to the scheme.",
+  "rule": {
+   "number": 249,
+   "title": "persuadeはtell型だから…",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4250,
+  "b": "polaris3",
+  "ch": 31,
+  "ch_title": "tell型 / say型",
+  "th_title": "letとwarnの語法",
+  "seq": 250,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、英語を並べ替えなさい。\nその警官は、彼に無謀な運転をしないように警告した後で放免した。",
+  "tokens": [
+   "go",
+   "him",
+   "warning him",
+   "after",
+   "not",
+   "let"
+  ],
+  "ans": [
+   "let",
+   "him",
+   "go",
+   "after",
+   "warning him",
+   "not"
+  ],
+  "exp": "▶ letとwarnの語法\nまず使役動詞letからSVOCを考え、let him goとします。その後はwarningに注目です。warnはtell型なので、warn 人 to ～「人に～するよう警告する」の形を作ります。今回はto ～の前にnotを入れればOKです。\n【補足】warnの語法、3つ言ってみよう！\n\n正解: let him go after warning him not",
+  "rule": {
+   "number": 250,
+   "title": "letとwarnの語法",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4251,
+  "b": "polaris3",
+  "ch": 31,
+  "ch_title": "tell型 / say型",
+  "th_title": "notifyの語法",
+  "seq": 251,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、英語を並べ替えなさい。ただし、不要な語が1語ある。\nあなたに荷物が届いていることをお知らせします。一週間程度ならこちらで保管できます。",
+  "tokens": [
+   "or",
+   "about",
+   "a week",
+   "notify",
+   "so",
+   "you",
+   "to"
+  ],
+  "ans": [
+   "to",
+   "notify",
+   "you",
+   "a week",
+   "or",
+   "so"
+  ],
+  "exp": "▶ notifyの語法\nnotifyはtell型で、notify 人 that ～「人に～を知らせる」の形をとります。文頭This is to notify you that ～「これはあなたに～を知らせるものだ」➡「あなたに～をお知らせいたします」は、ビジネスなどでよく使われる言い方です。\n【補足】最後のor soは「～かそれくらい」\n\n正解: to notify you a week or so",
+  "rule": {
+   "number": 251,
+   "title": "notifyの語法",
+   "category": "語法② 動詞に関わる語法"
+  }
+ },
+ {
+  "id": 4252,
+  "b": "polaris3",
+  "ch": 31,
+  "ch_title": "tell型 / say型",
+  "th_title": "keepとinformをどう使う？",
+  "seq": 252,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、英語を並べ替えなさい。ただし、不要な語が1語ある。\n私の留守中に起こったことはなんでも知らせてください。",
+  "tokens": [
+   "of",
+   "me",
+   "keep",
+   "informed",
+   "tell",
+   "whatever"
+  ],
+  "ans": [
+   "keep",
+   "me",
+   "informed",
+   "of",
+   "whatever"
+  ],
+  "exp": "▶ keepとinformをどう使う？\nkeepに注目して、keep OC「OをCの状態に保つ」の形を予想します。さらに、inform 人 of ～ の受動態「人 is informed of ～」「人が～を知らされる」を利用して、keep me informed of ～ とします。直訳「私が～を知らされる状態を保って」➡「常に、私に～を知らせて」となります。\n【補足】keep 人 informed of ～「人に～を逐次連絡する」\n\n正解: keep me informed of whatever",
+  "rule": {
+   "number": 252,
+   "title": "keepとinformをどう使う？",
+   "category": "語法② 動詞に関わる語法"
+  }
+ }
+]

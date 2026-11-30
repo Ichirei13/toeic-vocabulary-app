@@ -1,0 +1,199 @@
+[
+ {
+  "id": 4124,
+  "b": "polaris3",
+  "ch": 17,
+  "ch_title": "比較(2)",
+  "th_title": "熟語だって「矢印2つ」",
+  "seq": 124,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe company operation is costing ( ) £30,000 a week. So we have to make up the deficit immediately.",
+  "c": [
+   "no better than",
+   "no less than",
+   "no fewer than",
+   "no more than"
+  ],
+  "a": 1,
+  "exp": "▶ 熟語だって「矢印2つ」\nno less than ～ 「～も（多くの）」という熟語です。no less than £30,000 も「矢印2つ」で、(1) no less「少ないなんて決してない」➡「超多い」、(2) no ～ than £30,000「3万ポンドと同じ」から、「3万ポンドもかかっている」となります。\n\n和訳: その会社の操業には1週間で3万ポンドもかかる。よって、我々はすぐにその不足分を埋める必要がある。",
+  "rule": {
+   "number": 124,
+   "title": "熟語だって「矢印2つ」",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4125,
+  "b": "polaris3",
+  "ch": 17,
+  "ch_title": "比較(2)",
+  "th_title": "no later than「遅くても～に・～以内に」",
+  "seq": 125,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nPlease send in your application ( ) the end of February 2015.",
+  "c": [
+   "as far as",
+   "in place of",
+   "in terms of",
+   "no later than"
+  ],
+  "a": 3,
+  "exp": "▶ no later than「遅くても～に・～以内に」\nno later than なので「矢印2つ」を使いたいところですが、これは118ページで解説した「noとnotの混同による熟語」で、実は、not later than ～「～より遅くなることはない」➡「遅くても～までに」という意味で使われています。世の受験生が丸暗記するこの熟語にはこういう背景があるのです。\n\n和訳: 申込書は2015年の2月末までに提出してください。",
+  "rule": {
+   "number": 125,
+   "title": "no later than「遅くても～に・～以内に」",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4126,
+  "b": "polaris3",
+  "ch": 17,
+  "ch_title": "比較(2)",
+  "th_title": "lateの最上級は2つ",
+  "seq": 126,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nThe shop handling imported brands seeks the ( ) fashion.",
+  "c": [
+   "last",
+   "latter",
+   "latest",
+   "late"
+  ],
+  "a": 2,
+  "exp": "▶ lateの最上級は2つ\nthe latest fashion「最新の流行」です。lateの比較変化は2つあって、「時間が遅い」にはlate–later–latest、「順序が遅い」にはlate–latter–lastです。入試に出るのは、latest「最新の」と、latter「後半の」です。\n【補足】入荷するのが「一番遅い」→「最新の」\n\n和訳: 輸入ブランド品を扱っているお店は、最新の流行を探している。",
+  "rule": {
+   "number": 126,
+   "title": "lateの最上級は2つ",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4127,
+  "b": "polaris3",
+  "ch": 17,
+  "ch_title": "比較(2)",
+  "th_title": "実質「最上級」の表現",
+  "seq": 127,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nTom is taller than ( ) in his class.",
+  "c": [
+   "every other boys",
+   "all the other boy",
+   "any other boys",
+   "any other boy"
+  ],
+  "a": 3,
+  "exp": "▶ 実質「最上級」の表現\n比較級 than any other 単数形「ほかのどの単数形より～だ」の形です。直訳は「ほかの（other）どれでもいいが（any）、単数名詞よりも～だ」で、実質「1番」を示します。比較級の構文なので「1 vs. 1」で比べるため、「単数形」になるのがポイントで、Ⓒ any other boysはアウトです。\n\n和訳: トムはクラスの男子の中で1番背が高い。",
+  "rule": {
+   "number": 127,
+   "title": "実質「最上級」の表現",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4128,
+  "b": "polaris3",
+  "ch": 17,
+  "ch_title": "比較(2)",
+  "th_title": "ラテン比較級",
+  "seq": 128,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nIt appears reasonable Ⓐ<u>to assume</u> that, Ⓑ<u>other things being equal</u>, most students Ⓒ<u>would like</u> single to shared rooms.",
+  "c": [
+   "to assume",
+   "other things being equal",
+   "would like"
+  ],
+  "a": 2,
+  "exp": "▶ ラテン比較級\n文末to shared roomsに注目です。prefer A to B「BよりAが好き」のラテン比較級を使います。ちなみに、would like single better than shared rooms ならOKです。\n\n和訳: ほかの条件が同じなら、ほとんどの学生は共用の部屋よりも1人部屋のほうを好むと考えるのはもっともなように思える。",
+  "fix": "would prefer",
+  "rule": {
+   "number": 128,
+   "title": "ラテン比較級",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4129,
+  "b": "polaris3",
+  "ch": 17,
+  "ch_title": "比較(2)",
+  "th_title": "「その分だけ」を表すthe",
+  "seq": 129,
+  "v": [],
+  "type": "order",
+  "q": "与えられた語群の中から（ ）内に指示された数の最も適当な語を用いて、日本語の意味を表す英文を完成させなさい。\nジェームズは裕福であっても少しも幸せではない。（4語）",
+  "tokens": [
+   "for",
+   "happier",
+   "happy",
+   "in",
+   "less",
+   "none",
+   "of",
+   "spite",
+   "the"
+  ],
+  "ans": [
+   "none",
+   "the",
+   "happier",
+   "for"
+  ],
+  "exp": "▶ 「その分だけ」を表すthe\nこのtheは「その分だけ」という特殊な意味で、forは「理由」を表します。「財産を理由に（for his wealth）、その分だけ幸せになる（the happier）ことはない（none）」➡「裕福なのに、その裕福な分だけプラスで幸せになることがない」ということです。\n\n正解: none the happier for",
+  "rule": {
+   "number": 129,
+   "title": "「その分だけ」を表すthe",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4130,
+  "b": "polaris3",
+  "ch": 17,
+  "ch_title": "比較(2)",
+  "th_title": "「最悪だ」をどう表す？",
+  "seq": 130,
+  "v": [],
+  "type": "input",
+  "q": "日本語とほぼ同じ意味になるように、英文を完成させるのに必要な3語を入れなさい。\nパスポートを家に忘れてくるなんて、最悪だ。\n( 1 ) could ( 2 ) ( 3 ) than to leave your passport at home.",
+  "ans": "Nothing could be worse than to leave your passport at home.",
+  "exp": "▶ 「最悪だ」をどう表す？\n英文にはthanがあるので、日本文「最悪だ」は、「～することより悪いことはない」と考え、Nothing could be worse than ～ とします。\n\n正解: Nothing could be worse than to leave your passport at home.",
+  "rule": {
+   "number": 130,
+   "title": "「最悪だ」をどう表す？",
+   "category": "英文法③ 構造系"
+  }
+ },
+ {
+  "id": 4131,
+  "b": "polaris3",
+  "ch": 17,
+  "ch_title": "比較(2)",
+  "th_title": "名詞をまとめてはさむ",
+  "seq": 131,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nNo Ⓐ<u>other</u> disease in the course of human history Ⓑ<u>has had</u> as Ⓒ<u>profound</u> an effect on human development and well-being Ⓓ<u>like</u> malaria.",
+  "c": [
+   "other",
+   "has had",
+   "profound",
+   "like"
+  ],
+  "a": 3,
+  "exp": "▶ 名詞をまとめてはさむ\nⒸ直前asは、as ～ asの形を作り、名詞のカタマリを「まとめてはさむ」形です。likeをasに直し、as profound an effect on human development and well-being as ～ と考えます。asは「わがまま副詞」なので、Ⓒの語順はOKです。また、on以下の目的語がhuman development and well-being です。\n【補足】わがまま副詞は189ページ。\n\n和訳: 人類史上、マラリアほど人間の発展と健康に深い影響を与えた病気はない。",
+  "fix": "as",
+  "rule": {
+   "number": 131,
+   "title": "名詞をまとめてはさむ",
+   "category": "英文法③ 構造系"
+  }
+ }
+]

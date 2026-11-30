@@ -1,0 +1,194 @@
+[
+ {
+  "id": 4009,
+  "b": "polaris3",
+  "ch": 2,
+  "ch_title": "時制(2)",
+  "th_title": "過去完了形の感覚",
+  "seq": 9,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nWhen we got home last night, we found that somebody ( ) into our apartment.",
+  "c": [
+   "has broken",
+   "is broken",
+   "had broken",
+   "was broken"
+  ],
+  "a": 2,
+  "exp": "▶ 過去完了形の感覚\nwe found「私たちが気づいた」という過去の一点までに「（すでに）誰かが侵入した」わけですから、過去完了形（had p.p.）を選びます。\n\n和訳: 昨夜帰宅したとき、私たちは誰かがアパートに侵入したことに気づいた。",
+  "rule": {
+   "number": 9,
+   "title": "過去完了形の感覚",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4010,
+  "b": "polaris3",
+  "ch": 2,
+  "ch_title": "時制(2)",
+  "th_title": "未来完了形の感覚",
+  "seq": 10,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nI like watching Star Wars movies, but I ( ) enough of them by the time this one ends.",
+  "c": [
+   "am having",
+   "had to have",
+   "will be having",
+   "will have had"
+  ],
+  "a": 3,
+  "exp": "▶ 未来完了形の感覚\nthis one ends「この映画が終わる」という未来の一時点までに「（すでに）飽きている」となるので、未来完了形（will have p.p.）を選びます。\n\n和訳: 私はスター・ウォーズの映画を見るのが好きだが、これが終わるまでには見飽きているだろう。",
+  "rule": {
+   "number": 10,
+   "title": "未来完了形の感覚",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4011,
+  "b": "polaris3",
+  "ch": 2,
+  "ch_title": "時制(2)",
+  "th_title": "sinceの考え方を変えよう!",
+  "seq": 11,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nMy wife and I ( ) each other since we were in high school.",
+  "c": [
+   "got to know",
+   "have been knowing",
+   "have known",
+   "know"
+  ],
+  "a": 2,
+  "exp": "▶ sinceの考え方を変えよう!\nsince we were in high school「高校時代からずっと今まで」から現在完了形を選びます（sinceは「～以来」ではなく、「～以来ずっと今まで」と考えたほうが正確なイメージが掴めます）。know は進行形にできないので、Ⓑ have been knowing はアウトです。\n\n和訳: 妻と私は高校時代から知り合いだ。",
+  "rule": {
+   "number": 11,
+   "title": "sinceの考え方を変えよう!",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4012,
+  "b": "polaris3",
+  "ch": 2,
+  "ch_title": "時制(2)",
+  "th_title": "明確な基準がなければ完了形は使えない",
+  "seq": 12,
+  "v": [],
+  "type": "choice",
+  "q": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。\nI ( ) America for two weeks when I was in high school.",
+  "c": [
+   "have stayed in",
+   "went",
+   "have gone to",
+   "visited"
+  ],
+  "a": 3,
+  "exp": "▶ 明確な基準がなければ完了形は使えない\nwhen I was in high school「高校生のとき」に注目です。「高校生のとき」では漠然としていて「明確な基準にはなれない」ので、完了形は使えません（たとえば「高校を卒業したとき」なら明確な基準になるので完了形が使えます）。この場合は過去形を使います。Ⓑ went は直後に to が必要ですね。\n【補足】完了形には「明確な基準」が必要！\n\n和訳: 私は高校生のときに2週間アメリカを訪れた。",
+  "rule": {
+   "number": 12,
+   "title": "明確な基準がなければ完了形は使えない",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4013,
+  "b": "polaris3",
+  "ch": 2,
+  "ch_title": "時制(2)",
+  "th_title": "意外な現在完了形のヒント",
+  "seq": 13,
+  "v": [],
+  "type": "input",
+  "q": "与えられた語を適する形に直して空所に入れなさい。なお、2語以上になる場合もある。\nTo date, experts ( ) more than 1000 species of non-avian dinosaurs. (identify)",
+  "ans": "have identified",
+  "exp": "▶ 意外な現在完了形のヒント\nto date「今まで」に注目です。「（過去から）今までに特定してきた」という内容から、現在完了形にします。ちなみに、to date を辞書で引くと、「通例現在完了形と共に」と書いてあることもあるくらい確固たる用法なんですが、あまり知られていません。\n【補足】identify「特定する」は理系の英文で頻出。\n\n和訳: 現在に至るまで、専門家たちは1000種を超える非鳥類型恐竜を特定してきた。\n\n正解: have identified",
+  "rule": {
+   "number": 13,
+   "title": "意外な現在完了形のヒント",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4014,
+  "b": "polaris3",
+  "ch": 2,
+  "ch_title": "時制(2)",
+  "th_title": "S had p.p. when s 過去形",
+  "seq": 14,
+  "v": [],
+  "type": "order",
+  "q": "日本語の意味になるように、[　　]内の語句を並べ替えなさい。\n彼女がオンラインゲームに没頭していたら、突然停電した。",
+  "tokens": [
+   "absorbed",
+   "been",
+   "in",
+   "online games",
+   "playing",
+   "the power",
+   "when"
+  ],
+  "ans": [
+   "been",
+   "absorbed",
+   "in",
+   "playing",
+   "online games",
+   "when",
+   "the power"
+  ],
+  "exp": "▶ S had p.p. when s 過去形\n過去の一時点（停電した）までの継続（停電したときまでゲームに没頭していた）なので、「没頭していた」を過去完了形、「停電した」を過去形で表します。「～に没頭する」は \"be absorbed in ～\" です。She had から始まるので後半に when 節を続けます。\"S had p.p. when s 過去形\" は問題文のように「左から右に」訳すと自然になります。\n\n和訳: 彼女がオンラインゲームに没頭していたら、突然停電した。\n\n正解: been absorbed in playing online games when the power",
+  "rule": {
+   "number": 14,
+   "title": "S had p.p. when s 過去形",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4015,
+  "b": "polaris3",
+  "ch": 2,
+  "ch_title": "時制(2)",
+  "th_title": "「～してから 年月 が経つ」のパターン",
+  "seq": 15,
+  "v": [],
+  "type": "input",
+  "q": "次の2つの文が同じ意味になるように4つの単語を入れなさい。ただし、その内の1語は指定された語（文の文尾の[　]内に示してある）を用いること。\nI have not seen him for two years.\nIt is ( ) ( ) ( ) ( ) saw him last. [since]",
+  "ans": "It is two years since I saw him last.",
+  "exp": "▶ 「～してから 年月 が経つ」のパターン\n「彼と2年間会っていない」＝「最後に会って以来2年が経つ」と考え、It is 年月 since ～ の形にします。since があるので、本来は It has been 年月 since ～ の形が正しいのですが、「時間の it」と混同して It is 年月 since ～ もよく使われます。\n【補足】超定番\n\n和訳: 彼とは2年間会っていない。\n\n正解: It is two years since I saw him last.",
+  "rule": {
+   "number": 15,
+   "title": "「～してから 年月 が経つ」のパターン",
+   "category": "英文法① 動詞関連"
+  }
+ },
+ {
+  "id": 4016,
+  "b": "polaris3",
+  "ch": 2,
+  "ch_title": "時制(2)",
+  "th_title": "In 1537は「過去の一時点」",
+  "seq": 16,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の間違っている箇所を1つ選び、正しく直しなさい。\nIn 1537, Ⓐ<u>the publisher</u> John Rogers, who was Ⓑ<u>eventually to be</u> burnt alive for his Protestant faith, Ⓒ<u>has produced</u> the first Ⓓ<u>authorized</u> English Bible.",
+  "c": [
+   "the publisher",
+   "eventually to be",
+   "has produced",
+   "authorized"
+  ],
+  "a": 2,
+  "exp": "▶ In 1537は「過去の一時点」\nこの英文は単純に「1537年に～した」なので、過去形を使います。「過去完了では？」という疑問があるかもしれませんが、「明確な基準までの矢印」というイメージではないので完了形は使えず、過去形を使います。\n\n和訳: 出版者ジョン・ロジャーズは、最終的にプロテスタント信仰の刑で火あぶりにされることになったのだが、初めて公認の英訳聖書を1537年に作った。",
+  "fix": "produced",
+  "rule": {
+   "number": 16,
+   "title": "In 1537は「過去の一時点」",
+   "category": "英文法① 動詞関連"
+  }
+ }
+]
