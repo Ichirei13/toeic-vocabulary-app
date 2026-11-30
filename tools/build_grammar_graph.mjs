@@ -42,6 +42,18 @@ export function applyQuestionAnalysis(byApp, data) {
   return applied;
 }
 
+// Vault の app_question_map.json（アプリの id → ノードの id。tools/vault_sync/app_question_map.py が作る）を読む。
+// 無ければ null（従来どおり ID・本文・並び順で対応づける）
+export async function loadAppQuestionMap(vaultDir) {
+  try {
+    const data = JSON.parse(await readFile(path.join(vaultDir, 'app_question_map.json'), 'utf8'));
+    return new Map(Object.entries(data.questions || {}).map(([id, e]) => [Number(id), e.vault_id]));
+  } catch (e) {
+    if (e.code === 'ENOENT') return null;
+    throw e;
+  }
+}
+
 // モデルを作り、書き出してはいけない問題を集める（座標・ファイル出力はしない）。
 export function assemble(app, vault, matched, options = {}) {
   const model = buildModel(
@@ -80,7 +92,7 @@ async function main() {
 
   const app = await loadRawGrammar();
   const vault = await loadVault(opts.vaultDir);
-  const matched = matchQuestions(app, vault.questions);
+  const matched = matchQuestions(app, vault.questions, await loadAppQuestionMap(opts.vaultDir));
   const analysisPath = path.join(opts.vaultDir, 'question_analysis.json');
   try {
     const rawAnalysis = JSON.parse(await readFile(analysisPath, 'utf8'));

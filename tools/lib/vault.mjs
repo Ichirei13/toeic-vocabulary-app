@@ -101,6 +101,7 @@ export async function loadVault(vaultDir) {
       const secondaryList = sectionLinkTargets(body, '### 関連する文法概念（補助ハブ）', '00_Concepts');
       const q = {
         practiceId,
+        noteId: data.id === undefined || data.id === null ? '' : String(data.id),
         book: data.book || bookDir,
         chapter,
         text: questionText(body),

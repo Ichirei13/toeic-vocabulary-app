@@ -190,15 +190,10 @@ def test_status_sync_id_mapping_compatibility():
     m_raw = re.search(r"const RAW_GRAMMAR = (\[.*?\]);\s*\n\s*const KIN_PHASES", content, re.DOTALL)
     data = json.loads(m_raw.group(1))
 
-    # Verify that every single question ID in grammar.js has an exact 1-to-1 match in English_study mapping
-    # 2335 以降（ポラリス2の追加分）と 3349 以降（トップレベルの追加分）は、Vault 側の対応表がまだ知らない。
-    # Sub-project 4（Vault 同期）で対応表に足したら、この除外を外す
-    from test_grammar_js import BASE_IDS
-    base = set().union(*BASE_IDS.values())
+    # grammar.js の全問が、Vault 側の対応表（app_question_map.json）で 1 対 1 に結ばれている
+    assert len(pid_to_qid) == len(data) and len(qid_to_pid) == len(data)
     for item in data:
         pid = item["id"]
-        if pid not in base:
-            continue
         assert pid in pid_to_qid, f"toeic_practice ID {pid} not found in sync_status mapping"
         qid = pid_to_qid[pid]
         assert qid_to_pid.get(qid) == pid, f"QID {qid} does not round-trip to PID {pid}"

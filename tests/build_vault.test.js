@@ -72,6 +72,29 @@ test('matchQuestions: ID 一致・本文一致・未対応', async () => {
   assert.ok(!r.byApp.has(3012));
 });
 
+test('matchQuestions: 対応表（app_question_map）があれば最初にそれで結び、ノードが無ければ推定せず未対応にする', async () => {
+  const { matchQuestions } = await lib('match.mjs');
+  const note = (noteId, practiceId, book, text) => ({ ...vq(practiceId, book, text), noteId });
+  const vault = [
+    note('toplevel_ch01_02', 2002, 'トップレベル英語', 'Totally different OCR text'),
+    note('toplevel_ch01_01', 3001, 'トップレベル英語', 'Fire fighters always arrive quickly.'),
+    note('kin_1', 1001, '金の文法', 'The ------- of a strategy is on the agenda.'),
+  ];
+  const app = [
+    // 本文も practice_id も 01 のノードに合うが、対応表が 02 を指すので 02 に結ぶ
+    { id: 3001, b: 'toplevel', q: 'Fire fighters always arrive quickly.' },
+    { id: 3002, b: 'toplevel', q: 'Fire fighters always arrive quickly.' },
+    { id: 1001, b: 'kin', q: 'The ------- of a strategy is on the agenda.' },
+  ];
+  const appMap = new Map([[3001, 'toplevel_ch01_02'], [3002, 'toplevel_ch01_99']]);
+  const r = await matchQuestions(app, vault, appMap);
+  assert.strictEqual(r.byApp.get(3001), vault[0]);
+  assert.strictEqual(r.via.get(3001), 'map');
+  assert.deepStrictEqual(r.unmatched, [3002]); // 対応表のノードが無い → 推定しない
+  assert.strictEqual(r.byApp.get(1001), vault[2]); // 対応表に無い問題は従来の手順
+  assert.strictEqual(r.via.get(1001), 'id');
+});
+
 test('matchQuestions: 同じ本文が複数あるときは同じ本の未使用の Vault 問題を順に割り当てる', async () => {
   const { matchQuestions } = await lib('match.mjs');
   const same = 'A prize ------- for the idea.';

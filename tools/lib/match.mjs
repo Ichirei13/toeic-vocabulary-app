@@ -1,5 +1,7 @@
 // アプリの文法問題（RAW_GRAMMAR）と Vault の問題ノートの対応づけ。
-// 順序: ① ID 一致（アプリの id = Vault の practice_id、かつ同じ本）→ ② 正規化した本文の一致（同じ本）
+// 順序: ⓪ 対応表（Vault の app_question_map.json。アプリの id → ノードの id）。対応表に載っている問題は
+//          これだけで決め、ノードが見つからなければ未対応にする（推定で別のノードに結ばない）。
+//       ① ID 一致（アプリの id = Vault の practice_id、かつ同じ本）→ ② 正規化した本文の一致（同じ本）
 //       → ③ 正規化した本文の包含（同じ本。Vault 側の OCR 由来の前置き・末尾のごみ、続きの行の違いを許す）。
 //       → ④ 並び順（本の問題数がアプリと Vault で等しく、本文で結べた組が並び順と一致しているときだけ。
 //          Vault の本文が「Polaris Question 4」のような仮の文字列で本文が使えない問題を拾う。
@@ -29,10 +31,34 @@ const MIN_RATIO = 0.5;
 // アプリ側の本文。アプリが付けた【不適当なものを選択】のような見出しは Vault の本文にないので除く
 const appText = q => normalizeText(String(q.q ?? '').replace(/【[^】]*】/g, ''));
 
-export function matchQuestions(appQuestions, vaultQuestions) {
+export function matchQuestions(appQuestions, vaultQuestions, appMap = null) {
   const byApp = new Map();
   const via = new Map();
   const used = new Set();
+  const mapMissing = [];
+
+  // ⓪ 対応表。appMap は Map（アプリの id → ノードの id）
+  if (appMap && appMap.size) {
+    const byNote = new Map();
+    for (const v of vaultQuestions) if (v.noteId && !byNote.has(v.noteId)) byNote.set(v.noteId, v);
+    const rest = [];
+    for (const q of appQuestions) {
+      if (!appMap.has(q.id)) { rest.push(q); continue; }
+      const v = byNote.get(appMap.get(q.id));
+      if (v && !used.has(v)) {
+        byApp.set(q.id, v);
+        via.set(q.id, 'map');
+        used.add(v);
+      } else {
+        mapMissing.push(q.id);
+      }
+    }
+    if (rest.length === 0) return { byApp, via, unmatched: mapMissing };
+    const restResult = matchQuestions(rest, vaultQuestions.filter(v => !used.has(v)));
+    for (const [id, v] of restResult.byApp) byApp.set(id, v);
+    for (const [id, how] of restResult.via) via.set(id, how);
+    return { byApp, via, unmatched: [...mapMissing, ...restResult.unmatched] };
+  }
 
   const byId = new Map();
   for (const v of vaultQuestions) if (!byId.has(v.practiceId)) byId.set(v.practiceId, v);
