@@ -1,0 +1,512 @@
+[
+ {
+  "id": 3317,
+  "seq": 1,
+  "th_title": "the moment SV「〜した瞬間に」（接続詞の働きをする名詞）",
+  "rule": {
+   "number": 1,
+   "title": "接続詞 ポイント【1】",
+   "category": "接続詞"
+  },
+  "type": "choice",
+  "q": "I knew something was wrong with the engine ------- I started the car.",
+  "c": [
+   "suddenly",
+   "at once",
+   "the moment",
+   "soon"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【1】the moment SV「〜した瞬間に」（接続詞の働きをする名詞）\n空所の後に I started the car という文が続くので、2 つの文をつなぐ接続詞が必要です。the moment は名詞ですが、<the moment SV> で「〜した瞬間に」（＝ as soon as）という接続詞の働きをするので (C) が正解です。(A) suddenly・(B) at once・(D) soon は副詞なので、文と文をつなげません。\n【補足】同じ働きをする語句に the instant / the minute / immediately / directly などがあります。\n\n和訳: 車を始動させた瞬間に，エンジンに何かトラブルがあることに気付いた。"
+ },
+ {
+  "id": 3318,
+  "seq": 2,
+  "th_title": "Supposing (that) SV「もし〜なら」（条件の接続詞）",
+  "rule": {
+   "number": 1,
+   "title": "接続詞 ポイント【1】",
+   "category": "接続詞"
+  },
+  "type": "choice",
+  "q": "------- we miss the train, what shall we do?",
+  "c": [
+   "Having",
+   "Looking",
+   "Being",
+   "Supposing"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【1】Supposing (that) SV「もし〜なら」（条件の接続詞）\nSupposing (that) SV は分詞から生まれた接続詞で、「もし〜なら」という条件を表します（Suppose も同じ）。「もし電車に乗り遅れたらどうしよう」となるので (D) Supposing が正解です。(A) Having・(B) Looking・(C) Being は接続詞の働きを持たず、後ろの文をつなげません。\n\n和訳: もし電車に乗り遅れたらどうしましょう？"
+ },
+ {
+  "id": 3319,
+  "seq": 3,
+  "th_title": "provided (that) SV「もし〜なら」",
+  "rule": {
+   "number": 1,
+   "title": "接続詞 ポイント【1】",
+   "category": "接続詞"
+  },
+  "type": "choice",
+  "q": "I would prefer to go by bus, ------- the roads aren't crowded.",
+  "c": [
+   "considered",
+   "decided",
+   "provided",
+   "supposed"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【1】provided (that) SV「もし〜なら」\nprovided (that) SV（＝ providing (that) SV）は「もし〜なら・〜という条件で」を表す接続詞です。「道が混んでいなければバスで行きたい」となるので (C) provided が正解です。(A) considered・(B) decided・(D) supposed は過去分詞で、接続詞としては使えません（supposing なら可）。\n\n和訳: もし道が混んでいなければ，バスで行きたいのですが。"
+ },
+ {
+  "id": 3503,
+  "b": "toplevel",
+  "ch": 22,
+  "ch_title": "接続詞",
+  "th_title": "Now that SV「今や〜なので」",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "------- that I've got a car, I don't get as much exercise as I used to.",
+  "c": [
+   "So",
+   "Now",
+   "Because",
+   "For",
+   "Since"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【1】Now that SV「今や〜なので」\n<now that SV> は「今や〜なので」という理由を表す接続詞で、that は省略されることもあります。「今は車があるので、昔ほど運動しない」となるので (B) Now が正解です。(C) Because・(E) Since は接続詞なので、後ろに that を続けられません。(A) So・(D) For は文頭で「〜なので」の副詞節を作れません。\n\n和訳: 今は車があるので，昔ほど運動をしない。",
+  "rule": {
+   "number": 1,
+   "title": "接続詞 ポイント【1】",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 3504,
+  "b": "toplevel",
+  "ch": 22,
+  "ch_title": "接続詞",
+  "th_title": "once SV「いったん〜すると」（接続詞の once）",
+  "seq": 5,
+  "v": [],
+  "type": "input",
+  "q": "日本文に合うように，空所に適切な語を入れなさい。\n「いったん使い方がわかってしまえば，コンピューターは手放せない。」\n------- ------- know how to use a computer, it'll become essential.",
+  "ans": [
+   "Once you",
+   "once you"
+  ],
+  "exp": "▶ ポイント【1】once SV「いったん〜すると」（接続詞の once）\nonce は副詞（一度・かつて）のほかに、<once SV> で「いったん〜すると」という接続詞の働きがあります。空所の後の know の主語 you を補って Once you know how to use a computer とします。\n\n和訳: いったん使い方がわかってしまえば，コンピューターは手放せない。\n\n正解: Once you / once you",
+  "prompt": "2語を入力",
+  "rule": {
+   "number": 1,
+   "title": "接続詞 ポイント【1】",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 3505,
+  "b": "toplevel",
+  "ch": 22,
+  "ch_title": "接続詞",
+  "th_title": "接続詞の where「〜するところに」",
+  "seq": 6,
+  "v": [],
+  "type": "input",
+  "q": "与えられた語句を用いて，9語の英文にしなさい。\n「その本のあった場所にもどしておいてください。」\n[ Please put the book / you / found ]",
+  "ans": "Please put the book back where you found it.",
+  "exp": "▶ ポイント【1】接続詞の where「〜するところに」\nwhere には「〜するところに」という場所を表す接続詞（副詞節）の働きがあります。put the book back（本を元に戻す）の後に where you found it「それを見つけたところに」を続けます。found の目的語 it（the book）を忘れないようにしましょう。\n\n和訳: その本のあった場所にもどしておいてください。\n\n正解: Please put the book back where you found it.",
+  "prompt": "9語の英文を入力",
+  "rule": {
+   "number": 1,
+   "title": "接続詞 ポイント【1】",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 3320,
+  "seq": 7,
+  "th_title": "前置詞 during と接続詞 while の区別（後ろが名詞なら during）",
+  "rule": {
+   "number": 1,
+   "title": "接続詞 ポイント【1】",
+   "category": "接続詞"
+  },
+  "type": "choice",
+  "q": "Refreshments will be served ------- the break in the afternoon session of the seminar.",
+  "c": [
+   "because",
+   "due",
+   "during",
+   "while"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【1】前置詞 during と接続詞 while の区別（後ろが名詞なら during）\n空所の後は the break（休憩）という名詞なので、前置詞が必要です。「休憩の間に」は前置詞の (C) during です。(D) while は同じ「〜の間」でも接続詞なので、後ろに SV が必要です。(A) because は接続詞、(B) due は due to の形で使い、意味も合いません。\n\n和訳: 本セミナーの午後の休憩時に軽い飲食物が出されます。"
+ },
+ {
+  "id": 3321,
+  "seq": 8,
+  "th_title": "前置詞 despite と接続詞 although の区別",
+  "rule": {
+   "number": 1,
+   "title": "接続詞 ポイント【1】",
+   "category": "接続詞"
+  },
+  "type": "choice",
+  "q": "------- the widespread belief that microorganisms in general are harmful, the exact opposite is true.",
+  "c": [
+   "Instead",
+   "Despite",
+   "Although",
+   "Though"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【1】前置詞 despite と接続詞 although の区別\n空所の後は the widespread belief（that 以下はその内容を表す同格の節）という名詞のカタマリで、SV が続いていません。名詞の前に置いて「〜にもかかわらず」を表すのは前置詞の (B) Despite です。(C) Although・(D) Though は接続詞なので、後ろに SV が必要です。(A) Instead は instead of の形で使います。\n\n和訳: 一般的に微生物が有害であるということが通説になっているが，事実はその正反対である。"
+ },
+ {
+  "id": 3506,
+  "b": "toplevel",
+  "ch": 22,
+  "ch_title": "接続詞",
+  "th_title": "despite は 1 語で前置詞（despite of とは言わない）",
+  "seq": 9,
+  "v": [],
+  "type": "choice",
+  "q": "次の英文の下線部のうち，文法的に誤っているものを選びなさい。\nHe Ⓐ<u>left the building</u> without an overcoat Ⓑ<u>despite of</u> the fact Ⓒ<u>that</u> it Ⓓ<u>was raining</u> heavily.",
+  "c": [
+   "left the building",
+   "despite of",
+   "that",
+   "was raining"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【1】despite は 1 語で前置詞（despite of とは言わない）\ndespite はそれだけで前置詞なので、of を付けずに despite the fact that 〜（〜という事実にもかかわらず）とします。in spite of と混同した despite of は誤りなので、(B) を despite に直します。(C) that は the fact の内容を表す同格の接続詞、(A)(D) は正しい形です。\n\n和訳: 大雨が降っていたにもかかわらず，彼はコートを着ずにビルを出て行った。",
+  "badge": "誤り箇所選択",
+  "fix": "despite",
+  "rule": {
+   "number": 1,
+   "title": "接続詞 ポイント【1】",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 3322,
+  "seq": 10,
+  "th_title": "unless「〜しない限り（例外的な条件）」",
+  "rule": {
+   "number": 2,
+   "title": "接続詞 ポイント【2】",
+   "category": "接続詞"
+  },
+  "type": "choice",
+  "q": "We should not keep dogs ------- we can take good care of them.",
+  "c": [
+   "if",
+   "unless",
+   "when",
+   "which"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】unless「〜しない限り（例外的な条件）」\n「犬を十分に世話できるのでない限り、飼うべきではない」という意味にするには、unless（〜しない限り）が必要です。よって (B) unless が正解です。(A) if・(C) when では「世話できるなら飼うべきでない」となり意味が通らず、(D) which は関係代名詞で後ろが不完全な文のときに使います。\n\n和訳: 犬を十分に世話できないのなら，飼うべきではない。"
+ },
+ {
+  "id": 3323,
+  "seq": 11,
+  "th_title": "unless は「唯一の例外」— 驚く条件には if 〜 not",
+  "rule": {
+   "number": 2,
+   "title": "接続詞 ポイント【2】",
+   "category": "接続詞"
+  },
+  "type": "choice",
+  "q": "I'll be surprised ------- an accident. He drives too fast.",
+  "c": [
+   "if Tom doesn't have",
+   "if Tom has",
+   "unless Tom doesn't have",
+   "unless Tom has"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【2】unless は「唯一の例外」— 驚く条件には if 〜 not\n飛ばしすぎるトムが「事故を起こさなかったら驚く」という意味なので if Tom doesn't have an accident とする (A) が正解です。unless は「〜する場合を除いて」という唯一の例外の条件を表すので、驚き・喜びなどの感情を表す文の条件には使いにくく、(D) unless Tom has は意味も逆になります。(B) は「事故を起こしたら驚く」で後の文と合わず、(C) は unless と not が重なっています。\n\n和訳: トムが事故を起こさなかったら驚きだね。飛ばしすぎるんだもん。"
+ },
+ {
+  "id": 3324,
+  "seq": 12,
+  "th_title": "in case SV「〜するといけないから」",
+  "rule": {
+   "number": 2,
+   "title": "接続詞 ポイント【2】",
+   "category": "接続詞"
+  },
+  "type": "choice",
+  "q": "You should write down Satsuki's number ------- you forget it.",
+  "c": [
+   "in case",
+   "in the case",
+   "so far as",
+   "so long as"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【2】in case SV「〜するといけないから」\n<in case SV> は「〜するといけないから・〜する場合に備えて」を表す接続詞です。「忘れるといけないから番号を書きとめておくべきだ」となるので (A) in case が正解です。(B) in the case は in the case of 〜 の形で使い、(C) so far as（〜する限り［範囲］）・(D) so long as（〜する限り［条件］）は意味が合いません。\n\n和訳: 忘れないようにサツキの電話番号を書きとめておくべきだ。"
+ },
+ {
+  "id": 3325,
+  "seq": 13,
+  "th_title": "in case の後は現在形（副詞節の中は未来でも現在形）",
+  "rule": {
+   "number": 2,
+   "title": "接続詞 ポイント【2】",
+   "category": "接続詞"
+  },
+  "type": "choice",
+  "q": "Take an umbrella with you in case -------.",
+  "c": [
+   "it rains",
+   "it shall rain",
+   "it will be raining",
+   "it will rain"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【2】in case の後は現在形（副詞節の中は未来でも現在形）\nin case SV は「時・条件」を表す副詞節なので、未来のことでも中の動詞は現在形にします。よって (A) it rains が正解です。(B) it shall rain・(C) it will be raining・(D) it will rain は未来を表す助動詞を使っているので誤りです。\n\n和訳: 雨が降るといけないから，傘を持っていきなさい。"
+ },
+ {
+  "id": 3326,
+  "seq": 14,
+  "th_title": "as long as SV「〜する限り（条件）」",
+  "rule": {
+   "number": 2,
+   "title": "接続詞 ポイント【2】",
+   "category": "接続詞"
+  },
+  "type": "choice",
+  "q": "You can stay here as ------- as you promise to be quiet.",
+  "c": [
+   "long",
+   "far",
+   "many",
+   "well"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【2】as long as SV「〜する限り（条件）」\n<as long as SV> は「〜する限り・〜しさえすれば」という条件を表します。「静かにすると約束するなら、ここにいてもよい」となるので (A) long が正解です。(B) as far as は「〜する範囲では」という範囲を表し、(C) many・(D) well では条件の意味になりません。\n\n和訳: 静かにしているなら，ここにいてもいいですよ。"
+ },
+ {
+  "id": 3507,
+  "b": "toplevel",
+  "ch": 22,
+  "ch_title": "接続詞",
+  "th_title": "as far as SV「〜する範囲では（範囲）」",
+  "seq": 15,
+  "v": [],
+  "type": "choice",
+  "q": "As ------- as I know, Tom has never made such a mistake.",
+  "c": [
+   "much",
+   "well",
+   "long",
+   "far",
+   "many"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【2】as far as SV「〜する範囲では（範囲）」\n<as far as SV> は「〜する範囲では・〜する限り」という範囲を表します。as far as I know で「僕の知っている範囲では」となるので (D) far が正解です。(C) as long as は「〜しさえすれば」という条件を表すので I know とは合いません。(A) much・(B) well・(E) many はこの意味になりません。\n【補足】範囲の as far as と条件の as long as は、どちらも「〜する限り」と訳せるので区別に注意します。\n\n和訳: 僕の知っている限り，トムはそんなミスをしたことは一度もない。",
+  "rule": {
+   "number": 2,
+   "title": "接続詞 ポイント【2】",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 3327,
+  "seq": 16,
+  "th_title": "as long as SV「〜しさえすれば（条件）」",
+  "rule": {
+   "number": 2,
+   "title": "接続詞 ポイント【2】",
+   "category": "接続詞"
+  },
+  "type": "choice",
+  "q": "Any bread will do as ------- as it's fresh.",
+  "c": [
+   "many",
+   "far",
+   "much",
+   "long"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【2】as long as SV「〜しさえすれば（条件）」\n「新鮮でさえあればどんなパンでもよい」という条件を表すので、<as long as SV>（〜しさえすれば）の (D) long が正解です。(B) as far as は範囲を表すので条件の意味にならず、(A) many・(C) much も意味をなしません。will do は「間に合う・役に立つ」。\n\n和訳: 新鮮ならどんなパンでも構わない。"
+ },
+ {
+  "id": 3328,
+  "seq": 17,
+  "th_title": "接続詞の後の <S + be> の省略 — when (it is) eaten",
+  "rule": {
+   "number": 2,
+   "title": "接続詞 ポイント【2】",
+   "category": "接続詞"
+  },
+  "type": "choice",
+  "q": "Cold chicken is delicious ------- salad.",
+  "c": [
+   "when eaten with",
+   "when eating with",
+   "with when eaten",
+   "with when eating"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【2】接続詞の後の <S + be> の省略 — when (it is) eaten\n時・条件・譲歩を表す接続詞の後では、主節と同じ主語と be 動詞をまとめて省略できます。when (it is) eaten with salad で「サラダと一緒に食べられると」となり、主語 cold chicken は「食べられる」側なので受動の eaten を使う (A) が正解です。(B) eating では chicken が食べることになり、(C)(D) は with の位置が誤りです。\n\n和訳: サラダと一緒に食べると冷たいチキンはおいしい。"
+ },
+ {
+  "id": 3329,
+  "seq": 18,
+  "th_title": "unless (they are) accompanied「同伴されない限り」",
+  "rule": {
+   "number": 2,
+   "title": "接続詞 ポイント【2】",
+   "category": "接続詞"
+  },
+  "type": "choice",
+  "q": "Children are not admitted here ------- accompanied by adults.",
+  "c": [
+   "as",
+   "because",
+   "unless",
+   "for"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【2】unless (they are) accompanied「同伴されない限り」\n空所の後の accompanied by adults は、接続詞の後で <S + be> が省略された形です（unless (they are) accompanied by adults）。「大人に同伴されない限り入れない」となるので (C) unless が正解です。(A) as・(B) because は理由を表して意味が合わず、(D) for は接続詞として文頭の副詞節を作れず、省略の形もとりません。\n\n和訳: 子供は大人同伴でなければ，ここには入れません。"
+ },
+ {
+  "id": 3508,
+  "b": "toplevel",
+  "ch": 22,
+  "ch_title": "接続詞",
+  "th_title": "While (they were) attempting 〜 の省略された主語は主節の主語",
+  "seq": 19,
+  "v": [],
+  "type": "choice",
+  "q": "次の英文と同じ意味になるものを 1 つ選びなさい。\nWhile attempting to smuggle drugs into the country, the tourists were apprehended by customs officials.",
+  "c": [
+   "Attempting to smuggle drugs into the country, customs officials arrested the criminals.",
+   "Tourists who were attempting to smuggle drugs into the country worried about customs officials.",
+   "Customs officials caught the tourists who were trying to bring drugs into the country illegally.",
+   "By smuggling drugs into the country, customs officials attempted to trap the tourists."
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【2】While (they were) attempting 〜 の省略された主語は主節の主語\nWhile attempting 〜 は While (they were) attempting 〜 の省略で、麻薬を密輸しようとしていたのは主節の主語 the tourists です。apprehend は「逮捕する」なので、全体は「旅行者が麻薬を密輸しようとして税関の職員に逮捕された」となり、同じ意味は (C) です。(A)(D) は密輸しようとしたのが税関の職員になってしまい、(B) は「税関の職員を心配した」で意味が違います。\n\n和訳: 麻薬を密輸しようとして，旅行者は税関の職員に逮捕された。",
+  "rule": {
+   "number": 2,
+   "title": "接続詞 ポイント【2】",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 3509,
+  "b": "toplevel",
+  "ch": 22,
+  "ch_title": "接続詞",
+  "th_title": "後ろが不完全な名詞節 → What（that は後ろが完全）",
+  "seq": 20,
+  "v": [],
+  "type": "choice",
+  "q": "------- students need to know is written in the school handbook.",
+  "c": [
+   "Which",
+   "That",
+   "Whose",
+   "What"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【3】後ろが不完全な名詞節 → What（that は後ろが完全）\n文の動詞は is written で、( ) students need to know が主語の名詞節です。know の目的語が欠けた不完全な文なので、名詞節を作り後ろが不完全になる関係代名詞 (D) What が正解です。(B) That も名詞節を作りますが、接続詞 that の後は完全な文でなければなりません。(A) Which は疑問詞として「どれを〜か」になり意味が合わず、(C) Whose は直後に名詞が必要です。\n\n和訳: 生徒が知る必要のあることは，学校の案内書に書かれている。",
+  "rule": {
+   "number": 3,
+   "title": "接続詞 ポイント【3】",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 3330,
+  "seq": 21,
+  "th_title": "名詞節の if「〜かどうか」— I wonder if SV",
+  "rule": {
+   "number": 3,
+   "title": "接続詞 ポイント【3】",
+   "category": "接続詞"
+  },
+  "type": "choice",
+  "q": "I wonder ------- they need help.",
+  "c": [
+   "if",
+   "around",
+   "who",
+   "what"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【3】名詞節の if「〜かどうか」— I wonder if SV\nwonder（〜かなと思う）の目的語になる名詞節が必要で、空所の後の they need help は完全な文です。完全な文をまとめて「〜かどうか」という名詞節を作る (A) if が正解です。(C) who・(D) what は後ろが不完全な文のときに使い、(B) around は文をつなげません。\n\n和訳: 彼らは助けを必要としてるのかなあ。"
+ },
+ {
+  "id": 3510,
+  "b": "toplevel",
+  "ch": 22,
+  "ch_title": "接続詞",
+  "th_title": "名詞節の if は主語にできない → Whether",
+  "seq": 22,
+  "v": [],
+  "type": "choice",
+  "q": "次の英文の下線部のうち，文法的に誤っているものを選びなさい。\nⒶ<u>If</u> we should Ⓑ<u>give it up</u> now Ⓒ<u>is</u> the biggest decision Ⓓ<u>that</u> we have to make.",
+  "c": [
+   "If",
+   "give it up",
+   "is",
+   "that"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【3】名詞節の if は主語にできない → Whether\n( ) we should give it up now が文の主語（名詞節）になっています。「〜かどうか」の名詞節を作る if は、動詞の目的語としてしか使えず、主語の位置には置けません。主語にできるのは whether なので、(A) If を Whether に直します。(B) give it up、(C) is（主語の名詞節は単数扱い）、(D) that（関係代名詞）は正しい形です。\n\n和訳: 今それをあきらめるかどうかは，我々がしなければならない最も大きな決断だ。",
+  "badge": "誤り箇所選択",
+  "fix": "Whether",
+  "rule": {
+   "number": 3,
+   "title": "接続詞 ポイント【3】",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 3511,
+  "b": "toplevel",
+  "ch": 22,
+  "ch_title": "接続詞",
+  "th_title": "<It makes no difference whether 〜 or ...>「〜でも…でも同じことだ」",
+  "seq": 23,
+  "v": [],
+  "type": "input",
+  "q": "与えられた語句を用いて，11語の英文にしなさい。\n「君が今日行こうと明日行こうと，どちらでも同じことだ。」\n[ It / no difference / you will go ]",
+  "ans": "It makes no difference whether you will go today or tomorrow.",
+  "exp": "▶ ポイント【3】<It makes no difference whether 〜 or ...>「〜でも…でも同じことだ」\nmake no difference は「違いを生まない」＝「どうでもいい・同じことだ」。It は形式主語で、真主語に名詞節 whether 〜 or ...（〜か…か）を置きます。名詞節の whether の中なので、未来のことは will を使って whether you will go today or tomorrow とします（副詞節ではないので will が使える）。\n\n和訳: 君が今日行こうと明日行こうと，どちらでも同じことだ。\n\n正解: It makes no difference whether you will go today or tomorrow.",
+  "prompt": "11語の英文を入力",
+  "rule": {
+   "number": 3,
+   "title": "接続詞 ポイント【3】",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 3331,
+  "seq": 24,
+  "th_title": "後半の Kyoto（場所）から where を選ぶ",
+  "rule": {
+   "number": 3,
+   "title": "接続詞 ポイント【3】",
+   "category": "接続詞"
+  },
+  "type": "choice",
+  "q": "I don't know ------- their wedding is going to be held, but if they decide on Kyoto, I definitely will go.",
+  "c": [
+   "how",
+   "if",
+   "where",
+   "why"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【3】後半の Kyoto（場所）から where を選ぶ\n空所以下は know の目的語の名詞節で、their wedding is going to be held は受動態の完全な文なので、疑問詞の how・where・why や接続詞の if がどれも形の上では入ります。後半の if they decide on Kyoto（京都に決まったら）から、知らないのは「どこで」結婚式が行われるかだとわかるので (C) where が正解です。(B) if（〜かどうか）では結婚式をやるかどうかを知らないことになり、後半とつながりません。\n\n和訳: どこで彼らの結婚式が開かれるのか知らないけど，京都に決まれば，絶対に行くつもりだ。"
+ }
+]
