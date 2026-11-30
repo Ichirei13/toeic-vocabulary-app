@@ -1,0 +1,582 @@
+[
+ {
+  "id": 3051,
+  "seq": 1,
+  "th_title": "主節の wouldn't に反応 → Without（ifなし仮定法）",
+  "rule": {
+   "number": 1,
+   "title": "仮定法⑵ ポイント【1】",
+   "category": "仮定法⑵"
+  },
+  "type": "choice",
+  "q": "------- your financial help, we wouldn't be able to carry out our plan.",
+  "c": [
+   "Except",
+   "Instead of",
+   "Thanks to",
+   "Without"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【1】主節の wouldn't に反応 → Without（ifなし仮定法）\n主節に wouldn't be able to（助動詞の過去形＋原形）があることから、if なし仮定法と見抜きます。「もしあなたの金銭的な援助がなければ」という仮定条件の代用表現を表す前置詞 (D) Without が正解です。(A) Except は「〜を除いて」、(B) Instead of は「〜の代わりに」、(C) Thanks to は「〜のおかげで（直説法）」となり文脈や仮定法に合いません。\n【補足】without 〜「もし〜がなければ」は But for 〜 や If it were not for 〜 / If it had not been for 〜 と同じ仮定条件を表します。\n\n和訳: あなたが金銭面で支援してくれなければ，我々の計画は実行できないだろうに。"
+ },
+ {
+  "id": 3052,
+  "seq": 2,
+  "th_title": "Without 〜（if代用）＋ today（現在の妄想）",
+  "rule": {
+   "number": 1,
+   "title": "仮定法⑵ ポイント【1】",
+   "category": "仮定法⑵"
+  },
+  "type": "choice",
+  "q": "Without Chinese influence, Japanese culture ------- what it is today.",
+  "c": [
+   "are not",
+   "had not been",
+   "were not",
+   "would not be"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【1】Without 〜（if代用）＋ today（現在の妄想）\nWithout Chinese influence（もし中国の影響がなければ）が if 節の代用表現で、文末の what it is today（今日の姿）から「現在の事実に反する妄想（仮定法過去）」の主節と判断します。<助動詞の過去形＋原形> の (D) would not be が正解です。(B) had not been は過去の妄想となり today と時制が一致せず、(A)(C) は主節に必要な助動詞を欠いています。\n\n和訳: もし中国の影響がなければ，日本の文化は今日の姿ではないだろうに。"
+ },
+ {
+  "id": 3053,
+  "seq": 3,
+  "th_title": "不定詞の副詞的用法 To hear... が if 節の代用",
+  "rule": {
+   "number": 1,
+   "title": "仮定法⑵ ポイント【1】",
+   "category": "仮定法⑵"
+  },
+  "type": "choice",
+  "q": "To hear him speak Spanish, you ------- him a Spaniard.",
+  "c": [
+   "think",
+   "thought",
+   "will think",
+   "would think"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【1】不定詞の副詞的用法 To hear... が if 節の代用\n文頭の不定詞 To hear him speak Spanish（彼がスペイン語を話すのを聞けば）が <If you heard him speak Spanish> という条件節の代用表現になっています。したがって主節は仮定法過去 <助動詞の過去形＋原形> の (D) would think が正解です。(A) think や (C) will think は直説法のため不可、(B) thought は助動詞を欠いています。\n\n和訳: もし彼がスペイン語を話すのを聞けば，彼をスペイン人だと思うだろうに。"
+ },
+ {
+  "id": 3054,
+  "seq": 4,
+  "th_title": "Otherwise（そうでなければ）＋ last night（過去の妄想）",
+  "rule": {
+   "number": 1,
+   "title": "仮定法⑵ ポイント【1】",
+   "category": "仮定法⑵"
+  },
+  "type": "choice",
+  "q": "I was very tired. Otherwise, I ------- to the party with you last night.",
+  "c": [
+   "had gone",
+   "went",
+   "would go",
+   "would have gone"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【1】Otherwise（そうでなければ）＋ last night（過去の妄想）\n前文の I was very tired（直説法過去）を受け、副詞 Otherwise（もし疲れていなかったら＝さもなければ）が if 節を代用しています。last night の出来事についての「過去の妄想（仮定法過去完了）」なので、<助動詞の過去形＋ have p.p.> の (D) would have gone が正解です。(C) would go は現在の妄想、(B) went は直説法、(A) had gone は主節に必要な助動詞がありません。\n\n和訳: 私はとても疲れていた。そうでなければ，昨夜のパーティーに君と一緒に行ったのに。"
+ },
+ {
+  "id": 3367,
+  "b": "toplevel",
+  "ch": 4,
+  "ch_title": "仮定法⑵",
+  "th_title": "would not be ... today ＋ without 〜（ifなし仮定法過去）の和訳",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "下線部を和訳した文として最も適切なものを選びなさい。\nMozart was, we know, greatly appreciated in his lifetime, but only in Europe. <u>He would not be as widely known as he is today throughout the world without the invention of recording equipment, film music, and plays and films about his life.</u> Mozart would not be 'Mozart', the great universal artist, without adequate technical and marketing support.",
+  "c": [
+   "録音機器や映画音楽，彼の生涯に関する劇や映画が発明されなかったため，彼は今日ほど世界中に知られてはいない。",
+   "もし録音機器，映画音楽，彼の生涯に関する劇や映画がなかったら，彼は生前から今日ほど世界中に広く知れ渡ることはなかっただろう。",
+   "もし録音機器，映画音楽，彼の生涯に関する劇や映画がなければ，彼は今日ほど世界中に広く知れ渡っていることはないだろう。",
+   "録音機器，映画音楽，彼の生涯に関する劇や映画を除いても，彼は今日ほど世界中で広く知られていることはないだろう。"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【1】would not be ... today ＋ without 〜（ifなし仮定法過去）の和訳\nwould not be ... today に反応して仮定法過去（現在の妄想）と見抜き、without 以下を「もし〜がなければ」という if 節の代用として補って訳します。正しい訳の (C) が正解です。(A) は事実として原因訳にしており誤り、(B) は現在の妄想を「生前から〜なかっただろう」と過去にずらしており誤り、(D) は without を譲歩のように訳して文意が崩れています。\n【補足】if なし仮定法の和訳では、まず文脈から「もし〜がなければ」のように条件を補い、現在の仮定（would not be ... today）か過去の仮定かを正確に訳し分けるのがポイントです。\n\n和訳: 我々の知るところでは，モーツァルトは彼が生きている間も非常に高く評価された。ところがそれはヨーロッパに限ったことであった。もし録音機器，映画音楽，彼の生涯に関する劇や映画がなければ，彼は今日ほど世界中に広く知れ渡っていることはないだろう。適切な技術面や売り込みの面での支援がなければ，モーツァルトは，偉大な世界レベルの芸術家であるあの「モーツァルト」ではなくなっているだろう。",
+  "badge": "英文和訳",
+  "rule": {
+   "number": 1,
+   "title": "仮定法⑵ ポイント【1】",
+   "category": "仮定法⑵"
+  }
+ },
+ {
+  "id": 3368,
+  "b": "toplevel",
+  "ch": 4,
+  "ch_title": "仮定法⑵",
+  "th_title": "無生物主語や名詞主語が if 節を代用するパターン",
+  "seq": 6,
+  "v": [],
+  "type": "input",
+  "q": "各英文の内容がほぼ同じになるように，空所に補う適切な語を答えなさい。\nA wise man would not do such a thing.\n= ------- he were a wise man, he would not do such a thing.",
+  "ans": "If",
+  "exp": "▶ ポイント【1】無生物主語や名詞主語が if 節を代用するパターン\n上の文の主語 A wise man は「（彼は賢い人ではないが）もし賢い人ならば」という if 節が主語の名詞句に凝縮された形（if 節 →「名詞」のパターン）です。下の文では仮定法過去の be 動詞 were を使って = If he were a wise man, ... と言い換えているため、空所には条件の接続詞 If が入ります。\n【補足】主語が人であっても、文脈から「もし〜のような人なら」と条件（If S were ...）を名詞句 1 つで表すことがあります。\n\n和訳: もし賢い人なら，そんなことはしないだろうに。\n\n正解: If",
+  "prompt": "空所に補う1語を入力",
+  "rule": {
+   "number": 1,
+   "title": "仮定法⑵ ポイント【1】",
+   "category": "仮定法⑵"
+  }
+ },
+ {
+  "id": 3369,
+  "b": "toplevel",
+  "ch": 4,
+  "ch_title": "仮定法⑵",
+  "th_title": "消滅した if 節（仮に落ちたとしても）＋ might have been heard to do",
+  "seq": 7,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内の語句を並べかえて正しい英文を完成させなさい。\n「木の葉一枚が落ちてきても聞こえるほど静かな夜でした。」\nThe night was so quiet that even [ ------- ].",
+  "tokens": [
+   "fall",
+   "to",
+   "have",
+   "leaf",
+   "might",
+   "a",
+   "been",
+   "heard"
+  ],
+  "ans": [
+   "a",
+   "leaf",
+   "might",
+   "have",
+   "been",
+   "heard",
+   "to",
+   "fall"
+  ],
+  "exp": "▶ ポイント【1】消滅した if 節（仮に落ちたとしても）＋ might have been heard to do\nso quiet that ... で「〜なほど静かだった」を受け、that 節内に「（仮に落ちていたとしても）木の葉一枚でさえ落ちるのが聞こえたかもしれない」という過去の妄想（仮定法過去完了）を作ります。主語に a leaf を置き、知覚動詞の受動態 <might have been heard to + 原形> を続けて a leaf might have been heard to fall の語順にします。\n【補足】知覚動詞 hear O + 原形不定詞を受動態にすると、省略されていた to が復活して be heard to do になります。\n\n和訳: 木の葉一枚が落ちてきても聞こえるほど静かな夜でした。\n\n正解: a leaf might have been heard to fall",
+  "rule": {
+   "number": 1,
+   "title": "仮定法⑵ ポイント【1】",
+   "category": "仮定法⑵"
+  }
+ },
+ {
+  "id": 3370,
+  "b": "toplevel",
+  "ch": 4,
+  "ch_title": "仮定法⑵",
+  "th_title": "無生物主語（A little care）＋ 仮定法過去完了の8語英作",
+  "seq": 8,
+  "v": [],
+  "type": "input",
+  "q": "日本文に合うように，与えられた語句を用いて8語の英文にしなさい。\n「ちょっと注意すれば，その事故は防げたろうに。」\n[ care / prevented ]",
+  "ans": [
+   "A little care would have prevented the accident.",
+   "A little care could have prevented the accident."
+  ],
+  "exp": "▶ ポイント【1】無生物主語（A little care）＋ 仮定法過去完了の8語英作\n「ちょっと注意すれば（＝If you had taken a little care）」という if 節を無生物主語 A little care として表し、過去の事実に反する結果「その事故は防げたろうに」を <would [could] have + 過去分詞> で続けます。指示の語数 8 語にぴったり収めるため、A little care would have prevented the accident.（8語）の形を作ります。\n【補足】「ちょっと〜すれば」は a little care（肯定・少しある）で表します。little care にすると「ほとんど注意しない」と逆の意味になるので注意しましょう。\n\n和訳: ちょっと注意すれば，その事故は防げたろうに。\n\n正解: A little care would have prevented the accident. / A little care could have prevented the accident.",
+  "prompt": "8語の英文を入力",
+  "rule": {
+   "number": 1,
+   "title": "仮定法⑵ ポイント【1】",
+   "category": "仮定法⑵"
+  }
+ },
+ {
+  "id": 3055,
+  "seq": 9,
+  "th_title": "but 以下の直説法過去と呼応する仮定法過去完了",
+  "rule": {
+   "number": 1,
+   "title": "仮定法⑵ ポイント【1】",
+   "category": "仮定法⑵"
+  },
+  "type": "choice",
+  "q": "I ------- you to help me, but there wasn't time.",
+  "c": [
+   "ask",
+   "will ask",
+   "would ask",
+   "would have asked"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【1】but 以下の直説法過去と呼応する仮定法過去完了\nbut there wasn't time（時間がなかった）という過去の事実から、前半は「もし時間があれば手伝ってもらおうと思っていたのだが（実際は頼めなかった）」という if 節消滅パターンの過去の妄想と見抜きます。<助動詞の過去形＋ have p.p.> の (D) would have asked が正解です。(C) would ask は現在の妄想、(A)(B) は直説法で不適です。\n\n和訳: 君に手伝ってもらおうと思っていたんだけど，時間がなかったんだ。"
+ },
+ {
+  "id": 3371,
+  "b": "toplevel",
+  "ch": 4,
+  "ch_title": "仮定法⑵",
+  "th_title": "would have loved to 〜（ifなし仮定法過去完了）の和訳",
+  "seq": 10,
+  "v": [],
+  "type": "choice",
+  "q": "下線部を和訳した文として最も適切なものを選びなさい。\n“<u>She couldn't make it. She would have loved to come but she couldn't get the time off</u>,” I explained.",
+  "c": [
+   "「彼女は間に合わなかった。来るのがとても好きだったが，時間を切り詰めることができなかった」",
+   "「彼女は都合がつかなくてね。もし都合がつけば是が非でも来たがっただろうけど，休みが取れなかったんだ」",
+   "「彼女はそれを作れなかった。喜んで来たいだろうが，休みを取ることができなかったんだ」",
+   "「彼女は都合がつかなかった。喜んで来てくれたのだが，もう時間がなくなってしまったんだ」"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【1】would have loved to 〜（ifなし仮定法過去完了）の和訳\nmake it は「都合をつける・間に合う」、get the time off は「休みを取る」の意味です。would have loved to come は後ろの couldn't get the time off を受けて「もし都合がつけば是が非でも来たがっただろうに」という過去の事実に反する感情を表す仮定法過去完了なので、(B) が正解です。(A) は make it / get the time off の誤訳かつ仮定法を反映できておらず、(C) は「それを作れなかった」と直訳・現在推量にしており誤り、(D) は実際に来てくれたことになっており文脈に反します。\n\n和訳: 「彼女は都合がつかなくてね。もし都合がつけば是が非でも来たがっただろうけど，休みが取れなかったんだ」と私は説明した。",
+  "badge": "英文和訳",
+  "rule": {
+   "number": 1,
+   "title": "仮定法⑵ ポイント【1】",
+   "category": "仮定法⑵"
+  }
+ },
+ {
+  "id": 3056,
+  "seq": 11,
+  "th_title": "could have p.p.「（もし運が悪ければ）〜したかもしれなかった」",
+  "rule": {
+   "number": 1,
+   "title": "仮定法⑵ ポイント【1】",
+   "category": "仮定法⑵"
+  },
+  "type": "choice",
+  "q": "Jim had a skiing accident yesterday, but he's all right. He's lucky, because he ------- hurt himself badly.",
+  "c": [
+   "could have",
+   "might",
+   "should",
+   "will have"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【1】could have p.p.「（もし運が悪ければ）〜したかもしれなかった」\n昨日のスキー事故で実際は無事だったことから、「もし運が悪ければ大怪我をしていた可能性もあった」という過去の事実に反する妄想（仮定法過去完了）を表します。直後に hurt（過去分詞 hurt）が続いているため、<could have + 過去分詞> を作る (A) could have が正解です。(B) might は現在・未来の推量（原形 hurt に続く形）、(C) should は義務・当然、(D) will have は直説法で不適です。\n\n和訳: ジムは昨日スキー事故に見舞われたが，無事だった。彼は運が良かった。というのは，もし運が悪ければ大怪我をしていただろうから。"
+ },
+ {
+  "id": 3057,
+  "seq": 12,
+  "th_title": "I wish S 過去形（現在の実現不可能な妄想）",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑵ ポイント【2】",
+   "category": "仮定法⑵"
+  },
+  "type": "choice",
+  "q": "I wish New York ------- closer to Osaka.",
+  "c": [
+   "is",
+   "will be",
+   "are",
+   "were"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【2】I wish S 過去形（現在の実現不可能な妄想）\nI wish は実現不可能な妄想を導くため、that 節内は必ず仮定法にします。「ニューヨークがもっと大阪に近ければいいのに」という現在の事実に反する妄想（仮定法過去）なので、be 動詞の過去形 (D) were が正解です。(A) is や (C) are は直説法現在、(B) will be は直説法未来のため I wish の後ろには使えません。\n\n和訳: ニューヨークがもっと大阪に近ければいいのに。"
+ },
+ {
+  "id": 3058,
+  "seq": 13,
+  "th_title": "過去のこと（last night, then）は I wish S had p.p.",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑵ ポイント【2】",
+   "category": "仮定法⑵"
+  },
+  "type": "choice",
+  "q": "John says last night's concert was fabulous. I wish I ------- there with him then.",
+  "c": [
+   "could gone",
+   "had been",
+   "should go",
+   "were"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】過去のこと（last night, then）は I wish S had p.p.\nlast night's concert や then（その時）という時を表す表現から、過去の出来事に対する叶わなかった願望（昔に対する妄想）と見抜きます。仮定法過去完了 <had + 過去分詞> を用いるため、(B) had been が正解です。(D) were は現在の妄想となり不適、(A) could gone は助動詞の後ろが過去分詞になっており文法誤り、(C) should go は文脈に合いません。\n\n和訳: ジョンは昨夜のコンサートは素晴らしいと言っている。彼と一緒にいたかったなあ。"
+ },
+ {
+  "id": 3059,
+  "seq": 14,
+  "th_title": "I wish の後ろで「できる」を含む今の妄想は could 原形",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑵ ポイント【2】",
+   "category": "仮定法⑵"
+  },
+  "type": "choice",
+  "q": "I wish you ------- a little longer.",
+  "c": [
+   "are staying",
+   "could stay",
+   "stay",
+   "will stay"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】I wish の後ろで「できる」を含む今の妄想は could 原形\nI wish の節内には現実との距離を表す仮定法が必要です。「あなたがもう少し滞在できたらなあ」という「できる」を含意する現在の実現困難な願望なので、<could + 原形> の (B) could stay が正解です。(A) are staying・(C) stay（現在）や (D) will stay（未来）は直説法のため I wish に続きません。\n\n和訳: あなたがもうちょっとここにいられたらなあ。"
+ },
+ {
+  "id": 3060,
+  "seq": 15,
+  "th_title": "過去に対する「できたなら」は I wish S could have p.p.",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑵ ポイント【2】",
+   "category": "仮定法⑵"
+  },
+  "type": "choice",
+  "q": "The beach was beautiful! I wish I ------- longer.",
+  "c": [
+   "have stayed",
+   "could have stayed",
+   "can stay",
+   "will stay"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】過去に対する「できたなら」は I wish S could have p.p.\n前文が The beach was beautiful!（過去形）であることから、過去の滞在について「もっと長く滞在できたらよかったのに」と後悔する過去の妄想と見抜きます。「昔に対する妄想」かつ「できる」を含むため、<could have + 過去分詞> の (B) could have stayed が正解です。(A) have stayed は直説法現在完了、(C)(D) は直説法の現在・未来形で不適です。\n\n和訳: ビーチは綺麗だった。もっと長く滞在できたらなあ。"
+ },
+ {
+  "id": 3061,
+  "seq": 16,
+  "th_title": "I wish S would 原形（これから〜ならなあ／他者への不満）",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑵ ポイント【2】",
+   "category": "仮定法⑵"
+  },
+  "type": "choice",
+  "q": "I wish that man ------- tapping his fingers on the desk. It's really annoying me.",
+  "c": [
+   "has stopped",
+   "would stop",
+   "stop",
+   "stopping"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】I wish S would 原形（これから〜ならなあ／他者への不満）\n「あの男が指で机をトントンするのをやめてくれないかな」という、他者の行動に対する不満・苛立ちや未来の変化への願望を表す場合、<I wish S would + 原形> を使います。よって (B) would stop が正解です。(A) has stopped は直説法完了形、(C) stop は原形（または現在形）で不一致、(D) stopping は準動詞で述語動詞になれません。\n【補足】未来に対する妄想では I wish S would 原形 が用いられ、特に天候や他人の行為など「自分ではどうにもならないこと」への願望・不満を表します。\n\n和訳: あの男性が指で机をトントンするのやめてくれないかな。すごくイライラするんだけど。"
+ },
+ {
+  "id": 3372,
+  "b": "toplevel",
+  "ch": 4,
+  "ch_title": "仮定法⑵",
+  "th_title": "If only 〜! ＝ I wish 〜!「〜ならなあ」",
+  "seq": 17,
+  "v": [],
+  "type": "choice",
+  "q": "下線部に最も近い意味を表すものを選びなさい。\n<u>If only</u> it would stop raining!",
+  "c": [
+   "I'm afraid",
+   "I regret",
+   "I confirm",
+   "I wish"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【2】If only 〜! ＝ I wish 〜!「〜ならなあ」\nIf only S would 原形! は「〜しさえすればいいのに／〜してくれたらなあ」という願望を表す慣用表現で、I wish 〜 の同意表現です。したがって (D) I wish が正解です。(A) I'm afraid は「残念ながら〜だと思う」、(B) I regret は「〜を後悔する」、(C) I confirm は「〜を確認する」で意味が合いません。\n【補足】I wish 〜 の同意表現として How I wish 〜 / If only 〜 / I'd rather 〜 をセットで押さえましょう。\n\n和訳: 雨が降り止んでくれたらいいのになぁ！",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑵ ポイント【2】",
+   "category": "仮定法⑵"
+  }
+ },
+ {
+  "id": 3373,
+  "b": "toplevel",
+  "ch": 4,
+  "ch_title": "仮定法⑵",
+  "th_title": "But for 〜 ＝ Without 〜「もし〜がなければ」",
+  "seq": 18,
+  "v": [],
+  "type": "choice",
+  "q": "下線部に最も近い意味を表すものを選びなさい。\n<u>But for</u> your help, I would not have succeeded.",
+  "c": [
+   "Owing to",
+   "Due to",
+   "With",
+   "Without"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【2】But for 〜 ＝ Without 〜「もし〜がなければ」\n主節に would not have succeeded（仮定法過去完了）があることから、But for your help は「もしあなたの助けがなかったら」という意味の仮定条件です。同じ意味を表す前置詞 (D) Without が正解です。(A) Owing to と (B) Due to は「〜のために（理由）」、(C) With は「〜があれば」で逆の意味になります。\n\n和訳: あなたが助けてくれなかったら，成功してなかっただろうに。",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑵ ポイント【2】",
+   "category": "仮定法⑵"
+  }
+ },
+ {
+  "id": 3062,
+  "seq": 19,
+  "th_title": "Were it not for 〜（If it were not for 〜 の倒置）",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑵ ポイント【2】",
+   "category": "仮定法⑵"
+  },
+  "type": "choice",
+  "q": "I do not know how I would relieve my stress, ------- for music.",
+  "c": [
+   "other than",
+   "unless",
+   "were it not",
+   "without"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【2】Were it not for 〜（If it were not for 〜 の倒置）\n主節に would relieve（仮定法過去）があり、空所の直後に for music が続いていることに注目します。「もし音楽がなければ」を表す <If it were not for 〜> から if を省略して倒置した (C) were it not が正解です。(D) without は直後の for と前置詞が重複するため不可、(A) other than や (B) unless も for と繋がりません。\n\n和訳: 音楽がなければ，ストレスを解消する方法がわからない。"
+ },
+ {
+  "id": 3063,
+  "seq": 20,
+  "th_title": "Had it not been for 〜（仮定法過去完了の倒置）",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑵ ポイント【2】",
+   "category": "仮定法⑵"
+  },
+  "type": "choice",
+  "q": "------- been for the bad weather, the picnic would have gone well.",
+  "c": [
+   "Had it have",
+   "Had it not",
+   "Should it have",
+   "Were it not"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】Had it not been for 〜（仮定法過去完了の倒置）\n主節が would have gone well（仮定法過去完了）で、空所直後に been for があることから、「もし悪天候がなかったら」を表す <If it had not been for 〜> の if 省略倒置と判断します。よって (B) Had it not が正解です。(D) Were it not は仮定法過去で been に繋がらず、(A)(C) は文法的に破綻しています。\n\n和訳: もし天気が悪くなければ，ピクニックはうまくいっただろうに。"
+ },
+ {
+  "id": 3064,
+  "seq": 21,
+  "th_title": "It is high time S ＋ 過去形「もう〜する時間だ」",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑵ ポイント【2】",
+   "category": "仮定法⑵"
+  },
+  "type": "choice",
+  "q": "It is high time you ------- to bed.",
+  "c": [
+   "gone",
+   "to go",
+   "are going",
+   "went"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【2】It is high time S ＋ 過去形「もう〜する時間だ」\n<It is (about / high) time S + 過去形> は「（本当はまだしていないけれど）もうそろそろ〜する時間だ」という現在の事実に反する気持ちを表す慣用表現で、動詞には過去形のみを用います。したがって (D) went が正解です。(A) gone は過去分詞で述語動詞になれず、(B) to go は不定詞、(C) are going は現在進行形で公式に反します。\n【補足】It is time S ( ) では「過去形」しか使われません（to 不定詞を置くときは you の前に for を入れて It is time for you to go to bed とします）。\n\n和訳: もう寝る時間だよ。"
+ },
+ {
+  "id": 3065,
+  "seq": 22,
+  "th_title": "as if S 過去形（主節と同時点の「まるで〜のように」）",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑵ ポイント【2】",
+   "category": "仮定法⑵"
+  },
+  "type": "choice",
+  "q": "He speaks as if he ------- everything.",
+  "c": [
+   "to know",
+   "knew",
+   "known",
+   "knowing"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】as if S 過去形（主節と同時点の「まるで〜のように」）\nas if（まるで〜のように）の後ろは、主節の動詞 speaks（現在）と同じ時点の妄想（いま何でも知っているかのように）を表す場合、動詞の過去形を用います。よって (B) knew が正解です。(A) to know は不定詞、(C) known は過去分詞、(D) knowing は分詞で節の述語動詞になれません。\n\n和訳: 彼は何でも知っているかのように話す。"
+ },
+ {
+  "id": 3066,
+  "seq": 23,
+  "th_title": "as if 〜「まるで〜のように」",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑵ ポイント【2】",
+   "category": "仮定法⑵"
+  },
+  "type": "choice",
+  "q": "Old people sometimes talk ------- if all young people are bad.",
+  "c": [
+   "as",
+   "at",
+   "in",
+   "when"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【2】as if 〜「まるで〜のように」\ntalk の後ろで if と結びつき、「まるで〜のように話す」という慣用表現 <as if 〜>（＝ as though 〜）を作るため、(A) as が正解です。(B) at、(C) in、(D) when はいずれも直後に if を続けて「まるで〜のように」という意味を作ることはできません。\n【補足】as if 節の内容が「ありえそうなこと」の場合は、この問題の are bad のように直説法が使われることもあります。\n\n和訳: 老人は若い人がみんな悪いかのように話すことが時々ある。"
+ },
+ {
+  "id": 3374,
+  "b": "toplevel",
+  "ch": 4,
+  "ch_title": "仮定法⑵",
+  "th_title": "if I were in your shoes ＝「もしあなたの立場にいたら」",
+  "seq": 24,
+  "v": [],
+  "type": "choice",
+  "q": "下線部に最も近い意味を表すものを選びなさい。\nFrankly I would be doing the same thing <u>if I were in your shoes</u>.",
+  "c": [
+   "if I could work as much",
+   "if I had the same ability",
+   "if I made as much money",
+   "if I were in the same situation"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【2】if I were in your shoes ＝「もしあなたの立場にいたら」\nin your shoes は直訳すると「あなたの靴を履いて」ですが、「あなたの立場になって」を表す重要な仮定法表現です。したがって「もし同じ立場・状況にいたら」を意味する (D) if I were in the same situation が正解です。(A)「同じくらい働けるなら」、(B)「同じ能力があるなら」、(C)「同じくらい稼いでいるなら」はいずれも意味が異なります。\n\n和訳: 率直に言って，もし私があなたの立場にいたら，同じことをしていただろうに。",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑵ ポイント【2】",
+   "category": "仮定法⑵"
+  }
+ },
+ {
+  "id": 3067,
+  "seq": 25,
+  "th_title": "Otherwise（そうでなければ）＋ last night（過去の妄想）",
+  "rule": {
+   "number": 1,
+   "title": "仮定法⑵ ポイント【1】",
+   "category": "仮定法⑵"
+  },
+  "type": "choice",
+  "q": "I was very tired. Otherwise, I ------- to the party with you last night.",
+  "c": [
+   "had gone",
+   "went",
+   "would go",
+   "would have gone"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【1】Otherwise（そうでなければ）＋ last night（過去の妄想）\n前文の I was very tired（直説法過去）を受け、Otherwise（もし疲れていなかったら＝さもなければ）が if 節を代用しています。last night についての過去の妄想（仮定法過去完了）なので、<助動詞の過去形＋ have p.p.> の (D) would have gone が正解です。(C) would go は現在の妄想、(B) went は直説法、(A) had gone は助動詞を欠きます。\n\n和訳: 私はとても疲れていた。そうでなければ，昨夜のパーティーに君と一緒に行ったのに。"
+ },
+ {
+  "id": 3068,
+  "seq": 26,
+  "th_title": "過去に対する「できたなら」は I wish S could have p.p.",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑵ ポイント【2】",
+   "category": "仮定法⑵"
+  },
+  "type": "choice",
+  "q": "The beach was beautiful! I wish I ------- longer.",
+  "c": [
+   "have stayed",
+   "could have stayed",
+   "can stay",
+   "will stay"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】過去に対する「できたなら」は I wish S could have p.p.\n前文が The beach was beautiful!（過去形）であることから、過去の滞在について「もっと長く滞在できたらよかったのに」という後悔・過去の妄想と見抜きます。<could have + 過去分詞> の (B) could have stayed が正解です。(A) have stayed は直説法完了形、(C) can stay や (D) will stay は直説法で不可です。\n\n和訳: ビーチは綺麗だった。もっと長く滞在できたらなあ。"
+ },
+ {
+  "id": 3069,
+  "seq": 27,
+  "th_title": "Were it not for 〜（If it were not for 〜 の倒置）",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑵ ポイント【2】",
+   "category": "仮定法⑵"
+  },
+  "type": "choice",
+  "q": "I do not know how I would relieve my stress, ------- for music.",
+  "c": [
+   "other than",
+   "unless",
+   "were it not",
+   "without"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【2】Were it not for 〜（If it were not for 〜 の倒置）\n主節に would relieve（仮定法過去）があり、直後に for music が続くことから、「もし音楽がなければ」を表す <If it were not for 〜> の if 省略倒置と判断します。よって (C) were it not が正解です。(D) without は for と前置詞が重複、(A)(B) は文法的に for と繋がりません。\n\n和訳: 音楽がなければ，ストレスを解消する方法がわからない。"
+ }
+]
