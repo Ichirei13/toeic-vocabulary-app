@@ -1,0 +1,458 @@
+[
+ {
+  "id": 3418,
+  "b": "toplevel",
+  "ch": 11,
+  "ch_title": "分詞構文",
+  "th_title": "挿入された完了・受動の分詞構文 <having been p.p.>",
+  "seq": 1,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内の語句を並べかえて正しい英文を完成させなさい。（※1語不要）\nThe substance, [ ------- ] accident, has been a great surprise to many doctors.",
+  "tokens": [
+   "been",
+   "by",
+   "discovered",
+   "having",
+   "was"
+  ],
+  "ans": [
+   "having",
+   "been",
+   "discovered",
+   "by"
+  ],
+  "exp": "▶ ポイント【1】挿入された完了・受動の分詞構文 <having been p.p.>\n主語 The substance と動詞 has been の間に挿入された分詞構文（S, 分詞構文, V）です。物質は偶然（by accident）発見された側なので、意味上の主語 The substance に対して受動態になります。さらに、現在完了 has been a great surprise（今まで驚きであった）よりも前の時点で「発見されてしまっていた」という主節より 1 つ前の時制を表すため、完了＋受動の分詞構文 <having been + 過去分詞> を組み立て、後ろの accident と熟語 by accident（偶然に）を作る by を続けて having been discovered by と並べます。\n【補足】不要な 1 語は述語動詞の過去形 was です。接続詞がないため定動詞 was をそのまま挿入することはできません。\n\n和訳: その物質は，事故で発見されたのだが，多くの医者が大変驚いた。\n\n正解: having been discovered by",
+  "rule": {
+   "number": 1,
+   "title": "分詞構文 ポイント【1】",
+   "category": "分詞構文"
+  }
+ },
+ {
+  "id": 3153,
+  "seq": 2,
+  "th_title": "分詞構文の解法：意味上の主語 s' の能動・受動",
+  "rule": {
+   "number": 1,
+   "title": "分詞構文 ポイント【1】",
+   "category": "分詞構文"
+  },
+  "type": "choice",
+  "q": "------- the hotel room, John was amazed to see how spacious it was.",
+  "c": [
+   "Entering",
+   "Entered",
+   "To enter",
+   "To have entered"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【1】分詞構文の解法：意味上の主語 s' の能動・受動\n分詞構文 (   ) 〜, S V. の問題は、空所の前に主節の主語 John を意味上の主語 s' として補い、能動（〜する）か受動（〜される）かを判断します。John はホテルの部屋に「入る（能動）」側なので、現在分詞の (A) Entering が正解です。(B) Entered は受動「入られる」となり意味が破綻し、(C) To enter や (D) To have entered の不定詞をここに置くと目的「入るために驚いた」になってしまい文脈に合いません。\n\n和訳: ホテルの部屋に入ると，ジョンは部屋が広くて驚いた。"
+ },
+ {
+  "id": 3154,
+  "seq": 3,
+  "th_title": "受動の分詞構文（Being は省略していきなり p.p.）",
+  "rule": {
+   "number": 1,
+   "title": "分詞構文 ポイント【1】",
+   "category": "分詞構文"
+  },
+  "type": "choice",
+  "q": "------- daily, vitamin pills can improve your health.",
+  "c": [
+   "Taking",
+   "To take",
+   "Taken",
+   "Take"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【1】受動の分詞構文（Being は省略していきなり p.p.）\n主節の主語 vitamin pills（ビタミン剤）を分詞の前の意味上の主語 s' として補います。ビタミン剤は人間によって毎日「服用される（受動）」側なので、過去分詞 p.p.（Being taken の Being が省略された形）である (C) Taken が正解です。(A) Taking だとビタミン剤が何かを服用することになり不自然、(B) To take は目的の不定詞になり不適、(D) Take は動詞の原形（命令文）でコンマの後ろの SV と接続詞なしで繋げません。\n\n和訳: 毎日摂取すると，ビタミン剤で健康になりうる。"
+ },
+ {
+  "id": 3155,
+  "seq": 4,
+  "th_title": "主語 the cars は「見られる」側 → 過去分詞 Seen",
+  "rule": {
+   "number": 1,
+   "title": "分詞構文 ポイント【1】",
+   "category": "分詞構文"
+  },
+  "type": "choice",
+  "q": "------- from here, the cars look like small matchboxes.",
+  "c": [
+   "Seeing",
+   "Seen",
+   "Having seen",
+   "To see"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【1】主語 the cars は「見られる」側 → 過去分詞 Seen\n「ここから見ると」と日本語で考えると能動の Seeing に引っかかりやすいですが、分詞構文では必ず主節の主語 the cars を意味上の主語 s' として復元します。車はここから「見られる（受動）」側なので、過去分詞の (B) Seen が正解です。(A) Seeing や (C) Having seen は車が何かを見る能動関係になってしまい不適、(D) To see は目的「見るために」や条件を表す不定詞としても後ろの文と意味が合いません。\n\n和訳: ここから見ると，車は小さなマッチ箱のように見える。"
+ },
+ {
+  "id": 3156,
+  "seq": 5,
+  "th_title": "文末の分詞構文と感情動詞 surprise（驚かせる）",
+  "rule": {
+   "number": 1,
+   "title": "分詞構文 ポイント【1】",
+   "category": "分詞構文"
+  },
+  "type": "choice",
+  "q": "The lights went out suddenly, ------- everyone in the auditorium.",
+  "c": [
+   "in surprise",
+   "surprised",
+   "surprising",
+   "surprisingly"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【1】文末の分詞構文と感情動詞 surprise（驚かせる）\nコンマの後ろに続く文末の分詞構文（S V, -ing 〜）です。感情を表す他動詞 surprise は「（人）を驚かせる」という意味であり、空所の後ろに目的語 everyone がある点からも能動関係と判断できます。「電気が突然消えたこと」が講堂のみんなを「驚かせた（能動）」ので、現在分詞 (C) surprising が正解です。(B) surprised は受動「驚かされた」になり目的語 everyone をとれず、(A) in surprise や (D) surprisingly は前置詞句・副詞なので直後に名詞 everyone を従えられません。\n\n和訳: 電気が突然消えて，講堂にいた人を驚かせた。"
+ },
+ {
+  "id": 3157,
+  "seq": 6,
+  "th_title": "感情動詞 annoy（いらつかせる）の分詞構文",
+  "rule": {
+   "number": 1,
+   "title": "分詞構文 ポイント【1】",
+   "category": "分詞構文"
+  },
+  "type": "choice",
+  "q": "------- by the chairman's statement, the man left the conference room.",
+  "c": [
+   "Annoying",
+   "Annoyance",
+   "Annoyed",
+   "To annoy"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【1】感情動詞 annoy（いらつかせる）の分詞構文\n主節の主語 the man を意味上の主語 s' として復元します。感情を表す他動詞 annoy は「〜をイライラさせる」という意味で、ここでは後ろに by the chairman's statement もあり、その男性が議長の発言によってイライラ「させられた（受動）」側です。したがって過去分詞 (C) Annoyed が正解です。(A) Annoying は誰かをイライラさせる能動側で不適、(B) Annoyance は名詞で接続詞や前置詞なしに置けず、(D) To annoy は不定詞で「いらつかせるために」となり意味が合いません。\n\n和訳: 議長の発言にいらついたので，その男性は会議室を出て行った。"
+ },
+ {
+  "id": 3158,
+  "seq": 7,
+  "th_title": "感情動詞 move（感動させる）の分詞構文",
+  "rule": {
+   "number": 1,
+   "title": "分詞構文 ポイント【1】",
+   "category": "分詞構文"
+  },
+  "type": "choice",
+  "q": "The audience gave the young singer a standing ovation. Deeply -------, she expressed her thanks.",
+  "c": [
+   "move",
+   "moved",
+   "moving",
+   "to move"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【1】感情動詞 move（感動させる）の分詞構文\n主節の主語 she を意味上の主語 s' として復元します。move は「（人）を感動させる」という感情他動詞で、彼女はスタンディングオベーションを受けて深く「感動させられた（受動）」側なので、過去分詞の (B) moved が正解です。(C) moving だと彼女が人を感動させる能動側になり文脈に合わず、(A) move は原形、(D) to move は不定詞で分詞構文を作れません。\n\n和訳: 聴衆はその若い歌手にスタンディングオベーションをおくった。すごく感動して，彼女は感謝の気持ちを表した。"
+ },
+ {
+  "id": 3159,
+  "seq": 8,
+  "th_title": "分詞構文の否定形は <Not -ing>",
+  "rule": {
+   "number": 1,
+   "title": "分詞構文 ポイント【1】",
+   "category": "分詞構文"
+  },
+  "type": "choice",
+  "q": "------- how to write a paper, John sought advice from his teacher.",
+  "c": [
+   "Be not knowing",
+   "Not knowing",
+   "Not known",
+   "Unknown"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【1】分詞構文の否定形は <Not -ing>\n分詞構文の否定形では、not を分詞（-ing / p.p.）の直前に置いて <Not -ing> の形にします。また主節の主語 John がレポートの書き方を「知らない（能動）」ため現在分詞を用い、(B) Not knowing が正解です。(A) Be not knowing は進行形や命令文のようになり文法誤り、(C) Not known は受動「知られていない」で後ろの目的語 how to write a paper と繋がらず、(D) Unknown は形容詞で目的語をとれません。\n\n和訳: レポートの書き方がわからなかったので，ジョンは先生にアドバイスを求めた。"
+ },
+ {
+  "id": 3160,
+  "seq": 9,
+  "th_title": "There is 〜 の分詞構文は <There being 〜>",
+  "rule": {
+   "number": 1,
+   "title": "分詞構文 ポイント【1】",
+   "category": "分詞構文"
+  },
+  "type": "choice",
+  "q": "------- no objection, they accepted that international student.",
+  "c": [
+   "It being",
+   "To be",
+   "There being",
+   "Been"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【1】There is 〜 の分詞構文は <There being 〜>\n元は <Because there was no objection, they accepted that international student.> です。There is 〜 構文を分詞構文にする場合、見かけ上の主語である There を主節の主語 they とは異なる意味上の主語として残し、<There being 〜> とするのがルールです。したがって (C) There being が正解です。(A) It being は There を It にすり替えており誤り、(B) To be は不定詞、(D) Been は過去分詞で There も欠けており構文が成立しません。\n\n和訳: 反対意見がなかったので，彼らはその留学生を受け入れた。"
+ },
+ {
+  "id": 3161,
+  "seq": 10,
+  "th_title": "受動＋同時制の分詞構文 <Used>（完了分詞との区別）",
+  "rule": {
+   "number": 1,
+   "title": "分詞構文 ポイント【1】",
+   "category": "分詞構文"
+  },
+  "type": "choice",
+  "q": "------- efficiently, one liter of gasoline will move this car at least 20 kilometer.",
+  "c": [
+   "Having used",
+   "Having been used",
+   "Used",
+   "Using"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【1】受動＋同時制の分詞構文 <Used>（完了分詞との区別）\n主節の主語 one liter of gasoline（1リットルのガソリン）を意味上の主語 s' として補います。ガソリンは効率的に「使われる（受動）」側なので能動の (A) Having used や (D) Using は不可。また「効率的に使えば〜走る」という一般論の条件を表し、主節（will move）より「1つ前の過去」ではないため、単純な受動の分詞構文 (C) Used が正解です。(B) Having been used は主節より前の完了した事態を表してしまうため不適です。\n【補足】原本の表記通り文末は 20 kilometer（単数）のまま収録しています。\n\n和訳: 効率的に使えば，ガソリン1リットルで，この車は少なくとも20キロは走る。"
+ },
+ {
+  "id": 3419,
+  "b": "toplevel",
+  "ch": 11,
+  "ch_title": "分詞構文",
+  "th_title": "原因・理由の分詞構文 <Written in 〜> と <be useful for>",
+  "seq": 11,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように，空欄に入る語句を並べて正しい英文を完成させなさい。\n「凝った英語で書かれているので，この本は初心者には役に立たないだろう。」\n[ ① ② ③ ], this book will not [ ④ ⑤ ⑥ ].（①〜⑥に入る語句を順に並べる）",
+  "tokens": [
+   "beginners",
+   "be",
+   "sophisticated English",
+   "written",
+   "in",
+   "useful for"
+  ],
+  "ans": [
+   "Written",
+   "in",
+   "sophisticated English",
+   "be",
+   "useful for",
+   "beginners"
+  ],
+  "exp": "▶ ポイント【2】原因・理由の分詞構文 <Written in 〜> と <be useful for>\n前半の3つの空欄は「（この本は）凝った英語で書かれているので」という原因・理由を表す分詞構文です。主節の主語 this book は「書かれている（受動）」側なので過去分詞 Written から始め、手段・言語を表す前置詞 in と名詞句 sophisticated English を続けて <Written in sophisticated English> とします。後半の3つの空欄は will not に続けて「初心者にとって役に立つ」を表す <be useful for beginners> を並べます。\n【補足】完成文: Written in sophisticated English, this book will not be useful for beginners.\n\n和訳: 凝った英語で書かれているので，この本は初心者には役に立たないだろう。\n\n正解: Written in sophisticated English be useful for beginners",
+  "rule": {
+   "number": 2,
+   "title": "分詞構文 ポイント【2】",
+   "category": "分詞構文"
+  }
+ },
+ {
+  "id": 3162,
+  "seq": 12,
+  "th_title": "挿入型の分詞構文 <S, p.p., V> と動詞 found（設立する）",
+  "rule": {
+   "number": 2,
+   "title": "分詞構文 ポイント【2】",
+   "category": "分詞構文"
+  },
+  "type": "choice",
+  "q": "The Bank of New York, ------- in 1784, is one of the oldest companies in the United States.",
+  "c": [
+   "to be found",
+   "it was founded",
+   "founding",
+   "founded"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【2】挿入型の分詞構文 <S, p.p., V> と動詞 found（設立する）\n主語 The Bank of New York と動詞 is の間にコンマで挟まれた挿入型の分詞構文（S, -ing/p.p., V）です。ニューヨーク銀行は 1784 年に「設立された（受動）」側なので、found（設立する：found - founded - founded）の過去分詞 (D) founded が正解です。(A) to be found は find（見つける）の受動不定詞で意味も構文も誤り、(B) it was founded は接続詞なしで別の SV を入れており文構造が破綻、(C) founding は能動「何かを設立して」になり不適です。\n【補足】find - found - found（見つける）と found - founded - founded（設立する）の混同に注意しましょう。\n\n和訳: ニューヨーク銀行は，1784年に設立されたが，アメリカで最も古い会社の1つだ。"
+ },
+ {
+  "id": 3163,
+  "seq": 13,
+  "th_title": "文末の分詞構文：付帯状況（〜しながら）",
+  "rule": {
+   "number": 2,
+   "title": "分詞構文 ポイント【2】",
+   "category": "分詞構文"
+  },
+  "type": "choice",
+  "q": "Ken's been sitting by the phone all day ------- for her to call.",
+  "c": [
+   "wait",
+   "waited",
+   "waiting",
+   "have waited"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【2】文末の分詞構文：付帯状況（〜しながら）\n文末で同時進行の付帯状況「〜しながら」を表す分詞構文（ここではコンマが省略されています）です。主語 Ken が彼女からの電話を「待っている（能動）」状態なので、現在分詞 (C) waiting が正解です。(A) wait（原形）や (D) have waited（現在完了形）は接続詞がないため後ろに繋げられず、(B) waited は受動の過去分詞となり「待たれながら」となって意味が通りません。\n\n和訳: ケンは彼女が電話してくるのを待ちながら，一日中電話のそばに座っている。"
+ },
+ {
+  "id": 3420,
+  "b": "toplevel",
+  "ch": 11,
+  "ch_title": "分詞構文",
+  "th_title": "付帯状況の分詞構文 <holding on to 〜>「〜につかまりながら」",
+  "seq": 14,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように，[ ] 内の語句を並べかえて正しい英文を完成させなさい。（※1語不要）\n「ラッシュ時の電車は混んでいるので，つり革につかまりながらずっと立っていなければなりません。」\nThe trains during the rush hour are so crowded that we have to [ ------- ] the straps.",
+  "tokens": [
+   "stand",
+   "on",
+   "keep",
+   "the way",
+   "to",
+   "all",
+   "holding"
+  ],
+  "ans": [
+   "stand",
+   "all",
+   "the way",
+   "holding",
+   "on",
+   "to"
+  ],
+  "exp": "▶ ポイント【2】付帯状況の分詞構文 <holding on to 〜>「〜につかまりながら」\nso crowded that ... の後ろの have to に動詞の原形 stand「立っている」を続け、「ずっと（道のりの間中）」を表す副詞句 <all the way> を置きます。その後ろに「（つり革に）つかまりながら」という付帯状況（〜しながら）を表す分詞構文 <holding on to 〜>（hold on to ...「…にしがみつく／つかまる」）を繋いで完成させます。\n【補足】不要な 1 語は keep です。動詞が stand と重複し、文全体の語句と意味が噛み合いません。\n\n和訳: ラッシュ時の電車は混んでいるので，つり革につかまりながらずっと立っていなければなりません。\n\n正解: stand all the way holding on to",
+  "rule": {
+   "number": 2,
+   "title": "分詞構文 ポイント【2】",
+   "category": "分詞構文"
+  }
+ },
+ {
+  "id": 3421,
+  "b": "toplevel",
+  "ch": 11,
+  "ch_title": "分詞構文",
+  "th_title": "原因・理由を表す分詞構文 <Being so tired ...>",
+  "seq": 15,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように，[ ] 内の語句を並べかえて正しい英文を完成させなさい。\n「昨日は非常に疲れていたので，いつもより早く床につきました。」\n[ ------- ] yesterday.",
+  "tokens": [
+   "to",
+   "earlier",
+   "so",
+   "I",
+   "went",
+   "usual",
+   "bed",
+   "tired",
+   "than",
+   "being"
+  ],
+  "ans": [
+   "Being",
+   "so",
+   "tired",
+   "I",
+   "went",
+   "to",
+   "bed",
+   "earlier",
+   "than",
+   "usual"
+  ],
+  "exp": "▶ ポイント【2】原因・理由を表す分詞構文 <Being so tired ...>\n「非常に疲れていたので」を表す原因・理由の分詞構文を文頭に置きます。元は <Because I was so tired> であり、was を分詞に変えた <Being so tired> から始めます（ここではコンマが省略されています）。続いて主節の「私はいつもより早く床についた」＝ <I went to bed earlier than usual> を並べて後ろの yesterday に繋ぎます。\n【補足】通常の分詞構文では Being は省略されることも多いですが、ここでは語群に being があり <Being so tired> の形をとります。\n\n和訳: 昨日は非常に疲れていたので，いつもより早く床につきました。\n\n正解: Being so tired I went to bed earlier than usual",
+  "rule": {
+   "number": 2,
+   "title": "分詞構文 ポイント【2】",
+   "category": "分詞構文"
+  }
+ },
+ {
+  "id": 3164,
+  "seq": 16,
+  "th_title": "独立分詞構文の慣用表現 <All things considered>",
+  "rule": {
+   "number": 3,
+   "title": "分詞構文 ポイント【3】",
+   "category": "分詞構文"
+  },
+  "type": "choice",
+  "q": "All things -------, Ted did well.",
+  "c": [
+   "consider",
+   "be considering",
+   "considered",
+   "being considering"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【3】独立分詞構文の慣用表現 <All things considered>\n意味上の主語 All things（すべてのこと）を残した分詞構文の慣用表現 <All things considered>（＝ Considering all things「すべてを考慮すると」）です。すべての事情は「考慮される（受動）」側なので、過去分詞 (C) considered が正解です（All things being considered の being が省略された形）。(A) consider（原形）、(B) be considering、(D) being considering（進行形＋能動）はいずれも受動の関係にも成句にもなりません。\n\n和訳: すべてを考慮すると，テッドはよくやったよ。"
+ },
+ {
+  "id": 3422,
+  "b": "toplevel",
+  "ch": 11,
+  "ch_title": "分詞構文",
+  "th_title": "慣用表現 <Judging from 〜>「〜から判断すると」",
+  "seq": 17,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように，[ ] 内の語句を並べかえて正しい英文を完成させなさい。\n「空模様から判断すれば，午後は雨になるでしょう。」\n[ ------- ] sky, it will rain in the afternoon.",
+  "tokens": [
+   "of",
+   "judging",
+   "the",
+   "from",
+   "the",
+   "look"
+  ],
+  "ans": [
+   "Judging",
+   "from",
+   "the",
+   "look",
+   "of",
+   "the"
+  ],
+  "exp": "▶ ポイント【3】慣用表現 <Judging from 〜>「〜から判断すると」\n「〜から判断すると」を表す分詞構文の超頻出慣用表現 <Judging from 〜>（一般の人が判断するため意味上の主語 we などが省略された形）を文頭に置きます。続けて「空模様（空の様子）」を表す名詞句 <the look of the sky> を繋ぐため、Judging from the look of the の語順に並べます。\n【補足】慣用表現 Judging from 〜 は「〜から判断すると」という意味で決まって現在分詞 Judging を使います（× Judged from）。\n\n和訳: 空模様から判断すれば，午後は雨になるでしょう。\n\n正解: Judging from the look of the",
+  "rule": {
+   "number": 3,
+   "title": "分詞構文 ポイント【3】",
+   "category": "分詞構文"
+  }
+ },
+ {
+  "id": 3423,
+  "b": "toplevel",
+  "ch": 11,
+  "ch_title": "分詞構文",
+  "th_title": "前置詞として使える分詞 <including 〜>「〜を含めて」",
+  "seq": 18,
+  "v": [],
+  "type": "choice",
+  "q": "They stole everything in my purse, ------- my credit cards.",
+  "c": [
+   "to be included",
+   "included",
+   "including",
+   "to be including",
+   "to include"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【3】前置詞として使える分詞 <including 〜>「〜を含めて」\n分詞構文から定着し、「前置詞」として覚えてしまってよい重要表現 <including ＋ 名詞>「〜を含めて」を問う問題です。後ろに目的語 my credit cards が続いているため、現在分詞（前置詞）の (C) including が正解です。(B) included は過去分詞で <my credit cards included> のように名詞の後ろに置くとき（独立分詞構文）に使い、名詞の前には置けません。(A)(D)(E) の不定詞は前置詞的な「〜を含めて」の働きをしません。\n【補足】同じ「〜を含めて」でも、前置詞位置は <including A>、後置位置は <A included> となる違いを押さえましょう。\n\n和訳: 彼らはクレジットカードも含め，私の財布にあったもの全てを盗んだ。",
+  "rule": {
+   "number": 3,
+   "title": "分詞構文 ポイント【3】",
+   "category": "分詞構文"
+  }
+ },
+ {
+  "id": 3165,
+  "seq": 19,
+  "th_title": "慣用表現 <Given 〜>「〜を考慮すると」",
+  "rule": {
+   "number": 3,
+   "title": "分詞構文 ポイント【3】",
+   "category": "分詞構文"
+  },
+  "type": "choice",
+  "q": "------- his fear of heights, I was surprised to hear that he had taken up sky-diving.",
+  "c": [
+   "Given",
+   "Known",
+   "Remembered",
+   "Reminded"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【3】慣用表現 <Given 〜>「〜を考慮すると」\n「〜を考慮すると／〜を前提とすれば（＝ Considering 〜 / Taking 〜 into consideration）」を表す分詞構文の慣用表現 <Given ＋ 名詞> です。「彼が高所恐怖症であることを考慮すると、スカイダイビングを始めたと聞いて驚いた」と文意がぴったり合う (A) Given が正解です。(B) Known、(C) Remembered、(D) Reminded はいずれも分詞構文から前置詞化した「〜を考慮すると」という慣用用法を持ちません。\n\n和訳: 彼が高所恐怖症だということを考えると，彼がスカイダイビングを始めたと聞いて驚いた。"
+ }
+]

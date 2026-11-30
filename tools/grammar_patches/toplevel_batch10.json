@@ -1,0 +1,251 @@
+[
+ {
+  "id": 3412,
+  "b": "toplevel",
+  "ch": 10,
+  "ch_title": "分詞",
+  "th_title": "名詞の働きをする -ing（動名詞）の判別",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "見出しの英文と下線部の文法的用法が最も近いものを 1 つ選びなさい。\nMy mother's only hobby is <u>knitting</u>.",
+  "c": [
+   "He is being kind to me.",
+   "My friends enjoy skiing.",
+   "Something surprising may happen to me.",
+   "I found her skipping around in the garden."
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【0】名詞の働きをする -ing（動名詞）の判別\n見出し文の knitting は is の補語（C）として「〜すること（編み物）」を表す【動名詞】（名詞の働き）です。各選択肢の -ing（being / skiing / surprising / skipping）のうち、enjoy の目的語（O）として「〜すること（スキー）」を表す【動名詞】である (B) skiing が同じ用法で正解です。(A) being は be＋being で進行形を作る【現在分詞（分詞の形容詞的用法）】（「今だけは親切にしてくれる」）、(C) surprising は Something を後ろから修飾する【現在分詞（分詞の形容詞的用法）】、(D) skipping は find O C の補語 C となる【現在分詞（分詞の形容詞的用法）】です。\n【補足】各選択肢の訳: (A) 彼は今だけは私に親切にしてくれる。 / (B) 私の友達はスキーを楽しむ。 / (C) 何か驚くようなことが私のもとに起こるかもしれない。 / (D) 彼女が庭でスキップしているのを見た。\n\n和訳: 母の唯一の趣味は編み物です。（正解文: 私の友達はスキーを楽しむ。）",
+  "rule": {
+   "number": 0,
+   "title": "分詞 ポイント【0】",
+   "category": "分詞"
+  }
+ },
+ {
+  "id": 3413,
+  "b": "toplevel",
+  "ch": 10,
+  "ch_title": "分詞",
+  "th_title": "名詞を修飾する過去分詞（分詞の形容詞的用法）の判別",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "見出しの英文と下線部の文法的用法が最も近いものを 1 つ選びなさい。\nAny coin <u>found</u> on this site must be handed to the police.",
+  "c": [
+   "Papers were brought to us to sign.",
+   "One of the questions debated in Parliament yesterday was to do with unemployment.",
+   "I've known Joe for years.",
+   "Completely defeated in this fight, he remained a popular boxer."
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【0】名詞を修飾する過去分詞（分詞の形容詞的用法）の判別\n見出し文の found（〜で見つかった）は直前の名詞 coin を後ろから修飾する【分詞の形容詞的用法（過去分詞）】です。各選択肢の過去分詞（brought / debated / known / defeated）のうち、直前の名詞 the questions を後ろから修飾する【分詞の形容詞的用法】である (B) debated が同じ用法で正解です。(A) brought は <be + p.p.> で受動態の一部、(C) known は <have + p.p.> で現在完了形の一部、(D) defeated は文全体を修飾して副詞の働きをする【分詞構文】（「完敗したものの」＝譲歩）です。\n【補足】各選択肢の訳: (A) 署名するように紙が私たちに渡された。 / (B) 昨日，国会で話し合われた議題の1つは失業をどうするかだった。 / (C) ジョーとは何年も前からの知り合いです。 / (D) この試合では完敗したものの，彼のボクサーとしての人気は続いた。\n\n和訳: ここで見つけたお金はどんなものでも，警察に届けなくてはならない。（正解文: 昨日，国会で話し合われた議題の 1 つは失業をどうするかだった。）",
+  "rule": {
+   "number": 0,
+   "title": "分詞 ポイント【0】",
+   "category": "分詞"
+  }
+ },
+ {
+  "id": 3414,
+  "b": "toplevel",
+  "ch": 10,
+  "ch_title": "分詞",
+  "th_title": "副詞の働きをする -ing（分詞構文）の判別",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "見出しの英文と下線部の文法的用法が最も近いものを 1 つ選びなさい。\n“Hello,” said Tom, <u>smiling</u>.",
+  "c": [
+   "The girl, closing her eyes, listened to the music.",
+   "He succeeded in solving the difficult problem.",
+   "I saw many people passing by.",
+   "It is from my pen pal living in England."
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【0】副詞の働きをする -ing（分詞構文）の判別\n見出し文の smiling（微笑みながら）は動詞 said を修飾して副詞の働きをする【分詞構文】（動副詞）です。各選択肢の -ing（closing / solving / passing / living）のうち、同様に動詞 listened を修飾して「目を閉じて（＝閉じながら）」を表す【分詞構文】である (A) closing が同じ用法で正解です。(B) solving は前置詞 in の目的語になる【動名詞】、(C) passing は <see O C> の補語 C になる【分詞の形容詞的用法】、(D) living は直前の名詞 my pen pal を後ろから修飾する【分詞の形容詞的用法】です。\n【補足】各選択肢の訳: (A) 彼女は目を閉じて音楽を聴いた。 / (B) 彼は難しい問題を解くことに成功した。 / (C) 多くの人が通り過ぎるのを見た。 / (D) これはイギリスに住んでいる私の文通相手からです。\n\n和訳: 微笑みながら，「こんにちは」とトムは言った。（正解文: 彼女は目を閉じて音楽を聴いた。）",
+  "rule": {
+   "number": 0,
+   "title": "分詞 ポイント【0】",
+   "category": "分詞"
+  }
+ },
+ {
+  "id": 3415,
+  "b": "toplevel",
+  "ch": 10,
+  "ch_title": "分詞",
+  "th_title": "分詞の形容詞用法 assumed「偽りの・仮の」の同義・反意判定",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "【不適当なものを選択】次の問いに答えなさい。\nHiring a car under an <u>assumed</u> name, he drove to Cherbourg, changed his name again and sailed on the 'Titanic'.\nQ : Which <u>one</u> of the following words does <u>not</u> have the same meaning as “<u>assumed</u>” in the text?",
+  "c": [
+   "pretended",
+   "artificial",
+   "genuine",
+   "false"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【1】分詞の形容詞用法 assumed「偽りの・仮の」の同義・反意判定\n設問は「本文中の assumed と同じ意味を持たない（＝意味が異なる）語を 1 つ選べ」という否定（NOT）の問いです。an assumed name は過去分詞 assumed（装われた・偽りの）が後ろの名詞 name を前から修飾する分詞の形容詞的用法で、「偽名」という意味になります。(A) pretended「見せかけの・偽りの」、(B) artificial「人工の・作り物の」、(D) false「偽の」はいずれも「本物ではない・偽りの」を表すのに対し、(C) genuine は「本物の・真正の」という正反対の意味になるため、(C) genuine が正解です。\n【補足】設問文中の does not have the same meaning（同じ意味を持たない）を見落とさないよう注意しましょう。\n\n和訳: 彼は偽名を使って車を借りてシェルブールまで行き，また名前を変えてタイタニック号に乗船した。",
+  "badge": "不適当選択",
+  "rule": {
+   "number": 1,
+   "title": "分詞 ポイント【1】",
+   "category": "分詞"
+  }
+ },
+ {
+  "id": 3148,
+  "seq": 5,
+  "th_title": "感情他動詞 excite「ワクワクさせる」の -ing / -ed 判別",
+  "rule": {
+   "number": 2,
+   "title": "分詞 ポイント【2】",
+   "category": "分詞"
+  },
+  "type": "choice",
+  "q": "The game was -------, but I was disappointed at the result.",
+  "c": [
+   "exciting",
+   "excited",
+   "boring",
+   "bored"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【2】感情他動詞 excite「ワクワクさせる」の -ing / -ed 判別\n感情他動詞はすべて「（人に）〜という感情を抱かせる」という意味を表します。主語 The game（その試合）は観客にワクワク感を「与える側」なので、現在分詞 -ing を選びます。後半が「しかし（but）結果にはがっかりだった」と逆接で繋がることから、「退屈させる」の (C) boring ではなく「ワクワクさせる」の (A) exciting が正解です。(B) excited と (D) bored は感情を「与えられる（抱く）側」に用いる過去分詞のため、試合を説明する補語には使えません。\n\n和訳: そのゲームには興奮したが，結果にはがっかりだった。"
+ },
+ {
+  "id": 3149,
+  "seq": 6,
+  "th_title": "感情他動詞 frighten「怖がらせる」の -ing / -ed 判別",
+  "rule": {
+   "number": 2,
+   "title": "分詞 ポイント【2】",
+   "category": "分詞"
+  },
+  "type": "choice",
+  "q": "Ted seemed ------- to hear the story.",
+  "c": [
+   "frightened",
+   "frightening",
+   "frighten",
+   "frightens"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【2】感情他動詞 frighten「怖がらせる」の -ing / -ed 判別\nfrighten は「（人を）怖がらせる」という感情他動詞です。主語の Ted はその話を聞いて恐怖の感情を「与えられる（抱く）側」なので、過去分詞の (A) frightened が正解です。「人が S なら -ed、物なら -ing」と機械的に当てはめるのではなく、「感情を与える側（-ing）か与えられる側（-ed）か」で判断します。(B) frightening だと「（周囲を）怖がらせるような人」になり文意に合わず、(C)(D) は動詞の原形・現在形で補語に置けません。\n\n和訳: テッドはその話を聞いて怖がっていたようだった。"
+ },
+ {
+  "id": 3150,
+  "seq": 7,
+  "th_title": "感情他動詞 thrill「ワクワクさせる」の -ing / -ed 判別",
+  "rule": {
+   "number": 2,
+   "title": "分詞 ポイント【2】",
+   "category": "分詞"
+  },
+  "type": "choice",
+  "q": "The children were ------- to see the animation film.",
+  "c": [
+   "talking",
+   "exciting",
+   "enjoyed",
+   "thrilled"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【2】感情他動詞 thrill「ワクワクさせる」の -ing / -ed 判別\nthrill は「ワクワクさせる」という感情他動詞です。主語 The children（子供たち）はアニメ映画を見てワクワクした感情を「与えられる（抱く）側」なので、過去分詞の (D) thrilled が正解です。(B) exciting は感情を「与える側」の現在分詞なので不可、(C) enjoyed は enjoy（〜を楽しむ）が感情他動詞ではない（受動態なら「楽しまれた」になる）ため「人がワクワクした」を表せず誤り、(A) talking は直後の to see や文意に合いません。\n\n和訳: 子供たちはアニメ映画を見てワクワクしていた。"
+ },
+ {
+  "id": 3151,
+  "seq": 8,
+  "th_title": "SVOC の C における感情他動詞 interest の判別",
+  "rule": {
+   "number": 2,
+   "title": "分詞 ポイント【2】",
+   "category": "分詞"
+  },
+  "type": "choice",
+  "q": "I found the movie -------.",
+  "c": [
+   "interest",
+   "interestingly",
+   "interesting",
+   "interested"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【2】SVOC の C における感情他動詞 interest の判別\nfind ＋ O（the movie）＋ C（-------）の第 5 文型で、O と C の意味上の関係（その映画が人に興味を持たせる側かどうか）を捉えます。interest は「興味を持たせる」という感情他動詞であり、映画（the movie）は人に興味を「与える側」なので現在分詞の (C) interesting が正解です。(D) interested は興味を「与えられる（抱く）側」の過去分詞なので不適、(A) interest（動詞原形・名詞）や (B) interestingly（副詞）は第 5 文型の補語 C になれません。\n\n和訳: その映画は面白かった。"
+ },
+ {
+  "id": 3152,
+  "seq": 9,
+  "th_title": "satisfying の代用形容詞 satisfactory「満足のいく」",
+  "rule": {
+   "number": 2,
+   "title": "分詞 ポイント【2】",
+   "category": "分詞"
+  },
+  "type": "choice",
+  "q": "Our school excursion was not very -------.",
+  "c": [
+   "satisfied",
+   "satisfaction",
+   "satisfy",
+   "satisfactory"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【2】satisfying の代用形容詞 satisfactory「満足のいく」\nsatisfy は「満足させる」という感情他動詞で、主語 Our school excursion（修学旅行）は満足感を「与える側」です。本来は現在分詞 satisfying になるところですが、テキスト記載のとおり satisfy には satisfying の代用として使われる形容詞 satisfactory（満足のいく）があり、入試ではこの代用形容詞が狙われるため (D) satisfactory が正解です。(A) satisfied は満足を「抱く側」に使う過去分詞、(B) satisfaction は名詞、(C) satisfy は動詞原形で不適です。\n【補足】同様の「-ing の代用形容詞」として、delightful（delighting の代用）、pleasant（pleasing の代用）、impressive（impressing の代用）、scary（scaring の代用）、terrible（terrifying の代用）、horrible（horrifying の代用）もセットで覚えましょう。\n\n和訳: 遠足はあまり満足のいくものではなかった。"
+ },
+ {
+  "id": 3416,
+  "b": "toplevel",
+  "ch": 10,
+  "ch_title": "分詞",
+  "th_title": "付帯状況の <with O C>（C が形容詞 available）",
+  "seq": 10,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内の語句を並べかえて正しい英文を完成させなさい。\n「利用可能な無線技術は選択の幅がありすぎて，どれが一番高品質なのか決めかねる。」\n[ ------- ] available, it is difficult to determine which offers the best quality.",
+  "tokens": [
+   "wireless technology",
+   "choices",
+   "with",
+   "many",
+   "so",
+   "of"
+  ],
+  "ans": [
+   "With",
+   "so",
+   "many",
+   "choices",
+   "of",
+   "wireless technology"
+  ],
+  "exp": "▶ ポイント【3】付帯状況の <with O C>（C が形容詞 available）\n「O が C のままで／C なので」を表す付帯状況の <with O C> 構文です。前置詞 With の後ろに目的語 O となる <so many choices of wireless technology>（非常に多くの無線技術の選択肢）を置き、直後の形容詞 available（利用可能な）を補語 C として繋ぐことで「利用可能な無線技術の選択肢がとても多いので」という意味を作ります。\n【補足】付帯状況の <with O C> は、C の位置に形容詞（available など）・前置詞句・副詞・現在分詞・過去分詞の 5 パターンをとることができます。\n\n和訳: 利用可能な無線技術は選択の幅がありすぎて，どれが一番高品質なのか決めかねる。\n\n正解: With so many choices of wireless technology",
+  "rule": {
+   "number": 3,
+   "title": "分詞 ポイント【3】",
+   "category": "分詞"
+  }
+ },
+ {
+  "id": 3417,
+  "b": "toplevel",
+  "ch": 10,
+  "ch_title": "分詞",
+  "th_title": "付帯状況の <with O C>（C が副詞 on）",
+  "seq": 11,
+  "v": [],
+  "type": "input",
+  "q": "与えられた語句を用いて，7 語の英文にしなさい。\n「彼はヒーターをつけたまま外出した。」\n[ out / heater / on ]",
+  "ans": "He went out with the heater on.",
+  "exp": "▶ ポイント【3】付帯状況の <with O C>（C が副詞 on）\n「彼は外出した」を He went out とし、「ヒーターをつけたまま（の状態で）」を付帯状況の <with O C> で表します。O に the heater を置き、「スイッチが入った状態で・作動中で」を表す副詞 on を補語 C に置くことで <with the heater on> となり、指定の 7 語にぴったり収まります。\n\n和訳: 彼はヒーターをつけたまま外出した。\n\n正解: He went out with the heater on.",
+  "prompt": "7語の英文を入力",
+  "rule": {
+   "number": 3,
+   "title": "分詞 ポイント【3】",
+   "category": "分詞"
+  }
+ }
+]
