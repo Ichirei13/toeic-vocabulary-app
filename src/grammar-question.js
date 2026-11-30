@@ -183,7 +183,7 @@
   }
 
   function compareGrammarBookOrder(a, b, bookOrderList) {
-    const books = Array.isArray(bookOrderList) ? bookOrderList : ['kin', 'sekai', 'polaris2', 'toplevel'];
+    const books = Array.isArray(bookOrderList) ? bookOrderList : ['kin', 'sekai', 'polaris2', 'polaris3', 'toplevel', 'tokkou'];
     const rankOf = ex => {
       const idx = books.indexOf((ex && ex.b) || 'sekai');
       return idx >= 0 ? idx : 99;

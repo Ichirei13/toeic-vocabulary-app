@@ -50,7 +50,8 @@ test('each grammar book retains its title and opens with its own mascot', async 
   await page.getByRole('tab', { name: '文法', exact: true }).click();
   for (const [id, asset, title] of [
     ['kin', 'course-kin.svg', '金の文法'], ['sekai', 'course-sekaiichi.svg', '世界一わかりやすい英文法'],
-    ['polaris2', 'course-polaris.svg', '英文法ポラリス2'], ['toplevel', 'course-toplevel.svg', '高3 トップレベル英語'],
+    ['polaris2', 'course-polaris.svg', '英文法ポラリス2'], ['polaris3', 'course-polaris.svg', '英文法ポラリス3'],
+    ['toplevel', 'course-toplevel.svg', '高3 トップレベル英語'], ['tokkou', 'course-sekaiichi.svg', '世界一 特別講座'],
   ]) {
     if (id !== 'kin') await page.locator(`[data-home-select-book="${id}"]`).click();
     assert.equal(await page.locator('.home-main-book-title').innerText(), title);
@@ -58,7 +59,7 @@ test('each grammar book retains its title and opens with its own mascot', async 
     assert.equal(await img.count(), 1);
     assert((await img.getAttribute('src')).endsWith(asset));
     await img.evaluate(img => img.decode());
-    assert.equal(await page.locator('.home-other-title img').count(), 4);
+    assert.equal(await page.locator('.home-other-title img').count(), 6);
   }
 });
 

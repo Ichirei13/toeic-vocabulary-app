@@ -80,7 +80,9 @@ function getAutoPomoSubject() {
       kin: '金の文法',
       sekai: '世界一わかりやすい英文法',
       polaris2: '英文法ポラリス2',
+      polaris3: '英文法ポラリス3',
       toplevel: '高3 トップレベル英語',
+      tokkou: '世界一 特別講座',
       all: '文法ドリル',
     };
     return map[state.grammarBook] || '文法ドリル';

@@ -116,3 +116,17 @@ test('compareGrammarBookOrder: seq がある教材(toplevel等)は rule.number �
   const sorted = sample.slice().sort((a, b) => Q.compareGrammarBookOrder(a, b, ['kin', 'sekai', 'polaris2', 'toplevel']));
   assert.deepEqual(sorted.map(x => x.id), [3001, 3004, 3349, 3005]);
 });
+
+test('compareGrammarBookOrder: 本の一覧を渡さないときの既定の順は 金 → 世界一 → ポラリス2 → ポラリス3 → トップレベル → 特別講座', () => {
+  const sample = [
+    { id: 5001, b: 'tokkou', ch: 1, seq: 1 },
+    { id: 3001, b: 'toplevel', ch: 1, seq: 1 },
+    { id: 4001, b: 'polaris3', ch: 1, seq: 1 },
+    { id: 2001, b: 'polaris2', ch: 1, rule: { number: 1 } },
+    { id: 1, b: 'sekai', ch: 1 },
+    { id: 1001, b: 'kin', ch: 1 },
+    { id: 9, b: 'unknown', ch: 1 },
+  ];
+  const sorted = sample.slice().sort((a, b) => Q.compareGrammarBookOrder(a, b));
+  assert.deepEqual(sorted.map(x => x.id), [1001, 1, 2001, 4001, 3001, 5001, 9]);
+});

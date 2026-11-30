@@ -65,7 +65,7 @@ test('本の名前は js/grammar-drill.js の GRAMMAR_BOOKS と一致する', as
   const block = src.slice(src.indexOf('const GRAMMAR_BOOKS = {'), src.indexOf('const GRAMMAR_BOOK_IDS'));
   const names = {};
   for (const m of block.matchAll(/^ {2}(\w+): \{\s*\n\s*name: '([^']+)'/gm)) names[m[1]] = m[2];
-  assert.deepStrictEqual(Object.keys(names).sort(), ['kin', 'polaris2', 'sekai', 'toplevel']);
+  assert.deepStrictEqual(Object.keys(names).sort(), ['kin', 'polaris2', 'polaris3', 'sekai', 'tokkou', 'toplevel']);
   assert.deepStrictEqual(GRAMMAR_BOOK_LABELS, names);
 });
 

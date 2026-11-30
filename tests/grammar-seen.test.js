@@ -694,15 +694,21 @@ test('grammar_chapters_across_books', () => withPage({}, async page => {
   assert.deepStrictEqual(await page.evaluate(() => state.grammarChapter), []);
 }));
 
-test('grammar_chapters_list_all_four_books_when_all_is_selected', () => withPage({}, async page => {
+test('grammar_chapters_list_all_six_books_when_all_is_selected', () => withPage({}, async page => {
   await openGrammar(page);
   await openFilters(page);
   const keys = await page.$$eval('#grammar-chapter-filters [data-gchapter]', els => els.map(e => e.dataset.gchapter));
   const per = book => keys.filter(k => k.startsWith(book + ':')).length;
-  assert.deepStrictEqual([per('kin'), per('sekai'), per('polaris2'), per('toplevel')], [7, 14, 6, 24], keys.join(','));
-  assert.strictEqual(keys.length, 1 + 7 + 14 + 6 + 24);
-  // 本の並びは 金の文法 → 世界一 → ポラリス2 → トップレベル
-  assert(keys.indexOf('kin:1') < keys.indexOf('sekai:1') && keys.indexOf('sekai:1') < keys.indexOf('polaris2:1') && keys.indexOf('polaris2:1') < keys.indexOf('toplevel:1'));
+  assert.deepStrictEqual([per('kin'), per('sekai'), per('polaris2'), per('polaris3'), per('toplevel'), per('tokkou')], [7, 14, 6, 36, 24, 82], keys.join(','));
+  assert.strictEqual(keys.length, 1 + 7 + 14 + 6 + 36 + 24 + 82);
+  // 本の並びは 金の文法 → 世界一 → ポラリス2 → ポラリス3 → トップレベル → 特別講座
+  const first = ['kin', 'sekai', 'polaris2', 'polaris3', 'toplevel', 'tokkou'].map(b => keys.indexOf(b + ':1'));
+  assert(first.every((v, i) => v >= 0 && (i === 0 || first[i - 1] < v)), first.join(','));
+  // 新しい 2 冊は、世界一などの表示に紛れず、本の名前と章の呼び方が付く
+  const t3 = await page.$eval('#grammar-chapter-filters [data-gchapter="polaris3:2"]', e => e.textContent);
+  assert(/ポラリス3/.test(t3) && /Unit 2/.test(t3), t3);
+  const tk = await page.$eval('#grammar-chapter-filters [data-gchapter="tokkou:2"]', e => e.textContent);
+  assert(/世界一 特別講座/.test(tk) && /テーマ 2/.test(tk), tk);
   // チップの文言に本の名前が入る（章の番号は本ごとに重なるため）
   const title = await page.$eval('#grammar-chapter-filters [data-gchapter="toplevel:2"]', e => e.textContent);
   assert(/トップレベル/.test(title) && /Lecture 2/.test(title), title);

@@ -122,7 +122,7 @@ def test_ui_functions_execution_for_all_books():
     const state = {{ grammarBook: 'all', grammarChapter: 'all', grammarWeakData: {{}}, grammarStats: {{}} }};
     {func_code}
 
-    const books = ['sekai', 'kin', 'polaris2', 'toplevel'];
+    const books = ['sekai', 'kin', 'polaris2', 'toplevel', 'polaris3', 'tokkou'];
     const badgeChecks = {{}};
     const chapterCounts = {{}};
 
@@ -165,20 +165,24 @@ def test_ui_functions_execution_for_all_books():
     assert "badge-kin" in out["badgeChecks"]["kin"]
     assert "badge-polaris" in out["badgeChecks"]["polaris2"]
     assert "badge-toplevel" in out["badgeChecks"]["toplevel"]
+    assert "badge-polaris3" in out["badgeChecks"]["polaris3"]
+    assert "badge-tokkou" in out["badgeChecks"]["tokkou"]
 
     # Chapters
     assert out["chapterCounts"]["sekai"] == 15    # all + 14 chapters
     assert out["chapterCounts"]["kin"] == 8        # all + 7 phases
     assert out["chapterCounts"]["polaris2"] == 7   # all + 6 units
     assert out["chapterCounts"]["toplevel"] == 25  # all + 24 lectures
-    # 「すべて」は、4 冊の章を本をまたいで選べるよう並べる: 全問 + 7 + 14 + 6 + 24
-    assert out["allChapterCount"] == 52
+    assert out["chapterCounts"]["polaris3"] == 37  # all + 36 units
+    assert out["chapterCounts"]["tokkou"] == 83    # all + 82 themes
+    # 「すべて」は、6 冊の章を本をまたいで選べるよう並べる: 全問 + 7 + 14 + 6 + 36 + 24 + 82
+    assert out["allChapterCount"] == 170
 
     # Choice labels
     assert out["labels"] == ["A", "B", "C", "D", "E", "F"]
 
     # Sample renderings
-    assert len(out["samplesRendered"]) == 4
+    assert len(out["samplesRendered"]) == 6
     for s in out["samplesRendered"]:
         assert s["badgeLength"] > 10
         assert s["choicesFormatted"] in [3, 4, 5]

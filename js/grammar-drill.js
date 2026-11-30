@@ -22,32 +22,49 @@ function updateGrammarWeakBadge() {
 }
 
 // 文法の教材（本）ごとの違いは、ここに 1 か所で定義する。教材を足すときは、ここに 1 件足し、
-// CSS の .badge-* と home.js のコース一覧（教材の説明）を足す。データ（data/grammar.js）の ex.b が id。
-// 並びは「すべて」の章一覧と苦手リストの本の順になる。ex.b が無い問題は 'sekai'（世界一）として扱う
+// CSS の .badge-*（css/app.css）と .home-book-tile（home.css）、home.js のコース一覧（教材の説明）、
+// index.html の絞り込みのボタン、js/pomodoro.js の教材名を足す（tests/test_book_config.py が足し忘れを検出する）。
+// データ（data/grammar.js）の ex.b が id。並びは「すべて」の章一覧・出題の教材順・苦手リストの本の順になる。
+// ex.b が無い問題は 'sekai'（世界一）として扱う。
+// field: 'toeic'（TOEIC 用）/ 'univ'（大学入試用）。絞り込み画面で本を 2 つに分けて並べるときに使う
+// chapterShort: 章の短い呼び方（ホームの「前回の絞り込み」の要約に使う）
 const GRAMMAR_BOOKS = {
   kin: {
-    name: '金の文法', icon: '👑', badgeClass: 'badge-kin',
-    chapterUnit: '章', chapterPrefix: ch => `第${ch}章`,
+    name: '金の文法', icon: '👑', badgeClass: 'badge-kin', field: 'toeic',
+    chapterUnit: '章', chapterPrefix: ch => `第${ch}章`, chapterShort: ch => `第${ch}章`,
     ruleIcon: '👑', ruleBadgeText: ex => '金のルール ' + ex.rule.number,
     weakRule: { color: '#b45309', bg: 'rgba(234,179,8,0.15)', border: 'rgba(234,179,8,0.4)', text: ex => `👑 金のルール ${ex.rule.number}: ${ex.rule.title}` }
   },
   sekai: {
-    name: '世界一', icon: '📖', badgeClass: 'badge-sekai',
-    chapterUnit: '章', chapterPrefix: ch => `第${ch}章`,
+    name: '世界一', icon: '📖', badgeClass: 'badge-sekai', field: 'toeic',
+    chapterUnit: '章', chapterPrefix: ch => `第${ch}章`, chapterShort: ch => `第${ch}章`,
     ruleIcon: '📌', ruleBadgeText: ex => 'ルール ' + ex.rule.number,
     weakRule: null // 苦手リストでは、色なしでルール名だけを出す
   },
   polaris2: {
-    name: 'ポラリス2', icon: '🧭', badgeClass: 'badge-polaris',
-    chapterUnit: 'Unit', chapterPrefix: ch => `Unit ${ch}`,
+    name: 'ポラリス2', icon: '🧭', badgeClass: 'badge-polaris', field: 'univ',
+    chapterUnit: 'Unit', chapterPrefix: ch => `Unit ${ch}`, chapterShort: ch => `Unit ${ch}`,
     ruleIcon: '🧭', ruleBadgeText: ex => 'Unit ' + ex.ch + ' ポイント',
     weakRule: { color: '#7c3aed', bg: 'rgba(124,58,237,0.12)', border: 'rgba(124,58,237,0.35)', text: ex => `🧭 ${ex.rule.title}` }
   },
+  polaris3: {
+    name: 'ポラリス3', icon: '🧭', badgeClass: 'badge-polaris3', field: 'univ',
+    chapterUnit: 'Unit', chapterPrefix: ch => `Unit ${ch}`, chapterShort: ch => `Unit ${ch}`,
+    ruleIcon: '🧭', ruleBadgeText: ex => 'Unit ' + ex.ch + ' ポイント',
+    weakRule: { color: '#0e7490', bg: 'rgba(8,145,178,0.12)', border: 'rgba(8,145,178,0.35)', text: ex => `🧭 ${ex.rule.title}` }
+  },
   toplevel: {
-    name: 'トップレベル', icon: '🎓', badgeClass: 'badge-toplevel',
-    chapterUnit: 'Lecture', chapterPrefix: ch => `Lecture ${ch}`,
+    name: 'トップレベル', icon: '🎓', badgeClass: 'badge-toplevel', field: 'univ',
+    chapterUnit: 'Lecture', chapterPrefix: ch => `Lecture ${ch}`, chapterShort: ch => `Lec.${ch}`,
     ruleIcon: '🎓', ruleBadgeText: ex => 'Lecture ' + ex.ch + ' ポイント',
     weakRule: { color: '#059669', bg: 'rgba(5,150,105,0.12)', border: 'rgba(5,150,105,0.35)', text: ex => `🎓 ${ex.rule.title}` }
+  },
+  // tokkou は既存の「世界一」（TOEIC 文法）とは別の本。章はテーマで、Section 名は rule.category に入っている
+  tokkou: {
+    name: '世界一 特別講座', icon: '📚', badgeClass: 'badge-tokkou', field: 'univ',
+    chapterUnit: 'テーマ', chapterPrefix: ch => `テーマ ${ch}`, chapterShort: ch => `テーマ${ch}`,
+    ruleIcon: '📚', ruleBadgeText: ex => 'テーマ ' + ex.ch,
+    weakRule: { color: '#be123c', bg: 'rgba(225,29,72,0.10)', border: 'rgba(225,29,72,0.35)', text: ex => `📚 ${ex.rule.title}` }
   }
 };
 const GRAMMAR_BOOK_IDS = Object.keys(GRAMMAR_BOOKS);

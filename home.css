@@ -170,7 +170,9 @@
 .home-book-tile[data-book="kin"] { --book-tile-bg: #f5c95c; }
 .home-book-tile[data-book="sekai"] { --book-tile-bg: #f2a675; }
 .home-book-tile[data-book="polaris2"] { --book-tile-bg: #a3a1f0; }
+.home-book-tile[data-book="polaris3"] { --book-tile-bg: #7fc8d9; }
 .home-book-tile[data-book="toplevel"] { --book-tile-bg: #e59abb; }
+.home-book-tile[data-book="tokkou"] { --book-tile-bg: #e8847c; }
 .home-main-book-top > div { min-width: 0; flex: 1; }
 .home-main-book-title > span, .home-other-title > span { min-width: 0; overflow-wrap: anywhere; }
 .home-other-title { min-width: 0; }

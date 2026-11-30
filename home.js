@@ -495,7 +495,9 @@ const HOME_BOOKS = {
     { id: 'kin', mascot: 'course-kin', title: '金の文法', sub: `全7章・金のルール対応 (${grammarCount('kin')}問)` },
     { id: 'sekai', mascot: 'course-sekaiichi', title: '世界一わかりやすい英文法', sub: `全14章・基礎〜実践 (${grammarCount('sekai')}問)` },
     { id: 'polaris2', mascot: 'course-polaris', title: '英文法ポラリス2', sub: `全6 Unit・応用レベル (${grammarCount('polaris2')}問)` },
+    { id: 'polaris3', mascot: 'course-polaris', title: '英文法ポラリス3', sub: `全36 Unit・発展レベル (${grammarCount('polaris3')}問)` },
     { id: 'toplevel', mascot: 'course-toplevel', title: '高3 トップレベル英語', sub: `全24 Lecture・実戦演習 (${grammarCount('toplevel')}問)` },
+    { id: 'tokkou', mascot: 'course-sekaiichi', title: '世界一 特別講座', sub: `全82 テーマ・17 Section・英文法と語法 (${grammarCount('tokkou')}問)` },
     { id: 'all', mascot: 'neutral', title: 'すべての文法問題', sub: `全${GRAMMAR_BOOK_IDS.length}冊 ${uniqueGrammar().length}問 横断演習` },
   ],
 };
@@ -765,9 +767,8 @@ function getBookPresetSummaryText(kind, bookId) {
       parts.push(`金のルール ${preset.grammarRule}`);
     } else if (Array.isArray(preset.grammarChapter) && preset.grammarChapter.length > 0) {
       const chNums = preset.grammarChapter.map(k => k.split(':')[1]).filter(Boolean);
-      const prefix = bookId === 'polaris2' ? 'Unit ' : (bookId === 'toplevel' ? 'Lec.' : '第');
-      const suffix = (bookId === 'polaris2' || bookId === 'toplevel') ? '' : '章';
-      parts.push(chNums.length <= 3 ? chNums.map(n => `${prefix}${n}${suffix}`).join('・') : `${chNums.length}章選択中`);
+      const short = grammarBook(bookId).chapterShort;
+      parts.push(chNums.length <= 3 ? chNums.map(n => short(n)).join('・') : `${chNums.length}章選択中`);
     } else {
       parts.push('全章');
     }

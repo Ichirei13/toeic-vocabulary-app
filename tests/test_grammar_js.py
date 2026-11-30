@@ -112,7 +112,7 @@ def test_book_count_placeholders_are_empty():
     html = (ROOT / "index.html").read_text(encoding="utf-8")
     block = re.search(r'<div class="segments" id="grammar-book-segments".*?</div>\s*</div>', html, re.DOTALL).group(0)
     spans = re.findall(r'<span class="gbook-count"[^>]*>(.*?)</span>', block)
-    assert len(spans) == 5 and all(x == "" for x in spans), spans
+    assert len(spans) == 7 and all(x == "" for x in spans), spans
 
 
 def test_toplevel_all_lectures_repaired():

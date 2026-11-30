@@ -5,5 +5,7 @@ export const GRAMMAR_BOOK_LABELS = {
   kin: '金の文法',
   sekai: '世界一',
   polaris2: 'ポラリス2',
+  polaris3: 'ポラリス3',
   toplevel: 'トップレベル',
+  tokkou: '世界一 特別講座',
 };

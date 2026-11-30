@@ -1502,6 +1502,15 @@ body {
   background: rgba(5, 150, 105, 0.14);
   color: #059669;
   border: 1px solid rgba(5, 150, 105, 0.35);
+}.badge-polaris3 {
+  background: rgba(8, 145, 178, 0.14);
+  color: #0e7490;
+  border: 1px solid rgba(8, 145, 178, 0.35);
+}
+.badge-tokkou {
+  background: rgba(225, 29, 72, 0.12);
+  color: #be123c;
+  border: 1px solid rgba(225, 29, 72, 0.35);
 }
 .grammar-rule-card {
   margin: 12px 0 14px 0;

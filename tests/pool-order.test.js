@@ -83,7 +83,7 @@ const isAscending = arr => arr.every((v, i) => i === 0 || arr[i - 1] < v);
 // 実装関数を呼ぶのではなく、本の境界・章の単調増加・ポラリス2の番号順・他本のID順を独立に検証する
 const checkBookOrderInvariants = page => page.evaluate(() => {
   const pool = state.grammarPool;
-  const bookOrder = ['kin', 'sekai', 'polaris2', 'toplevel'];
+  const bookOrder = ['kin', 'sekai', 'polaris2', 'polaris3', 'toplevel', 'tokkou'];
   let prevRank = -1;
   let prevCh = -1;
   let prevItem = -1;
@@ -163,6 +163,16 @@ test('grammar_book_order_respects_filters', () => withPage({}, async page => {
   await page.click('#grammar-book-segments .segment[data-gbook="polaris2"]');
   await dismissNudge(page);
   assert.strictEqual(await checkBookOrderInvariants(page), null);
+  // 新しい 2 冊は、ID 順ではなく seq（本の通し番号）で並び、ほかの本が混ざらない
+  for (const [book, n, firstId, lastId] of [['polaris3', 292, 4001, 4999], ['tokkou', 493, 5001, 5999 + 1000]]) {
+    await page.click(`#grammar-book-segments .segment[data-gbook="${book}"]`);
+    await dismissNudge(page);
+    assert.strictEqual(await checkBookOrderInvariants(page), null);
+    const bookIds = await grammarIds(page);
+    assert.strictEqual(bookIds.length, n);
+    assert.strictEqual(bookIds[0], firstId);
+    assert.ok(bookIds.every(id => id >= firstId && id <= lastId)); // 特別講座の ID はテーマごとに 20 枠で 6640 まで
+  }
 }));
 
 test('grammar_back_to_shuffle_removes_setting', () => withPage({}, async page => {
