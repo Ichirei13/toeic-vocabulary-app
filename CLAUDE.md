@@ -9,14 +9,17 @@ TOEIC・英文法・単語の PWA ドリル（TOEIC Drill）。ビルド処理�
 - `src/*.js`: DOM にも localStorage にも触れない純粋ロジック（ブラウザでは `StudyCore.*`、Node では `require`）。単体テストは `tests/unit/`。
 - `vendor/`: d3-force 3.0.0 とその依存（UMD、無改変）。グラフを開いたときだけ読む。配置の力の定義は `src/graph-force.js` で、
   ビルド（`tools/lib/layout.mjs`）とアプリ（`js/graph-view.js`）が共有する。`GRAPH_LAYOUT` を変えると生成物 `data/grammar_graph.js` の座標が変わる
-  （`tests/build_graph.test.js` がコミット済みの座標の再現を確かめる）。実行時の調整は教材軸が `GRAPH_RUNTIME`、文法軸（13 概念の円周配置）は `GRAPH_GRAMMAR` で行う。
+  （`tests/build_graph.test.js` がコミット済みの座標の再現を確かめる）。実行時の調整は教材軸が `GRAPH_RUNTIME`、文法軸（16 概念の円周配置）は `GRAPH_GRAMMAR` で行う。
 - レーダー: ページ `radar`（`#radar-page`）の中身は `js/radar-view.js`（`RadarView`）。グラフ本体（`js/graph-view.js`）・`graph-filter` / `graph-geometry` / `graph-near`・d3・`src/graph-force.js` は読まない
   （開いたときに `home.js` の `RADAR_SCRIPTS` を差し込む。概念の並び順は `src/graph-report.js` の `DEFAULT_CONCEPT_ORDER` で、`GRAMMAR_CONCEPT_ORDER` と同じことを `tests/unit/graph-report.test.js` が確かめる）。
   下から出る詳細シートは `js/graph-sheet.js`（`GraphSheet`）をグラフと共用する。入口はホーム（文法）のカード・復習・グラフの見出し。2026-11-23 まではグラフの 3 つ目のモードだった。
-- `data/`: `words.js` / `grammar.js`（2027 件・出題 2014 問。教材ごとに ID 範囲が分かれる: 1〜、1001〜、2001〜、3001〜、4001〜、5001〜）/ `tips.js` / `grammar_graph.js`。
+- 文法の絞り込み（絞り込みシートの文法の部分）: 条件の判定・選択の足し引きは `src/grammar-filter.js`（`StudyCore.makeMatcher` など。単体テストあり）、画面は `js/grammar-filter-ui.js`。
+  本の定義は `js/grammar-drill.js` の `GRAMMAR_BOOKS`（定義の順が本の順。`field` が TOEIC 用 / 大学入試用、`groupOf` が章の区分）。本を足すときは、足す場所を `tests/test_book_config.py` が検出する。
+- `data/`: `words.js` / `grammar.js`（2027 件・出題 2014 問。教材ごとに ID 範囲が分かれる: 1〜、1001〜、2001〜、3001〜、4001〜、5001〜）/ `tips.js` / `grammar_graph.js` / `grammar_concepts.js`。
 - 本の復習テストの再掲など、別の ID と同じ問題には `dup`（残す方の ID）を付け、通常の出題・章の一覧・件数・進み具合から外す（`js/grammar-drill.js` の `uniqueGrammar`。苦手リストに入っていれば出題する）。
   ID は学習記録のキーなので消さない。印の正しさは `tools/apply_grammar_patches.py` の `validate_duplicates` が検査する。出題の続きの署名（`js/settings.js`）は再掲も含めた `RAW_GRAMMAR.length` のまま。
-- `data/grammar_graph.js` は**生成物**。手で直さない。`tools/build_grammar_graph.mjs` が Obsidian Vault（`/Users/reiji/projects/English_study`）から作る（`VAULT_DIR` か引数で Vault を指定）。
+- `data/grammar_graph.js` と `data/grammar_concepts.js`（問題 ID → 主概念。絞り込みの「文法テーマ」が起動時に同期で引く小さな表）は**生成物**。手で直さない。`tools/build_grammar_graph.mjs` が 2 つを一緒に Obsidian Vault（`/Users/reiji/projects/English_study`）から作る（`VAULT_DIR` か引数で Vault を指定。初回は `cd tools && npm ci` で d3-force を入れる）。
+  本の配置は 6 冊で、TOEIC 用 2 冊を左、大学入試用 4 冊を上から時計回り（`src/graph-force.js` の `anchors` / `bookCorners`）。`tests/unit/grammar-concepts.test.js` が、概念の表とグラフ・問題データの一致を確かめる。
   アプリの問題と Vault のノードの対応は `<Vault>/app_question_map.json`（`tools/vault_sync/app_question_map.py` が作る）が正典で、Vault への書き戻し・1 問分析の統合も `tools/vault_sync/` にある。
   データを直したら対応表 → 書き戻し → Vault の生成器 → グラフの順に作り直す（手順は `docs/grammar-data-repair-remaining.md`）。グラフに再掲（`dup`）は入れない。
 - 試用版「Study Desk」（`next/`）は、機能を現行版へ移植し終えたので 2026-11-23 に削除した（git の履歴には残る）。
@@ -69,6 +72,11 @@ TOEIC・英文法・単語の PWA ドリル（TOEIC Drill）。ビルド処理�
     シートの種類ごとに容器に対する割合で `toeic_sheet_heights_v1` に覚える（`js/settings.js` の `readSheetHeight` / `writeSheetHeight`。計算は `src/sheet-size.js`）。
     学習記録ではないので `saveJSON` に乗せず、`RECORD_KEYS` / `EXTRA_KEYS` / `CROSS_TAB_KEYS` に足さない。グラフの画面は `deps.getSheetHeight` / `setSheetHeight` 経由で、`localStorage` に直接触れない。
     `tests/sheet-resize.test.js`・`tests/graph-view.test.js`・`tests/unit/sheet-size.test.js` で確かめる。
+
+15. **文法の絞り込みの状態は、前の版の保存の形を保つ。** 本は `state.grammarBooks`（配列。空 = すべて）で、保存の `grammarBook` は 0・1 冊のときだけ前の版と同じ `'all'` / 本の id、
+    2 冊以上のときだけ `grammarBooks` も書く。文法テーマ（`grammarConcepts`）・形式（`grammarFormats`）も、選んでいるときだけ書き、出題の続きの署名（`sessionSignature`）にも選んでいるときだけ足す
+    （使っていないあいだは前の版と同じ値で、保存済みの続きを使える。`tests/grammar-filter-ui.test.js` が確かめる）。1 冊だけ選んでいればその本、それ以外は `'all'` を返す `grammarBookKey()` を、ホームの続き・本ごとのプリセット・復習の数え方の枠に使う。
+    保存の形を変えるときは `tests/storage-writes.test.js` のゴールデンが動かないことを確かめる（データを足したときに作り直すのは、出題の中身が変わるため）。
 
 7〜10 と保存まわりの消失・巻き戻りは `tests/data-safety.test.js` で確かめる（経緯: 2026-11-10 の調査。番号 1〜5 のシナリオ）。
 

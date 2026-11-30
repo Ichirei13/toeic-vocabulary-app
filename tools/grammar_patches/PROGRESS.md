@@ -47,4 +47,4 @@
 - 世界一 特別講座（Sub-project 3・ID 5001〜6640、`tokkou_theme01.json`〜`82.json`）: **完了**（全 82 テーマ・493 問）。
   - ID 規則はテーマ番号×20 枠（`5000 + (ch-1)*20 + 位置`）。最大 18 問（テーマ 50）を収容。
   - 調整 5 箇所: `theme05 #5`（4 択和訳化）、`theme12 #5,#6`（4 択化）、`theme45 #1`（紙面どおり `forgottene`）、`theme51 #4`（2 空所組み合わせ 4 択化）、`theme81 #5`（下線部 6 箇所へ絞り込み）。`theme58` 解説内ミニ Q は講義パートのため除外。
-  - `data/grammar.js` 合計: **2027 件**（出題 **2014 問**。うち再掲 `dup` 13 件）。UI（`GRAMMAR_BOOKS`・絞り込み・グラフ再生成）は別作業へ持ち越し。
+  - `data/grammar.js` 合計: **2027 件**（出題 **2014 問**。うち再掲 `dup` 13 件）。UI（`GRAMMAR_BOOKS`・絞り込み・グラフ再生成）は 2026-11-30 の別作業で対応済み（設計: `docs/superpowers/specs/2026-11-30-filter-drawer-six-books-design.md`）。
