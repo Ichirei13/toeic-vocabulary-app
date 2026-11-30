@@ -1299,6 +1299,121 @@
   "ch": 17,
   "seq": 18
  },
+ "3261": {
+  "vault_id": "toplevel_ch18_01",
+  "ch": 18,
+  "seq": 1
+ },
+ "3262": {
+  "vault_id": "toplevel_ch18_02",
+  "ch": 18,
+  "seq": 2
+ },
+ "3263": {
+  "vault_id": "toplevel_ch18_04",
+  "ch": 18,
+  "seq": 4
+ },
+ "3264": {
+  "vault_id": "toplevel_ch18_05",
+  "ch": 18,
+  "seq": 5
+ },
+ "3265": {
+  "vault_id": "toplevel_ch18_06",
+  "ch": 18,
+  "seq": 6
+ },
+ "3266": {
+  "vault_id": "toplevel_ch18_07",
+  "ch": 18,
+  "seq": 7
+ },
+ "3267": {
+  "vault_id": "toplevel_ch18_08",
+  "ch": 18,
+  "seq": 8
+ },
+ "3268": {
+  "vault_id": "toplevel_ch18_10",
+  "ch": 18,
+  "seq": 10
+ },
+ "3269": {
+  "vault_id": "toplevel_ch18_11",
+  "ch": 18,
+  "seq": 11
+ },
+ "3270": {
+  "vault_id": "toplevel_ch18_12",
+  "ch": 18,
+  "seq": 12
+ },
+ "3271": {
+  "vault_id": "toplevel_ch18_13",
+  "ch": 18,
+  "seq": 13
+ },
+ "3272": {
+  "vault_id": "toplevel_ch18_14",
+  "ch": 18,
+  "seq": 14
+ },
+ "3273": {
+  "vault_id": "toplevel_ch18_16",
+  "ch": 18,
+  "seq": 16
+ },
+ "3274": {
+  "vault_id": "toplevel_ch18_17",
+  "ch": 18,
+  "seq": 17
+ },
+ "3275": {
+  "vault_id": "toplevel_ch18_18",
+  "ch": 18,
+  "seq": 18
+ },
+ "3276": {
+  "vault_id": "toplevel_ch18_20",
+  "ch": 18,
+  "seq": 20
+ },
+ "3277": {
+  "vault_id": "toplevel_ch18_21",
+  "ch": 18,
+  "seq": 21
+ },
+ "3278": {
+  "vault_id": "toplevel_ch18_22",
+  "ch": 18,
+  "seq": 22
+ },
+ "3279": {
+  "vault_id": "toplevel_ch18_23",
+  "ch": 18,
+  "seq": 23
+ },
+ "3280": {
+  "vault_id": "toplevel_ch18_25",
+  "ch": 18,
+  "seq": 25
+ },
+ "3281": {
+  "vault_id": "toplevel_ch18_26",
+  "ch": 18,
+  "seq": 26
+ },
+ "3282": {
+  "vault_id": "toplevel_ch18_27",
+  "ch": 18,
+  "seq": 27
+ },
+ "3283": {
+  "vault_id": "toplevel_ch18_30",
+  "ch": 18,
+  "seq": 28
+ },
  "3349": {
   "vault_id": "toplevel_ch01_05",
   "ch": 1,
@@ -1923,5 +2038,30 @@
   "vault_id": null,
   "ch": 17,
   "seq": 5
+ },
+ "3474": {
+  "vault_id": null,
+  "ch": 18,
+  "seq": 3
+ },
+ "3475": {
+  "vault_id": null,
+  "ch": 18,
+  "seq": 9
+ },
+ "3476": {
+  "vault_id": null,
+  "ch": 18,
+  "seq": 15
+ },
+ "3477": {
+  "vault_id": null,
+  "ch": 18,
+  "seq": 19
+ },
+ "3478": {
+  "vault_id": null,
+  "ch": 18,
+  "seq": 24
  }
 }
