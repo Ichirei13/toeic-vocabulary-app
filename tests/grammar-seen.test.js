@@ -99,7 +99,15 @@ test('no_seed_when_corrupt', () => withPage({
 
 test('record_on_answer', () => withPage({}, async page => {
   await openGrammar(page);
-  const id = await page.evaluate(() => state.grammarPool[state.currentGrammarIndex].id);
+  // 出題はシャッフルなので、整序・記述（選択肢ボタンが無い）が先頭に来ることがある。選択式の問題を今の位置に入れ替えて描き直す
+  const id = await page.evaluate(() => {
+    const pool = state.grammarPool;
+    const cur = state.currentGrammarIndex;
+    const j = pool.findIndex((g, i) => i >= cur && StudyCore.questionType(g) === 'choice');
+    [pool[cur], pool[j]] = [pool[j], pool[cur]];
+    renderCurrentGrammar();
+    return pool[cur].id;
+  });
   assert.strictEqual(await page.evaluate(i => state.grammarSeen.has(i), id), false);
   await page.click('#choices-container .choice-btn >> nth=0');
   assert.strictEqual(await page.evaluate(i => state.grammarSeen.has(i), id), true);
