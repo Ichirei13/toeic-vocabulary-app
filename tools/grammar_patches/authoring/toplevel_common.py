@@ -6,7 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 GRAMMAR_JS = ROOT / "data" / "grammar.js"
 PATCH_DIR = ROOT / "tools" / "grammar_patches"
-ID_MAP_PATH = PATCH_DIR / "toplevel_id_map.json"
+ID_MAP_PATH = Path(__file__).resolve().parent / "toplevel_id_map.json"
 DRILL_PATH = Path("/Users/reiji/projects/English_study/toplevel_grammar_drill.json")
 MARK = "ⒶⒷⒸⒹⒺⒻ"
 

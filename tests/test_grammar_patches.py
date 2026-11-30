@@ -122,10 +122,14 @@ def test_toplevel_common_builds_valid_existing_and_new_items(tmp_path, monkeypat
     sys.path.insert(0, str(ROOT / "tools" / "grammar_patches" / "authoring"))
     import toplevel_common as tc
 
+    assert tc.ID_MAP_PATH.resolve().parent != tc.PATCH_DIR.resolve(), "ID map must stay outside patch glob dir"
+    id_map_out = tmp_path / "authoring" / "toplevel_id_map.json"
+    id_map_out.parent.mkdir(parents=True, exist_ok=True)
     monkeypatch.setattr(tc, "PATCH_DIR", tmp_path)
-    monkeypatch.setattr(tc, "ID_MAP_PATH", tmp_path / "toplevel_id_map.json")
+    monkeypatch.setattr(tc, "ID_MAP_PATH", id_map_out)
     monkeypatch.setattr(tc, "VAULT2ID", {"toplevel_ch01_01": 3001})
     monkeypatch.setattr(tc, "_NEW", {})
+    monkeypatch.setattr(tc, "_META", {})
     existing = tc.TL_CHOICE(
         "toplevel_ch01_01", ch=1, seq=1, point=1,
         q="Fire fighters always ------- quickly whenever they are called.",
@@ -147,5 +151,11 @@ def test_toplevel_common_builds_valid_existing_and_new_items(tmp_path, monkeypat
     )
     assert new_q["id"] == 3349 and new_q["seq"] == 5
     assert agp.validate_question(new_q) == []
-    tc.write_tl("toplevel_batch01.json", [existing, new_q], [(existing["id"], "toplevel_ch01_01", 1, 1), (new_q["id"], "toplevel_ch01_05", 1, 5)])
+    # id_map_entries 省略時（_META 自動収集）も正しく保存され、PATCH_DIR には配列 JSON だけが出力される
+    tc.write_tl("toplevel_batch01.json", [existing, new_q])
     assert tc.new_id(1, 5) == 3349
+    assert json.loads(id_map_out.read_text(encoding="utf-8")) == {
+        "3001": {"vault_id": "toplevel_ch01_01", "ch": 1, "seq": 1},
+        "3349": {"vault_id": "toplevel_ch01_05", "ch": 1, "seq": 5},
+    }
+    assert agp.load_patches(tmp_path) == [existing, new_q]
