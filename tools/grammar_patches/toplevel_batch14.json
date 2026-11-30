@@ -1,0 +1,693 @@
+[
+ {
+  "id": 3193,
+  "seq": 1,
+  "th_title": "先行詞が無く、後ろが不完全な文 → 関係代名詞 what（名詞節）",
+  "rule": {
+   "number": 1,
+   "title": "関係詞⑵ ポイント【1】",
+   "category": "関係詞⑵"
+  },
+  "type": "choice",
+  "q": "He often ignores ------- he is asked to do by his wife.",
+  "c": [
+   "who",
+   "that",
+   "which",
+   "what"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【1】先行詞が無く、後ろが不完全な文 → 関係代名詞 what（名詞節）\nignores の目的語になる名詞節が必要で、空所の後ろ he is asked to do by his wife は do の目的語が欠けた不完全な文です。先行詞が無く、名詞節を作って後ろが不完全な文になるのは関係代名詞 (D) what です（what he is asked to do「頼まれること」）。(A) who・(B) that・(C) which は先行詞が必要で、ignores の直後には置けません。\n\n和訳: 彼はよく妻に頼まれたことを無視する。"
+ },
+ {
+  "id": 3194,
+  "seq": 2,
+  "th_title": "what (I thought) V — what の後ろに sv を挟む連鎖関係代名詞",
+  "rule": {
+   "number": 1,
+   "title": "関係詞⑵ ポイント【1】",
+   "category": "関係詞⑵"
+  },
+  "type": "choice",
+  "q": "Many people criticized me, but I did what -------.",
+  "c": [
+   "I thought I was right",
+   "I thought it was right",
+   "I thought was right",
+   "I was thought right"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【1】what (I thought) V — what の後ろに sv を挟む連鎖関係代名詞\nwhat の後ろは不完全な文になります。what I thought was right は、I thought を挟んで was right の主語が欠けた形（連鎖関係代名詞）で、「自分が正しいと思ったこと」の意味になるので (C) が正解です。(A) I thought I was right と (B) I thought it was right は完全な文なので what の後ろに置けず、(D) I was thought right は「私が正しいと思われた」で意味も形も合いません。\n【補足】元の形は I thought (that) the thing was right で、the thing が what に変わって前に出ています。\n\n和訳: 私を批判した人は多いけれど，自分が正しいと思ったことを実行した。"
+ },
+ {
+  "id": 3195,
+  "seq": 3,
+  "th_title": "find O C の O が欠けた不完全な文 → 非制限用法の which",
+  "rule": {
+   "number": 1,
+   "title": "関係詞⑵ ポイント【1】",
+   "category": "関係詞⑵"
+  },
+  "type": "choice",
+  "q": "We have arrived at the hotel, ------- we find very comfortable.",
+  "c": [
+   "what",
+   "which",
+   "and",
+   "but"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【1】find O C の O が欠けた不完全な文 → 非制限用法の which\n空所の後ろ we find very comfortable は <find O C>（O が C だと思う）の O が欠けた不完全な文です。先行詞 the hotel を受け、コンマの後に続ける非制限用法の関係代名詞 (B) which が正解です。(A) what は先行詞を含むので名詞の後に置けず、(C) and・(D) but は接続詞なので後ろに完全な文（we find it very comfortable）が必要です。\n\n和訳: 我々はそのホテルに着いたが，そこはすごく快適だ。"
+ },
+ {
+  "id": 3196,
+  "seq": 4,
+  "th_title": "tell 人 物 の「物」にあたる名詞節 → what（後ろは不完全）",
+  "rule": {
+   "number": 1,
+   "title": "関係詞⑵ ポイント【1】",
+   "category": "関係詞⑵"
+  },
+  "type": "choice",
+  "q": "James told his mother ------- he was planning to do.",
+  "c": [
+   "when",
+   "what",
+   "where",
+   "why"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【1】tell 人 物 の「物」にあたる名詞節 → what（後ろは不完全）\n<tell 人 物> の「物」の位置に名詞節が入ります。空所の後ろ he was planning to do は do の目的語が欠けた不完全な文なので、名詞節を作り後ろが不完全になる関係代名詞 (B) what が正解です。(A) when・(C) where・(D) why はいずれも後ろに完全な文が続くときに使います。\n\n和訳: ジェームズは母に計画していることを話した。"
+ },
+ {
+  "id": 3197,
+  "seq": 5,
+  "th_title": "leave O undone の O が後ろに回った形 — O は what 節",
+  "rule": {
+   "number": 1,
+   "title": "関係詞⑵ ポイント【1】",
+   "category": "関係詞⑵"
+  },
+  "type": "choice",
+  "q": "He often leaves undone ------- he ought to do.",
+  "c": [
+   "that",
+   "what",
+   "where",
+   "which"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【1】leave O undone の O が後ろに回った形 — O は what 節\n<leave O C>（O を C のままにしておく）の O が長いため、C の undone の後ろに回った形です（leave [what he ought to do] undone）。O になる名詞節で、後ろの he ought to do は do の目的語が欠けた不完全な文なので、関係代名詞 (B) what が正解です。(A) that・(D) which は先行詞が必要、(C) where は後ろが完全な文のときに使います。\n\n和訳: 彼はやるべきことを中途半端にしておくことがよくある。"
+ },
+ {
+  "id": 3198,
+  "seq": 6,
+  "th_title": "文の主語になる名詞節 → What（後ろは know の目的語が欠ける）",
+  "rule": {
+   "number": 1,
+   "title": "関係詞⑵ ポイント【1】",
+   "category": "関係詞⑵"
+  },
+  "type": "choice",
+  "q": "------- students need to know is written in the school handbook.",
+  "c": [
+   "Which",
+   "When",
+   "Whose",
+   "What"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【1】文の主語になる名詞節 → What（後ろは know の目的語が欠ける）\n文全体の動詞は is written で、その前の ( ) students need to know が主語の名詞節です。know の目的語が欠けた不完全な文なので、名詞節を作る関係代名詞 (D) What が正解です（What students need to know「生徒が知る必要のあること」）。(A) Which は疑問詞として「どれを〜か」になり意味が合わず、(B) When は後ろが完全な文のとき、(C) Whose は直後に名詞が必要です。\n\n和訳: 生徒が知る必要のあることは，学校の案内書に書かれている。"
+ },
+ {
+  "id": 3435,
+  "b": "toplevel",
+  "ch": 14,
+  "ch_title": "関係詞⑵",
+  "th_title": "関係代名詞 what と接続詞 that の区別 — 後ろが完全なら that",
+  "seq": 7,
+  "v": [],
+  "type": "choice",
+  "q": "------- he knew the answer was no surprise to me.",
+  "c": [
+   "If",
+   "Since",
+   "That",
+   "What",
+   "When"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【1】関係代名詞 what と接続詞 that の区別 — 後ろが完全なら that\n( ) he knew the answer が文の主語（名詞節）で、動詞は was です。空所の後ろ he knew the answer は know の目的語 the answer もそろった完全な文なので、完全な文をまとめて名詞節にする接続詞 (C) That が正解です（「彼が答えを知っていたこと」）。(D) What は後ろが不完全な文のときに使うので不可。(A) If・(B) Since・(E) When は文頭では副詞節を作るので、主語にはなれません（If は「〜かどうか」の名詞節でも主語には使えません）。\n【補足】関係代名詞 what は「名詞節＋後ろが不完全」、接続詞 that は「名詞節＋後ろが完全」です。\n\n和訳: 彼が答えを知っていることは，私にとって驚くようなことではなかった。",
+  "rule": {
+   "number": 1,
+   "title": "関係詞⑵ ポイント【1】",
+   "category": "関係詞⑵"
+  }
+ },
+ {
+  "id": 3199,
+  "seq": 8,
+  "th_title": "with ease「簡単に」から with which — 前置詞＋関係代名詞の後ろは完全",
+  "rule": {
+   "number": 1,
+   "title": "関係詞⑵ ポイント【1】",
+   "category": "関係詞⑵"
+  },
+  "type": "choice",
+  "q": "Adults often envy the ease ------- children gain fluency in another language.",
+  "c": [
+   "for what",
+   "of which",
+   "with what",
+   "with which"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【1】with ease「簡単に」から with which — 前置詞＋関係代名詞の後ろは完全\n空所の後ろ children gain fluency in another language は完全な文なので「前置詞＋関係代名詞」が入ります。元の文は children gain fluency in another language with ease（簡単に）で、with ease の ease を先行詞にして with which とした (D) が正解です。(B) of which は ease と結びつかず、(A) for what・(C) with what は what が先行詞を含むので名詞 the ease の後に置けません。\n\n和訳: 子供があっさりと外国語を流暢に話せるようになることを大人はよくうらやむ。"
+ },
+ {
+  "id": 3200,
+  "seq": 9,
+  "th_title": "前置詞 of の目的語になる名詞節 → what（do の目的語が欠ける）",
+  "rule": {
+   "number": 1,
+   "title": "関係詞⑵ ポイント【1】",
+   "category": "関係詞⑵"
+  },
+  "type": "choice",
+  "q": "As he was in a hurry, George only gave a brief description of ------- he wanted our team to do in order to improve the product.",
+  "c": [
+   "that",
+   "which",
+   "what",
+   "how"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【1】前置詞 of の目的語になる名詞節 → what（do の目的語が欠ける）\n前置詞 of の後ろには名詞（名詞節）が必要です。空所の後ろ he wanted our team to do ... は <want 人 to do> の do の目的語が欠けた不完全な文なので、名詞節を作る関係代名詞 (C) what が正解です。(A) that は前置詞の後に置けず、(B) which は先行詞が必要、(D) how は後ろが完全な文のときに使います。\n\n和訳: ジョージは急いでいたので，製品を改善するために，私たちのチームにしてほしいことを簡単に説明しただけだった。"
+ },
+ {
+  "id": 3201,
+  "seq": 10,
+  "th_title": "what S used to be「昔の S」（what S is「今の S」）",
+  "rule": {
+   "number": 1,
+   "title": "関係詞⑵ ポイント【1】",
+   "category": "関係詞⑵"
+  },
+  "type": "choice",
+  "q": "She is no longer ------- she used to be.",
+  "c": [
+   "which",
+   "why",
+   "that",
+   "what"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【1】what S used to be「昔の S」（what S is「今の S」）\nwhat を含む慣用表現 <what S used to be>（以前の S）で、補語の欠けた she used to be を what がまとめます。よって (D) what が正解です。同じ形で what S is は「今の S」、what S was は「過去の S」を表します。(A) which・(C) that は先行詞が必要、(B) why は後ろが完全な文のときに使います。\n\n和訳: 彼女はもはや以前の彼女ではない。"
+ },
+ {
+  "id": 3202,
+  "seq": 11,
+  "th_title": "what S is「今の S（の姿）」＋ Without 〜 の仮定法",
+  "rule": {
+   "number": 1,
+   "title": "関係詞⑵ ポイント【1】",
+   "category": "関係詞⑵"
+  },
+  "type": "choice",
+  "q": "Without American influences, Japanese culture would not be ------- it is today.",
+  "c": [
+   "that",
+   "what",
+   "when",
+   "which"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【1】what S is「今の S（の姿）」＋ Without 〜 の仮定法\nit is today は be 動詞の補語が欠けた不完全な文で、<what S is>（今の S）の形にすると what it is today「今日の姿」になるので (B) what が正解です。前半の Without American influences は「アメリカの影響がなかったら」という仮定法の条件で、would not be と呼応しています。(A) that・(D) which は先行詞が必要、(C) when は後ろが完全な文のときに使います。\n\n和訳: もしアメリカの影響がなかったなら，日本の文化は今日の姿とは違っていただろう。"
+ },
+ {
+  "id": 3203,
+  "seq": 12,
+  "th_title": "what S is all about「S は一体どういうことか」",
+  "rule": {
+   "number": 1,
+   "title": "関係詞⑵ ポイント【1】",
+   "category": "関係詞⑵"
+  },
+  "type": "choice",
+  "q": "I keep wondering what this is all -------.\n「これは一体どういうことなのかと，ずっと考えこんでいる。」",
+  "c": [
+   "about",
+   "to",
+   "over",
+   "up"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【1】what S is all about「S は一体どういうことか」\n<what S is all about> は「S は一体どういうことか・何のためのものか」という決まった言い方です。This is about 〜（これは〜に関することだ）の 〜 が what に変わって前に出て、all（すっかり）が強調で加わった形と考えると理解しやすく、(A) about が正解です。(B) to・(C) over・(D) up ではこの意味になりません。\n\n和訳: これは一体どういうことなのかと，ずっと考えこんでいる。"
+ },
+ {
+  "id": 3204,
+  "seq": 13,
+  "th_title": "what is called 〜「いわゆる〜」",
+  "rule": {
+   "number": 1,
+   "title": "関係詞⑵ ポイント【1】",
+   "category": "関係詞⑵"
+  },
+  "type": "choice",
+  "q": "John is ------- is called a man of culture.",
+  "c": [
+   "that",
+   "what",
+   "which",
+   "who"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【1】what is called 〜「いわゆる〜」\n<what is called 〜>（直訳「〜と呼ばれるもの」）は「いわゆる〜」という慣用表現で、what we call 〜 / what you call 〜 とも言います。空所の後ろ is called a man of culture は主語が欠けており、is の補語になる名詞節を作るので (B) what が正解です。(A) that・(C) which・(D) who は先行詞が必要です。\n\n和訳: 彼はいわゆる教養人だ。"
+ },
+ {
+  "id": 3205,
+  "seq": 14,
+  "th_title": "what is more「その上」（追加の慣用表現）",
+  "rule": {
+   "number": 1,
+   "title": "関係詞⑵ ポイント【1】",
+   "category": "関係詞⑵"
+  },
+  "type": "choice",
+  "q": "She is modest, and ------- is more, very beautiful.",
+  "c": [
+   "as",
+   "what",
+   "that",
+   "which"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【1】what is more「その上」（追加の慣用表現）\n<what is more>（直訳「さらに多いこと（は）」）は「その上・さらに」と情報を追加する慣用表現なので (B) what が正解です。and what is more の形でよく使われ、後ろに追加の内容（very beautiful）が続きます。(A) as・(C) that・(D) which ではこの意味になりません。\n【補足】反対の内容を追加するときは what is worse「さらに悪いことに」を使います。\n\n和訳: 彼女は謙虚で，その上，美しい。"
+ },
+ {
+  "id": 3206,
+  "seq": 15,
+  "th_title": "複合関係代名詞 whoever の副詞節「たとえ誰が〜しても」",
+  "rule": {
+   "number": 2,
+   "title": "関係詞⑵ ポイント【2】",
+   "category": "関係詞⑵"
+  },
+  "type": "choice",
+  "q": "------- teaches him, he will never understand this simple rule.",
+  "c": [
+   "Someone",
+   "Anyone",
+   "Whoever",
+   "Who"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【2】複合関係代名詞 whoever の副詞節「たとえ誰が〜しても」\n( ) teaches him の後にコンマを挟んで he will never understand ... という主節が続くので、前半は副詞節です。副詞節を作り、teaches の主語が欠けた不完全な文をまとめられるのは複合関係代名詞 (C) Whoever で、ever が付いたら「譲歩（たとえ誰が彼に教えても）」で訳します。(A) Someone・(B) Anyone は名詞なので 2 つの文をつなげず、(D) Who は疑問詞として名詞節になり、副詞節は作れません。\n\n和訳: たとえ誰が彼に教えても，彼は決してこの単純なルールを理解できない。"
+ },
+ {
+  "id": 3207,
+  "seq": 16,
+  "th_title": "Whatever happens「たとえ何が起きても」（後ろは主語が欠ける）",
+  "rule": {
+   "number": 2,
+   "title": "関係詞⑵ ポイント【2】",
+   "category": "関係詞⑵"
+  },
+  "type": "choice",
+  "q": "------- happens, we still must return home by seven o'clock.",
+  "c": [
+   "Whatever",
+   "However",
+   "No matter",
+   "That"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【2】Whatever happens「たとえ何が起きても」（後ろは主語が欠ける）\n前半は主節の前に置かれた副詞節で、( ) happens は主語が欠けた不完全な文です。副詞節を作り、主語の働きもできる複合関係代名詞 (A) Whatever が正解です（Whatever happens ＝ No matter what happens）。(B) However は複合関係副詞なので後ろは完全な文、(C) No matter は what などの疑問詞を後ろに伴う必要があり、(D) That は副詞節を作れません。\n\n和訳: 何が起きようとも，私たちは 7 時までには家に帰らなくてはならない。"
+ },
+ {
+  "id": 3436,
+  "b": "toplevel",
+  "ch": 14,
+  "ch_title": "関係詞⑵",
+  "th_title": "名詞節を作る whatever「〜するものは何でも」",
+  "seq": 17,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内の語句を並べかえて正しい英文を完成させなさい。\nWhen the box fell, [ ------- ] a loud noise.",
+  "tokens": [
+   "inside",
+   "it",
+   "made",
+   "was",
+   "whatever"
+  ],
+  "ans": [
+   "whatever",
+   "was",
+   "inside",
+   "it",
+   "made"
+  ],
+  "exp": "▶ ポイント【2】名詞節を作る whatever「〜するものは何でも」\n文の動詞は made で、その主語として whatever の名詞節 whatever was inside it「その中にあるものは何でも」を作ります（whatever が was の主語）。whatever の名詞節は anything that 〜 と同じ意味で、ここでは「箱の中身が何であれ」と訳すと自然です。\n\n和訳: その箱が落ちると，箱の中身にかかわらず，大きな音がした。\n\n正解: whatever was inside it made",
+  "rule": {
+   "number": 2,
+   "title": "関係詞⑵ ポイント【2】",
+   "category": "関係詞⑵"
+  }
+ },
+ {
+  "id": 3208,
+  "seq": 18,
+  "th_title": "Whatever it is that 〜「〜するのが一体何であれ」（強調構文＋譲歩）",
+  "rule": {
+   "number": 2,
+   "title": "関係詞⑵ ポイント【2】",
+   "category": "関係詞⑵"
+  },
+  "type": "choice",
+  "q": "------- it is that you've decided to do, I want you to know that I'll support you.",
+  "c": [
+   "What",
+   "Whatever",
+   "Which",
+   "Whenever"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】Whatever it is that 〜「〜するのが一体何であれ」（強調構文＋譲歩）\n前半は主節の前の副詞節で、it is that you've decided to do は強調構文 It is 〜 that ... の 〜 が欠けた形です。欠けた要素（do の目的語）を補い、副詞節で「譲歩」を表す複合関係代名詞 (B) Whatever が正解です（たとえあなたが決めたのが一体何であれ）。(A) What・(C) Which は副詞節を作れず、(D) Whenever は複合関係副詞なので後ろが完全な文でないと使えません。\n\n和訳: たとえあなたが一体どんな決断をしようとも，私はあなたをサポートするということをあなたに知ってほしい。"
+ },
+ {
+  "id": 3209,
+  "seq": 19,
+  "th_title": "No matter what 〜 ＝ Whatever 〜「たとえ何を〜しても」",
+  "rule": {
+   "number": 2,
+   "title": "関係詞⑵ ポイント【2】",
+   "category": "関係詞⑵"
+  },
+  "type": "choice",
+  "q": "No ------- what you say, I will go.",
+  "c": [
+   "way",
+   "matter",
+   "good",
+   "wonder"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】No matter what 〜 ＝ Whatever 〜「たとえ何を〜しても」\n<no matter 疑問詞> は「たとえ〜しても」という譲歩の副詞節を作り、no matter what は whatever と同じ意味になります。よって (B) matter が正解です（No matter what you say ＝ Whatever you say）。(A) way・(C) good・(D) wonder ではこの構文になりません。\n\n和訳: 君が何を言っても僕は行くよ。"
+ },
+ {
+  "id": 3210,
+  "seq": 20,
+  "th_title": "前置詞の後でも、whoever の格は節の中の働きで決まる",
+  "rule": {
+   "number": 2,
+   "title": "関係詞⑵ ポイント【2】",
+   "category": "関係詞⑵"
+  },
+  "type": "choice",
+  "q": "Let me speak to ------- is waiting for me.",
+  "c": [
+   "whomever",
+   "who",
+   "what",
+   "whoever"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【2】前置詞の後でも、whoever の格は節の中の働きで決まる\n前置詞 to の目的語になる名詞節が必要です。to の直後だからと目的格を考えがちですが、複合関係代名詞の格は節の中での働きで決まります。( ) is waiting for me では is の主語が欠けているので主格の (D) whoever（〜する人は誰でも）が正解です。(A) whomever は目的格で不可、(B) who は先行詞が必要（疑問詞なら「誰が〜か」で意味が合わない）、(C) what は人には使いません。\n\n和訳: 私のことを待っている人なら誰でも話をさせてください。"
+ },
+ {
+  "id": 3211,
+  "seq": 21,
+  "th_title": "複合関係副詞 whenever「〜するときはいつでも」（後ろは完全な文）",
+  "rule": {
+   "number": 2,
+   "title": "関係詞⑵ ポイント【2】",
+   "category": "関係詞⑵"
+  },
+  "type": "choice",
+  "q": "------- he comes to our restaurant, he orders the same dish.",
+  "c": [
+   "However",
+   "Wherever",
+   "Whenever",
+   "Whatever"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【2】複合関係副詞 whenever「〜するときはいつでも」（後ろは完全な文）\n空所の後ろ he comes to our restaurant は完全な文なので、複合関係副詞が入ります。主節 he orders the same dish（同じ料理を注文する）と自然につながるのは「いつ〜しても」を表す (C) Whenever です。(A) However は直後に形容詞・副詞が必要、(B) Wherever は「どこで〜しても」で our restaurant と重なり、(D) Whatever は後ろが不完全な文のときに使います。\n\n和訳: 彼はいつ私たちのレストランに来ても，いつも同じ料理を注文する。"
+ },
+ {
+  "id": 3437,
+  "b": "toplevel",
+  "ch": 14,
+  "ch_title": "関係詞⑵",
+  "th_title": "<however 形容詞 S V>「どんなに〜でも」",
+  "seq": 22,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように，[ ]内の語句を並べかえて正しい英文を完成させなさい。\n「どんなに慎重であっても，避けられないミスもある。」\n[ ------- ] making some mistakes.",
+  "tokens": [
+   "we",
+   "we can't avoid",
+   "careful",
+   "are",
+   "however"
+  ],
+  "ans": [
+   "however",
+   "careful",
+   "we",
+   "are",
+   "we can't avoid"
+  ],
+  "exp": "▶ ポイント【2】<however 形容詞 S V>「どんなに〜でも」\n複合関係副詞 however は「どんなに〜でも」の意味のとき、直後に形容詞・副詞を伴って <however 形容詞 S V> の語順になります。However careful we are で譲歩の副詞節を作り、主節 we can't avoid making some mistakes（いくつかのミスを避けられない）を続けます。avoid -ing（〜するのを避ける）の形にも注意。\n【補足】答えの文: However careful we are, we can't avoid making some mistakes.\n\n和訳: どんなに慎重であっても，避けられないミスもある。\n\n正解: however careful we are we can't avoid",
+  "rule": {
+   "number": 2,
+   "title": "関係詞⑵ ポイント【2】",
+   "category": "関係詞⑵"
+  }
+ },
+ {
+  "id": 3212,
+  "seq": 23,
+  "th_title": "No matter how 形容詞 S V ＝ However 形容詞 S V",
+  "rule": {
+   "number": 2,
+   "title": "関係詞⑵ ポイント【2】",
+   "category": "関係詞⑵"
+  },
+  "type": "choice",
+  "q": "------- busy I am in the morning, I make a point of glancing at the newspaper.",
+  "c": [
+   "Although",
+   "Even if",
+   "No matter how",
+   "Whatever"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【2】No matter how 形容詞 S V ＝ However 形容詞 S V\n空所の直後に形容詞 busy、その後に I am が続いています。<形容詞 S V> の前に置いて「どんなに〜でも」を表すのは <no matter how>（＝however）なので (C) No matter how が正解です。(A) Although・(B) Even if は直後に S V が必要で形容詞を前に出せず、(D) Whatever は形容詞を伴えません。\n【補足】make a point of -ing は「必ず〜することにしている」。\n\n和訳: 私は朝，どんなに忙しくても，必ず新聞に目を通すことにしている。"
+ },
+ {
+  "id": 3213,
+  "seq": 24,
+  "th_title": "関係形容詞 what 名詞 S V「〜するすべての名詞」",
+  "rule": {
+   "number": 3,
+   "title": "関係詞⑵ ポイント【3】",
+   "category": "関係詞⑵"
+  },
+  "type": "choice",
+  "q": "I gave him ------- help I could give.",
+  "c": [
+   "how",
+   "whoever",
+   "which",
+   "what"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【3】関係形容詞 what 名詞 S V「〜するすべての名詞」\n直後に名詞 help があり、さらに I could give（give の目的語が欠けた不完全な文）が続きます。<what 名詞 S V> は関係形容詞 what の形で「S が V するすべての名詞」を表すので (D) what が正解です（what help I could give ＝ all the help that I could give「できる限りの援助」）。(A) how は名詞を伴えず、(B) whoever・(C) which ではこの意味になりません。\n\n和訳: 私はできる限りの援助を彼にした。"
+ },
+ {
+  "id": 3438,
+  "b": "toplevel",
+  "ch": 14,
+  "ch_title": "関係詞⑵",
+  "th_title": "what little 名詞 S V「少ないながらもすべての〜」",
+  "seq": 25,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように，[ ]内の語句を並べかえて正しい英文を完成させなさい。\n「彼はなけなしのお金をはたいて新車を買った。」\nHe took [ ------- ] and bought a new car.",
+  "tokens": [
+   "he",
+   "what",
+   "little",
+   "had",
+   "money"
+  ],
+  "ans": [
+   "what",
+   "little",
+   "money",
+   "he",
+   "had"
+  ],
+  "exp": "▶ ポイント【3】what little 名詞 S V「少ないながらもすべての〜」\n関係形容詞 what を使った <what little 名詞 S V> は「少ないながらも S が V するすべての〜」という意味で、what little money he had「彼が持っていたなけなしのお金」になります。what ＋ little ＋ 名詞のカタマリの後に、had の目的語が欠けた he had を続けます。\n【補足】同じ形で what few 名詞 S V は「少ないながらもすべての〜（数えられる名詞）」。\n\n和訳: 彼はなけなしのお金をはたいて新車を買った。\n\n正解: what little money he had",
+  "rule": {
+   "number": 3,
+   "title": "関係詞⑵ ポイント【3】",
+   "category": "関係詞⑵"
+  }
+ },
+ {
+  "id": 3439,
+  "b": "toplevel",
+  "ch": 14,
+  "ch_title": "関係詞⑵",
+  "th_title": "複合関係形容詞 whatever 名詞 S V「S が V するどんな名詞でも」",
+  "seq": 26,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように，[ ]内の語句を並べかえて正しい英文を完成させなさい。\n「あなたの望むどんな援助でも喜んでいたします。」\nI am [ ------- ].",
+  "tokens": [
+   "help",
+   "offer",
+   "to",
+   "you",
+   "you want",
+   "whatever",
+   "willing"
+  ],
+  "ans": [
+   "willing",
+   "to",
+   "offer",
+   "you",
+   "whatever",
+   "help",
+   "you want"
+  ],
+  "exp": "▶ ポイント【3】複合関係形容詞 whatever 名詞 S V「S が V するどんな名詞でも」\nまず be willing to do（喜んで〜する）と <offer 人 物> で I am willing to offer you ... とします。「物」の位置には複合関係形容詞 whatever を使った <whatever 名詞 S V> を置き、whatever help you want「あなたの望むどんな援助でも」とします（want の目的語が欠けた不完全な文）。\n\n和訳: あなたの望むどんな援助でも喜んでいたします。\n\n正解: willing to offer you whatever help you want",
+  "rule": {
+   "number": 3,
+   "title": "関係詞⑵ ポイント【3】",
+   "category": "関係詞⑵"
+  }
+ },
+ {
+  "id": 3214,
+  "seq": 27,
+  "th_title": "前置詞＋複合関係形容詞 for whatever 名詞 S V",
+  "rule": {
+   "number": 3,
+   "title": "関係詞⑵ ポイント【3】",
+   "category": "関係詞⑵"
+  },
+  "type": "choice",
+  "q": "You may use this money ------- purpose you wish.",
+  "c": [
+   "in which",
+   "for whatever",
+   "which",
+   "on"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【3】前置詞＋複合関係形容詞 for whatever 名詞 S V\nuse this money for 〜（〜のためにお金を使う）の for の後に、複合関係形容詞の <whatever 名詞 S V> を置いて for whatever purpose you wish「あなたが望むどんな目的のためにでも」とする (B) が正解です。(A) in which・(C) which は直後に名詞 purpose を置けず、(D) on では purpose you wish がつながりません。\n\n和訳: このお金を，あなたが望むことなら何であれ，それに使ってくれて構わない。"
+ },
+ {
+  "id": 3215,
+  "seq": 28,
+  "th_title": "関係形容詞 which（非制限用法）— by which time「その時間までには」",
+  "rule": {
+   "number": 3,
+   "title": "関係詞⑵ ポイント【3】",
+   "category": "関係詞⑵"
+  },
+  "type": "choice",
+  "q": "Please come at noon, ------- I will be back in my office.",
+  "c": [
+   "by its time",
+   "by the time",
+   "by which time",
+   "during"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【3】関係形容詞 which（非制限用法）— by which time「その時間までには」\n関係形容詞 which は <, which 名詞> の形で必ず非制限用法で使い、前の内容を受けて「その名詞」を表します。by which time で「その時間（正午）までには」となるので (C) が正解です。(B) by the time は接続詞として「〜するまでに」の意味になり、「正午に来てください、私がオフィスに戻るまでに」と意味がずれます。(A) by its time は 2 つの文をつなげず、(D) during は前置詞なので後ろに文を続けられません。\n\n和訳: 正午に来てください。その時間までにはオフィスに戻っています。"
+ },
+ {
+  "id": 3216,
+  "seq": 29,
+  "th_title": "疑似関係代名詞 as — as is often the case with 〜「〜にはよくあることだが」",
+  "rule": {
+   "number": 3,
+   "title": "関係詞⑵ ポイント【3】",
+   "category": "関係詞⑵"
+  },
+  "type": "choice",
+  "q": "------- is often the case with him, he is late for school on rainy days.",
+  "c": [
+   "As",
+   "When",
+   "While",
+   "Since"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【3】疑似関係代名詞 as — as is often the case with 〜「〜にはよくあることだが」\n<as is often the case with 〜> は「〜にはよくあることだが」という決まった表現で、as は後ろの文（主節）の内容を先行詞にする疑似関係代名詞です（is の主語の働きをしているので、後ろは主語が欠けた形）。よって (A) As が正解です。(B) When・(C) While・(D) Since は接続詞なので、後ろに主語のそろった完全な文が必要です。\n\n和訳: 彼にはよくあることだが，雨の日は学校に遅刻する。"
+ },
+ {
+  "id": 3440,
+  "b": "toplevel",
+  "ch": 14,
+  "ch_title": "関係詞⑵",
+  "th_title": "as is often the case with 〜 の前置詞は with",
+  "seq": 30,
+  "v": [],
+  "type": "choice",
+  "q": "As is often the case ------- children, Fred had recovered by the time the doctor arrived.",
+  "c": [
+   "over",
+   "off",
+   "to",
+   "with",
+   "on"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【3】as is often the case with 〜 の前置詞は with\n<as is often the case with 〜>（〜にはよくあることだが）の決まった前置詞を問う問題で、(D) with が正解です。be the case with 〜 は「〜に当てはまる」という意味で、with は「〜に関して」を表します。(A) over・(B) off・(C) to・(E) on はこの表現では使いません。\n\n和訳: 子供にはよくあることなのだが，フレッドは医者が着く前に治ってしまった。",
+  "rule": {
+   "number": 3,
+   "title": "関係詞⑵ ポイント【3】",
+   "category": "関係詞⑵"
+  }
+ },
+ {
+  "id": 3441,
+  "b": "toplevel",
+  "ch": 14,
+  "ch_title": "関係詞⑵",
+  "th_title": "as is often the case の過去形 — as was so often the case after SV",
+  "seq": 31,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように，[ ]内の語句を並べかえて正しい英文を完成させなさい。\n「雪の降りやんだ後ではよくあることだが，あらゆるものが非常に澄みきって見えた。」\nAs was so [ ------- ] falling, everything could be seen very clearly.",
+  "tokens": [
+   "after",
+   "had",
+   "often",
+   "stopped",
+   "the case",
+   "the snow"
+  ],
+  "ans": [
+   "often",
+   "the case",
+   "after",
+   "the snow",
+   "had",
+   "stopped"
+  ],
+  "exp": "▶ ポイント【3】as is often the case の過去形 — as was so often the case after SV\n<as is often the case> を過去にした as was (so) often the case（よくあったことだが）の後に、「雪が降りやんだ後では」を after the snow had stopped falling と続けます。stop -ing（〜するのをやめる）を過去完了にした had stopped falling の形で、so は often を強める副詞です。\n【補足】答えの文: As was so often the case after the snow had stopped falling, everything could be seen very clearly.\n\n和訳: 雪の降りやんだ後ではよくあることだが，あらゆるものが非常に澄みきって見えた。\n\n正解: often the case after the snow had stopped",
+  "rule": {
+   "number": 3,
+   "title": "関係詞⑵ ポイント【3】",
+   "category": "関係詞⑵"
+  }
+ }
+]
