@@ -687,7 +687,7 @@ function renderGrammarWeakList() {
           <button class="del-btn" data-remove-weak="${key}">削除</button>
         </div>
         ${ex.rule ? weakRuleHtml(ex) : ''}
-        <div style="font-size:13px;font-weight:600;color:var(--ink);">${StudyCore.formatGrammarQuestionHtml(ex.q)}</div>
+        <div class="grammar-weak-q">${StudyCore.formatGrammarQuestionHtml(ex.q)}</div>
         <div style="font-size:12px;color:var(--jade);">正解: ${escapeHtml(StudyCore.formatGrammarAnswer(ex))}</div>
         ${dueLabel(entry)}
       </div>

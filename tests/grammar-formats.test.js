@@ -118,6 +118,11 @@ function startServer() {
     // 2. order（語句整序）: スキップが表示される。数字キーとタップで不要語を残して正解できる
     assert.strictEqual(await page.locator('#skip-btn').isVisible(), true, 'order ではスキップ表示');
     assert.strictEqual(await page.locator('.grammar-card .grammar-badge').textContent(), '語句整序');
+    assert.strictEqual(
+      await page.evaluate(() => getComputedStyle(document.querySelector('.grammar-question')).whiteSpace),
+      'pre-line',
+      '演習問題文で改行が維持される'
+    );
     // 未使用バンク: [0:not, 1:early, 2:to, 3:be, 4:extra]
     // キー '2' (early) → 残り [not, to, be, extra] → キー '1' (not) → 残り [to, be, extra] → キー '1' (to) → 残り [be, extra] → キー '1' (be)
     await page.keyboard.press('2');
@@ -185,15 +190,18 @@ function startServer() {
     });
     const weakCheck = await page.evaluate(() => {
       const box = document.getElementById('weak-list-content');
+      const weakQ = box.querySelector('.grammar-weak-q');
       return {
         text: box.textContent,
         anchors: box.querySelectorAll('a').length,
         underlined: box.querySelectorAll('.grammar-underlined').length,
+        weakQWhiteSpace: weakQ ? getComputedStyle(weakQ).whiteSpace : null,
       };
     });
     assert.ok(weakCheck.text.includes('<a tall boy>'), '苦手リストで <a tall boy> が消えずに表示される');
     assert.strictEqual(weakCheck.anchors, 0, '苦手リストで生 <a> タグにならない');
     assert.strictEqual(weakCheck.underlined, 2, '苦手リストでも <u> が下線クラスになる');
+    assert.strictEqual(weakCheck.weakQWhiteSpace, 'pre-line', '苦手リストの問題文で改行が維持される');
     assert.ok(weakCheck.text.includes('(B) How often → How many times'));
     await page.evaluate(() => closeSheet());
 
@@ -201,15 +209,18 @@ function startServer() {
       const lbl = StudyCore.activeLabels(state.labels)[0];
       renderLabelContents(lbl.id);
       const box = document.getElementById('weak-list-content');
+      const labelQ = box.querySelector('.label-item-q');
       return {
         text: box.textContent,
         anchors: box.querySelectorAll('a').length,
         underlined: box.querySelectorAll('.grammar-underlined').length,
+        labelQWhiteSpace: labelQ ? getComputedStyle(labelQ).whiteSpace : null,
       };
     });
     assert.ok(labelCheck.text.includes('<a tall boy>'), 'ラベル一覧でも <a tall boy> が表示される');
     assert.strictEqual(labelCheck.anchors, 0, 'ラベル一覧で生 <a> タグにならない');
     assert.strictEqual(labelCheck.underlined, 2, 'ラベル一覧でも <u> が下線クラスになる');
+    assert.strictEqual(labelCheck.labelQWhiteSpace, 'pre-line', 'ラベル一覧の問題文で改行が維持される');
     assert.ok(labelCheck.text.includes('正解: one'));
     await page.evaluate(() => closeSheet());
 

@@ -1569,6 +1569,7 @@ body {
   color: var(--text-card);
   margin-bottom: 10px;
   word-break: break-word;
+  white-space: pre-line;
 }
 .grammar-exp-container {
   margin-top: 14px;
@@ -2417,6 +2418,13 @@ body {
 .label-item-q {
   font-size: 13px;
   font-weight: 600;
+  white-space: pre-line;
+}
+.grammar-weak-q {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  white-space: pre-line;
 }
 .label-item-answer {
   font-size: 12px;
