@@ -1,0 +1,253 @@
+[
+ {
+  "id": 3496,
+  "b": "toplevel",
+  "ch": 21,
+  "ch_title": "前置詞",
+  "th_title": "for の原義は「方向（〜に向かって）」— be bound for 〜「〜行きだ」",
+  "seq": 1,
+  "v": [],
+  "type": "input",
+  "q": "次の空欄に前置詞を 1 語入れ，日本語で示された意味になるようにしなさい。\nThe ship is bound ------- Japan.\n「その船は日本行きだ。」",
+  "ans": "for",
+  "exp": "▶ ポイント【1】for の原義は「方向（〜に向かって）」— be bound for 〜「〜行きだ」\nfor の原義は「〜に向かって」という方向です。be bound for 〜 で「〜行きだ・〜に向かう途中だ」を表し、The ship is bound for Japan. となります。同じ方向の for は leave for 〜（〜に向けて出発する）・a train for Osaka（大阪行きの電車）などでも使います。\n\n和訳: その船は日本行きだ。\n\n正解: for",
+  "prompt": "前置詞を入力",
+  "rule": {
+   "number": 1,
+   "title": "前置詞 ポイント【1】",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 3497,
+  "b": "toplevel",
+  "ch": 21,
+  "ch_title": "前置詞",
+  "th_title": "from behind 〜「〜のうしろから」（前置詞＋前置詞句）",
+  "seq": 2,
+  "v": [],
+  "type": "input",
+  "q": "与えられた語句を用いて，8語の英文にしなさい。\n「マジシャンはカーテンのうしろから出てきた。」\n[ The magician / out ]",
+  "ans": "The magician came out from behind the curtain.",
+  "exp": "▶ ポイント【1】from behind 〜「〜のうしろから」（前置詞＋前置詞句）\n「出てきた」は came out。「カーテンのうしろから」は、出発点の from の後に「カーテンのうしろ（という場所）」を表す behind the curtain を続けて from behind the curtain とします。前置詞の後に場所を表す前置詞句を置く形です。\n【補足】同じ形に from under the table（テーブルの下から）などがあります。\n\n和訳: マジシャンはカーテンのうしろから出てきた。\n\n正解: The magician came out from behind the curtain.",
+  "prompt": "8語の英文を入力",
+  "rule": {
+   "number": 1,
+   "title": "前置詞 ポイント【1】",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 3498,
+  "b": "toplevel",
+  "ch": 21,
+  "ch_title": "前置詞",
+  "th_title": "of の原義は「分離」— be independent of 〜「〜から自立している」",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "Now that you have found a job, you should be financially ------- of your parents.",
+  "c": [
+   "ashamed",
+   "unaware",
+   "convinced",
+   "impatient",
+   "independent"
+  ],
+  "a": 4,
+  "exp": "▶ ポイント【1】of の原義は「分離」— be independent of 〜「〜から自立している」\nof には「〜から離れて」という分離の意味があり、be independent of 〜 で「〜から独立している・自立している」を表します。仕事が見つかったのだから「親から経済的に自立すべきだ」となる (E) independent が正解です。(A) ashamed of（〜を恥じる）、(B) unaware of（〜に気づかない）、(C) convinced of（〜を確信している）、(D) impatient of（〜に我慢できない）はいずれも of と結びつきますが、意味が合いません。\n【補足】反対の「〜に頼っている」は be dependent on 〜。\n\n和訳: もう手に職をつけたのだから，親から経済的に自立しなくてはいけない。",
+  "rule": {
+   "number": 1,
+   "title": "前置詞 ポイント【1】",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 3312,
+  "seq": 4,
+  "th_title": "on の原義は「接触」→「影響・負担（〜にのしかかる）」— tax on 〜",
+  "rule": {
+   "number": 1,
+   "title": "前置詞 ポイント【1】",
+   "category": "前置詞"
+  },
+  "type": "choice",
+  "q": "Britain raised taxes ------- American colonies.",
+  "c": [
+   "beyond",
+   "by",
+   "above",
+   "on"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【1】on の原義は「接触」→「影響・負担（〜にのしかかる）」— tax on 〜\non の原義は「接触」で、そこから「（負担が）〜にのしかかる」という影響の意味になります。税をかける相手は tax on 〜（〜に課される税）で表すので、raised taxes on American colonies「アメリカの植民地に対して増税した」となる (D) on が正解です。(A) beyond（〜を越えて）、(B) by（〜によって）、(C) above（〜より上に）は意味が合いません。\n\n和訳: イギリスはアメリカの植民地に対し，増税を行った。"
+ },
+ {
+  "id": 3313,
+  "seq": 5,
+  "th_title": "with の原義は「関連・相手」— help 人 with 〜 / compete with 〜",
+  "rule": {
+   "number": 1,
+   "title": "前置詞 ポイント【1】",
+   "category": "前置詞"
+  },
+  "type": "choice",
+  "q": "次の組の英文の空欄にはそれぞれ同一の語が入る。その空欄に入れるべき最も適切な語を 1 つ選びなさい。\nDo you mind helping me ------- this a minute?\nWe're now competing ------- foreign business.",
+  "c": [
+   "from",
+   "on",
+   "to",
+   "with"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【1】with の原義は「関連・相手」— help 人 with 〜 / compete with 〜\nwith には「〜に関して」「〜を相手に」という意味があります。<help 人 with 〜> は「人の〜を手伝う」、<compete with 〜> は「〜と競う」で、どちらも with が入るので (D) が正解です。(A) from・(B) on・(C) to はどちらの文にも当てはまりません。\n\n和訳: ちょっとこれを手伝って頂けませんか？／我々は今，海外の企業と競合している。"
+ },
+ {
+  "id": 3314,
+  "seq": 6,
+  "th_title": "take 人 by surprise「人を驚かせる」",
+  "rule": {
+   "number": 2,
+   "title": "前置詞 ポイント【2】",
+   "category": "前置詞"
+  },
+  "type": "choice",
+  "q": "The announcement of our captain's resignation took us -------.",
+  "c": [
+   "by surprise",
+   "in astonishing",
+   "per alarm",
+   "to startled"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【2】take 人 by surprise「人を驚かせる」\n<take 人 by surprise> は「（不意をついて）人を驚かせる」という熟語です。The announcement ... took us by surprise で「その発表は私たちを驚かせた」となる (A) が正解です。(B) in astonishing・(C) per alarm・(D) to startled はいずれも英語として成り立たない形です。\n\n和訳: 我々は船長の引退の発表にびっくりした。"
+ },
+ {
+  "id": 3499,
+  "b": "toplevel",
+  "ch": 21,
+  "ch_title": "前置詞",
+  "th_title": "「限定」の for「〜のわりには」— for one's age",
+  "seq": 7,
+  "v": [],
+  "type": "input",
+  "q": "与えられた語句を用いて，7語の英文にしなさい。\n「彼は歳のわりにはたいへん若く見える。」\n[ looks / his ]",
+  "ans": "He looks very young for his age.",
+  "exp": "▶ ポイント【2】「限定」の for「〜のわりには」— for one's age\nfor には「〜のわりには・〜としては」という限定（基準）の意味があり、for his age で「彼の年齢のわりには」となります。「若く見える」は <look 形容詞> で looks very young とし、He looks very young for his age. で 7 語です。\n\n和訳: 彼は歳のわりにはたいへん若く見える。\n\n正解: He looks very young for his age.",
+  "prompt": "7語の英文を入力",
+  "rule": {
+   "number": 2,
+   "title": "前置詞 ポイント【2】",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 3500,
+  "b": "toplevel",
+  "ch": 21,
+  "ch_title": "前置詞",
+  "th_title": "「限定」の for「〜の割には」＋ not very「それほど〜ない」",
+  "seq": 8,
+  "v": [],
+  "type": "choice",
+  "q": "下線部を和訳した文として最も適切なものを選びなさい。\nThe great whales are completely streamlined and well suited to water life. Their bones are soft and spongy, making them light in weight and <u>not very strong for their size</u>. But, since the whale's heavy body is supported by water, a strong skeleton is not as important as it is for a land animal.",
+  "c": [
+   "大きさのせいで，それほど強くはない",
+   "大きさの割には，それほど強くはない",
+   "大きさに比べて，とても強い",
+   "大きさに関係なく，まったく強くない"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】「限定」の for「〜の割には」＋ not very「それほど〜ない」\nfor their size の for は「〜の割には」という限定（基準）の for で、「（骨の）大きさの割には」となります。not very strong は「それほど強くない」という部分否定です。よって (B) が正解です。(A) は for を理由（〜のせいで）と取り違え、(C) は not を訳し落とし、(D) は not very を「まったく〜ない」と全否定に読み違えています。\n\n和訳: クジラは完全に流線型の体をしていて，水中の生活によく適応している。クジラの骨はやわらかく，海綿状なので，重量は軽く，大きさの割にはそれほど強くはない。しかし，クジラの重い体は水に支えられているので，強い骨格は陸上動物ほど重要ではないのだ。",
+  "badge": "英文和訳",
+  "rule": {
+   "number": 2,
+   "title": "前置詞 ポイント【2】",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 3315,
+  "seq": 9,
+  "th_title": "所属の学校は「〜の学生」でも at（a student at 〜）",
+  "rule": {
+   "number": 2,
+   "title": "前置詞 ポイント【2】",
+   "category": "前置詞"
+  },
+  "type": "choice",
+  "q": "I'm a student ------- St. Patrick's University.",
+  "c": [
+   "at",
+   "for",
+   "to",
+   "with"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【2】所属の学校は「〜の学生」でも at（a student at 〜）\n日本語では「〜大学の学生」と「の」を使いますが、英語では学生が所属・在籍している「地点」として at を使い、a student at St. Patrick's University とします（of は使わない）。よって (A) at が正解です。(B) for・(C) to・(D) with は所属を表しません。\n\n和訳: 私はセントパトリック大学の学生です。"
+ },
+ {
+  "id": 3501,
+  "b": "toplevel",
+  "ch": 21,
+  "ch_title": "前置詞",
+  "th_title": "所属の大学は at（a psychology major at 〜）",
+  "seq": 10,
+  "v": [],
+  "type": "input",
+  "q": "空所に適当な前置詞を入れなさい。何も補う必要のない場合もあります。\nShe is a psychology major ------- Columbia University and is graduating this spring.",
+  "ans": "at",
+  "exp": "▶ ポイント【2】所属の大学は at（a psychology major at 〜）\n「〜大学で心理学を専攻している学生」は、所属の地点を表す at を使って a psychology major at Columbia University とします。日本語の「〜大学の」につられて of にしないよう注意しましょう。\n\n和訳: 彼女はコロンビア大学で心理学を専攻していて，今春卒業の予定です。\n\n正解: at",
+  "prompt": "前置詞を入力",
+  "rule": {
+   "number": 2,
+   "title": "前置詞 ポイント【2】",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 3502,
+  "b": "toplevel",
+  "ch": 21,
+  "ch_title": "前置詞",
+  "th_title": "<in 時間>「〜かかって・〜で」（所要時間）",
+  "seq": 11,
+  "v": [],
+  "type": "choice",
+  "q": "下線部を和訳した文として最も適切なものを選びなさい。\nSingle letters are read as quickly as possible, and the reaction-time is about four-tenths of a second. <u>Short words, too, are read in four-tenths of a second.</u>\n（letter「文字」）",
+  "c": [
+   "短い単語だけは，0.4 秒より速く読まれる。",
+   "短い単語であっても，0.4 秒で読むのである。",
+   "短い単語も，0.4 秒以内に読まなければならない。",
+   "短い単語でさえ，読むのに 4 秒から 10 秒かかる。"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【3】<in 時間>「〜かかって・〜で」（所要時間）\nin four-tenths of a second の in は、かかる時間を表して「0.4 秒で」という意味です。four-tenths は分数で「10 分の 4」＝ 0.4。too は「〜もまた」で、1 文字と同じように短い単語も 0.4 秒で読まれる、という流れになるので (B) が正解です。(A) は too を「だけ」と読み、(C) は「〜しなければならない」を加え、(D) は four-tenths を読み違えています。\n\n和訳: 一つの文字をできるだけ速く読んでみると，その反応にかかる時間は約 0.4 秒である。短い単語であっても，0.4 秒で読むのである。",
+  "badge": "英文和訳",
+  "rule": {
+   "number": 3,
+   "title": "前置詞 ポイント【3】",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 3316,
+  "seq": 12,
+  "th_title": "<分 to 時>「〜時…分前」",
+  "rule": {
+   "number": 3,
+   "title": "前置詞 ポイント【3】",
+   "category": "前置詞"
+  },
+  "type": "choice",
+  "q": "Susan and Tom said they would be home at ten ------- nine.",
+  "c": [
+   "to",
+   "for",
+   "from",
+   "until"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【3】<分 to 時>「〜時…分前」\n時刻の「〜時…分前」は <分 to 時> で表し、ten to nine で「9 時 10 分前（8 時 50 分）」です。to は「〜に向かって（あと〜分で）」という方向・到達の意味です。よって (A) to が正解です。「〜時…分過ぎ」なら past を使います（ten past nine）。(B) for・(C) from・(D) until はこの意味になりません。\n\n和訳: スーザンとトムは 9 時 10 分前には家にいるだろうと言った。"
+ }
+]
