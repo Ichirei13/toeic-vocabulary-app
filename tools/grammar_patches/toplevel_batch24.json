@@ -1,0 +1,586 @@
+[
+ {
+  "id": 3518,
+  "b": "toplevel",
+  "ch": 24,
+  "ch_title": "文型⑵",
+  "th_title": "<make oneself understood>「自分の考えをわかってもらう」",
+  "seq": 1,
+  "v": [],
+  "type": "input",
+  "q": "与えられた語句を用いて，11語の英文にしなさい。\n「彼は会議で自分の考えをわかってもらうのに苦労した。」\n[ a hard time / himself / at the meeting ]",
+  "ans": "He had a hard time making himself understood at the meeting.",
+  "exp": "▶ ポイント【1】<make oneself understood>「自分の考えをわかってもらう」\n<have a hard time -ing> は「〜するのに苦労する」。「自分の考えをわかってもらう」は使役動詞 make を使った <make oneself understood>（自分を理解される状態にする）で表します。O（himself）と C の関係は「彼が理解される」という受動なので、C は過去分詞 understood です。\n\n和訳: 彼は会議で自分の考えをわかってもらうのに苦労した。\n\n正解: He had a hard time making himself understood at the meeting.",
+  "prompt": "11語の英文を入力",
+  "rule": {
+   "number": 1,
+   "title": "文型⑵ ポイント【1】",
+   "category": "文型⑵"
+  }
+ },
+ {
+  "id": 3336,
+  "seq": 2,
+  "th_title": "使役動詞 <make O 原形>（O と C は「する」関係）",
+  "rule": {
+   "number": 1,
+   "title": "文型⑵ ポイント【1】",
+   "category": "文型⑵"
+  },
+  "type": "choice",
+  "q": "I try to ------- the message.",
+  "c": [
+   "make him to understand, but he never gets",
+   "make him understand, but he never gets",
+   "make him understood, but he never receives",
+   "making him understand, but he never catches"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【1】使役動詞 <make O 原形>（O と C は「する」関係）\n使役動詞 make は <make O C> の形で、O（him）と C の関係が「彼が理解する」という能動なら C は原形にします。make him understand の (B) が正解で、後半の he never gets the message は「彼は決して真意を理解しない」（get the message「真意を理解する」）です。(A) は to が不要、(C) は understood で「彼が理解される」になり、(D) は try to の後なので making は使えません。\n\n和訳: 彼に理解させようとするのだが，彼は決して分かってくれない。"
+ },
+ {
+  "id": 3337,
+  "seq": 3,
+  "th_title": "<make oneself heard>「自分の声を聞いてもらう」（O と C は受動）",
+  "rule": {
+   "number": 1,
+   "title": "文型⑵ ポイント【1】",
+   "category": "文型⑵"
+  },
+  "type": "choice",
+  "q": "I couldn't make myself ------- above the loud noise.",
+  "c": [
+   "hear",
+   "heard",
+   "hearing",
+   "to hear"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【1】<make oneself heard>「自分の声を聞いてもらう」（O と C は受動）\nO の myself と C の関係は「私（の声）が聞かれる」という受動なので、C は過去分詞の (B) heard になります。<make oneself heard> で「自分の声を（相手に）聞いてもらう」、above the loud noise は「大きな騒音に負けずに」です。(A) hear は「私が聞く」という能動になり、(C) hearing・(D) to hear は make の C の形として使えません。\n\n和訳: 周囲の騒音にかき消されて，私の声は聞こえなかった。"
+ },
+ {
+  "id": 3338,
+  "seq": 4,
+  "th_title": "<have O p.p.>「O を〜される（被害）」",
+  "rule": {
+   "number": 1,
+   "title": "文型⑵ ポイント【1】",
+   "category": "文型⑵"
+  },
+  "type": "choice",
+  "q": "We had ------- in the typhoon last night.",
+  "c": [
+   "blown off our roof",
+   "blown our roof off",
+   "our roof to be blown",
+   "our roof blown off"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【1】<have O p.p.>「O を〜される（被害）」\n使役動詞 have は <have O C> の形で、O（our roof）と C が「屋根が吹き飛ばされる」という受動なら C は過去分詞にします。have our roof blown off で「屋根を吹き飛ばされる（被害）」となる (D) が正解です。(A)(B) は had blown で過去完了になり「私たちが屋根を吹き飛ばした」となって意味が通らず、(C) は have の C に to be p.p. を使えません。\n\n和訳: 昨晩の台風で屋根が吹き飛んでしまった。"
+ },
+ {
+  "id": 3339,
+  "seq": 5,
+  "th_title": "使役動詞 <let O 原形>「O に〜させてやる（許可）」",
+  "rule": {
+   "number": 1,
+   "title": "文型⑵ ポイント【1】",
+   "category": "文型⑵"
+  },
+  "type": "choice",
+  "q": "Although her parents had said \"no\" for a long time, they finally ------- her go to Europe alone.",
+  "c": [
+   "allowed",
+   "got",
+   "let",
+   "made"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【1】使役動詞 <let O 原形>「O に〜させてやる（許可）」\n空所の後は her go（O ＋ 原形）なので、C に原形をとる使役動詞が必要です。ずっと反対していた両親が「ついに許した」という許可の意味なので (C) let が正解です。(D) made は「無理やり〜させた（強制）」で意味が合わず、(A) allowed・(B) got は <allow / get O to do> の形で to が必要です。\n\n和訳: 両親はずっとダメだと言っていたのだが，ついに彼女がヨーロッパに一人で行くことを許可した。"
+ },
+ {
+  "id": 3519,
+  "b": "toplevel",
+  "ch": 24,
+  "ch_title": "文型⑵",
+  "th_title": "<let O 原形> と知覚動詞 <see O 原形> の組み合わせ",
+  "seq": 6,
+  "v": [],
+  "type": "input",
+  "q": "与えられた語句を用いて，7語の英文にしなさい。\n「もう一度やって見せて。」\n[ Let / it ]",
+  "ans": "Let me see you do it again.",
+  "exp": "▶ ポイント【1】<let O 原形> と知覚動詞 <see O 原形> の組み合わせ\n「やって見せて」は「私にあなたがそれをするのを見させて」と考え、使役動詞 let で Let me see 〜 とします。さらに知覚動詞 see の <see O 原形>（O が〜するのを見る）で see you do it again と続け、7 語になります。\n\n和訳: もう一度やって見せて。\n\n正解: Let me see you do it again.",
+  "prompt": "7語の英文を入力",
+  "rule": {
+   "number": 1,
+   "title": "文型⑵ ポイント【1】",
+   "category": "文型⑵"
+  }
+ },
+ {
+  "id": 3340,
+  "seq": 7,
+  "th_title": "<find oneself p.p.>「気がつくと〜されている」",
+  "rule": {
+   "number": 1,
+   "title": "文型⑵ ポイント【1】",
+   "category": "文型⑵"
+  },
+  "type": "choice",
+  "q": "Now a success, she soon found herself ------- to parties with the rich and famous.",
+  "c": [
+   "invite",
+   "invited",
+   "inviting",
+   "to invite"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【1】<find oneself p.p.>「気がつくと〜されている」\n<find O C>（O が C だとわかる）で、O の herself と C の関係は「彼女がパーティーに招待される」という受動なので、C は過去分詞の (B) invited です。find oneself 〜 で「気がつくと〜している」という意味になります。(A) invite・(C) inviting・(D) to invite は「彼女が招待する」という能動の意味になります。\n\n和訳: いまやもう成功者なので，彼女は富裕層や有名人と共にパーティーに招待された。"
+ },
+ {
+  "id": 3341,
+  "seq": 8,
+  "th_title": "<find O -ing>「O が〜しているのを見つける」— lie の -ing は lying",
+  "rule": {
+   "number": 1,
+   "title": "文型⑵ ポイント【1】",
+   "category": "文型⑵"
+  },
+  "type": "choice",
+  "q": "I found my cat ------- under the bed in my brother's room.",
+  "c": [
+   "lay",
+   "laying",
+   "lie",
+   "lying"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【1】<find O -ing>「O が〜しているのを見つける」— lie の -ing は lying\n<find O C> で、O の my cat と C の関係は「猫が（ベッドの下に）横たわっている」という能動・進行なので、C は現在分詞にします。自動詞 lie（横たわる）の -ing 形は lying なので (D) が正解です。(B) laying は他動詞 lay（横たえる）の -ing 形で目的語が必要、(A) lay・(C) lie は find の C の形として使えません。\n\n和訳: 私の飼っている猫が，兄の部屋のベッドの下にいるのを見つけた。"
+ },
+ {
+  "id": 3342,
+  "seq": 9,
+  "th_title": "<catch O -ing>「O が〜しているところを見つける」",
+  "rule": {
+   "number": 1,
+   "title": "文型⑵ ポイント【1】",
+   "category": "文型⑵"
+  },
+  "type": "choice",
+  "q": "The teacher caught one of her students ------- out of the classroom.",
+  "c": [
+   "to sneak",
+   "sneaking",
+   "snuck",
+   "sneak"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【1】<catch O -ing>「O が〜しているところを見つける」\ncatch は <catch O -ing>（O が〜しているところを見つける・捕まえる）の形をとり、C に原形や to 不定詞はとりません。「生徒が教室をこっそり抜け出そうとしているところ」なので (B) sneaking が正解です。(A) to sneak・(D) sneak は catch の C の形として使えず、(C) snuck は過去形で C になりません。\n\n和訳: 先生は生徒の一人がこっそり教室を抜け出そうとしているのを見つけた。"
+ },
+ {
+  "id": 3520,
+  "b": "toplevel",
+  "ch": 24,
+  "ch_title": "文型⑵",
+  "th_title": "知覚動詞 <smell O -ing>「O が〜しているにおいがする」",
+  "seq": 10,
+  "v": [],
+  "type": "choice",
+  "q": "次の英文の下線部のうち，文法的に誤っているものを選びなさい。\nDid you turn Ⓐ<u>off</u> the stove Ⓑ<u>in</u> the kitchen? I think I Ⓒ<u>can</u> smell something Ⓓ<u>to burn</u>.",
+  "c": [
+   "off",
+   "in",
+   "can",
+   "to burn"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【1】知覚動詞 <smell O -ing>「O が〜しているにおいがする」\nsmell は知覚動詞で、<smell O -ing>（O が〜しているにおいがする）の形をとり、C に to 不定詞はとりません。「何かが燃えている」という進行中の動作なので、(D) to burn を burning に直します。(A) turn off（消す）、(B) in the kitchen、(C) can smell（においがする）は正しい形です。\n\n和訳: 台所のコンロを消した？ 何か燃えているにおいがする気がするんだけど。",
+  "badge": "誤り箇所選択",
+  "fix": "burning",
+  "rule": {
+   "number": 1,
+   "title": "文型⑵ ポイント【1】",
+   "category": "文型⑵"
+  }
+ },
+ {
+  "id": 3521,
+  "b": "toplevel",
+  "ch": 24,
+  "ch_title": "文型⑵",
+  "th_title": "知覚動詞 <see O 原形>「O が〜するのを見る」",
+  "seq": 11,
+  "v": [],
+  "type": "input",
+  "q": "与えられた語句を用いて，12語の英文にしなさい。\n「私は彼がその箱からなにかつぼのようなものを取りだすのを見た。」\n[ saw / out / something like a pot ]",
+  "ans": [
+   "I saw him take out something like a pot from the box.",
+   "I saw him take something like a pot out of the box."
+  ],
+  "exp": "▶ ポイント【1】知覚動詞 <see O 原形>「O が〜するのを見る」\n知覚動詞 see は <see O 原形>（O が〜するのを見る）の形をとります。「彼が取り出す」は能動なので C は原形 take で、I saw him take out something like a pot from the box. とします（take 〜 out of the box でも 12 語）。\n\n和訳: 私は彼がその箱からなにかつぼのようなものを取りだすのを見た。\n\n正解: I saw him take out something like a pot from the box. / I saw him take something like a pot out of the box.",
+  "prompt": "12語の英文を入力",
+  "rule": {
+   "number": 1,
+   "title": "文型⑵ ポイント【1】",
+   "category": "文型⑵"
+  }
+ },
+ {
+  "id": 3343,
+  "seq": 12,
+  "th_title": "<keep O p.p.>「O を〜された状態にしておく」",
+  "rule": {
+   "number": 2,
+   "title": "文型⑵ ポイント【2】",
+   "category": "文型⑵"
+  },
+  "type": "choice",
+  "q": "You'd better keep the door ------- when you are out.",
+  "c": [
+   "lock",
+   "locked",
+   "locking",
+   "to lock"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】<keep O p.p.>「O を〜された状態にしておく」\nkeep は <keep O C>（O を C のままにしておく）の形をとります。O の the door と C の関係は「ドアが鍵をかけられる」という受動なので、C は過去分詞の (B) locked です。(A) lock・(D) to lock は keep の C の形として使えず、(C) locking は「ドアが鍵をかける」という能動になります。\n\n和訳: 外出するときは，ドアに鍵をしなさい。"
+ },
+ {
+  "id": 3344,
+  "seq": 13,
+  "th_title": "<leave O -ing>「O を〜させっぱなしにする」",
+  "rule": {
+   "number": 2,
+   "title": "文型⑵ ポイント【2】",
+   "category": "文型⑵"
+  },
+  "type": "choice",
+  "q": "You shouldn't leave your car engine ------- when you are parked.",
+  "c": [
+   "run",
+   "running",
+   "to have run",
+   "to run"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】<leave O -ing>「O を〜させっぱなしにする」\nleave は <leave O C>（O を C のまま放っておく）の形をとります。O の your car engine と C の関係は「エンジンが動いている」という能動・進行なので、C は現在分詞の (B) running です（エンジンをかけっぱなしにする）。(A) run・(C) to have run・(D) to run は leave の C の形として使えません。\n\n和訳: 駐車中はエンジンをかけっぱなしにしてはいけません。"
+ },
+ {
+  "id": 3345,
+  "seq": 14,
+  "th_title": "<keep O p.p.> — シートベルトは「締められる」側",
+  "rule": {
+   "number": 2,
+   "title": "文型⑵ ポイント【2】",
+   "category": "文型⑵"
+  },
+  "type": "choice",
+  "q": "Be sure to keep your seat belt ------- until the sign is turned off.",
+  "c": [
+   "fasten",
+   "to fasten",
+   "be fastened",
+   "fastened"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【2】<keep O p.p.> — シートベルトは「締められる」側\n<keep O C> で、O の your seat belt と C の関係は「シートベルトが締められる」という受動なので、C は過去分詞の (D) fastened です。(A) fasten・(B) to fasten・(C) be fastened は keep の C の形として使えません。\n\n和訳: サインが消えるまでシートベルトをお締め下さい。"
+ },
+ {
+  "id": 3522,
+  "b": "toplevel",
+  "ch": 24,
+  "ch_title": "文型⑵",
+  "th_title": "<leave O -ing>「O を〜させたままにしておく」",
+  "seq": 15,
+  "v": [],
+  "type": "input",
+  "q": "与えられた語句を用いて，11語の英文にしなさい。\n「この寒いのに，彼女を外で待たせておいてはいけませんよ。」\n[ should / leave / outside in this cold weather ]",
+  "ans": "You should not leave her waiting outside in this cold weather.",
+  "exp": "▶ ポイント【2】<leave O -ing>「O を〜させたままにしておく」\n「彼女を外で待たせておく」は、<leave O -ing>（O を〜させっぱなしにする）を使って leave her waiting outside とします。O の her と C の関係は「彼女が待っている」という能動なので現在分詞 waiting です。should not を使って 11 語になります（shouldn't にすると 10 語）。\n\n和訳: この寒いのに，彼女を外で待たせておいてはいけませんよ。\n\n正解: You should not leave her waiting outside in this cold weather.",
+  "prompt": "11語の英文を入力",
+  "rule": {
+   "number": 2,
+   "title": "文型⑵ ポイント【2】",
+   "category": "文型⑵"
+  }
+ },
+ {
+  "id": 3523,
+  "b": "toplevel",
+  "ch": 24,
+  "ch_title": "文型⑵",
+  "th_title": "<keep O p.p.> の受動態 — O is kept p.p.",
+  "seq": 16,
+  "v": [],
+  "type": "input",
+  "q": "与えられた語句を用いて，6語の英文にしなさい。\n「このドアはふだんはロックしてあります。」\n[ This door / kept ]",
+  "ans": "This door is usually kept locked.",
+  "exp": "▶ ポイント【2】<keep O p.p.> の受動態 — O is kept p.p.\n能動態は (We) usually keep this door locked.（<keep O p.p.>：ドアを鍵がかかった状態にしておく）です。This door を主語にした受動態にすると、O の後ろにあった C の locked がそのまま残って This door is usually kept locked. となります。頻度の副詞 usually は be 動詞の後に置きます。\n\n和訳: このドアはふだんはロックしてあります。\n\n正解: This door is usually kept locked.",
+  "prompt": "6語の英文を入力",
+  "rule": {
+   "number": 2,
+   "title": "文型⑵ ポイント【2】",
+   "category": "文型⑵"
+  }
+ },
+ {
+  "id": 3524,
+  "b": "toplevel",
+  "ch": 24,
+  "ch_title": "文型⑵",
+  "th_title": "<get 人 to do>「人に〜してもらう」（get は to が必要）",
+  "seq": 17,
+  "v": [],
+  "type": "choice",
+  "q": "次の英文の下線部のうち，文法的に誤っているものを選びなさい。\nWe Ⓐ<u>would like to</u> get a lot of people Ⓑ<u>signed</u> the letter Ⓒ<u>opposing</u> wars Ⓓ<u>in the world</u>.",
+  "c": [
+   "would like to",
+   "signed",
+   "opposing",
+   "in the world"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】<get 人 to do>「人に〜してもらう」（get は to が必要）\nget は使役もどきの動詞で、O と C が「人が〜する」という能動の関係なら <get 人 to do> の形をとります（make・have と違って to が必要）。「多くの人に署名してもらう」なので、(B) signed を to sign に直します。signed にすると「人々が署名される」という受動になり、後ろの the letter ともつながりません。(A) would like to、(C) opposing（〜に反対する。the letter を後ろから修飾）、(D) in the world は正しい形です。\n\n和訳: 世界中の戦争に反対するという声明に，多くの人が署名してくれたらうれしいです。",
+  "badge": "誤り箇所選択",
+  "fix": "to sign",
+  "rule": {
+   "number": 2,
+   "title": "文型⑵ ポイント【2】",
+   "category": "文型⑵"
+  }
+ },
+ {
+  "id": 3348,
+  "seq": 18,
+  "th_title": "<get O p.p.>「O を〜してもらう」",
+  "rule": {
+   "number": 2,
+   "title": "文型⑵ ポイント【2】",
+   "category": "文型⑵"
+  },
+  "type": "choice",
+  "q": "You should get your hair -------.",
+  "c": [
+   "cutting",
+   "to be cut",
+   "cut",
+   "cuts"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【2】<get O p.p.>「O を〜してもらう」\n<get O C> で、O の your hair と C の関係は「髪が切られる」という受動なので、C は過去分詞にします。cut は過去分詞も cut なので (C) が正解です（get your hair cut「髪を切ってもらう」）。(A) cutting は「髪が切る」という能動になり、(B) to be cut・(D) cuts は get の C の形として使えません。\n\n和訳: 髪を切ってもらったほうがいいよ。"
+ },
+ {
+  "id": 3525,
+  "b": "toplevel",
+  "ch": 24,
+  "ch_title": "文型⑵",
+  "th_title": "<cause 人 to do>「（原因が）人に〜させる」（無生物主語）",
+  "seq": 19,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように，[ ]内の語句を並べかえて正しい英文を完成させなさい。\n「手厳しい批評のためにその作家は創作の執筆を断念してしまった。」\n[ ------- ].",
+  "tokens": [
+   "to",
+   "the author",
+   "of fiction",
+   "caused",
+   "give",
+   "bitter criticism",
+   "the writing",
+   "up"
+  ],
+  "ans": [
+   "Bitter criticism",
+   "caused",
+   "the author",
+   "to",
+   "give",
+   "up",
+   "the writing",
+   "of fiction"
+  ],
+  "exp": "▶ ポイント【3】<cause 人 to do>「（原因が）人に〜させる」（無生物主語）\ncause は <cause 人 to do>（人が〜する原因となる）の形をとる「SV 人 to 〜」型の動詞です。原因の Bitter criticism を主語にして、Bitter criticism caused the author to give up the writing of fiction. とします。give up 〜 は「〜をやめる・断念する」。\n\n和訳: 手厳しい批評のためにその作家は創作の執筆を断念してしまった。\n\n正解: Bitter criticism caused the author to give up the writing of fiction",
+  "rule": {
+   "number": 3,
+   "title": "文型⑵ ポイント【3】",
+   "category": "文型⑵"
+  }
+ },
+ {
+  "id": 3346,
+  "seq": 20,
+  "th_title": "<be determined to do>「〜しようと決心している」",
+  "rule": {
+   "number": 3,
+   "title": "文型⑵ ポイント【3】",
+   "category": "文型⑵"
+  },
+  "type": "choice",
+  "q": "Mariko is ------- to become a jazz singer and practices very hard every day.",
+  "c": [
+   "aimed",
+   "decided",
+   "determined",
+   "tried"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【3】<be determined to do>「〜しようと決心している」\ndetermine は <determine 人 to do>（人に〜する決心をさせる）の形をとり、受動態の <be determined to do> で「〜しようと決心している」になります。よって (C) determined が正解です。(B) decided は decide が <decide 人 to do> の形をとらないので be decided to do とは言えず、(A) aimed・(D) tried も be 〜 to do の形では使いません。\n\n和訳: マリコはジャズ歌手になろうと決心していて毎日とても熱心に練習している。"
+ },
+ {
+  "id": 3526,
+  "b": "toplevel",
+  "ch": 24,
+  "ch_title": "文型⑵",
+  "th_title": "<lead 人 to 〜>「（道が）人を〜に導く」（無生物主語）",
+  "seq": 21,
+  "v": [],
+  "type": "choice",
+  "q": "2 つの英文がほぼ同じ意味になるように，空所に入れるのに最も適当な語を選びなさい。\nIf you follow this street, you will get to the station.\n＝ This street will ------- you to the station.",
+  "c": [
+   "allow",
+   "make",
+   "invite",
+   "lead"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【3】<lead 人 to 〜>「（道が）人を〜に導く」（無生物主語）\n無生物主語 This street を使って「この道があなたを駅に導く」＝「この道を行けば駅に着く」と言い換えます。<lead 人 to 場所>（人を〜に導く）の (D) lead が正解です。(A) allow・(B) make・(C) invite は「人を場所に連れて行く」という意味で to 場所 と組み合わせられません。\n\n和訳: この道を行けば駅に着く。",
+  "rule": {
+   "number": 3,
+   "title": "文型⑵ ポイント【3】",
+   "category": "文型⑵"
+  }
+ },
+ {
+  "id": 3527,
+  "b": "toplevel",
+  "ch": 24,
+  "ch_title": "文型⑵",
+  "th_title": "<expect 人 to do> と代不定詞 to（to stay the same の省略）",
+  "seq": 22,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内の語句を並べかえて正しい英文を完成させなさい。\nA: I suppose nothing ever stays the same.\nB: We're [ ------- ].",
+  "tokens": [
+   "expect",
+   "foolish",
+   "to",
+   "if",
+   "it",
+   "we"
+  ],
+  "ans": [
+   "foolish",
+   "if",
+   "we",
+   "expect",
+   "it",
+   "to"
+  ],
+  "exp": "▶ ポイント【3】<expect 人 to do> と代不定詞 to（to stay the same の省略）\nWe're foolish（私たちは愚かだ）に条件の if we expect 〜 を続けます。expect は <expect O to do>（O が〜すると期待する）の形をとり、it（＝ nothing / 物事）と、前の文と重なる stay the same を省略した代不定詞 to で expect it to (stay the same) とします。\n\n和訳: A：いつまでも同じままでいるものなんて，何もないと思う。\nB：ずっと同じでいることを期待するとしたら，バカだよね。\n\n正解: foolish if we expect it to",
+  "rule": {
+   "number": 3,
+   "title": "文型⑵ ポイント【3】",
+   "category": "文型⑵"
+  }
+ },
+ {
+  "id": 3528,
+  "b": "toplevel",
+  "ch": 24,
+  "ch_title": "文型⑵",
+  "th_title": "<help 人 (to) 原形>「人が〜するのを手伝う」",
+  "seq": 23,
+  "v": [],
+  "type": "input",
+  "q": "与えられた語句を用いて，10語の英文にしなさい。\n「おかあさんが食器をかたづけるのを手伝ったら？」\n[ Why / you / your mother / put ]",
+  "ans": [
+   "Why don't you help your mother put away the dishes?",
+   "Why don't you help your mother put the dishes away?"
+  ],
+  "exp": "▶ ポイント【3】<help 人 (to) 原形>「人が〜するのを手伝う」\nhelp は <help 人 (to) 原形>（人が〜するのを手伝う）の形をとり、to は省略できます。「手伝ったら？」は Why don't you 〜?（〜したらどう？）で表し、Why don't you help your mother put away the dishes? とします（put the dishes away でも可）。don't を 1 語と数えて 10 語です。\n\n和訳: おかあさんが食器をかたづけるのを手伝ったら？\n\n正解: Why don't you help your mother put away the dishes? / Why don't you help your mother put the dishes away?",
+  "prompt": "10語の英文を入力",
+  "rule": {
+   "number": 3,
+   "title": "文型⑵ ポイント【3】",
+   "category": "文型⑵"
+  }
+ },
+ {
+  "id": 3529,
+  "b": "toplevel",
+  "ch": 24,
+  "ch_title": "文型⑵",
+  "th_title": "<help 人 with 物>「人の物を手伝う」",
+  "seq": 24,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように，[ ]内の語句を並べかえて正しい英文を完成させなさい。\n「私の仕事を，手伝ってくれませんか。」\nWould [ ------- ]?",
+  "tokens": [
+   "me",
+   "task",
+   "help",
+   "with",
+   "my",
+   "you"
+  ],
+  "ans": [
+   "you",
+   "help",
+   "me",
+   "with",
+   "my",
+   "task"
+  ],
+  "exp": "▶ ポイント【3】<help 人 with 物>「人の物を手伝う」\nhelp は「人」を目的語にとり、手伝う内容（物）は with で表して <help 人 with 物>（人の物を手伝う）とします。help my task のように物を直接目的語にしないのがポイントです。Would you help me with my task? で「私の仕事を手伝ってくれませんか」です。\n\n和訳: 私の仕事を，手伝ってくれませんか。\n\n正解: you help me with my task",
+  "rule": {
+   "number": 3,
+   "title": "文型⑵ ポイント【3】",
+   "category": "文型⑵"
+  }
+ },
+ {
+  "id": 3347,
+  "seq": 25,
+  "th_title": "<regard A as B>「A を B とみなす」の受動態",
+  "rule": {
+   "number": 3,
+   "title": "文型⑵ ポイント【3】",
+   "category": "文型⑵"
+  },
+  "type": "choice",
+  "q": "Soccer is regarded ------- the world sport because it is played all over the world.",
+  "c": [
+   "of",
+   "as",
+   "for",
+   "to"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【3】<regard A as B>「A を B とみなす」の受動態\n<regard A as B>（A を B とみなす）を受動態にすると <A is regarded as B> になります。サッカーが「世界的なスポーツとみなされている」となるので (B) as が正解です。同じ形をとる動詞に look on A as B・think of A as B・see A as B などがあります。(A) of・(C) for・(D) to は regard と組み合わせてこの意味になりません。\n\n和訳: サッカーは世界中でプレーされているので，世界的なスポーツとみなされている。"
+ },
+ {
+  "id": 3530,
+  "b": "toplevel",
+  "ch": 24,
+  "ch_title": "文型⑵",
+  "th_title": "<形容詞 as S V>「〜だけれども」（譲歩）＋ <regard A as B>",
+  "seq": 26,
+  "v": [],
+  "type": "choice",
+  "q": "下線部を和訳した文として最も適切なものを選びなさい。\nIt is common for Americans to offer extravagant praise both publicly (on award and recognition ceremonies) and privately (with expression like \"Great!,\" \"Good job!,\" and \"Terrific!\"). <u>Self-evidently good as this may seem to Americans, Japanese tend to regard such displays as inappropriate and embarrassing.</u>",
+  "c": [
+   "アメリカ人に良く思われるように，日本人はそのような賞賛を不適切でばつの悪いものとみなしがちである。",
+   "これはアメリカ人にとって明らかに良いことなので，日本人もそのような賞賛を不適切でばつの悪いものとはみなさない。",
+   "このことはアメリカ人には自明なほど良いことに思えるかもしれないが，日本人はそのように賞賛することを不適切でばつの悪いことと思いがちである。",
+   "アメリカ人と同じくらい，日本人もそのような賞賛を良いものとみなす傾向がある。"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【3】<形容詞 as S V>「〜だけれども」（譲歩）＋ <regard A as B>\nSelf-evidently good as this may seem to Americans は <形容詞 as S V>（S は〜だけれども）という譲歩の形で、「これはアメリカ人には自明なほど良いことに思えるかもしれないが」となります。後半は <regard A as B>（A を B とみなす）で「日本人はそうした賞賛を不適切でばつの悪いことと思いがちだ」。よって (C) が正解です。(A) は as を「〜ように」、(B) は「〜なので」と読み、(D) は後半の内容を取り違えています。\n\n和訳: アメリカ人が，公の場面（賞の授与式や表彰式）や，私的な場面（「すばらしい」「よくできた」「ものすごくいい」といった表現でほめるとき）どちらであれ，公私を問わず他人を大げさにほめることはよくあることだ。そのように公私問わず他人を大げさにほめることは，アメリカ人には自明なほど良いことに思えるかもしれないが，日本人はそのように賞賛することは不適切でばつの悪いことと思いがちである。",
+  "badge": "英文和訳",
+  "rule": {
+   "number": 3,
+   "title": "文型⑵ ポイント【3】",
+   "category": "文型⑵"
+  }
+ }
+]
