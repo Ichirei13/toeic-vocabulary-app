@@ -18,6 +18,8 @@ test('formatGrammarAnswer: choice（通常・fix付き）・order・input の正
   assert.equal(Q.formatGrammarAnswer({ type: 'order', tokens: ['b', 'a'], ans: ['early', 'so', 'as', 'not', 'to'] }), 'early so as not to');
   assert.equal(Q.formatGrammarAnswer({ type: 'input', ans: ["can't help laughing", 'cannot help laughing'] }), "can't help laughing");
   assert.equal(Q.formatGrammarAnswer({ type: 'input', ans: 'If' }), 'If');
+  assert.equal(Q.grammarChoiceLabel(5), 'F');
+  assert.equal(Q.formatGrammarAnswer({ c: ['a', 'b', 'c', 'd', 'e', 'f'], a: 5 }), '(F) f');
 });
 
 test('formatGrammarQuestionHtml: 山括弧やスクリプトをエスケープしつつ空所ハイフンと <u> 下線だけ変換する', () => {

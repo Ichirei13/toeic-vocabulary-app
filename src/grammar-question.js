@@ -15,7 +15,7 @@
 
   function grammarChoiceLabel(idx) {
     const n = Number.isInteger(idx) && idx >= 0 ? idx : 0;
-    return ['A', 'B', 'C', 'D', 'E'][n] || String.fromCharCode(65 + n);
+    return ['A', 'B', 'C', 'D', 'E', 'F'][n] || String.fromCharCode(65 + n);
   }
 
   function questionType(ex) {

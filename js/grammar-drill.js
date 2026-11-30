@@ -79,7 +79,7 @@ function getChapterLabel(b, ch, chTitle) {
 }
 
 function grammarChoiceLabel(idx) {
-  return ['A', 'B', 'C', 'D', 'E'][idx] || String.fromCharCode(65 + idx);
+  return ['A', 'B', 'C', 'D', 'E', 'F'][idx] || String.fromCharCode(65 + idx);
 }
 
 // 本ごとの章の一覧。key は「本:章」（章の番号は本ごとに振られていて重なるので、本とセットで区別する）
@@ -407,11 +407,10 @@ function renderCurrentGrammar() {
       checkBtn.onclick = () => handleGrammarInputAnswer(input.value);
     }
   } else {
-    const labels = ['A', 'B', 'C', 'D', 'E'];
     (ex.c || []).forEach((choice, idx) => {
       const btn = document.createElement('button');
       btn.className = 'choice-btn';
-      btn.innerHTML = `<span class="choice-key">${idx + 1}</span><span class="choice-label">${labels[idx] || String.fromCharCode(65 + idx)}</span><span class="choice-text">${escapeHtml(choice)}</span>`;
+      btn.innerHTML = `<span class="choice-key">${idx + 1}</span><span class="choice-label">${grammarChoiceLabel(idx)}</span><span class="choice-text">${escapeHtml(choice)}</span>`;
       if (!review) btn.onclick = () => handleGrammarAnswer(idx, btn);
       if (review && idx === review.sel && !review.ok) btn.classList.add('wrong');
       choicesDiv.appendChild(btn);

@@ -255,6 +255,30 @@ function startServer() {
     assert.strictEqual(seCheck.dkInsideBar, true, 'アクションバー内に全ボタンが収まる');
     assert.strictEqual(seCheck.submitReachable, true, '375×667 でも整序の答え合わせボタンまで到達できる');
 
+    // 7. 6択問題（ID 2011 相当）でラベル F が表示され、'6' / 'f' / 全角 '６' キーで 6 番目を選択できる
+    await page.evaluate(() => {
+      const sixChoice = {
+        id: 90006, b: 'polaris2', ch: 1, ch_title: '時制', th_title: '6択',
+        q: '6択キーテスト: Choose the best option.',
+        c: ['opt1', 'opt2', 'opt3', 'opt4', 'opt5', 'opt6'],
+        a: 5,
+        exp: '6番目が正解。', v: [],
+      };
+      RAW_GRAMMAR.push(sixChoice);
+      GRAMMAR_BY_ID.set(sixChoice.id, sixChoice);
+      startGrammarCustomDrill([90006, 90006, 90006], '6択テスト', 'near');
+    });
+    const labels6 = await page.locator('#choices-container .choice-btn .choice-label').allTextContents();
+    assert.deepStrictEqual(labels6, ['A', 'B', 'C', 'D', 'E', 'F']);
+    await page.keyboard.press('f');
+    assert.strictEqual(await page.evaluate(() => state.grammarScore), 1, 'F キーで6番目を選択できる');
+    await page.click('#next-btn');
+    await page.keyboard.press('6');
+    assert.strictEqual(await page.evaluate(() => state.grammarScore), 2, '6 キーで6番目を選択できる');
+    await page.click('#next-btn');
+    await page.evaluate(() => document.dispatchEvent(new KeyboardEvent('keydown', { key: '６', bubbles: true })));
+    assert.strictEqual(await page.evaluate(() => state.grammarScore), 3, '全角 ６ キーで6番目を選択できる');
+
     assert.deepStrictEqual(errors, []);
     await context.close();
     console.log('PASS grammar-formats');

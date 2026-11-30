@@ -23,11 +23,11 @@ def test_index_html_has_all_book_badges_and_selectors():
     assert "polaris2: {" in html and "toplevel: {" in html
     assert "GRAMMAR_BOOK_IDS" in html
 
-    # Check 5-choice support and keyboard shortcuts
-    assert "'E'" in html or '"E"' in html
-    assert "Digit[1-5]" in html
-    assert "Numpad[1-5]" in html
-    assert "a-eA-E" in html
+    # Check 6-choice support and keyboard shortcuts
+    assert "'F'" in html or '"F"' in html
+    assert "Digit[1-6]" in html
+    assert "Numpad[1-6]" in html
+    assert "a-fA-F" in html
 
     # Check getBookBadge and getGrammarChapters
     assert 'getBookBadge' in html
@@ -54,6 +54,7 @@ def test_grammar_ui_functions_execution():
         badgeSekai: getBookBadge('sekai'),
         choice0: grammarChoiceLabel(0),
         choice4: grammarChoiceLabel(4),
+        choice5: grammarChoiceLabel(5),
         polarisChCount: getGrammarChapters('polaris2').length,
         toplevelChCount: getGrammarChapters('toplevel').length,
         allChCount: getGrammarChapters('all').length
@@ -71,6 +72,7 @@ def test_grammar_ui_functions_execution():
     assert "badge-sekai" in data["badgeSekai"]
     assert data["choice0"] == "A"
     assert data["choice4"] == "E"
+    assert data["choice5"] == "F"
     assert data["polarisChCount"] == 7  # 'all' + 6 units
     assert data["toplevelChCount"] == 25  # 'all' + 24 lectures
     # 「すべて」は、4 冊の章を本をまたいで選べるよう並べる: 全問 + 7 + 14 + 6 + 24

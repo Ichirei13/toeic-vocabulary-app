@@ -127,7 +127,7 @@ def test_ui_functions_execution_for_all_books():
     }}
 
     // Check choice labels
-    const labels = [0, 1, 2, 3, 4].map(grammarChoiceLabel);
+    const labels = [0, 1, 2, 3, 4, 5].map(grammarChoiceLabel);
 
     // Simulate sample rendering for each book
     const samplesRendered = [];
@@ -170,7 +170,7 @@ def test_ui_functions_execution_for_all_books():
     assert out["allChapterCount"] == 52
 
     # Choice labels
-    assert out["labels"] == ["A", "B", "C", "D", "E"]
+    assert out["labels"] == ["A", "B", "C", "D", "E", "F"]
 
     # Sample renderings
     assert len(out["samplesRendered"]) == 4

@@ -1,5 +1,5 @@
 // ==================== キーボード操作（PC 向け） ====================
-// 1〜5 (テンキー・全角・A〜E): 選択肢 / 0: わからない / Enter・スペース: 次へ
+// 1〜6 (テンキー・全角・A〜F): 選択肢 / 0: わからない / Enter・スペース: 次へ
 // カードモード: スペース: めくる / Enter: めくる・覚えた / 1・←: まだ / 2・→: 覚えた
 // L: 🏷（ラベル）/ Esc: 下から出るシートを閉じる
 
@@ -78,16 +78,16 @@ document.addEventListener('keydown', e => {
     }
   }
 
-  // 選択肢インデックス判定（1〜5, テンキー1〜5, A〜Eキー）
+  // 選択肢インデックス判定（1〜6, テンキー1〜6, A〜Fキー）
   let choiceIdx = -1;
-  if (/^[1-5]$/.test(rawKey)) {
+  if (/^[1-6]$/.test(rawKey)) {
     choiceIdx = Number(rawKey) - 1;
-  } else if (/^Digit[1-5]$/.test(e.code)) {
+  } else if (/^Digit[1-6]$/.test(e.code)) {
     choiceIdx = Number(e.code.replace('Digit', '')) - 1;
-  } else if (/^Numpad[1-5]$/.test(e.code)) {
+  } else if (/^Numpad[1-6]$/.test(e.code)) {
     choiceIdx = Number(e.code.replace('Numpad', '')) - 1;
-  } else if (/^[a-eA-E]$/.test(rawKey)) {
-    const map = { a: 0, b: 1, c: 2, d: 3, e: 4, A: 0, B: 1, C: 2, D: 3, E: 4 };
+  } else if (/^[a-fA-F]$/.test(rawKey)) {
+    const map = { a: 0, b: 1, c: 2, d: 3, e: 4, f: 5, A: 0, B: 1, C: 2, D: 3, E: 4, F: 5 };
     choiceIdx = map[rawKey];
   }
 
