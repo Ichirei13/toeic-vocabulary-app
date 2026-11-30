@@ -1,0 +1,456 @@
+[
+ {
+  "id": 3113,
+  "seq": 1,
+  "th_title": "不定詞の意味上の主語は <for ＋ 目的格 ＋ to V>",
+  "rule": {
+   "number": 1,
+   "title": "不定詞⑵ ポイント【1】",
+   "category": "不定詞⑵"
+  },
+  "type": "choice",
+  "q": "Is there anything for ------- on?",
+  "c": [
+   "I to sit",
+   "me sitting",
+   "me to sit",
+   "my sitting"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【1】不定詞の意味上の主語は <for ＋ 目的格 ＋ to V>\nanything を後ろから修飾する形容詞的用法の不定詞（「私が腰かけるための何か」）で、意味上の主語は to の直前に <for ＋ 目的格> を置くのが鉄則です。したがって目的格 me と不定詞 to sit を組み合わせた (C) me to sit が正解です（sit on anything の関係から文末に前置詞 on が残ります）。(A) I to sit は主格 I が前置詞 for の後ろに置けず不可、(B) me sitting や (D) my sitting は動名詞のため anything を後置修飾する不定詞の働きをしません。\n\n和訳: 私が腰かけるものは何かありますか？"
+ },
+ {
+  "id": 3114,
+  "seq": 2,
+  "th_title": "代不定詞と否定の位置 <not to>",
+  "rule": {
+   "number": 1,
+   "title": "不定詞⑵ ポイント【1】",
+   "category": "不定詞⑵"
+  },
+  "type": "choice",
+  "q": "The boy opened the window, although his mother told him -------.",
+  "c": [
+   "don't do",
+   "not do it",
+   "not to",
+   "to not"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【1】代不定詞と否定の位置 <not to>\n文末の繰り返し（open the window）を避けるため、動詞句を省略して to だけを残す「代不定詞」の文です。さらに不定詞を否定する際は not を to の直前に置く（<not to 〜>）のがルールなので、(C) not to が正解です。(A) don't do は命令文の形で tell him の後ろに置けず、(B) not do it は to が脱落して構文不成立、(D) to not は not と to の語順が逆です。\n\n和訳: 母が開けてはいけないと言ったのに，男の子は窓を開けた。"
+ },
+ {
+  "id": 3394,
+  "b": "toplevel",
+  "ch": 8,
+  "ch_title": "不定詞⑵",
+  "th_title": "否定の不定詞 <be careful not to V> と形容詞的用法",
+  "seq": 3,
+  "v": [],
+  "type": "input",
+  "q": "日本文に合うように、与えられた語句を用いて 11 語の英文にしなさい。\n「私は，彼を怒らせるようなことは，一切言わないように気をつけた。」\n[ careful / anything / angry ]",
+  "ans": [
+   "I was careful not to say anything to make him angry.",
+   "I was careful not to say anything to get him angry."
+  ],
+  "exp": "▶ ポイント【1】否定の不定詞 <be careful not to V> と形容詞的用法\n「〜しないように気をつける」は <be careful not to V>（not を to の直前に置く）で表します。さらに「彼を怒らせるような何か」は anything を不定詞の形容詞的用法で後置修飾し、使役・変化の SVOC <make [get] him angry> を続けて <anything to make [get] him angry> とすることで、指定の 11 語にぴったり収まります。\n【補足】解答は make だけでなく get を使った I was careful not to say anything to get him angry. も同様に 11 語で正解となります。\n\n和訳: 私は，彼を怒らせるようなことは，一切言わないように気をつけた。\n\n正解: I was careful not to say anything to make him angry. / I was careful not to say anything to get him angry.",
+  "prompt": "11語の英文を入力",
+  "rule": {
+   "number": 1,
+   "title": "不定詞⑵ ポイント【1】",
+   "category": "不定詞⑵"
+  }
+ },
+ {
+  "id": 3115,
+  "seq": 4,
+  "th_title": "主節より 1 つ前の時制を表す完了不定詞 <to have p.p.>",
+  "rule": {
+   "number": 1,
+   "title": "不定詞⑵ ポイント【1】",
+   "category": "不定詞⑵"
+  },
+  "type": "choice",
+  "q": "The old man is said ------- a great athlete when he was young.",
+  "c": [
+   "to have been",
+   "to be",
+   "being",
+   "was"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【1】主節より 1 つ前の時制を表す完了不定詞 <to have p.p.>\n主節の述語動詞 is said（現在形）に対して、when he was young（若い頃＝過去）の事実を表すため、主節より「1 つ前の時制」を示す完了不定詞 <to have + 過去分詞> が必要です（It is said that he was ... の単文化）。したがって (A) to have been が正解です。(B) to be は主節と同時制（今〜である）となり過去の文脈と矛盾、(C) being や (D) was は is said の補語として文法的に接続できません。\n\n和訳: その老人は若い時は素晴らしい運動選手だったと言われている。"
+ },
+ {
+  "id": 3395,
+  "b": "toplevel",
+  "ch": 8,
+  "ch_title": "不定詞⑵",
+  "th_title": "完了不定詞を用いた <There seems to have been ...>",
+  "seq": 5,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内の語句を並べかえて正しい英文を完成させなさい。\n「彼らの間には何か誤解があったようだ。」\nThere [ ------- ] them.",
+  "tokens": [
+   "been",
+   "between",
+   "have",
+   "misunderstanding",
+   "seems",
+   "some",
+   "to"
+  ],
+  "ans": [
+   "seems",
+   "to",
+   "have",
+   "been",
+   "some",
+   "misunderstanding",
+   "between"
+  ],
+  "exp": "▶ ポイント【1】完了不定詞を用いた <There seems to have been ...>\n「〜があったようだ」は、現在（seems）から見て1つ前の過去（「あった」）を表すため、There seems to be の不定詞部分を完了不定詞 <to have been> に変えて <There seems to have been ...> とします（It seems that there was some misunderstanding between them. の単文化）。後ろに主語 some misunderstanding と前置詞 between（〜の間に）を繋げて完成させます。\n\n和訳: 彼らの間には何か誤解があったようだ。\n\n正解: seems to have been some misunderstanding between",
+  "rule": {
+   "number": 1,
+   "title": "不定詞⑵ ポイント【1】",
+   "category": "不定詞⑵"
+  }
+ },
+ {
+  "id": 3396,
+  "b": "toplevel",
+  "ch": 8,
+  "ch_title": "不定詞⑵",
+  "th_title": "目的の慣用表現 <so as not to V>「〜しないために」",
+  "seq": 6,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内の語句を並べかえて正しい英文を完成させなさい。\n「その公演を見逃さないために，彼らは劇場まで走った。」\nThey ran to the theater [ ------- ] for the performance.",
+  "tokens": [
+   "be",
+   "not",
+   "late",
+   "as",
+   "to",
+   "so"
+  ],
+  "ans": [
+   "so",
+   "as",
+   "not",
+   "to",
+   "be",
+   "late"
+  ],
+  "exp": "▶ ポイント【2】目的の慣用表現 <so as not to V>「〜しないために」\n「〜するために」を表すくっつくパターンの <so as to V> の否定形は、to の直前に not を置いて <so as not to V>（〜しないために）にします。「公演に遅れない（＝見逃さない）」を表す be late for the performance と繋ぎ、so as not to be late の語順にします。\n\n和訳: その公演を見逃さないために，彼らは劇場まで走った。\n\n正解: so as not to be late",
+  "rule": {
+   "number": 2,
+   "title": "不定詞⑵ ポイント【2】",
+   "category": "不定詞⑵"
+  }
+ },
+ {
+  "id": 3116,
+  "seq": 7,
+  "th_title": "程度・結果の慣用表現 <so 〜 as to V>（離れるパターン）",
+  "rule": {
+   "number": 2,
+   "title": "不定詞⑵ ポイント【2】",
+   "category": "不定詞⑵"
+  },
+  "type": "choice",
+  "q": "The girl was so kind ------- me to the station.",
+  "c": [
+   "as to take",
+   "for taking",
+   "in order to take",
+   "that it takes"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【2】程度・結果の慣用表現 <so 〜 as to V>（離れるパターン）\nso と as to が離れる <so 〜 as to V> は「非常に〜なので…する／…するほど〜だ」を表す定型表現です。ここでは「親切にも私を駅まで連れて行ってくれた」という意味になるため、(A) as to take が正解です。(B) for taking や (C) in order to take は直前の so と呼応せず、(D) that it takes は主語 it と時制 takes が文脈と噛み合わず破綻しています。\n\n和訳: その少女は親切にも私を駅まで連れて行ってくれた。"
+ },
+ {
+  "id": 3117,
+  "seq": 8,
+  "th_title": "程度の否定 <not so 〜 as to V>「…するほど〜ではない」",
+  "rule": {
+   "number": 2,
+   "title": "不定詞⑵ ポイント【2】",
+   "category": "不定詞⑵"
+  },
+  "type": "choice",
+  "q": "The wind was not ------- to prevent us from sky-diving.",
+  "c": [
+   "as strong",
+   "as strong as",
+   "so strong",
+   "so strong as"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【2】程度の否定 <not so 〜 as to V>「…するほど〜ではない」\n「…するほど〜ではない」を表す慣用構文 <not so 〜 as to V> の形をとるため、後ろの to prevent に繋がる (D) so strong as が正解です。(A) as strong と (C) so strong は as が欠落しており不定詞と結びつけられず、(B) as strong as は通常うしろに名詞や節を比較対象として置く同等比較の形であり、<not so 〜 as to> の定型と区別して押さえます。\n\n和訳: スカイダイビングができなくなるほどには，風は強くなかった。"
+ },
+ {
+  "id": 3397,
+  "b": "toplevel",
+  "ch": 8,
+  "ch_title": "不定詞⑵",
+  "th_title": "離れるパターン <so 〜 that ...> と <keep O C>",
+  "seq": 9,
+  "v": [],
+  "type": "input",
+  "q": "日本文に合うように、与えられた語句を用いて 11 語の英文にしなさい。\n「私は眠くて，眼をあけていられなかった。」\n[ so sleepy / couldn't / open ]",
+  "ans": "I was so sleepy that I couldn't keep my eyes open.",
+  "exp": "▶ ポイント【2】離れるパターン <so 〜 that ...> と <keep O C>\n「とても眠かったので〜できなかった」を表す <so sleepy that I couldn't ...>（離れるパターンの so 〜 that ...）に、「目を開けておく」を表す第 5 文型 <keep my eyes open>（keep O C「O を C の状態に保つ」）を組み合わせて、指定の 11 語（couldn't を 1 語と数える）で完成させます。\n\n和訳: 私は眠くて，眼をあけていられなかった。\n\n正解: I was so sleepy that I couldn't keep my eyes open.",
+  "prompt": "11語の英文を入力",
+  "rule": {
+   "number": 2,
+   "title": "不定詞⑵ ポイント【2】",
+   "category": "不定詞⑵"
+  }
+ },
+ {
+  "id": 3118,
+  "seq": 10,
+  "th_title": "くっつくパターン <so that S could V>「〜するために」",
+  "rule": {
+   "number": 2,
+   "title": "不定詞⑵ ポイント【2】",
+   "category": "不定詞⑵"
+  },
+  "type": "choice",
+  "q": "He made us stay late ------- we could finish the report by next morning.",
+  "c": [
+   "however",
+   "therefore",
+   "accordingly",
+   "so that"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【2】くっつくパターン <so that S could V>「〜するために」\n空所の前後に SV の節が 2 つあり、「次の朝までにレポートを終えられるように」という目的を表す接続詞の働きが必要です。<so that S can [could] V>（〜するために）を作る (D) so that が正解です。(A) however（しかしながら）、(B) therefore（それゆえに）、(C) accordingly（それに応じて）はいずれも接続副詞であり、接続詞なしに 2 つの節を直接繋ぐことはできません。\n\n和訳: 彼は私たちが次の朝までにレポートを終えるように夜遅くまで寝かせなかった。"
+ },
+ {
+  "id": 3398,
+  "b": "toplevel",
+  "ch": 8,
+  "ch_title": "不定詞⑵",
+  "th_title": "目的の否定 <in order not to V>「〜しないように」",
+  "seq": 11,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内の語句を並べかえて正しい英文を完成させなさい。\n「飛行機に乗り遅れないように，私は早く家を出た。」\nI left home early [ ------- ].",
+  "tokens": [
+   "my",
+   "to",
+   "not",
+   "miss",
+   "order",
+   "flight",
+   "in"
+  ],
+  "ans": [
+   "in",
+   "order",
+   "not",
+   "to",
+   "miss",
+   "my",
+   "flight"
+  ],
+  "exp": "▶ ポイント【2】目的の否定 <in order not to V>「〜しないように」\n「〜するために」を表す <in order to V> の否定形は、to の直前に not を置いて <in order not to V>（〜しないように）とします。「私の便に乗り遅れる」の miss my flight を続けて in order not to miss my flight の語順に並べ替えます。\n\n和訳: 飛行機に乗り遅れないように，私は早く家を出た。\n\n正解: in order not to miss my flight",
+  "rule": {
+   "number": 2,
+   "title": "不定詞⑵ ポイント【2】",
+   "category": "不定詞⑵"
+  }
+ },
+ {
+  "id": 3119,
+  "seq": 12,
+  "th_title": "独立不定詞 <to say the least>「控えめに言っても」",
+  "rule": {
+   "number": 2,
+   "title": "不定詞⑵ ポイント【2】",
+   "category": "不定詞⑵"
+  },
+  "type": "choice",
+  "q": "As we have seen, the basis of this conclusion is, to say the -------, vague.",
+  "c": [
+   "honest",
+   "least",
+   "more",
+   "opinion"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】独立不定詞 <to say the least>「控えめに言っても」\n挿入句として頻出する独立不定詞の慣用表現 <to say the least>（控えめに言っても）を問う問題です。したがって (B) least が正解です。(A) honest は <to be honest>（正直に言って）で用いられ、(C) more や (D) opinion は <to say the ...> の形で慣用表現を作りません。\n\n和訳: 今まで見てきたように，この結論の論拠が，控えめに言っても曖昧である。"
+ },
+ {
+  "id": 3120,
+  "seq": 13,
+  "th_title": "独立不定詞 <to say nothing of 〜>「〜は言うまでもなく」",
+  "rule": {
+   "number": 2,
+   "title": "不定詞⑵ ポイント【2】",
+   "category": "不定詞⑵"
+  },
+  "type": "choice",
+  "q": "She speaks French, to say ------- of English.",
+  "c": [
+   "anything",
+   "something",
+   "everything",
+   "nothing"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【2】独立不定詞 <to say nothing of 〜>「〜は言うまでもなく」\n「〜は言うまでもなく（＝ not to mention 〜 / not to speak of 〜）」を表す独立不定詞の慣用表現 <to say nothing of 〜> の知識問題です。英語はもちろんフランス語も話すという文脈に合致する (D) nothing が正解です。(A) anything、(B) something、(C) everything ではこの慣用表現が成立せず不適です。\n\n和訳: 彼女はフランス語を話せます。英語は言うまでもありません。"
+ },
+ {
+  "id": 3121,
+  "seq": 14,
+  "th_title": "<be 形容詞 to V> の慣用表現：be reluctant to V「〜したがらない」",
+  "rule": {
+   "number": 2,
+   "title": "不定詞⑵ ポイント【2】",
+   "category": "不定詞⑵"
+  },
+  "type": "choice",
+  "q": "Men are generally ------- to sign up for volunteer work.",
+  "c": [
+   "pleasant",
+   "reluctant",
+   "comparative",
+   "compact"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】<be 形容詞 to V> の慣用表現：be reluctant to V「〜したがらない」\n「〜したがらない、〜するのに気が進まない（＝ be unwilling to V）」を表す <be reluctant to V> の慣用表現です。したがって (B) reluctant が正解です。(A) pleasant（楽しい）は「人が〜するのを嫌がる」という文脈・語法に合わず、(C) comparative（比較の・相対的な）や (D) compact（小型の・簡潔な）は不定詞に続く慣用表現を作れません。\n\n和訳: 男というのは概して，ボランティアに参加するのを嫌がるものである。"
+ },
+ {
+  "id": 3122,
+  "seq": 15,
+  "th_title": "難易形容詞（tough 構文）：後ろの前置詞 in を落とさない",
+  "rule": {
+   "number": 3,
+   "title": "不定詞⑵ ポイント【3】",
+   "category": "不定詞⑵"
+  },
+  "type": "choice",
+  "q": "This river is dangerous to ------- in July.",
+  "c": [
+   "being swum",
+   "swim in",
+   "swim it",
+   "swimming"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【3】難易形容詞（tough 構文）：後ろの前置詞 in を落とさない\n元は <It is dangerous to swim in this river in July.> であり、前置詞 in の目的語 this river が文頭の主語に繰り上がった難易形容詞（tough 構文）です。自動詞 swim には「川の中で」を表す前置詞 in が不可欠なため、to に続く原形＋前置詞の (B) swim in が正解です。(A) being swum と (D) swimming は不定詞でなく、(C) swim it は主語に出た this river と目的語 it が重複するため不可です。\n\n和訳: 7 月にこの川で泳ぐのは危険です。"
+ },
+ {
+  "id": 3123,
+  "seq": 16,
+  "th_title": "難易形容詞（tough 構文）：work with の前置詞 with が必須",
+  "rule": {
+   "number": 3,
+   "title": "不定詞⑵ ポイント【3】",
+   "category": "不定詞⑵"
+  },
+  "type": "choice",
+  "q": "A man so difficult to please must be -------.",
+  "c": [
+   "difficult for work",
+   "easy working",
+   "hard to work with",
+   "pleasant to work"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【3】難易形容詞（tough 構文）：work with の前置詞 with が必須\n難易形容詞 hard を用いた tough 構文で、元の文は <It must be hard to work with a man so difficult to please.> です。自動詞 work で「（その人と）一緒に働く」を表すには前置詞 with が必要なため、(C) hard to work with が正解です。(A) difficult for work と (B) easy working は <to + 原形> の形をとっておらず誤り、(D) pleasant to work は末尾の前置詞 with が欠落しているうえ文意にも合いません。\n\n和訳: 気難しい人と一緒に働くのは，きっと大変でしょう。"
+ },
+ {
+  "id": 3124,
+  "seq": 17,
+  "th_title": "難易形容詞（tough 構文）＋ how 節の語順と前置詞 to",
+  "rule": {
+   "number": 3,
+   "title": "不定詞⑵ ポイント【3】",
+   "category": "不定詞⑵"
+  },
+  "type": "choice",
+  "q": "A: I heard you were invited to the President's party.\nB: Yes. I was surprised at how easy the President was -------.",
+  "c": [
+   "for talking",
+   "talking to",
+   "to talk",
+   "to talk to"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【3】難易形容詞（tough 構文）＋ how 節の語順と前置詞 to\n元の文 <It was easy to talk to the President.> から、前置詞 to の目的語 the President が主語の位置へ移動し、さらに <how easy the President was to talk to> の語順で前置詞 at の目的語になった構造です。自動詞 talk に相手を表す前置詞 to が不可欠なので、(D) to talk to が正解です。(A) for talking と (B) talking to は不定詞ではなく、(C) to talk は前置詞 to が抜けています。\n\n和訳: A: 大統領のパーティーに招かれたんだってね。\nB: そうなんだ。話しかけやすくて驚いたよ。"
+ },
+ {
+  "id": 3399,
+  "b": "toplevel",
+  "ch": 8,
+  "ch_title": "不定詞⑵",
+  "th_title": "難易形容詞（tough 構文）＋ 比較 <not so 〜 as ...>",
+  "seq": 18,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内の語句を並べかえて正しい英文を完成させなさい。\n「近頃では子供は以前より気難しい。」\nChildren are [ ------- ] the past.",
+  "tokens": [
+   "easy",
+   "in",
+   "not",
+   "nowadays",
+   "as",
+   "so",
+   "they",
+   "to please",
+   "were"
+  ],
+  "ans": [
+   "not",
+   "so",
+   "easy",
+   "to please",
+   "nowadays",
+   "as",
+   "they",
+   "were",
+   "in"
+  ],
+  "exp": "▶ ポイント【3】難易形容詞（tough 構文）＋ 比較 <not so 〜 as ...>\n「以前ほど喜ばせるのが簡単ではない（＝以前より気難しい）」を表すため、難易形容詞 easy to please と否定の比較 <not so 〜 as ...> を組み合わせます。Children が他動詞 please の意味上の目的語にあたるため前置詞は不要で、時の副詞 nowadays に続けて比較対象 <as they were in the past>（in を落とさない）を繋ぎます。\n\n和訳: 近頃では子供は以前より気難しい。\n\n正解: not so easy to please nowadays as they were in",
+  "rule": {
+   "number": 3,
+   "title": "不定詞⑵ ポイント【3】",
+   "category": "不定詞⑵"
+  }
+ },
+ {
+  "id": 3400,
+  "b": "toplevel",
+  "ch": 8,
+  "ch_title": "不定詞⑵",
+  "th_title": "難易形容詞 unsafe と並列・文末の前置詞 in",
+  "seq": 19,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内の語句を並べかえて正しい英文を完成させなさい。\n「その水は子供が飲むのはもちろん，手を洗うのにさえ安全ではない。」\nThe water is unsafe for kids to drink or even [ ------- ].",
+  "tokens": [
+   "hands",
+   "in",
+   "their",
+   "to",
+   "wash"
+  ],
+  "ans": [
+   "to",
+   "wash",
+   "their",
+   "hands",
+   "in"
+  ],
+  "exp": "▶ ポイント【3】難易形容詞 unsafe と並列・文末の前置詞 in\n主語 The water に対する難易形容詞 unsafe を使った tough 構文で、不定詞 <to drink (the water)> と or even 以下の不定詞 <to wash their hands in (the water)> が並列しています。「その水の中で手を洗う」を表すため wash their hands だけでなく文末に前置詞 in を置く点が決定的なポイントです。\n\n和訳: その水は子供が飲むのはもちろん，手を洗うのにさえ安全ではない。\n\n正解: to wash their hands in",
+  "rule": {
+   "number": 3,
+   "title": "不定詞⑵ ポイント【3】",
+   "category": "不定詞⑵"
+  }
+ }
+]
