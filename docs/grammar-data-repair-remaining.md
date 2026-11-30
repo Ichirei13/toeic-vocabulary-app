@@ -17,24 +17,20 @@
   - `.grammar-question`・`.grammar-weak-q`・`.label-item-q` に `white-space: pre-line` を適用し改行を保持。
   - 「教材順」ソート（出題・苦手リスト・ラベル一覧）を `StudyCore.compareGrammarBookOrder`（本順 → `ch` → 本の問題番号、ポラリス2は `rule.number`・他本は `id`）に統一。
   - フィルタードロワー（`#grammar-book-segments`）の本別問題数を起動時に `RAW_GRAMMAR` から動的反映。
-- `python3 tools/apply_grammar_patches.py --strict` が通る。全テストが通る（`graph-view` は並列だと不安定、単独なら成功）。
-- `data/grammar.js` は 1060 問（世界一 141・金の文法 160・ポラリス2 411・トップレベル 348）。
+- `python3 tools/apply_grammar_patches.py --strict` が通る。全テストが通る（`graph-view`・`pomeranian-animation` 等は並列時にまれに不安定、単独なら成功）。
+- トップレベルの土台と第 1 講（時制⑴）完了:
+  - `src/grammar-question.js` に通し番号 `seq` 優先ソート、`tools/apply_grammar_patches.py` に `seq` 検査、`tools/grammar_patches/authoring/toplevel_common.py` を整備。
+  - 第 1 講 31 問（既収録 `3001〜3026` 修復 26 問［和訳ズレ・文字落ち解消］＋新規 `3349〜3353` 追加 5 問［語句整序 1・5 択不適当 1・4 択 3、うち `1-(10)` 抽出漏れ救済 1］。復習テスト 8 問は重複のため除外）。
+- `data/grammar.js` は 1065 問（世界一 141・金の文法 160・ポラリス2 411・トップレベル 353）。
 
-## 残り 1: トップレベルの既存 348 問修復と未収録分の追加
+## 残り 1: トップレベル第 2〜24 講の修復・追加（既収録 `3027〜3348` 修復 ＋ 未収録追加）
 
-- **未収録分の追加（ID `3349` 以降）**:
-  - 対象: Vault の `toplevel_grammar.json`（664 件）にあって、アプリ用の `toplevel_grammar_drill.json`（348 件）に無い 316 問。
-  - **重複 109 組の扱い（重要）**: `docs/toplevel_duplicate_questions.md` の 109 組（218 問）は、すべて「片方が既存 348 問（`3001〜3348`）に収録済み ＆ もう片方が未収録 316 問側」の組み合わせ（未収録 316 問どうしの重複は 0 組）。したがって重複を省く方針なら、**未収録 316 問から既存収録済みの 109 問を丸ごと除外し、残りの純粋な未収録 207 問だけを追加する**（誤って未収録側で片方残すと既存 348 問とダブる）。**着手前に本人に方針を確認する**。
-- **既存の収録済み 348 問（ID `3001〜3348`）の紙面読み直し・整形（ID 維持のまま上書き）**:
-  - 既存の 348 問も壊れた PDF 文字層から抽出されたままで、以下の崩れが残っているため、同じ講義の紙面を読む際に併せて直す：
-    - 単語の癒着・文字欠け・アポストロフィ欠落（24 問以上。例: `ID 3015` `"Tllcallyouwheni------- my homework."`、`ID 3014` `"sorryifyou-------"`、`ID 3043` `"IfI-------acomputer last year, Td still be using"` / 選択肢 `"hadnt bought"`、`ID 3045` `"Ifthe sun-------torise"`）
-    - 空所直前・直後のスペース欠落（348 問中 157 問: `"He------- for Kyoto"` など）
-    - 日本語指示・和訳の不自然なスペース混入（`"「 も し 招待 され た ら , 彼 は 来 た だ ろう 。」"` など）
-- **手順・共通仕様**:
-  - 元の PDF（`/Users/reiji/projects/English_study/高3 トップレベル英語＜文法編＞-テキスト.pdf`、453 ページ）は文字層が壊れているため、紙面を画像にして読む（`pdftoppm -r 60` など）。答え・解説は解答ページから起こす。
-  - 形式は `choice` / `order` / `input` に変換する。`（` 型の OCR ゴミを取り除く。章・テーマ（`ch` / `ch_title` / `th_title`）は講義の構成に合わせる（通し番号・並び順キーも持たせて教材順で各 Lecture 内に正しく並ぶようにする）。
-  - 進め方はポラリス2と同じ: 20〜30 問ずつ `tools/grammar_patches/authoring/` で作る → `tools/grammar_patches/*.json` → 検査 → 本人が確認 → コミット。
-  - 終わったら: 全テストを流す。`tests/test_grammar_js.py` のトップレベルの検査（`id <= 3348` の固定前提など）と `tests/test_e2e_integration.py` を新しい内容に合わせる。`PROGRESS.md` を更新する。
+- **合意済みの方針（2026-11-30）**:
+  - 重複はアプリに 1 つだけ登録する（既収録 `3001〜3348` の ID は学習記録キー保護のため維持し、新規追加 `3349〜` では 109 組＋追加重複すべてを登録しない）。
+  - 和訳問題 6 問（第 12, 15, 16, 21, 24 講）は、正訳 1 つ＋誤訳 3 つの 4 択選択問題（`badge: '英文和訳'`）に変換して収録する。
+  - 既存 `3027〜3348` も紙面と解答ページから全件読み直し、`q`/`c`/`a`/`exp`（和訳ズレ含む）と `seq` を整える。
+  - 20〜30 問（1〜2 講）ずつ `tools/grammar_patches/authoring/toplevel_batchNN.py` で作る → `tools/grammar_patches/toplevel_batchNN.json` → 検査 → 区切りで確認 → コミット。
+- **未了**: 第 2 講〜第 24 講。終わったら `tests/test_grammar_js.py` の `id <= 3348` 固定前提（必要に応じて）と `tests/test_e2e_integration.py` を新しい内容に合わせ、`PROGRESS.md` を更新する。
 
 ## 残り 2: ドキュメント・品質確認
 

@@ -71,3 +71,16 @@ def test_grammar_js_structure():
     assert m_phases is not None, "Could not match KIN_PHASES in grammar.js"
     phases = json.loads(m_phases.group(1))
     assert len(phases) == 7, f"Expected 7 KIN_PHASES chapters, got {len(phases)}"
+
+
+def test_toplevel_ch01_complete_and_clean():
+    content = (ROOT / "data" / "grammar.js").read_text(encoding="utf-8")
+    data = json.loads(re.search(r"const RAW_GRAMMAR = (\[.*?\]);\s*\n\s*const KIN_PHASES", content, re.DOTALL).group(1))
+    ch1 = [q for q in data if q["b"] == "toplevel" and q["ch"] == 1]
+    assert len(ch1) == 31, f"第1講は31問のはず: {len(ch1)}"
+    assert sorted(q.get("seq") for q in ch1) == list(range(1, 32))
+    assert not any("Tllcallyouwheni" in q["q"] or "Bi:" in q["q"] for q in ch1)
+    q3019 = next(q for q in ch1 if q["id"] == 3019)
+    assert "退院しているだろう" in q3019["exp"]
+    q3026 = next(q for q in ch1 if q["id"] == 3026)
+    assert "過去問を復習する" in q3026["exp"]

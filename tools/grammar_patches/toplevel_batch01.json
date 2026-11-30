@@ -1,0 +1,655 @@
+[
+ {
+  "id": 3001,
+  "seq": 1,
+  "th_title": "現在形は「昨日・今日・明日」",
+  "rule": {
+   "number": 1,
+   "title": "時制⑴ ポイント【1】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "Fire fighters always ------- quickly whenever they are called.",
+  "c": [
+   "arrive",
+   "are arriving",
+   "arrives",
+   "have arrived"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【1】現在形は「昨日・今日・明日」\nalways や whenever they are called から、普段の習慣・普遍の事実を表す「昨日・今日・明日」の現在形と見抜きます。主語 Fire fighters は複数形なので原形 (A) arrive が正解。(B) are arriving は一時的動作のため不可、(C) arrives は三人称単数形で不一致、(D) have arrived は完了形のため文脈に合いません。\n\n和訳: 消防士は呼ばれればいつも迅速に到着するものだ。"
+ },
+ {
+  "id": 3002,
+  "seq": 2,
+  "th_title": "現在形は不変の真理・科学的事実",
+  "rule": {
+   "number": 1,
+   "title": "時制⑴ ポイント【1】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "Rats have been widely used in medical research because they ------- a number of traits with humans.",
+  "c": [
+   "are sharing",
+   "have shared",
+   "shared",
+   "share"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【1】現在形は不変の真理・科学的事実\nネズミが人間と多くの特徴を共有しているのは、「昨日・今日・明日」変わらない生物学的事実（科学的真理）です。現在形が必然となるため (D) share が正解。(A) are sharing は一時的動作を表すため不適、(C) shared は過去に限定され不適、(B) have shared は完了の意味になり不自然です。\n\n和訳: ネズミは広く医学研究に使われてきた。というのは，ネズミは人間とたくさんの特徴を共有しているからだ。"
+ },
+ {
+  "id": 3003,
+  "seq": 3,
+  "th_title": "普遍の性質・真理は時制の一致を受けない",
+  "rule": {
+   "number": 1,
+   "title": "時制⑴ ポイント【1】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "Marco Polo marveled at seeing the Chinese people burning coal. He didn’t know what it was, so he described it as “a kind of black stone which ------- like wood.”",
+  "c": [
+   "is burning",
+   "had burnt",
+   "has burnt",
+   "burns"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【1】普遍の性質・真理は時制の一致を受けない\n主節は過去形 described ですが、関係詞節の中は「石炭が木のように燃える」という物質の不変の性質・科学的真理を述べています。時制の一致の例外として「昨日・今日・明日」成り立つ現在形を用いるため (D) burns が正解です。(A) is burning は一時的動作、(B) had burnt や (C) has burnt は完了形となり不適です。\n\n和訳: マルコ・ポーロは中国人が石炭を燃やしているのを見て驚いた。それが何なのかわからなかったので，「木のように燃える黒い石のようなもの」と説明したのだった。"
+ },
+ {
+  "id": 3004,
+  "seq": 4,
+  "th_title": "What do you do? は職業を尋ねる現在形",
+  "rule": {
+   "number": 1,
+   "title": "時制⑴ ポイント【1】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "A: What do you do?\nB: -------.\nA: And where do you work?",
+  "c": [
+   "I'm watching TV",
+   "I'm a dentist",
+   "I do a lot",
+   "I like swimming"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【1】What do you do? は職業を尋ねる現在形\nWhat do you do? は「昨日・今日・明日」いつも何をしているか、すなわち「普段の職業・仕事」を尋ねる定番表現です。したがって職業を答えている (B) I'm a dentist が正解。(A) I'm watching TV は「今何をしているか（進行形）」への返答、(C)(D) は直後の where do you work? に繋がりません。\n\n和訳: A: お仕事は？\nB: 歯科医です。\nA: で，どこで働いていらっしゃるのですか？"
+ },
+ {
+  "id": 3349,
+  "b": "toplevel",
+  "ch": 1,
+  "ch_title": "時制⑴",
+  "th_title": "職業を表す do ... for a living と間接疑問文",
+  "seq": 5,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内の語句を並べかえて正しい英文を完成させなさい。\n「彼の仕事が何か知っていますか。」\nDo you [ ------- ] ?",
+  "tokens": [
+   "does",
+   "a",
+   "what",
+   "living",
+   "he",
+   "know",
+   "for"
+  ],
+  "ans": [
+   "know",
+   "what",
+   "he",
+   "does",
+   "for",
+   "a",
+   "living"
+  ],
+  "exp": "▶ ポイント【1】職業を表す do ... for a living と間接疑問文\n「（あなたは）知っていますか」は Do you know ... の形。後ろの目的語には疑問詞 what を使った間接疑問文 <疑問詞＋S＋V> を置き、「生計を立てるために（仕事として）何をしているか」＝ what he does for a living を続けます。do for a living「生計のために〜する（仕事にしている）」という重要表現も併せて押さえましょう。\n\n和訳: 彼の仕事が何か知っていますか。\n\n正解: know what he does for a living",
+  "rule": {
+   "number": 1,
+   "title": "時制⑴ ポイント【1】",
+   "category": "時制⑴"
+  }
+ },
+ {
+  "id": 3005,
+  "seq": 6,
+  "th_title": "現在形は普段の習慣を表す",
+  "rule": {
+   "number": 1,
+   "title": "時制⑴ ポイント【1】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "A: What do you do for fun? -------\nB: I've only been fishing a couple of times.",
+  "c": [
+   "Do you ever go fishing?",
+   "Do you ever take pictures?",
+   "I'm just not the outdoor type.",
+   "Yes, I've even got a darkroom at home."
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【1】現在形は普段の習慣を表す\nWhat do you do for fun?（普段どんな娯楽をしますか）という習慣の問いに対し、B が「2, 3 回釣りに行ったことがある」と答えています。これに自然に繋がるのは、相手の釣りの習慣を尋ねる (A) Do you ever go fishing? です。(B) take pictures は写真で文脈不一致、(C)(D) は質問側が自分の趣味を語っており不適です。\n\n和訳: A: 趣味は何ですか？ 釣りをすることはありますか？\nB: 2，3 回だけしたことがあります。"
+ },
+ {
+  "id": 3006,
+  "seq": 7,
+  "th_title": "状態動詞 know は進行形不可（5秒ルール）",
+  "rule": {
+   "number": 2,
+   "title": "時制⑴ ポイント【2】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "A: Where is Dad?\nB: I'm not sure, but maybe Mom -------.",
+  "c": [
+   "is know",
+   "know",
+   "is knowing",
+   "knows"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【2】状態動詞 know は進行形不可（5秒ルール）\nknow は「5秒ごとに知ったりやめたりできない」状態動詞のため進行形にはできません。現在の持続的状態を表すため現在形を選びます。主語 Mom は三人称単数なので (D) knows が正解です。(C) is knowing は状態動詞を進行形にしており不可、(A) is know は文法崩壊、(B) know は三単現の -s がなく不一致です。\n\n和訳: A: パパはどこ？\nB: わからないけど，たぶんママが知っているよ。"
+ },
+ {
+  "id": 3007,
+  "seq": 8,
+  "th_title": "take after（似ている）は状態動詞で進行形不可",
+  "rule": {
+   "number": 2,
+   "title": "時制⑴ ポイント【2】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "My father often says that I ------- after my grandma.",
+  "c": [
+   "am taking",
+   "am taken",
+   "take",
+   "took"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【2】take after（似ている）は状態動詞で進行形不可\ntake after 〜（〜に似ている）は resemble と同様、「5秒ごとに中断・再開できない」状態動詞なので進行形にできません。現在の状態を表すため現在形の (C) take が正解です。(A) am taking は状態動詞の進行形のため誤り、(B) am taken は受動態で意味不明、(D) took は過去形になり現在の特徴を述べる文脈に合いません。\n\n和訳: 父は私がおばあちゃんに似ているとよく言う。"
+ },
+ {
+  "id": 3008,
+  "seq": 9,
+  "th_title": "一時的な思考プロセスは進行形可",
+  "rule": {
+   "number": 2,
+   "title": "時制⑴ ポイント【2】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "We ------- to a famous museum in Boston next year.",
+  "c": [
+   "are thinking to go",
+   "think of going",
+   "think to go",
+   "are thinking of going"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【2】一時的な思考プロセスは進行形可\nthink は原則として状態動詞ですが、「〜しようかとあれこれ考えている」という一時的な思考プロセスの場合は進行形にできます。また think は to 不定詞を取らず <think of -ing> の形をとるため、(D) are thinking of going が正解です。(A)(C) は think to 不定詞の語法が誤り、(B) は固定的な信条を表すニュアンスになり不適です。\n\n和訳: 我々は，来年ボストンの有名な博物館に行こうか考えている。"
+ },
+ {
+  "id": 3009,
+  "seq": 10,
+  "th_title": "is dying は「死にかけている」一時的変化の過程",
+  "rule": {
+   "number": 2,
+   "title": "時制⑴ ポイント【2】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "A: That famous cherry tree ------- because of pollution.\nB: Yes, we have to do something to save it.",
+  "c": [
+   "has death",
+   "has died",
+   "is dead",
+   "is dying"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【2】is dying は「死にかけている」一時的変化の過程\ndie は瞬間動詞ですが、進行形 is dying にすると「死に向かう一時的プロセス（死にかけている）」を表します。B が「救うために何か対策を講じなければ」と言っているため、まだ完全に枯れておらず瀕死状態である (D) is dying が正解です。(B) has died や (C) is dead は「すでに完全に死んでいる」ため助けようがなく不適。(A) は語法誤りです。\n\n和訳: A: 公害のせいで，有名な桜の木がダメになりかけてるんだって。\nB: そうなんだ。その木を救うために何かしなきゃいけないね。"
+ },
+ {
+  "id": 3010,
+  "seq": 11,
+  "th_title": "進行形は確定した近い未来の予定を表す",
+  "rule": {
+   "number": 2,
+   "title": "時制⑴ ポイント【2】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "He ------- for Kyoto on vacation next Tuesday.",
+  "c": [
+   "has left",
+   "is leaving",
+   "leave",
+   "leaves"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】進行形は確定した近い未来の予定を表す\n往来発着動詞（leave, go, come など）の現在進行形は、「手配や準備が進んでおり、実現が確実な近い未来の予定」を表せます。next Tuesday があるため (B) is leaving が正解です。(A) has left は完了形、(C) leave は三単現の -s がなく不可、(D) leaves は固定的ダイヤに使われるため個人の予定には不自然です。\n\n和訳: 彼は来週の火曜に休暇で京都に行く予定だ。"
+ },
+ {
+  "id": 3011,
+  "seq": 12,
+  "th_title": "進行形の受動態 is being installed",
+  "rule": {
+   "number": 2,
+   "title": "時制⑴ ポイント【2】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "The new computer system ------- very soon.",
+  "c": [
+   "was installing",
+   "is being installed",
+   "is having installed",
+   "installs"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】進行形の受動態 is being installed\n主語 The new computer system は「導入される」側なので受動態が必要です。さらに very soon に向けて「今まさに導入作業が進んでいる最中」の一時的動作・近い予定を表すため、現在進行受動態 <is being + 過去分詞> の (B) is being installed が正解です。(A)(D) は能動態で不可、(C) is having installed は構文不成立です。\n\n和訳: もうすぐ新しいコンピューターシステムが導入される予定だ。"
+ },
+ {
+  "id": 3012,
+  "seq": 13,
+  "th_title": "過去進行形は過去に決まっていた予定を表す",
+  "rule": {
+   "number": 2,
+   "title": "時制⑴ ポイント【2】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "I ------- the dentist that day, but I had to call and cancel.",
+  "c": [
+   "saw",
+   "was seeing",
+   "had seen",
+   "did see"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】過去進行形は過去に決まっていた予定を表す\n過去進行形（was/were -ing）は、「過去のその時点で手はずが整っていた予定」を表すことができます。「あの日歯医者に行く予定だったが、電話してキャンセルした」という文脈に合致するため (B) was seeing が正解です。(A) saw だと実際に診察を受けたことになりキャンセルと矛盾、(C) had seen は大過去、(D) did see も強調の過去形で予定の意味になりません。\n\n和訳: あの日歯医者に行く予定だったが，電話してキャンセルしなければならなかった。"
+ },
+ {
+  "id": 3013,
+  "seq": 14,
+  "th_title": "条件の副詞節は「前提」だから現在形",
+  "rule": {
+   "number": 3,
+   "title": "時制⑴ ポイント【3】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "If you ------- now, you'll be able to catch the 6:30 train.",
+  "c": [
+   "start",
+   "started",
+   "will start",
+   "had started"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【3】条件の副詞節は「前提」だから現在形\nif 節は「もし〜なら」という条件を表す副詞節です。「主節が成り立つための前提」として扱うため、未来のことでも will は使わず現在形にします。したがって現在形の (A) start が正解です。(C) will start は副詞節内で will を用いているため不可、(B) started は過去形、(D) had started は過去完了形のため直説法の文脈に合いません。\n\n和訳: いま出発すれば，6 時 30 分の電車に間に合うよ。"
+ },
+ {
+  "id": 3350,
+  "b": "toplevel",
+  "ch": 1,
+  "ch_title": "時制⑴",
+  "th_title": "条件の副詞節内に will は使えない（5択不適当）",
+  "seq": 15,
+  "v": [],
+  "type": "choice",
+  "q": "【不適当なものを選択】空欄に入るものとして不適当なものを選びなさい。\nIf it -------, come home right away.",
+  "c": [
+   "is raining",
+   "rains",
+   "starts raining",
+   "starts to rain",
+   "will rain"
+  ],
+  "a": 4,
+  "exp": "▶ ポイント【3】条件の副詞節内に will は使えない（5択不適当）\nif 節は「もし〜なら」を表す条件の副詞節なので、主節が命令文（未来のこと）であっても、副詞節の中は未来の will を使わず現在形（または進行形）にします。したがって will を含んでいる (E) will rain だけが文法的に不適当であり正解です。(A)〜(D) はいずれも現在時制なので条件節の中で正しく使えます。\n\n和訳: 雨が［A 降っていたら / B 降ったら / C 降り始めたら / D 降り始めたら］，すぐに家に帰ってきなさい。",
+  "badge": "不適当選択",
+  "rule": {
+   "number": 3,
+   "title": "時制⑴ ポイント【3】",
+   "category": "時制⑴"
+  }
+ },
+ {
+  "id": 3014,
+  "seq": 16,
+  "th_title": "条件の副詞節内の否定文は現在形 don't",
+  "rule": {
+   "number": 3,
+   "title": "時制⑴ ポイント【3】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "You'll be sorry if you ------- make reservations in advance.",
+  "c": [
+   "won't",
+   "shouldn't",
+   "don't",
+   "wouldn't"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【3】条件の副詞節内の否定文は現在形 don't\nif 節は条件を表す副詞節なので、主節が未来（You'll be sorry）であっても副詞節内では will を使わず現在形で表します。一般動詞 make の現在形の否定なので (C) don't が正解です。(A) won't は副詞節に will を用いているため不可、(B) shouldn't や (D) wouldn't は仮定法・文脈に合わず不適切です。\n\n和訳: 前もって予約をしなかったら，きっと後悔するよ。"
+ },
+ {
+  "id": 3351,
+  "b": "toplevel",
+  "ch": 1,
+  "ch_title": "時制⑴",
+  "th_title": "if 節の中が現在形になっている文を選ぶ",
+  "seq": 17,
+  "v": [],
+  "type": "choice",
+  "q": "日本文に合う英文を選びなさい。\n「注意しないと椅子を壊してしまいますよ。」",
+  "c": [
+   "You're breaking the chair if you won't be careful.",
+   "You're going to break the chair if you're not careful.",
+   "You would break the chair if you won't be careful.",
+   "You will break the chair if you were not be careful."
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【3】if 節の中が現在形になっている文を選ぶ\n「注意しないと（＝もし注意しなければ）」にあたる if 節は条件の副詞節なので、未来のことでも現在形を用います。(A)(C) は if 節内に won't を使っており誤り、(D) は were not be と文法崩壊＋過去形になっていて誤り。if you're not careful と正しく現在形を使い、主節で未来を表す (B) が正解です。\n\n和訳: 注意しないと椅子を壊してしまいますよ。",
+  "rule": {
+   "number": 3,
+   "title": "時制⑴ ポイント【3】",
+   "category": "時制⑴"
+  }
+ },
+ {
+  "id": 3015,
+  "seq": 18,
+  "th_title": "時の副詞節（when節）の中は現在形",
+  "rule": {
+   "number": 3,
+   "title": "時制⑴ ポイント【3】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "I'll call you when I ------- my homework.",
+  "c": [
+   "finish",
+   "finished",
+   "will finish",
+   "would finish"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【3】時の副詞節（when節）の中は現在形\nwhen 節は「宿題を終えた時に」と時を表す副詞節（主節修飾）です。主節が未来（I'll call you）であっても、前提となる副詞節内では未来の will を使わず現在形にするため、(A) finish が正解です。(C) will finish は時の副詞節内に will を使っているため規則違反、(B) finished は過去形、(D) would finish は時制不一致で不可です。\n\n和訳: 宿題が終わったらあなたに電話します。"
+ },
+ {
+  "id": 3016,
+  "seq": 19,
+  "th_title": "unless 節（条件の副詞節）は未来でも現在形",
+  "rule": {
+   "number": 3,
+   "title": "時制⑴ ポイント【3】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "A: Unless the train ------- soon, I won't get to the meeting on time.\nB: Maybe you should catch a taxi.",
+  "c": [
+   "will comes",
+   "came",
+   "will come",
+   "comes"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【3】unless 節（条件の副詞節）は未来でも現在形\nunless（〜しない限り）は if...not と同様に条件を表す副詞節を導くため、未来のことでも will は使わず現在形にします。主語 the train は三人称単数なので三単現の -s が付いた (D) comes が正解です。(A) will comes は文法崩壊、(C) will come は副詞節に will を用いており不可、(B) came は過去形で不適です。\n\n和訳: A: 電車がすぐ来なければ，ミーティングに間に合わない。\nB: たぶんタクシーを使ったほうがいいよ。"
+ },
+ {
+  "id": 3017,
+  "seq": 20,
+  "th_title": "as soon as 節（時の副詞節）は未来でも現在形",
+  "rule": {
+   "number": 3,
+   "title": "時制⑴ ポイント【3】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "We'll leave as soon as it ------- raining.",
+  "c": [
+   "should stop",
+   "stopped",
+   "stops",
+   "will stop"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【3】as soon as 節（時の副詞節）は未来でも現在形\nas soon as（〜するとすぐに）は時を表す副詞節を導きます。主節が未来（We'll leave）であっても、副詞節内は前提条件として扱うため will を使わず現在形にします。主語 it に合わせて三単現の (C) stops が正解です。(D) will stop は副詞節内に will を使っているため誤り、(B) stopped は過去形、(A) should stop は文脈に合いません。\n\n和訳: 雨が止んだらすぐに出かけます。"
+ },
+ {
+  "id": 3018,
+  "seq": 21,
+  "th_title": "by the time 節（時の副詞節）は未来でも現在形",
+  "rule": {
+   "number": 3,
+   "title": "時制⑴ ポイント【3】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "By the time you ------- back, dinner will be ready.",
+  "c": [
+   "get",
+   "got",
+   "had got",
+   "will get"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【3】by the time 節（時の副詞節）は未来でも現在形\nby the time（〜する時までには）は時を表す副詞節を導きます。主節が未来（dinner will be ready）であっても、副詞節の中では未来の will を排除して現在形にするため、(A) get が正解です。(D) will get は時の副詞節内に will を使っているため不可、(B) got や (C) had got は過去の時制のため未来の文脈に合いません。\n\n和訳: あなたが戻ってくるころまでには，夕食の準備はできているよ。"
+ },
+ {
+  "id": 3352,
+  "b": "toplevel",
+  "ch": 1,
+  "ch_title": "時制⑴",
+  "th_title": "the next time（次に〜するときは）も時の副詞節",
+  "seq": 22,
+  "v": [],
+  "type": "choice",
+  "q": "I'll return Tomoko's book to her the next time I ------- her.",
+  "c": [
+   "will see",
+   "saw",
+   "see",
+   "have seen"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【3】the next time（次に〜するときは）も時の副詞節\nthe next time 〜 は接続詞の働きをして「次に〜するときは」という時の副詞節を導きます。主節が未来（I'll return）であっても、副詞節の中は未来の will を使わず現在形にするため (C) see が正解です。(A) will see は時の副詞節内に will を入れており誤り、(B) saw は過去形、(D) have seen は「会ってしまっていたら」と完了の意味になり不適です。\n\n和訳: 次にトモコに会ったときに，本を返します。",
+  "rule": {
+   "number": 3,
+   "title": "時制⑴ ポイント【3】",
+   "category": "時制⑴"
+  }
+ },
+ {
+  "id": 3353,
+  "b": "toplevel",
+  "ch": 1,
+  "ch_title": "時制⑴",
+  "th_title": "next time も時の副詞節なので現在形",
+  "seq": 23,
+  "v": [],
+  "type": "choice",
+  "q": "Next time I ------- to the store, I'll get some snacks for you.",
+  "c": [
+   "go",
+   "will go",
+   "have gone",
+   "will have gone"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【3】next time も時の副詞節なので現在形\n文頭の Next time 〜（the を省略した形）も「次に〜するときは」という意味の時の副詞節を導きます。主節 I'll get... は未来ですが、副詞節内では未来形にせず現在形を用いるため (A) go が正解です。(B)(D) は時の副詞節に will を使っており不可、(C) have gone は完了形で文脈に合いません。\n\n和訳: 次にそのお店に行くときは，お菓子を買ってあげるよ。",
+  "rule": {
+   "number": 3,
+   "title": "時制⑴ ポイント【3】",
+   "category": "時制⑴"
+  }
+ },
+ {
+  "id": 3019,
+  "seq": 24,
+  "th_title": "副詞節を受ける「主節」には will を使う",
+  "rule": {
+   "number": 3,
+   "title": "時制⑴ ポイント【3】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "When he gets back, his father ------- out of the hospital.",
+  "c": [
+   "will be being",
+   "will be",
+   "would have being",
+   "would have been"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【3】副詞節を受ける「主節」には will を使う\nWhen he gets back は時の副詞節なので現在形ですが、空欄のある「主節」には未来の事態を表す助動詞 will が必要です。be out of the hospital（退院している）という未来の状態を表す (B) will be が正解です。(A) will be being は進行形として不自然、(C)(D) の would have... は仮定法過去完了の形となり直説法に合いません。\n\n和訳: 彼が戻るとき，彼の父は退院しているだろう。"
+ },
+ {
+  "id": 3020,
+  "seq": 25,
+  "th_title": "条件節を受ける主節の助動詞＋疑問文の語順",
+  "rule": {
+   "number": 3,
+   "title": "時制⑴ ポイント【3】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "What ------- if you have noisy neighbours?",
+  "c": [
+   "have you done",
+   "did you do",
+   "should you do",
+   "you could do"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【3】条件節を受ける主節の助動詞＋疑問文の語順\n条件の副詞節 if you have noisy neighbours（現在形）を受け、「隣人が騒がしい場合、どうすべきか？」と対処法・助言を求める文脈です。疑問文の語順 <助動詞＋主語＋動詞の原形> を満たす (C) should you do が正解です。(D) you could do は平叙文の語順で疑問文不成立、(A) have you done や (B) did you do は過去や完了となり不適です。\n\n和訳: 隣人が騒がしかったら，どうするべき？"
+ },
+ {
+  "id": 3021,
+  "seq": 26,
+  "th_title": "未来の特定時点での継続動作は未来進行形",
+  "rule": {
+   "number": 3,
+   "title": "時制⑴ ポイント【3】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "The weather report said that it ------- by the time we get to London.",
+  "c": [
+   "is raining",
+   "was raining",
+   "will be raining",
+   "has been raining"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【3】未来の特定時点での継続動作は未来進行形\nby the time we get to London（ロンドンに着くまでに＝未来の副詞節）という未来の特定時点において、雨が降っている最中だろうという動作の継続・予測を表すため、未来進行形 (C) will be raining が正解です。(A) is raining は現在進行形、(B) was raining は過去進行形、(D) has been raining は現在完了進行形のため不適です。\n\n和訳: 天気予報によると，私たちがロンドンに着くまでに雨が降るそうだ。"
+ },
+ {
+  "id": 3022,
+  "seq": 27,
+  "th_title": "時の副詞節での未来の完了は現在完了形",
+  "rule": {
+   "number": 3,
+   "title": "時制⑴ ポイント【3】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "Can I ask you to lend me the magazine when you ------- reading it?",
+  "c": [
+   "finished",
+   "have finished",
+   "will finish",
+   "will have finished"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【3】時の副詞節での未来の完了は現在完了形\nwhen 節は「読み終えたら」という時を表す副詞節です。副詞節の中で「未来の完了」を表す場合、will have finished ではなく現在完了形 <have p.p.> を使うルールがあるため、(B) have finished が正解です。(C)(D) は時の副詞節内に will を使っているため規則違反、(A) finished は過去形のため未来の文脈に合いません。\n\n和訳: 読み終わったらその雑誌貸してもらってもいいかな？"
+ },
+ {
+  "id": 3023,
+  "seq": 28,
+  "th_title": "名詞節の when 節（knowの目的語）は will を使う",
+  "rule": {
+   "number": 3,
+   "title": "時制⑴ ポイント【3】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "Mr. Kim is out of his office now. We don't know when he ------- back.",
+  "c": [
+   "comes",
+   "coming",
+   "had come",
+   "will come"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【3】名詞節の when 節（knowの目的語）は will を使う\nwhen 節は know の目的語（O）になる【名詞節】（いつ彼が戻るか）です。副詞節ではないため「未来のことは will を使う」という大原則が適用され、(D) will come が正解となります。(A) comes は副詞節と混同させた定番の引っ掛け、(B) coming は述語動詞になれず、(C) had come は過去完了で文脈に合いません。\n\n和訳: キムさんはただいま外出中です。いつ戻るかわかりません。"
+ },
+ {
+  "id": 3024,
+  "seq": 29,
+  "th_title": "名詞節の when 節（wonderの目的語）は will を使う",
+  "rule": {
+   "number": 3,
+   "title": "時制⑴ ポイント【3】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "A: Is Bill still using your car?\nB: Yes, I wonder when he ------- it.",
+  "c": [
+   "has returned",
+   "returned",
+   "returns",
+   "will return"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【3】名詞節の when 節（wonderの目的語）は will を使う\nwhen 節は wonder の目的語となる【名詞節】（いつ彼が車を返すだろうか）です。副詞節ではないため、未来の事態には助動詞 will をそのまま用いるのが正しく、(D) will return が正解です。(C) returns は副詞節と誤解した誤答、(A) has returned や (B) returned は完了・過去となり「これから車を返す」文脈に合いません。\n\n和訳: A: ビルはあなたの車をまだ使っているの？\nB: そうなの。いつ返してくれるのかなあ。"
+ },
+ {
+  "id": 3025,
+  "seq": 30,
+  "th_title": "主節が過去なら by the time 節も過去形",
+  "rule": {
+   "number": 3,
+   "title": "時制⑴ ポイント【3】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "By the time I ------- home, Bob was already in bed.",
+  "c": [
+   "am",
+   "were",
+   "get",
+   "got"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【3】主節が過去なら by the time 節も過去形\n主節が Bob was already in bed（過去形）なので、未来の話ではなく「過去の特定の時点」の話です。したがって by the time 節の中も過去形にする必要があり、(D) got が正解です。「by the time ＝ 現在形」と丸暗記していると (C) get に引っかかりますが、主節の時制確認が不可欠です。(A)(B) は動詞 get との語法不一致です。\n\n和訳: 私が帰宅した時には，ボブはもう寝ていた。"
+ },
+ {
+  "id": 3026,
+  "seq": 31,
+  "th_title": "前置詞 before の後ろは動名詞 -ing",
+  "rule": {
+   "number": 3,
+   "title": "時制⑴ ポイント【3】",
+   "category": "時制⑴"
+  },
+  "type": "choice",
+  "q": "My teacher advised me to review past questions before ------- the test.",
+  "c": [
+   "to take",
+   "taking",
+   "taken",
+   "I will take"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【3】前置詞 before の後ろは動名詞 -ing\nbefore は前置詞としても機能するため、直後に動詞を置く場合は動名詞 (B) taking が正解です（主語が共通の分詞構文とも解釈可）。(D) I will take は接続詞と見ても時の副詞節内に will を使っているため不可、(A) to take は前置詞の直後に不定詞を置けないため誤り、(C) taken は過去分詞で受動の意味になり不適です。\n\n和訳: 先生はテストを受ける前に過去問を復習するようにアドバイスしてくれた。"
+ }
+]

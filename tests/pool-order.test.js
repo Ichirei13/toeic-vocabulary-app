@@ -88,7 +88,7 @@ const checkBookOrderInvariants = page => page.evaluate(() => {
     const b = g.b || 'sekai';
     const rank = bookOrder.indexOf(b);
     if (rank < 0) return `未知の本: ${b}`;
-    const itemNum = b === 'polaris2' ? g.rule.number : g.id;
+    const itemNum = Number.isInteger(g.seq) ? g.seq : (b === 'polaris2' ? g.rule.number : g.id);
     if (rank < prevRank) return `本の順が逆転: ${b} (id=${g.id})`;
     if (rank === prevRank) {
       if (g.ch < prevCh) return `章が逆転: ${b} id=${g.id} ch=${g.ch} < ${prevCh}`;
@@ -104,6 +104,14 @@ const checkBookOrderInvariants = page => page.evaluate(() => {
   if (idx2010 !== -1 && idx2335 !== -1 && idx2011 !== -1) {
     if (!(idx2010 < idx2335 && idx2335 < idx2011)) {
       return `ポラリス2 Q11(2335) が Q10(2010)〜Q12(2011) の間にない: ${idx2010}, ${idx2335}, ${idx2011}`;
+    }
+  }
+  const idx3004 = pool.findIndex(g => g.id === 3004);
+  const idx3349 = pool.findIndex(g => g.id === 3349);
+  const idx3005 = pool.findIndex(g => g.id === 3005);
+  if (idx3004 !== -1 && idx3349 !== -1 && idx3005 !== -1) {
+    if (!(idx3004 < idx3349 && idx3349 < idx3005)) {
+      return `トップレベル 第1講 2-(2)(3349) が 2-(1)(3004)〜2-(3)(3005) の間にない: ${idx3004}, ${idx3349}, ${idx3005}`;
     }
   }
   return null;
