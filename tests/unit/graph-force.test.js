@@ -117,7 +117,7 @@ test('文法軸: grammarInitialPositions は概念を円周上に均等配置し
   assert.ok(bc > 0 && GF.GRAPH_GRAMMAR.bookCorners, 'bookCorners の設定がない');
   const kinD = Math.hypot(a.x[0], a.y[0]), sekaiD = Math.hypot(a.x[8], a.y[8]);
   assert.ok(kinD > R && a.x[0] < 0 && a.y[0] < 0, `book:kin が左上リング外でない: (${a.x[0]}, ${a.y[0]})`);
-  assert.ok(sekaiD > R && a.x[8] > 0 && a.y[8] < 0, `book:sekai が右上リング外でない: (${a.x[8]}, ${a.y[8]})`);
+  assert.ok(sekaiD > R && a.x[8] < 0 && a.y[8] > 0, `book:sekai が左下リング外でない: (${a.x[8]}, ${a.y[8]})`);
 });
 
 test('文法軸: grammarInitialPositions は GRAMMAR_CONCEPT_ORDER の順を優先し、未知の概念は末尾に足す', () => {
@@ -159,7 +159,7 @@ d3test('文法軸: createGrammarSimulation は収束後も概念を円周上に�
   assert.ok(dist(w, 11, 14) < dist(a, 11, 14), '苦手問題が概念に近づいていない');
 });
 
-d3test('文法軸: 実データで概念はリングに固定され、本はリング外の四隅、章は最多概念の近くへ集まる', async () => {
+d3test('文法軸: 実データで概念はリングに固定され、本はリング外の 6 か所、章は最多概念の近くへ集まる', async () => {
   const d3 = await loadD3();
   const src = fs.readFileSync(path.resolve(__dirname, '..', '..', 'data', 'grammar_graph.js'), 'utf8');
   const g = vm.runInNewContext(src + ';GRAMMAR_GRAPH');
@@ -199,8 +199,9 @@ d3test('文法軸: 実データで概念はリングに固定され、本はリ�
     }
   }
   assert.ok(s1n > 0);
-  assert.strictEqual(s1, s1n, `純単一概念の問題: ${s1}/${s1n}`);
-  assert.ok(qOk / qN >= 0.88, `問題全体の主概念一致率: ${qOk}/${qN}`);
+  // 4 冊のときは全問一致だった。6 冊（2014 問）では 502 問中 498 問（99.2%）。外れた問題は章の近くに置かれた単独の問題
+  assert.ok(s1 / s1n >= 0.99, `純単一概念の問題: ${s1}/${s1n}`);
+  assert.ok(qOk / qN >= 0.87, `問題全体の主概念一致率: ${qOk}/${qN}`); // 4 冊のとき 0.88 以上。6 冊（2014 問）では 87.9%
 
   let top1 = 0, top2 = 0, chN = 0;
   for (let i = 0; i < n; i++) {
@@ -221,19 +222,22 @@ d3test('文法軸: 実データで概念はリングに固定され、本はリ�
     if (ncCount === top1Count) top1++;
     if (ncCount >= top2Count) top2++;
   }
-  assert.strictEqual(chN, 51);
-  assert.ok(top1 >= 48, `章の最多概念一致数: ${top1}/${chN}`);
-  assert.strictEqual(top2, 51, `章の上位2概念一致数: ${top2}/${chN}`);
+  assert.strictEqual(chN, 169);
+  assert.ok(top1 / chN >= 0.9, `章の最多概念一致数: ${top1}/${chN}`);
+  assert.ok(top2 / chN >= 0.97, `章の上位2概念一致数: ${top2}/${chN}`);
 
   const kin6 = g.id.indexOf('ch:kin:6');
   const relCon = g.id.indexOf('con:関係代名詞・関係副詞');
   assert.strictEqual(nearest(kin6), relCon, `ch:kin:6 の最寄り概念が関係詞でない: ${g.id[nearest(kin6)]}`);
 
+  // 本の向き（符号）。TOEIC 用は左（上・下）、大学入試用は 上 → 右上 → 右下 → 下 の時計回り
   const expectCorner = {
     'book:kin': [-1, -1],
-    'book:sekai': [1, -1],
-    'book:polaris2': [-1, 1],
+    'book:sekai': [-1, 1],
+    'book:polaris2': [0, -1],
+    'book:polaris3': [1, -1],
     'book:toplevel': [1, 1],
+    'book:tokkou': [0, 1],
   };
   let bookCount = 0;
   for (let i = 0; i < n; i++) {
@@ -242,9 +246,10 @@ d3test('文法軸: 実データで概念はリングに固定され、本はリ�
     const r = Math.hypot(P[i][0], P[i][1]);
     assert.ok(r > R, `${g.id[i]} がリング外でない: r=${r}`);
     const c = expectCorner[g.id[i]];
-    assert.ok(P[i][0] * c[0] > 0 && P[i][1] * c[1] > 0, `${g.id[i]} の四隅向きが合わない: (${P[i][0]}, ${P[i][1]})`);
+    assert.ok(Math.sign(P[i][0]) * c[0] >= 0 && Math.sign(P[i][1]) * c[1] > 0 && (c[0] !== 0 || Math.abs(P[i][0]) < R * 0.4),
+      `${g.id[i]} の向きが合わない: (${P[i][0]}, ${P[i][1]})`);
   }
-  assert.strictEqual(bookCount, 4);
+  assert.strictEqual(bookCount, 6);
 });
 
 test('文法軸: grammarLayoutSignature は決定論的で、データ・設定・苦手集合の違いを検知する', () => {
@@ -307,4 +312,37 @@ d3test('文法軸: 副概念エッジ（type 3）は弱い引力を持ち、主�
   // 副概念を付けると con:b(13) に近づくが、依然として主概念 con:a(12) の方が近い
   assert.ok(dist(pSec, 3, 13) < dist(pBase, 3, 13), '副概念側へ少し寄る');
   assert.ok(dist(pSec, 3, 12) < dist(pSec, 3, 13), '主概念の島に留まる');
+});
+
+// ---- 6 冊の配置（TOEIC 用 2 冊を左、大学入試用 4 冊を右側に置く）
+const BOOK_IDS = ['kin', 'sekai', 'polaris2', 'polaris3', 'toplevel', 'tokkou'];
+const TOEIC_BOOKS = ['kin', 'sekai'];
+
+test('6 冊の配置: ビルド用の中心は 6 冊分あり、TOEIC 用は左（x<0）・大学入試用は x>=0 で、互いに離れている', () => {
+  const A = GF.GRAPH_LAYOUT.anchors;
+  assert.deepStrictEqual(Object.keys(A).sort(), BOOK_IDS.slice().sort());
+  for (const b of BOOK_IDS) {
+    const [x, y] = A[b];
+    assert.ok(Number.isFinite(x) && Number.isFinite(y), b);
+    assert.ok(TOEIC_BOOKS.includes(b) ? x < 0 : x >= 0, `${b} の左右が区分と合わない: (${x}, ${y})`);
+    const d = Math.hypot(x, y);
+    assert.ok(d > 400 && d < 700, `${b} が原点（概念のハブ）から遠すぎる／近すぎる: ${d}`);
+  }
+  for (let i = 0; i < BOOK_IDS.length; i++) for (let j = i + 1; j < BOOK_IDS.length; j++) {
+    const a = A[BOOK_IDS[i]], c = A[BOOK_IDS[j]];
+    assert.ok(Math.hypot(a[0] - c[0], a[1] - c[1]) >= 400, `${BOOK_IDS[i]} と ${BOOK_IDS[j]} が近すぎる`);
+  }
+});
+
+test('6 冊の配置: 文法軸の本の位置も 6 冊分あり、ビルド用の中心と同じ象限で、リングの外にある', () => {
+  const G = GF.GRAPH_GRAMMAR, A = GF.GRAPH_LAYOUT.anchors;
+  assert.deepStrictEqual(Object.keys(G.bookCorners).sort(), BOOK_IDS.slice().sort());
+  for (const b of BOOK_IDS) {
+    const p = GF.grammarBookCorner ? GF.grammarBookCorner('book:' + b, G) : null;
+    const c = G.bookCorners[b];
+    assert.strictEqual(Math.sign(c[0]), Math.sign(A[b][0]), `${b} の左右が違う`);
+    assert.strictEqual(Math.sign(c[1]), Math.sign(A[b][1]), `${b} の上下が違う`);
+    assert.ok(Math.hypot(c[0], c[1]) * G.bookCorner > 1.05, `${b} がリングの内側にある`);
+    if (p) assert.ok(Math.hypot(p[0], p[1]) > G.ringRadius, `${b} の位置がリングの内側`);
+  }
 });

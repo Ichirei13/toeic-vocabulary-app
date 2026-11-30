@@ -48,7 +48,7 @@
   }
 
   // 描くノードを 1、描かないノードを 0 にした Uint8Array を返す。3 条件は AND。
-  //   opts.book: 'all'（既定）| 'kin' | 'sekai' | 'polaris2' | 'toplevel'（graph に無い本は何も残らない）
+  //   opts.book: 'all'（既定）| 'kin' | 'sekai' | 'polaris2' | 'polaris3' | 'toplevel' | 'tokkou'（graph に無い本は何も残らない）
   //   opts.weakOnly: true なら weak>0 または due>0 のノードだけ（mastery が無ければ何も残らない）
   //   opts.lod: 0|1|2（既定 2 = 全部の種類）
   function visibleMask(graph, mastery, opts) {

@@ -16,9 +16,10 @@ const root = path.resolve(__dirname, '..');
 // グラフの追加で起動のリクエストが 1 件でも増えたら失敗する。
 // 注: Service Worker の install（初回と sw.js の更新時だけ）は ASSETS をまとめて取るので、そこにはグラフ用のファイルも
 // 入る（オフラインで開くため）。ここで数えるのはページ自身のリクエストだけ。
-const STARTUP_REQUESTS_BASELINE = 55; // 2026-11-21: シートの高さの計算（src/sheet-size.js）を足して 51 → 52
+const STARTUP_REQUESTS_BASELINE = 56; // 2026-11-21: シートの高さの計算（src/sheet-size.js）を足して 51 → 52
 // 2026-11-23: 発音ボタン（src/speech.js。3f3434b で追加）の分を反映して 52 → 53
 // 2026-11-29: 多形式文法問題（src/grammar-question.js・js/grammar-order-ui.js）の 2 件を足して 53 → 55
+// 2026-11-30: 文法の絞り込みが起動時に同期で引く概念の表（data/grammar_concepts.js。約 19 KB）を足して 55 → 56
 
 const GRAPH_FILES = [
   'css/graph.css',
@@ -319,25 +320,36 @@ test('苦手を入れた記録（本物の保存キー）で、その問題の�
   await drawn(page);
   for (const i of [pick.concept, pick.trap]) {
     // 全体表示では近くの概念のラベル文字がノードに重なることがあるので、寄せてカメラが止まってから色を読む
-    await page.evaluate(i => GraphView._debug.focus(i, 3), i);
-    await page.evaluate(() => { window.__lastScreen = null; });
-    await waitFor(page, i => {
-      const p = GraphView._debug.screenOf(i), q = window.__lastScreen;
-      window.__lastScreen = p;
-      return !!q && Math.abs(p[0] - q[0]) < 0.01 && Math.abs(p[1] - q[1]) < 0.01;
-    }, i);
-    const [x, y] = await page.evaluate(i => GraphView._debug.screenOf(i), i);
-    const px = await page.evaluate(([x, y]) => {
-      const c = document.querySelector('#graph-page canvas');
-      const r = c.getBoundingClientRect(), dpr = c.width / r.width;
-      const d = c.getContext('2d').getImageData(Math.floor((x - r.left) * dpr), Math.floor((y - r.top) * dpr), 1, 1).data;
-      return [d[0], d[1], d[2]];
-    }, [x, y]);
-    const [r, g, b] = px;
-    assert.ok(r > 150 && r - g > 60 && r - b > 60, `ノード ${i} が赤くない: ${px}`);
+    await focusAndStabilize(page, i);
+    // ノードの中心にラベルの文字が重なることがあるので、まわりの数点のどれかが赤ければよい
+    const around = await pixelsAround(page, i);
+    assert.ok(around.some(isRedPx), `ノード ${i} が赤くない: ${around.slice(0, 4).join(' / ')}`);
   }
 });
 
+// そのノードへ寄せて、画面上の位置が止まる（カメラと力学が収まる）まで待つ
+async function focusAndStabilize(page, i) {
+  await page.evaluate(i => GraphView._debug.focus(i, 3), i);
+  await page.evaluate(() => { window.__lastScreen = null; });
+  await waitFor(page, i => {
+    const p = GraphView._debug.screenOf(i), q = window.__lastScreen;
+    window.__lastScreen = p;
+    return !!q && Math.abs(p[0] - q[0]) < 0.01 && Math.abs(p[1] - q[1]) < 0.01;
+  }, i);
+}
+const isRedPx = ([r, g, b]) => r > 150 && r - g > 60 && r - b > 60;
+// ノードの中心とそのまわり（±8px。4px 間隔の 25 点）の色を返す
+const pixelsAround = (page, i) => page.evaluate(idx => {
+  const [x, y] = GraphView._debug.screenOf(idx);
+  const c = document.querySelector('#graph-page canvas');
+  const r = c.getBoundingClientRect(), dpr = c.width / r.width;
+  const ctx = c.getContext('2d'), out = [];
+  for (let dx = -8; dx <= 8; dx += 4) for (let dy = -8; dy <= 8; dy += 4) {
+    const d = ctx.getImageData(Math.floor((x + dx - r.left) * dpr), Math.floor((y + dy - r.top) * dpr), 1, 1).data;
+    out.push([d[0], d[1], d[2]]);
+  }
+  return out;
+}, i);
 // ノードの中心の 1 ピクセルの色を返す
 const nodePixel = (page, i) => page.evaluate(idx => {
   const [x, y] = GraphView._debug.screenOf(idx);
@@ -373,8 +385,9 @@ test('記録が読み込み直されると（同期・復元と同じ reloadReco
     return f;
   }, pick);
   await waitFor(page, f0 => GraphView._debug.frames > f0 && !GraphView._debug.pending, frames0);
-  const after = await nodePixel(page, pick.concept);
-  assert.ok(after[0] > 150 && after[0] - after[1] > 60 && after[0] - after[2] > 60, `読み込み直しのあとも赤くない: ${after}`);
+  await focusAndStabilize(page, pick.concept); // 苦手を読み込むと力学が回って、ノードが動くことがある
+  const after = await pixelsAround(page, pick.concept);
+  assert.ok(after.some(isRedPx), `読み込み直しのあとも赤くない: ${after.slice(0, 4).join(' / ')}`);
 });
 
 test('PC: グラフの画面で「グラフ」タブをもう一度押しても、作り直さず、カメラも変わらない', async t => {

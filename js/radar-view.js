@@ -13,8 +13,8 @@
 (function (root) {
   'use strict';
 
-  const BOOKS = [['all', 'すべて'], ['kin', '金'], ['sekai', '世界一'], ['polaris2', 'ポラリス2'], ['toplevel', 'トップレベル']];
-  const BOOK_NAMES = { all: '全教材', kin: '金の文法', sekai: '世界一', polaris2: 'ポラリス2', toplevel: 'トップレベル' };
+  const BOOKS = [['all', 'すべて'], ['kin', '金'], ['sekai', '世界一'], ['polaris2', 'ポラリス2'], ['polaris3', 'ポラリス3'], ['toplevel', 'トップレベル'], ['tokkou', '特別講座']];
+  const BOOK_NAMES = { all: '全教材', kin: '金の文法', sekai: '世界一', polaris2: 'ポラリス2', polaris3: 'ポラリス3', toplevel: 'トップレベル', tokkou: '世界一 特別講座' };
   const REPORT_STATE_LABELS = { unseen: '未着手', due: '要復習', weak: '苦手', few: '練習不足', mid: 'もう少し', good: '定着' };
   // 横棒の内訳（左から）。key は computeGraphReport の項目のフィールド名
   const BAR_SEGMENTS = [['neverMissed', 'is-correct', '正解'], ['overcome', 'is-overcome', '克服'], ['weak', 'is-weak', '苦手'], ['untouched', 'is-unseen', '未着手']];

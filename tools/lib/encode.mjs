@@ -80,3 +80,30 @@ export function encodeGraph(model, xs, ys) {
   };
   return 'const GRAMMAR_GRAPH = ' + JSON.stringify(graph) + ';\n';
 }
+
+// 文法の絞り込み（「文法テーマ」）が起動時に同期で引く表 data/grammar_concepts.js の JS ソース。
+// グラフ本体（data/grammar_graph.js）は大きく、開いたときだけ遅延して読むので、概念の対応だけを小さく切り出す。
+//   names: 概念の名前（order の並び。order にない概念は、ノードの順で末尾に足す）  short: レーダーと同じ短い名前
+//   of: 問題の ID → 主概念の番号（names の添字）。副概念は載せない。概念リンクのない問題・未対応の問題は載せない
+// 1 問の主概念は 1 つ（グラフの members と同じ。tests/unit/grammar-concepts.test.js が突き合わせる）
+export function encodeConcepts(model, { order = [], shortOf = s => s } = {}) {
+  const ck = model.kinds.indexOf('concept');
+  const conceptNodes = [];
+  for (let i = 0; i < model.id.length; i++) if (model.kind[i] === ck) conceptNodes.push(i);
+  const rank = new Map(order.map((id, k) => [id, k]));
+  const sorted = conceptNodes.slice().sort((a, b) => {
+    const ra = rank.has(model.id[a]) ? rank.get(model.id[a]) : Infinity;
+    const rb = rank.has(model.id[b]) ? rank.get(model.id[b]) : Infinity;
+    return ra === rb ? a - b : ra - rb;
+  });
+  const indexOf = new Map(sorted.map((node, k) => [node, k]));
+  const qk = model.kinds.indexOf('question');
+  const of = {};
+  for (const [from, to, type] of model.edges) {
+    if (type !== 1 || model.kind[from] !== qk || !indexOf.has(to)) continue;
+    if (!(model.qid[from] in of)) of[model.qid[from]] = indexOf.get(to); // 主概念が複数あるデータ（v3 互換）では最初のもの
+  }
+  const names = sorted.map(node => model.label[node]);
+  const body = { names, short: names.map(shortOf), of };
+  return 'const GRAMMAR_CONCEPTS = ' + JSON.stringify(body) + ';\n';
+}

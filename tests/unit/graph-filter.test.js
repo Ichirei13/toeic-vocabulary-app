@@ -228,7 +228,7 @@ const count = (mask, kind) => {
   for (let i = 0; i < mask.length; i++) if (mask[i] && kindName(i) === kind) c++;
   return c;
 };
-const BOOKS = ['kin', 'sekai', 'polaris2', 'toplevel'];
+const BOOKS = ['kin', 'sekai', 'polaris2', 'polaris3', 'toplevel', 'tokkou'];
 
 test('実データ: all/LOD2 は全ノード、LOD0 に rule・question はない', () => {
   const m = realMastery();
@@ -238,7 +238,7 @@ test('実データ: all/LOD2 は全ノード、LOD0 に rule・question はな�
   const l0 = realMask(m, { lod: 0 });
   assert.strictEqual(count(l0, 'rule'), 0);
   assert.strictEqual(count(l0, 'question'), 0);
-  assert.strictEqual(count(l0, 'book'), 4);
+  assert.strictEqual(count(l0, 'book'), 6);
   const l1 = realMask(m, { lod: 1 });
   assert.strictEqual(count(l1, 'rule'), REAL.kind.filter(k => REAL.kinds[k] === 'rule').length);
   assert.ok(count(l1, 'rule') > 100);
@@ -279,7 +279,7 @@ test('実データ: 本の絞り込みで残る概念は 16 以下で、どれ�
   }
 });
 
-test('実データ: 4 冊の問題は重ならず、本ごとの question 数の合計は全問', () => {
+test('実データ: 6 冊の問題は重ならず、本ごとの question 数の合計は全問', () => {
   const m = realMastery();
   let sum = 0;
   for (const b of BOOKS) sum += count(realMask(m, { book: b }), 'question');

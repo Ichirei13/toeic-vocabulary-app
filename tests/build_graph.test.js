@@ -442,11 +442,11 @@ test('生成物: version 4、列の長さが揃い、座標は整数、kinds の
   assert.strictEqual(new Set(g.id).size, n, 'id は一意');
 });
 
-test('生成物: qids が、出題する全問（本の復習テストの再掲 = dup 付き、および UI 持ち越しの新 2 冊を除く）と過不足なく一致', () => {
+test('生成物: qids が、出題する全問（本の復習テストの再掲 = dup 付きを除く。6 冊分）と過不足なく一致', () => {
   const { g, raw } = loadArtifact();
-  // Sub-project 4（2026-11-30）で既存 4 冊を Vault に結んで作り直した。ポラリス3・特別講座のグラフ再生成は UI 作業へ持ち越し
+  // 2026-11-30 に、ポラリス3・特別講座を足した 6 冊分で作り直した
   const ids = Array.from(raw, q => q)
-    .filter(q => !q.dup && q.b !== 'polaris3' && q.b !== 'tokkou')
+    .filter(q => !q.dup)
     .map(q => q.id)
     .sort((a, b) => a - b);
   assert.strictEqual(new Set(g.qids).size, g.qids.length);
@@ -458,18 +458,18 @@ test('生成物: qids が、出題する全問（本の復習テストの再掲 
   });
 });
 
-test('生成物: ノード数（book 4・chapter 51・rule 147・concept 16・trap 18・question 1229）と総数', () => {
+test('生成物: ノード数（book 6・chapter 169・rule 147・concept 16・trap 18・question 2014）と総数', () => {
   const { g } = loadArtifact();
   const count = k => g.kind.filter(v => v === g.kinds.indexOf(k)).length;
-  assert.strictEqual(count('book'), 4);
+  assert.strictEqual(count('book'), 6);
   // 1 問だけのルールは作らない既定（2026-11-08 決定）
   assert.strictEqual(count('rule'), 147);
-  assert.strictEqual(g.id.length, 1465, 'ノード総数');
-  assert.strictEqual(g.edges.length / 3, 4568, 'エッジ総数');
-  assert.strictEqual(count('chapter'), 51);
+  assert.strictEqual(g.id.length, 2370, 'ノード総数');
+  assert.strictEqual(g.edges.length / 3, 8043, 'エッジ総数');
+  assert.strictEqual(count('chapter'), 169);
   assert.strictEqual(count('concept'), 16);
   assert.strictEqual(count('trap'), 18);
-  assert.strictEqual(count('question'), 1229);
+  assert.strictEqual(count('question'), 2014);
 });
 
 test('生成物: どのルールノードにも問題が 2 問以上ある（1 問だけのルールは章に直接つなぐ）', () => {
@@ -584,4 +584,27 @@ test('v4: 主概念(type 1)・副概念(type 3)・solveTypes/qSolveType/qPoint �
   assert.strictEqual(g.qPoint[g.qids.indexOf(1)], '主語と動詞の対応を見る');
   assert.strictEqual(g.qPoint[g.qids.indexOf(2)], '空欄の前後から品詞を絞る');
   assert.strictEqual(g.qPoint[g.qids.indexOf(3)], '');
+});
+
+// ---- 概念ファイル（data/grammar_concepts.js。絞り込みが起動時に同期で引くための生成物）
+test('encodeConcepts: 主概念だけを問題 ID → 概念の番号にし、概念は並びの指定の順（指定外は末尾に元の順）', async () => {
+  const { encodeConcepts } = await lib('encode.mjs');
+  const m = await model();
+  const src = encodeConcepts(m, { order: ['con:B概念', 'con:A概念'], shortOf: s => s.slice(0, 1) });
+  const g = JSON.parse(JSON.stringify(vm.runInNewContext(src + '; GRAMMAR_CONCEPTS')));
+  assert.deepStrictEqual(g.names, ['B概念', 'A概念', '未使用概念']);
+  assert.deepStrictEqual(g.short, ['B', 'A', '未']);
+  assert.strictEqual(g.of[3], 0, '問題 3 の主概念は B');
+  assert.strictEqual(g.of[1], 1, '問題 1 の概念は A');
+  assert.strictEqual(g.of[4], undefined, '概念リンクのない問題は載せない');
+  assert.strictEqual(g.of[12], undefined, '未対応の問題は載せない');
+  // 概念リンクが複数あるときは最初のもの（問題 2 は A→B の順）
+  assert.strictEqual(g.of[2], 1);
+});
+
+test('本の名前（Vault 側）: match.mjs の BOOK_NAMES は 6 冊分で、Vault のフォルダ名と同じ', async () => {
+  const { BOOK_NAMES } = await lib('match.mjs');
+  assert.deepStrictEqual(Object.keys(BOOK_NAMES).sort(), ['kin', 'polaris2', 'polaris3', 'sekai', 'tokkou', 'toplevel']);
+  assert.strictEqual(BOOK_NAMES.polaris3, '英文法ポラリス3');
+  assert.strictEqual(BOOK_NAMES.tokkou, '世界一わかりやすい特別講座');
 });

@@ -14,7 +14,9 @@ export const BOOK_NAMES = {
   sekai: '世界一わかりやすい英文法',
   kin: '金の文法',
   polaris2: '英文法ポラリス2',
+  polaris3: '英文法ポラリス3',
   toplevel: 'トップレベル英語',
+  tokkou: '世界一わかりやすい特別講座',
 };
 const bookKey = b => BOOK_NAMES[b] || b;
 

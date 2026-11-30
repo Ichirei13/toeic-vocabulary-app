@@ -342,13 +342,20 @@ test('開くと SVG レーダー(16軸)と横棒グラフが出て rAF・タイ�
   const kinScope = await page.locator('#host .graph-radar-scope').innerText();
   assert.match(kinScope, /金の文法/);
   assert.match(kinScope, /160問/);
+  // 新しい 2 冊も教材チップで絞れる（グラフを作り直したあとの件数と名前）
+  for (const [book, name, n] of [['polaris3', /ポラリス3/, 292], ['tokkou', /世界一 特別講座/, 493]]) {
+    await page.click(`#host .graph-chip[data-book="${book}"]`);
+    const scope = await page.locator('#host .graph-radar-scope').innerText();
+    assert.match(scope, name);
+    assert.match(scope, new RegExp(`${n}問`));
+  }
 
   // すべてに戻してカテゴリ切替（ひっかけ -> 教材別）とソート（弱い順）
   await page.click('#host .graph-chip[data-book="all"]');
   await page.click('#host .graph-bars-tab[data-radar-cat="trap"]');
   assert.equal(await page.locator('#host .graph-bar-row').count(), 18);
   await page.click('#host .graph-bars-tab[data-radar-cat="book"]');
-  assert.equal(await page.locator('#host .graph-bar-row').count(), 4);
+  assert.equal(await page.locator('#host .graph-bar-row').count(), 6);
   await page.click('#host .graph-bars-tab[data-radar-cat="concept"]');
   await page.click('#host .graph-bars-sort[data-radar-sort="weakness"]');
   assert.equal(await page.locator('#host .graph-bars-sort[data-radar-sort="weakness"]').getAttribute('aria-pressed'), 'true');

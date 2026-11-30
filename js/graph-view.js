@@ -19,7 +19,7 @@
 (function (root) {
   'use strict';
 
-  const BOOKS = [['all', 'すべて'], ['kin', '金'], ['sekai', '世界一'], ['polaris2', 'ポラリス2'], ['toplevel', 'トップレベル']];
+  const BOOKS = [['all', 'すべて'], ['kin', '金'], ['sekai', '世界一'], ['polaris2', 'ポラリス2'], ['polaris3', 'ポラリス3'], ['toplevel', 'トップレベル'], ['tokkou', '特別講座']];
   // レーダーは専用ページ（js/radar-view.js）に分けた（2026-11-23）。古い記憶の 'radar' は教材軸で開く
   const MODES = [['book', '教材軸'], ['grammar', '文法軸']];
   const normalizeMode = m => (m === 'grammar' ? m : 'book');
@@ -1051,6 +1051,7 @@
         const sc = clamp(fitScale * (rel > 0 ? rel : 1), fitScale * ZOOM_MIN_REL, fitScale * ZOOM_MAX_REL);
         const i = id == null ? -1 : typeof id === 'number' ? id : graph.id.indexOf(id);
         const wx = i >= 0 ? xs[i] : (minX + maxX) / 2, wy = i >= 0 ? ys[i] : (minY + maxY) / 2;
+        stopAnim(); // 動いている途中のアニメーションがあれば、この指定を優先する（あとから上書きされない）
         setCam({ x: width / 2 - wx * sc, y: height / 2 - wy * sc, scale: sc });
       },
       forceDraw() { draw(); return debug.lastFrameMs; },

@@ -22,8 +22,13 @@
     // 衝突半径（forceCollide）。種類ごと
     collideRadius: { book: 30, chapter: 20, rule: 7, concept: 30, trap: 28, question: 3.4 },
     collideStrength: 0.9,
-    // 本ごとの塊の中心。概念・Trap は原点（本の間）に引き寄せる
-    anchors: { kin: [-480, -280], sekai: [480, -280], polaris2: [-480, 320], toplevel: [480, 320] },
+    // 本ごとの塊の中心。概念・Trap は原点（本の間）に引き寄せる。
+    // 6 冊: TOEIC 用の 2 冊（金・世界一）を左に縦に並べ、大学入試用の 4 冊を、上（ポラリス2）→ 右上（ポラリス3）→
+    // 右下（トップレベル）→ 下（特別講座）の時計回りに置く（本の順。2026-11-30 に 4 冊の四隅から変えた）
+    anchors: {
+      kin: [-540, -240], sekai: [-540, 240],
+      polaris2: [0, -480], polaris3: [540, -240], toplevel: [540, 240], tokkou: [0, 480],
+    },
     anchorStrength: 0.13,  // 本の配下のノードを本の中心へ引く強さ
     hubStrength: 0.10,     // 概念・Trap を原点へ引く強さ
     startRadius: 150,      // 初期位置のばらつき（本の中心のまわり）
@@ -78,8 +83,12 @@
     singleOutward: 70,         // 概念が 1 つだけの問題の初期位置を、円の外側へずらす距離
     jitter: 40,                // 初期位置のばらつき
     centerPull: 0.01,          // 非固定ノードを原点へごく弱く引く強さ（孤立ノードの発散防止）
-    bookCorners: { kin: [-1, -1], sekai: [1, -1], polaris2: [-1, 1], toplevel: [1, 1] },
-    bookCorner: 0.95,          // 本ノードを寄せる四隅の位置（ringRadius に対する縦横の倍率）
+    // 本ノードを寄せる位置（ringRadius × bookCorner に対する縦横の倍率）。ビルド用の anchors と同じ並び（6 冊）で、リングの外に出す
+    bookCorners: {
+      kin: [-1.15, -0.75], sekai: [-1.15, 0.75],
+      polaris2: [0, -1.4], polaris3: [1.15, -0.75], toplevel: [1.15, 0.75], tokkou: [0, 1.4],
+    },
+    bookCorner: 0.95,
     bookPull: 0.25,            // 本ノードを四隅へ引く強さ
     chapterPull: 0.55,         // 章ノードを最多概念へ引く強さ
     rulePull: 0.15,            // ルールノードを最多概念へ引く強さ
@@ -201,7 +210,7 @@
     return { sim, nodes, ticks };
   }
 
-  // 既知の本（book:kin 等）ならリング外の四隅座標を返し、それ以外は null を返す。
+  // 既知の本（book:kin 等）ならリング外の座標（bookCorners）を返し、それ以外は null を返す。
   function grammarBookCorner(id, config) {
     if (id == null || !config.bookCorners) return null;
     const s = String(id);
@@ -211,7 +220,7 @@
   }
 
   // 文法軸モードの初期位置（d3-force の出発点兼、d3 未ロード・計算失敗時のフォールバック）。
-  // 概念ノードを半径 ringRadius の円周上に均等配置し、既知の本はリング外の四隅、章・ルールは配下で最多の概念の近く、
+  // 概念ノードを半径 ringRadius の円周上に均等配置し、既知の本はリング外の指定位置、章・ルールは配下で最多の概念の近く、
   // 問題は紐づく概念の重心、ひっかけは関連問題の平均位置に置く。
   function grammarInitialPositions(input, config) {
     config = config || GRAPH_GRAMMAR;

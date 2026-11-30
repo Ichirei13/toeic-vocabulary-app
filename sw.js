@@ -149,6 +149,7 @@ const ASSETS = [
   'data/words.js',
   'data/tips.js',
   'data/grammar.js',
+  'data/grammar_concepts.js',
   // 文法グラフとレーダー（起動時には読まず、開いたときに home.js の loadGraphAssets / loadRadarAssets が差し込む）
   'data/grammar_graph.js',
   'src/mastery.js',

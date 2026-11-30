@@ -344,7 +344,7 @@ test('束ねた線: 記録が空でも、全体表示で章と概念・ひっか
   const d = await page.evaluate(() => ({ lod: GraphView._debug.lod, bundles: GraphView._debug.lastDrawnBundles }));
   assert.equal(d.lod, 0);
   assert.ok(d.bundles >= 50, `束ねた線が少ない: ${d.bundles}`);
-  assert.ok(d.bundles <= 248, `章の束の総数（248）を超えている: ${d.bundles}`);
+  assert.ok(d.bundles <= 924, `章の束の総数（924。6 冊）を超えている: ${d.bundles}`);
 });
 
 test('束ねた線: 近景では描かず、問題ごとの線になる', async t => {
@@ -629,6 +629,7 @@ test('絞り込み（本・苦手のみ）で描くノード数が変わり、ar
   }));
   assert.ok(kin.n > 0 && kin.n < all, `all=${all} kin=${kin.n}`);
   assert.ok(kin.pressed.includes('kin:true') && kin.pressed.includes('all:false'), kin.pressed.join());
+  assert.deepStrictEqual(kin.pressed.map(x => x.split(':')[0]), ['all', 'kin', 'sekai', 'polaris2', 'polaris3', 'toplevel', 'tokkou'], '本のチップは すべて＋6 冊');
   f = await frames(page);
   await page.click('#host .graph-chip[data-book="all"]');
   await nextFrame(page, f);
@@ -656,7 +657,9 @@ test('refresh() は記録を読み直して色を変え、再描画を 1 回だ�
   }, pick);
   await waitFor(page, () => GraphView._debug.frames === 2);
   assert.equal(await page.evaluate(() => window.__cnt.raf), 1);
-  assert.ok(isRed(await page.evaluate(([x, y]) => window.__px(x, y), [x, y])));
+  // ノードの中心にラベルの文字が重なることがあるので、まわりの数点のどれかが赤ければよい
+  const around = await page.evaluate(([x, y]) => { const out = []; for (let dx = -8; dx <= 8; dx += 4) for (let dy = -8; dy <= 8; dy += 4) out.push(window.__px(x + dx, y + dy)); return out; }, [x, y]);
+  assert.ok(around.some(isRed), '概念ノードのまわりに赤い点がない');
 });
 
 test('destroy: canvas・シート・リスナーが消え、2 回呼んでも落ちない。mount/destroy を 5 回繰り返してもリスナーは増えない', async t => {
@@ -1533,7 +1536,7 @@ test('文法軸モード: 切り替えると 16 概念が円周上に固定さ�
   assert.deepEqual(res.pressed, ['book:false', 'grammar:true']);
   assert.equal(res.cons.length, 16);
   for (const c of res.cons) assert.ok(Math.abs(c.r - res.R) < 1e-3, `${c.id} の半径が円周上にない: ${c.r}`);
-  assert.equal(res.books.length, 4);
+  assert.equal(res.books.length, 6);
   for (const b of res.books) assert.ok(b.r > res.R, `${b.id} がリング外にない: r=${b.r}`);
   assert.ok(res.dRel < res.dAdj, `ch:kin:6 が関係詞より形容詞・副詞に近い: ${res.dRel} >= ${res.dAdj}`);
   const svoc = res.cons.find(c => c.id === 'con:SVOC（文の骨格）');
