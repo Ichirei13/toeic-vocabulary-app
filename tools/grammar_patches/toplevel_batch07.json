@@ -1,0 +1,560 @@
+[
+ {
+  "id": 3098,
+  "seq": 1,
+  "th_title": "「未来（これから）」向きの動詞は to 不定詞（intend to 〜）",
+  "rule": {
+   "number": 1,
+   "title": "不定詞⑴ ポイント【1】",
+   "category": "不定詞⑴"
+  },
+  "type": "choice",
+  "q": "A: Will you be going to Rome this summer after all?\nB: I'm still ------- to.",
+  "c": [
+   "intending",
+   "supposing",
+   "visiting",
+   "wondering"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【1】「未来（これから）」向きの動詞は to 不定詞（intend to 〜）\nintend（〜するつもりだ）はこれから先の行為に向かう動詞のため、後ろに to 不定詞をとります。文末の to は直前の内容を繰り返すのを避ける代不定詞（to go to Rome の省略）です。「今のところ行くつもりだよ」という意味になる (A) intending が正解。(B) supposing は受動態 be supposed to do で「〜することになっている」、(C) visiting は他動詞で直後に目的語をとり to に続かず、(D) wondering は後ろに if 節や疑問詞節をとるため不適です。\n【補足】代不定詞は to だけで終わる形（I'm still intending to.）で、want to / hope to / plan to / try to などでもよく使われます。\n\n和訳: A: 結局，今年の夏はローマに行くの？\nB: 今のところそのつもりだよ。"
+ },
+ {
+  "id": 3099,
+  "seq": 2,
+  "th_title": "積極的イメージの動詞 manage to 〜「何とか〜する」",
+  "rule": {
+   "number": 1,
+   "title": "不定詞⑴ ポイント【1】",
+   "category": "不定詞⑴"
+  },
+  "type": "choice",
+  "q": "After a lot of problems she ------- to learn to drive a car.",
+  "c": [
+   "gave up",
+   "managed",
+   "put off",
+   "succeeded"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【1】積極的イメージの動詞 manage to 〜「何とか〜する」\nmanage は「苦労の末に何とかやり遂げる」という積極的イメージを持ち、後ろに to 不定詞（manage to do）をとります。「多くの問題があったが何とか車の運転を習うことができた」に合う (B) managed が正解です。(A) gave up（諦める）と (C) put off（延期する）は後ろに動名詞 -ing をとる動詞であり、(D) succeeded は自動詞で succeed in -ing の形をとるため to に続けられません。\n\n和訳: 多くの問題を乗り越えて，彼女は何とか車を運転できるようになった。"
+ },
+ {
+  "id": 3100,
+  "seq": 3,
+  "th_title": "get to know「知るようになる」＋時の副詞節の現在形",
+  "rule": {
+   "number": 1,
+   "title": "不定詞⑴ ポイント【1】",
+   "category": "不定詞⑴"
+  },
+  "type": "choice",
+  "q": "When you ------- know him, you'll find he's quite nice.",
+  "c": [
+   "came to",
+   "get to",
+   "go to",
+   "set to"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【1】get to know「知るようになる」＋時の副詞節の現在形\nget to do は「〜するようになる（変化）」という積極的イメージを表す表現で、get to know him で「彼のことを知るようになる」となります。主節が you'll find（未来）なので、時を表す副詞節（When 節）の中では未来のことも現在形を使うため (B) get to が正解です。(A) came to は過去形で時の副詞節の時制に合わず、(C) go to は「〜しに行く」で不自然、(D) set to は set to -ing などで「着手する」となり不適です。\n\n和訳: 彼のことを知るようになると，彼がすごくいいやつだと分かるよ。"
+ },
+ {
+  "id": 3385,
+  "b": "toplevel",
+  "ch": 7,
+  "ch_title": "不定詞⑴",
+  "th_title": "can't afford to do「〜する余裕がない」",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "I would like a faster computer, but I just can't ------- to buy one.",
+  "c": [
+   "afford",
+   "achieve",
+   "access",
+   "award",
+   "ensure"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【1】can't afford to do「〜する余裕がない」\n積極的イメージの動詞 afford は後ろに to 不定詞をとり、特に can / can't と結びついて <can't afford to do>「〜する（金銭的・時間的）余裕がない」を表します。「もっと速いパソコンが欲しいけれど買う余裕がない」という文脈にぴったりの (A) afford が正解です。(B) achieve「達成する」、(C) access「アクセスする」、(D) award「授与する」、(E) ensure「保証する」はいずれもこの語法・意味に合いません。\n\n和訳: もっと速く動くパソコンが欲しいけど，買う余裕がない。",
+  "rule": {
+   "number": 1,
+   "title": "不定詞⑴ ポイント【1】",
+   "category": "不定詞⑴"
+  }
+ },
+ {
+  "id": 3386,
+  "b": "toplevel",
+  "ch": 7,
+  "ch_title": "不定詞⑴",
+  "th_title": "prove to be ... ＝ turn out to be ...「〜だと判明する」",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "下線部に最も近い意味を表すものを選びなさい。\nOur teacher's words <u>proved</u> to be true when I passed the exam.",
+  "c": [
+   "turned out",
+   "turned around",
+   "turned in",
+   "turned about"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【1】prove to be ... ＝ turn out to be ...「〜だと判明する」\nprove to be ... は単発的イメージの動詞で「（あとになって）〜だと判明する・分かる」という意味を表します。同じ「〜だと判明する」を表す句動詞 <turn out to be ...> の (A) turned out が正解です。(B) turned around は「振り向く・好転させる」、(C) turned in は「提出する・就寝する」、(D) turned about は「方向転換する」で意味が異なります。\n\n和訳: 試験に受かったとき，先生の言葉は本当だと分かった。",
+  "rule": {
+   "number": 1,
+   "title": "不定詞⑴ ポイント【1】",
+   "category": "不定詞⑴"
+  }
+ },
+ {
+  "id": 3101,
+  "seq": 6,
+  "th_title": "pretend to do「〜するふりをする」",
+  "rule": {
+   "number": 1,
+   "title": "不定詞⑴ ポイント【1】",
+   "category": "不定詞⑴"
+  },
+  "type": "choice",
+  "q": "I could tell he was only ------- to read, because his book was upside down.",
+  "c": [
+   "acting",
+   "behaving",
+   "deceiving",
+   "pretending"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【1】pretend to do「〜するふりをする」\n「本が逆さまだったから、彼は読んでいるふりをしているだけだと分かった」という文脈から、後ろに to 不定詞をとって「〜のふりをする」を表す単発的イメージの動詞 (D) pretending が正解です。(A) acting は「演技する・行動する」で「〜のふりをする」の定型表現にならず、(B) behaving「振る舞う」や (C) deceiving「騙す（他動詞で直後に目的語が必要）」も後ろに to read を続けられません。\n\n和訳: 彼は本を読んでいるふりをしているとわかった。というのは，本が逆さまになっていたからだ。"
+ },
+ {
+  "id": 3387,
+  "b": "toplevel",
+  "ch": 7,
+  "ch_title": "不定詞⑴",
+  "th_title": "seem to be -ing（〜しているようだ）＋ that 節",
+  "seq": 7,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内の語句を並べかえて正しい英文を完成させなさい。\nIn her letter, Paula seems [ ------- ] and study abroad.",
+  "tokens": [
+   "saying",
+   "she wants",
+   "that",
+   "to be",
+   "to quit her job"
+  ],
+  "ans": [
+   "to be",
+   "saying",
+   "that",
+   "she wants",
+   "to quit her job"
+  ],
+  "exp": "▶ ポイント【1】seem to be -ing（〜しているようだ）＋ that 節\nseem は単発的イメージの動詞で後ろに to 不定詞（seem to do）をとります。「手紙の中で〜と言っているようだ」という進行中のニュアンスを表すため、seem の後ろに進行形の不定詞 <to be saying> を置き、say の目的語として <that she wants to quit her job> を続けます（to quit と後ろの study が and で並列になっています）。\n\n和訳: 手紙では，ポーラは仕事を辞めて留学したいと言っているようだ。\n\n正解: to be saying that she wants to quit her job",
+  "rule": {
+   "number": 1,
+   "title": "不定詞⑴ ポイント【1】",
+   "category": "不定詞⑴"
+  }
+ },
+ {
+  "id": 3102,
+  "seq": 8,
+  "th_title": "never fail to do「必ず〜する（〜し忘れない）」",
+  "rule": {
+   "number": 1,
+   "title": "不定詞⑴ ポイント【1】",
+   "category": "不定詞⑴"
+  },
+  "type": "choice",
+  "q": "Ken has never failed ------- a birthday present to his mother.",
+  "c": [
+   "of giving",
+   "for giving",
+   "to give",
+   "give"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【1】never fail to do「必ず〜する（〜し忘れない）」\nfail は「〜しない・〜し損なう」という否定的イメージを持ち、後ろに to 不定詞（fail to do）をとります。否定語 never と組み合わさった <never fail to do> で「決して〜し忘れない／必ず〜する」という意味になるため、(C) to give が正解です。fail は (A) of や (B) for の後ろに動名詞をとる語法はなく、(D) 原形 give を直接続けることもできません。\n\n和訳: ケンは母親に誕生日プレゼントを渡し忘れたことは一度もない。"
+ },
+ {
+  "id": 3103,
+  "seq": 9,
+  "th_title": "be to 構文「〜することになっている（予定）」＋受動態",
+  "rule": {
+   "number": 2,
+   "title": "不定詞⑴ ポイント【2】",
+   "category": "不定詞⑴"
+  },
+  "type": "choice",
+  "q": "On the last day of the festival this year, a violin concert ------- held at this hall.",
+  "c": [
+   "has been",
+   "is to be",
+   "was to have",
+   "had to"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】be to 構文「〜することになっている（予定）」＋受動態\n主語 a violin concert は「開催される」側なので受動態（be + held）が必要です。さらに今年の祭りの最終日に「開催されることになっている」という予定を表す be to 構文と受動態が組み合わさった <is to be held> を作る (B) is to be が正解です。(A) has been は現在完了受動態になり「今年の祭りの最終日に」という未来の予定と合わず、(C) was to have は能動態になってしまい主語と不一致、(D) had to は後ろに過去分詞 held を続けられず文法誤りです。\n\n和訳: 今年の祭りの最終日には，このホールでバイオリンコンサートが開催されることになっている。"
+ },
+ {
+  "id": 3104,
+  "seq": 10,
+  "th_title": "was to be held（開かれる予定だった）＋完了受動態 has been put off",
+  "rule": {
+   "number": 2,
+   "title": "不定詞⑴ ポイント【2】",
+   "category": "不定詞⑴"
+  },
+  "type": "choice",
+  "q": "The meeting ------- put off until next week due to rain.",
+  "c": [
+   "that was held on Friday has",
+   "that was held on Friday has been",
+   "that was to be held on Friday has",
+   "that was to be held on Friday has been"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【2】was to be held（開かれる予定だった）＋完了受動態 has been put off\n「金曜日に開催されることになっていた会議が、雨のため来週に延期された」という文脈です。関係詞節内は過去の予定を表す be to 構文＋受動態の <that was to be held on Friday> が必要で、さらに主節の動詞も会議が「延期された」という受動態 <has been put off> にするため (D) が正解です。(A)(C) は主節が能動態 has put off になっており不可、(B) は that was held「すでに開催された」ではあとから延期することと矛盾します。\n\n和訳: 金曜日に開かれることになっていたミーティングは，雨のために来週に延期された。"
+ },
+ {
+  "id": 3388,
+  "b": "toplevel",
+  "ch": 7,
+  "ch_title": "不定詞⑴",
+  "th_title": "過去の予定を表す be to 構文 <was to 原形>",
+  "seq": 11,
+  "v": [],
+  "type": "input",
+  "q": "日本文に合うように，与えられた語句を用いて8語の英文にしなさい。\n「誰かが空港に私たちを迎えにきてくれることになっていた。」\n[ was / meet / airport ]",
+  "ans": [
+   "Someone was to meet us at the airport.",
+   "Somebody was to meet us at the airport."
+  ],
+  "exp": "▶ ポイント【2】過去の予定を表す be to 構文 <was to 原形>\n「誰かが」は Someone（または Somebody）、「〜することになっていた」は過去の予定を表す be to 構文 <was to + 動詞の原形> を使います。与えられた meet を用いて was to meet us「私たちを迎えに来ることになっていた」、最後に「空港で」at the airport を続けると、指定された 8 語の英文が完成します。\n【補足】Someone と Somebody のどちらも正解になります。\n\n和訳: 誰かが空港に私たちを迎えにきてくれることになっていた。\n\n正解: Someone was to meet us at the airport. / Somebody was to meet us at the airport.",
+  "prompt": "8語の英文を入力",
+  "rule": {
+   "number": 2,
+   "title": "不定詞⑴ ポイント【2】",
+   "category": "不定詞⑴"
+  }
+ },
+ {
+  "id": 3105,
+  "seq": 12,
+  "th_title": "関係詞節内の be to 構文（演奏することになっていた音符）",
+  "rule": {
+   "number": 2,
+   "title": "不定詞⑴ ポイント【2】",
+   "category": "不定詞⑴"
+  },
+  "type": "choice",
+  "q": "At one performance, he planned to introduce his new instrument, the saxophone, to the musical world of Paris. When the concert started, the inventor was so nervous that, at one point, he forgot the notes he ------- to play, and he had to hold one note a long time before his memory returned.",
+  "c": [
+   "stopped",
+   "happened",
+   "changed",
+   "was"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【2】関係詞節内の be to 構文（演奏することになっていた音符）\nthe notes (that) he ------- to play は「彼が演奏することになっていた音符（パート）」という意味で、関係代名詞が省略された節内に過去の予定を表す be to 構文 <was to play> が入ります。緊張して予定の音を忘れてしまったという文脈に合致する (D) was が正解です。(A) stopped to play は「演奏するために立ち止まった」、(B) happened to play は「たまたま演奏した」、(C) changed は後ろに to play をとれず意味も通りません。\n\n和訳: ある演奏会で彼は自分の新作楽器であるサックスをパリの音楽界に紹介しようと計画した。コンサートが始まると彼は緊張のあまり，ある部分で演奏することになっていたパートを忘れてしまい，思い出すまで 1 つの音をずっと吹き続けなければならなかった。"
+ },
+ {
+  "id": 3389,
+  "b": "toplevel",
+  "ch": 7,
+  "ch_title": "不定詞⑴",
+  "th_title": "形式主語 It 〜 真主語 to 不定詞（名詞的用法）と good manners",
+  "seq": 13,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内の語句を並べかえて正しい英文を完成させなさい。\n「公共の場では携帯電話を切っておくのが礼儀です。」\nIt is [ ------- ] places.",
+  "tokens": [
+   "to",
+   "manners",
+   "turn off",
+   "your mobile phone",
+   "public",
+   "in",
+   "good"
+  ],
+  "ans": [
+   "good",
+   "manners",
+   "to",
+   "turn off",
+   "your mobile phone",
+   "in",
+   "public"
+  ],
+  "exp": "▶ ポイント【3】形式主語 It 〜 真主語 to 不定詞（名詞的用法）と good manners\n「〜することは…だ」を表す形式主語構文 <It is ... to ~> を作ります。It が仮主語、to 以下が真主語で、文の主語になるため不定詞の「名詞的用法」です。「礼儀・よいマナー」を表す good manners を補語の位置に置き、続けて真主語 to turn off your mobile phone in を置いて後ろの places に繋げます（in public places「公共の場で」）。\n【補足】manners は「礼儀作法」を表すときは常に複数形（good manners）で使われます。\n\n和訳: 公共の場では携帯電話を切っておくのが礼儀です。\n\n正解: good manners to turn off your mobile phone in public",
+  "rule": {
+   "number": 3,
+   "title": "不定詞⑴ ポイント【3】",
+   "category": "不定詞⑴"
+  }
+ },
+ {
+  "id": 3106,
+  "seq": 14,
+  "th_title": "the first＋名詞＋to 不定詞（形容詞的用法の SV 関係）",
+  "rule": {
+   "number": 3,
+   "title": "不定詞⑴ ポイント【3】",
+   "category": "不定詞⑴"
+  },
+  "type": "choice",
+  "q": "John F. Kennedy was the first Catholic ------- elected President of the United States.",
+  "c": [
+   "having been",
+   "who",
+   "he was",
+   "to be"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【3】the first＋名詞＋to 不定詞（形容詞的用法の SV 関係）\nthe first / the only / the last ＋ 名詞 を後ろから修飾するときは不定詞の形容詞的用法（to do）を用いるのが定番です。the first Catholic（S）が「（大統領に）選出される（V）」という受動の SV 関係になるため、受動態の不定詞 to be elected を作る (D) to be が正解です。(A) having been は完了分詞で修飾として不自然、(B) who は後ろに was 等の動詞がなく不可、(C) he was は接続詞や関係詞なしで別の節を繋げないため誤りです。\n\n和訳: ジョン・F・ケネディはアメリカで初めてのカトリックの大統領だった。"
+ },
+ {
+  "id": 3107,
+  "seq": 15,
+  "th_title": "形容詞的用法の VO 関係と前置詞（talk to friends）",
+  "rule": {
+   "number": 3,
+   "title": "不定詞⑴ ポイント【3】",
+   "category": "不定詞⑴"
+  },
+  "type": "choice",
+  "q": "I have no friends ------- in English.",
+  "c": [
+   "talking to",
+   "talking with",
+   "to talking to",
+   "to talk to"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【3】形容詞的用法の VO 関係と前置詞（talk to friends）\n名詞 friends を修飾する不定詞の形容詞的用法です。friends（O）と動詞（V）の関係を元の語順に戻すと talk to friends（自動詞 talk＋前置詞 to）になるため、後ろに前置詞 to を残した (D) to talk to が正解です。(A)(B) の現在分詞では「話す（ための）友達」という意味にならず、(C) to talking to は不定詞の to の直後が動名詞になっており文法的に誤りです。\n\n和訳: 英語で話をする友達がいない。"
+ },
+ {
+  "id": 3108,
+  "seq": 16,
+  "th_title": "不定詞の形容詞的用法＋道具の前置詞 with",
+  "rule": {
+   "number": 3,
+   "title": "不定詞⑴ ポイント【3】",
+   "category": "不定詞⑴"
+  },
+  "type": "choice",
+  "q": "I have nothing -------. Will you lend me your pencil?",
+  "c": [
+   "to write",
+   "to write with",
+   "to write for",
+   "to write by"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【3】不定詞の形容詞的用法＋道具の前置詞 with\n後文に Will you lend me your pencil?（鉛筆を貸してくれない？）とあることから、nothing は「書くための道具（筆記用具）」を指しています。元の形にすると write with something（道具の with）となるため、前置詞 with が末尾に必要な (B) to write with が正解です。(A) to write だけだと write nothing「書く内容がない」の意味になり文脈と噛み合いません。(C) for や (D) by は筆記具を表す前置詞として不適です。\n\n和訳: 書くものをもっていない。鉛筆を貸してくれない？"
+ },
+ {
+  "id": 3109,
+  "seq": 17,
+  "th_title": "不定詞の形容詞的用法＋道具の with（write it with a pen）",
+  "rule": {
+   "number": 3,
+   "title": "不定詞⑴ ポイント【3】",
+   "category": "不定詞⑴"
+  },
+  "type": "choice",
+  "q": "I have no pen to write it -------.",
+  "c": [
+   "in",
+   "at",
+   "with",
+   "for"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【3】不定詞の形容詞的用法＋道具の with（write it with a pen）\n前の名詞 no pen を to write it ... が修飾しています。動詞 write にはすでに目的語 it があり、修飾される pen は「それ（it）を書くのに使う道具」なので、元の関係は write it with a pen となります。したがって道具を表す前置詞 (C) with が正解です。(A) in は筆記具ではなくインクや言語（write in ink / in English）に使い、(B) at や (D) for は筆記用具を表す前置詞になりません。\n\n和訳: それを書くためのペンがない。"
+ },
+ {
+  "id": 3390,
+  "b": "toplevel",
+  "ch": 7,
+  "ch_title": "不定詞⑴",
+  "th_title": "形容詞的用法の不定詞＋前置詞 in（carry ... in something）",
+  "seq": 18,
+  "v": [],
+  "type": "input",
+  "q": "日本文に合うように，与えられた語句を用いて10語の英文にしなさい。\n「このリンゴを入れていくものを何かくれませんか。」\n[ Could / something / carry ]",
+  "ans": [
+   "Could you give me something to carry these apples in?",
+   "Could you give me something to carry this apple in?"
+  ],
+  "exp": "▶ ポイント【3】形容詞的用法の不定詞＋前置詞 in（carry ... in something）\n「〜をくれませんか」は Could you give me ...?、「何か」は something とします。「このリンゴを入れていく（持ち運ぶ）」は不定詞の形容詞的用法で something を後ろから修飾させます。元の関係は carry these apples in something（何かの中に入れて運ぶ）なので、最後に前置詞 in を落とさずに置いて Could you give me something to carry these apples in?（10 語）とします。\n【補足】前置詞 in を忘れると「このリンゴを運ぶこと」となり、something との関係が繋がらなくなる点に注意しましょう。\n\n和訳: このリンゴを入れていくものを何かくれませんか。\n\n正解: Could you give me something to carry these apples in? / Could you give me something to carry this apple in?",
+  "prompt": "10語の英文を入力",
+  "rule": {
+   "number": 3,
+   "title": "不定詞⑴ ポイント【3】",
+   "category": "不定詞⑴"
+  }
+ },
+ {
+  "id": 3110,
+  "seq": 19,
+  "th_title": "同格関係の形容詞的用法（have the ability to do）",
+  "rule": {
+   "number": 3,
+   "title": "不定詞⑴ ポイント【3】",
+   "category": "不定詞⑴"
+  },
+  "type": "choice",
+  "q": "The student has the ------- to get better grades, but she doesn't like to spend her time studying.",
+  "c": [
+   "price",
+   "ability",
+   "health",
+   "truth"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【3】同格関係の形容詞的用法（have the ability to do）\n不定詞の形容詞的用法のうち「同格関係」を作る代表例で、be able to do「〜できる」が名詞化された <ability to do>「〜する能力」を問う問題です。「より良い成績を取る能力があるのに、勉強に時間を費やすのを好まない」という文意が自然に通る (B) ability が正解です。(A) price「価格」、(C) health「健康」、(D) truth「真実」は後ろの to get better grades と同格で結びつく名詞になりません。\n\n和訳: その学生は，もっと良い点数をとれるが，勉強に時間を費やしたがらない。"
+ },
+ {
+  "id": 3111,
+  "seq": 20,
+  "th_title": "結果を表す不定詞の副詞的用法（only to do）",
+  "rule": {
+   "number": 3,
+   "title": "不定詞⑴ ポイント【3】",
+   "category": "不定詞⑴"
+  },
+  "type": "choice",
+  "q": "He survived the operation ------- to die in a car accident.",
+  "c": [
+   "as",
+   "only",
+   "except",
+   "without"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【3】結果を表す不定詞の副詞的用法（only to do）\n不定詞の副詞的用法「結果」の頻出パターン <SV, only to do>「〜したが、結局（残念なことに）…しただけ」です（ここではコンマなしの形で使われています）。「手術は切り抜けたが、結局車の事故で亡くなってしまった」という予想外の結末を表す (B) only が正解です。(A) as、(C) except、(D) without は後ろに to 不定詞を伴って結果構文を作ることはできません。\n【補足】同様に「結果」の頻出パターンとして <never to do>「〜して二度と…しない」もセットで押さえましょう。\n\n和訳: 彼は手術は切り抜けたが，結局車の事故で死んでしまった。"
+ },
+ {
+  "id": 3391,
+  "b": "toplevel",
+  "ch": 7,
+  "ch_title": "不定詞⑴",
+  "th_title": "感情の原因（副詞的用法）＋完了不定詞 <to have p.p.>",
+  "seq": 21,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内の語句を並べかえて正しい英文を完成させなさい。\n「私はそのような素晴らしい知らせを聞いて有頂天になった。」\nI felt [ ------- ] news.",
+  "tokens": [
+   "wonderful",
+   "on",
+   "such",
+   "of",
+   "heard",
+   "top",
+   "have",
+   "the",
+   "to",
+   "world"
+  ],
+  "ans": [
+   "on",
+   "top",
+   "of",
+   "the",
+   "world",
+   "to",
+   "have",
+   "heard",
+   "such",
+   "wonderful"
+  ],
+  "exp": "▶ ポイント【3】感情の原因（副詞的用法）＋完了不定詞 <to have p.p.>\nfelt の後ろに「有頂天になって」を表す熟語 <on top of the world> を置き、感情表現を作ります。その原因を表す不定詞の副詞的用法「〜を聞いて」が続きますが、有頂天になった（felt）よりも知らせを聞いた方が前の出来事なので、完了不定詞 <to have heard> を使い、目的語 such wonderful（後ろの news に続く）を並べます。\n【補足】such a/an 形容詞＋単数名詞 が基本ですが、news は不可算名詞なので <such wonderful news> と冠詞 a を入れません。\n\n和訳: 私はそのような素晴らしい知らせを聞いて有頂天になった。\n\n正解: on top of the world to have heard such wonderful",
+  "rule": {
+   "number": 3,
+   "title": "不定詞⑴ ポイント【3】",
+   "category": "不定詞⑴"
+  }
+ },
+ {
+  "id": 3112,
+  "seq": 22,
+  "th_title": "形容詞を限定する <too 〜 to do> 構文（副詞的用法）",
+  "rule": {
+   "number": 3,
+   "title": "不定詞⑴ ポイント【3】",
+   "category": "不定詞⑴"
+  },
+  "type": "choice",
+  "q": "I am too busy studying ------- to the party tonight.",
+  "c": [
+   "by going",
+   "to go",
+   "going",
+   "for going"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【3】形容詞を限定する <too 〜 to do> 構文（副詞的用法）\ntoo 〜（あまりに〜なので）を見て <too ＋ 形容詞/副詞 ＋ to do>「あまりに〜で…できない」の構文と判断します。be busy -ing「〜するのに忙しい」が too busy studying と組み合わさっており、後ろに不定詞を続ける (B) to go が正解です。(A) by going や (D) for going は前置詞＋動名詞で too 〜 to 構文を作れず、(C) going は動名詞が連続して構文が破綻します。\n\n和訳: 勉強に忙しくて今夜のパーティーには行けない。"
+ },
+ {
+  "id": 3392,
+  "b": "toplevel",
+  "ch": 7,
+  "ch_title": "不定詞⑴",
+  "th_title": "too 〜 to be p.p.（受動態を伴う too 〜 to 構文）",
+  "seq": 23,
+  "v": [],
+  "type": "input",
+  "q": "日本文に合うように，与えられた語句を用いて9語の英文にしなさい。\n「これはまだ捨てるのは惜しい。」\n[ still / good / thrown ]",
+  "ans": "This is still too good to be thrown away.",
+  "exp": "▶ ポイント【3】too 〜 to be p.p.（受動態を伴う too 〜 to 構文）\n「捨てるにはあまりに良すぎる（＝まだ捨てるのは惜しい）」という意味を <too ＋ 形容詞 ＋ to do> 構文で表します。主語 This（これ）は「捨てられる」側なので、to 不定詞の中を受動態にして <to be thrown away> とするのがポイントです。「まだ」を表す still を be 動詞の後ろに入れて This is still too good to be thrown away.（9 語）とします。\n【補足】throw away「〜を捨てる」の過去分詞 thrown を用いて受動態 to be thrown away にするため、副詞 away を落とさないように注意しましょう。\n\n和訳: これはまだ捨てるのは惜しい。\n\n正解: This is still too good to be thrown away.",
+  "prompt": "9語の英文を入力",
+  "rule": {
+   "number": 3,
+   "title": "不定詞⑴ ポイント【3】",
+   "category": "不定詞⑴"
+  }
+ },
+ {
+  "id": 3393,
+  "b": "toplevel",
+  "ch": 7,
+  "ch_title": "不定詞⑴",
+  "th_title": "<too ＋ 形容詞 ＋ a ＋ 名詞 ＋ for 人 ＋ to do> の語順",
+  "seq": 24,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内の語句を並べかえて正しい英文を完成させなさい。\n「このチャンスを逃す手はない，と僕らのクラスのほぼ全員が感じた。」\nAlmost all the students in our class thought that [ ------- ] miss.",
+  "tokens": [
+   "a",
+   "chance",
+   "for",
+   "good",
+   "is",
+   "this",
+   "to",
+   "too",
+   "us"
+  ],
+  "ans": [
+   "this",
+   "is",
+   "too",
+   "good",
+   "a",
+   "chance",
+   "for",
+   "us",
+   "to"
+  ],
+  "exp": "▶ ポイント【3】<too ＋ 形容詞 ＋ a ＋ 名詞 ＋ for 人 ＋ to do> の語順\n「僕らが逃すにはあまりに良すぎるチャンス（＝逃す手はないチャンス）」を <too 〜 to do> 構文で表します。too が形容詞 good を修飾しているため、<too ＋ 形容詞 ＋ a ＋ 単数名詞>（too good a chance）という特殊な語順になるのが最大のポイントです。さらに不定詞の意味上の主語「僕らが」を示す <for us> を to の直前に置いて、this is too good a chance for us to miss と完成させます。\n【補足】so / as / too / how ＋ 形容詞 ＋ a(n) ＋ 単数名詞 の語順は超頻出です（× a too good chance）。\n\n和訳: このチャンスを逃す手はない，と僕らのクラスのほぼ全員が感じた。\n\n正解: this is too good a chance for us to",
+  "rule": {
+   "number": 3,
+   "title": "不定詞⑴ ポイント【3】",
+   "category": "不定詞⑴"
+  }
+ }
+]

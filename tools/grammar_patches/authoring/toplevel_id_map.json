@@ -484,6 +484,81 @@
   "ch": 6,
   "seq": 24
  },
+ "3098": {
+  "vault_id": "toplevel_ch07_01",
+  "ch": 7,
+  "seq": 1
+ },
+ "3099": {
+  "vault_id": "toplevel_ch07_02",
+  "ch": 7,
+  "seq": 2
+ },
+ "3100": {
+  "vault_id": "toplevel_ch07_03",
+  "ch": 7,
+  "seq": 3
+ },
+ "3101": {
+  "vault_id": "toplevel_ch07_06",
+  "ch": 7,
+  "seq": 6
+ },
+ "3102": {
+  "vault_id": "toplevel_ch07_08",
+  "ch": 7,
+  "seq": 8
+ },
+ "3103": {
+  "vault_id": "toplevel_ch07_09",
+  "ch": 7,
+  "seq": 9
+ },
+ "3104": {
+  "vault_id": "toplevel_ch07_10",
+  "ch": 7,
+  "seq": 10
+ },
+ "3105": {
+  "vault_id": "toplevel_ch07_12",
+  "ch": 7,
+  "seq": 12
+ },
+ "3106": {
+  "vault_id": "toplevel_ch07_14",
+  "ch": 7,
+  "seq": 14
+ },
+ "3107": {
+  "vault_id": "toplevel_ch07_15",
+  "ch": 7,
+  "seq": 15
+ },
+ "3108": {
+  "vault_id": "toplevel_ch07_16",
+  "ch": 7,
+  "seq": 16
+ },
+ "3109": {
+  "vault_id": "toplevel_ch07_17",
+  "ch": 7,
+  "seq": 17
+ },
+ "3110": {
+  "vault_id": "toplevel_ch07_19",
+  "ch": 7,
+  "seq": 19
+ },
+ "3111": {
+  "vault_id": "toplevel_ch07_20",
+  "ch": 7,
+  "seq": 20
+ },
+ "3112": {
+  "vault_id": "toplevel_ch07_22",
+  "ch": 7,
+  "seq": 22
+ },
  "3349": {
   "vault_id": "toplevel_ch01_05",
   "ch": 1,
@@ -663,5 +738,50 @@
   "vault_id": null,
   "ch": 6,
   "seq": 23
+ },
+ "3385": {
+  "vault_id": null,
+  "ch": 7,
+  "seq": 4
+ },
+ "3386": {
+  "vault_id": null,
+  "ch": 7,
+  "seq": 5
+ },
+ "3387": {
+  "vault_id": null,
+  "ch": 7,
+  "seq": 7
+ },
+ "3388": {
+  "vault_id": null,
+  "ch": 7,
+  "seq": 11
+ },
+ "3389": {
+  "vault_id": null,
+  "ch": 7,
+  "seq": 13
+ },
+ "3390": {
+  "vault_id": null,
+  "ch": 7,
+  "seq": 18
+ },
+ "3391": {
+  "vault_id": null,
+  "ch": 7,
+  "seq": 21
+ },
+ "3392": {
+  "vault_id": null,
+  "ch": 7,
+  "seq": 23
+ },
+ "3393": {
+  "vault_id": null,
+  "ch": 7,
+  "seq": 24
  }
 }
