@@ -442,15 +442,12 @@ test('生成物: version 4、列の長さが揃い、座標は整数、kinds の
   assert.strictEqual(new Set(g.id).size, n, 'id は一意');
 });
 
-test('生成物: qids が、グラフを作った時点の 983 問（元の ID）と過不足なく一致', () => {
+test('生成物: qids が、出題する全問（本の復習テストの再掲 = dup 付きを除く）と過不足なく一致', () => {
   const { g, raw } = loadArtifact();
-  // 多形式化（2026-11-29〜）で RAW_GRAMMAR は 983 問より増える。追加分（ポラリス2: 2335 以降、トップレベル: 3349 以降）は
-  // Sub-project 4 でグラフを作り直すまで、グラフには入らない。作り直したら、この限定を外して全問と一致を確かめる
-  const original = id => (id >= 1 && id <= 141) || (id >= 1001 && id <= 1160) || (id >= 2001 && id <= 2334) || (id >= 3001 && id <= 3348);
-  assert.ok(raw.length >= 983);
-  assert.strictEqual(g.qids.length, 983);
-  assert.strictEqual(new Set(g.qids).size, 983);
-  assert.deepStrictEqual([...g.qids].sort((a, b) => a - b), Array.from(raw, q => q.id).filter(original).sort((a, b) => a - b));
+  // Sub-project 4（2026-11-30）で全問を Vault に結んで作り直した。再掲は出題しないのでグラフにも置かない
+  const ids = Array.from(raw, q => q).filter(q => !q.dup).map(q => q.id).sort((a, b) => a - b);
+  assert.strictEqual(new Set(g.qids).size, g.qids.length);
+  assert.deepStrictEqual([...g.qids].sort((a, b) => a - b), ids);
   const qk = g.kinds.indexOf('question');
   g.id.forEach((id, i) => {
     if (g.kind[i] === qk) assert.strictEqual(id, 'q:' + g.qid[i]);
@@ -458,18 +455,18 @@ test('生成物: qids が、グラフを作った時点の 983 問（元の ID�
   });
 });
 
-test('生成物: ノード数（book 4・chapter 51・rule 138・concept 16・trap 18・question 983）と総数', () => {
+test('生成物: ノード数（book 4・chapter 51・rule 147・concept 16・trap 18・question 1229）と総数', () => {
   const { g } = loadArtifact();
   const count = k => g.kind.filter(v => v === g.kinds.indexOf(k)).length;
   assert.strictEqual(count('book'), 4);
-  // 1 問だけのルールは作らない既定（2026-11-08 決定）。全ルールを作ると 521 になる
-  assert.strictEqual(count('rule'), 138);
-  assert.strictEqual(g.id.length, 1210, 'ノード総数');
-  assert.strictEqual(g.edges.length / 3, 3762, 'エッジ総数');
+  // 1 問だけのルールは作らない既定（2026-11-08 決定）
+  assert.strictEqual(count('rule'), 147);
+  assert.strictEqual(g.id.length, 1465, 'ノード総数');
+  assert.strictEqual(g.edges.length / 3, 4568, 'エッジ総数');
   assert.strictEqual(count('chapter'), 51);
   assert.strictEqual(count('concept'), 16);
   assert.strictEqual(count('trap'), 18);
-  assert.strictEqual(count('question'), 983);
+  assert.strictEqual(count('question'), 1229);
 });
 
 test('生成物: どのルールノードにも問題が 2 問以上ある（1 問だけのルールは章に直接つなぐ）', () => {
@@ -534,7 +531,7 @@ test('生成物: members / memberStart の整合', () => {
     }
     if (g.kind[i] === bk) total += slice(i).length;
   }
-  assert.strictEqual(total, 983, '4 冊で全問を過不足なく分け合う');
+  assert.strictEqual(total, g.qids.length, '4 冊で全問を過不足なく分け合う');
   // 概念・Trap の members = 主概念(1)・Trap(2) でリンクした問題（副概念(3)は含めない）
   const linked = new Map();
   for (let e = 0; e < g.edges.length; e += 3) if (g.edges[e + 2] === 1 || g.edges[e + 2] === 2) {

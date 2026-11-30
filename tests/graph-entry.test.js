@@ -318,6 +318,14 @@ test('苦手を入れた記録（本物の保存キー）で、その問題の�
   await page.locator('#review-page [data-home-action="open-graph"]').click();
   await drawn(page);
   for (const i of [pick.concept, pick.trap]) {
+    // 全体表示では近くの概念のラベル文字がノードに重なることがあるので、寄せてカメラが止まってから色を読む
+    await page.evaluate(i => GraphView._debug.focus(i, 3), i);
+    await page.evaluate(() => { window.__lastScreen = null; });
+    await waitFor(page, i => {
+      const p = GraphView._debug.screenOf(i), q = window.__lastScreen;
+      window.__lastScreen = p;
+      return !!q && Math.abs(p[0] - q[0]) < 0.01 && Math.abs(p[1] - q[1]) < 0.01;
+    }, i);
     const [x, y] = await page.evaluate(i => GraphView._debug.screenOf(i), i);
     const px = await page.evaluate(([x, y]) => {
       const c = document.querySelector('#graph-page canvas');
@@ -590,7 +598,7 @@ test('文法軸の座標キャッシュ（toeic_graph_grammar_cache_v1）が再�
   const expectedTicks = await page.evaluate(() => StudyCore.GRAPH_GRAMMAR.ticks);
   assert.equal(firstTicks, expectedTicks);
   const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('toeic_graph_grammar_cache_v1')));
-  assert.ok(saved && typeof saved.sig === 'string' && Array.isArray(saved.x) && saved.x.length === 1210, 'キャッシュが保存されていない');
+  assert.ok(saved && typeof saved.sig === 'string' && Array.isArray(saved.x) && saved.x.length === await page.evaluate(() => GRAMMAR_GRAPH.id.length), 'キャッシュが保存されていない');
 
   // 1. ページ移動後の再訪は 0 tick で開く
   await page.locator('#graph-page .graph-page-back').click();

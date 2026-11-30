@@ -51,14 +51,31 @@
   - 画面（ブラウザ）で整序・記述・誤り箇所選択・6 択・改行表示を、追加分も含めて数問ずつ確認する。
   - 実機（iPhone）での表示と性能は未確認。
 
-## 残り 3: Sub-project 4（Vault 同期・グラフ）— 本ブランチを main に入れる前の前提
+## （完了）Sub-project 4: Vault 同期・1 問分析・グラフ v4（2026-11-30）
 
-- グラフ（`data/grammar_graph.js`）と Vault 側の ID 対応表（`scripts/sync_status.py`）は、ID 2335 以降・3349 以降と、再掲の `dup` 付き 13 件の扱いをまだ知らない。
-  今は `tests/build_graph.test.js`・`tests/test_e2e_integration.py` の対応表検査を、元の 983 問に限定して通している（Sub-project 4 で外す）。
-- 修復したデータを Vault の JSON（`polaris2_grammar.json`・`toplevel_grammar.json` など）へ書き戻す作業。
-  Vault の番号には欠番と、Q175 付近の 1 ずれがある（アプリ ID = 2001 + Vault 項目の並び順）。
-- `question_analysis.json` と、グラフ v4 の再生成（`tools/build_grammar_graph.mjs`）。
-- このため、**Sub-project 4 が終わるまで main へマージしない**ことを推奨。マージ・push（= そのまま Pages で公開）は、本人の許可を取ってから。
+Vault（`/Users/reiji/projects/English_study`。ローカルの git）とアプリの両方でコミット済み。手順は段ごと:
+
+0. Vault の未コミットだった 1 問分析の作業を、基準点として 1 コミットにした（作業用の画像キャッシュは未追跡のまま）。
+1. **対応表**: `tools/vault_sync/app_question_map.py` がアプリ全 1242 問と Vault のノード id を 1 対 1 で結び、`<Vault>/app_question_map.json` に書く。
+   ポラリス2は本の番号、トップレベルは既収録を目印に講の中の本の順番で埋め、決まらないものは本文で確かめて固定した（`TOPLEVEL_OVERRIDES`・`TOPLEVEL_NEW_NOTES`）。
+   再掲（`dup`）は復習テスト側のノードに結ぶ。Vault の `scripts/sync_status.py` とグラフの対応づけ（`tools/lib/match.mjs` の手順 ⓪）はこの表を最初に使う。
+2. **書き戻し**: `tools/vault_sync/write_back.py` が修復済みデータを `polaris2_grammar.json`・`toplevel_grammar.json` に書き、Vault の生成器（`scripts/build_kin_vault.py`）でノートを作り直した。
+   ポラリス2 77・トップレベル 6 のノードを新しく作り、トップレベルの復習テスト側のノード 108 件には演習側の内容を写した。解説はアプリのものに置き換え、ステータス・講義テキストへのリンクは保った。
+3. **1 問分析**: 分析の無い 259 問と、修復で本文・選択肢・正解が変わった 254 問を Sonnet のサブエージェントが分析し、`tools/vault_sync/merge_analysis.py` で検査して `question_analysis.json` に統合（全 1242 問）。
+4. **グラフ v4**: `data/grammar_graph.js` を作り直した（出題する 1229 問。再掲 13 件は入れない）。テストの「983 問限定」を外した。
+
+データを直したら、次の順で Vault とグラフを作り直す（Vault の固定パスのスクリプト `link_lecture_texts_to_vault.py` は、ダッシュボード以外の関数だけを使う）:
+
+```bash
+python3 tools/vault_sync/app_question_map.py        # 対応表（新しい問題があれば TOPLEVEL_* を見直す）
+python3 tools/vault_sync/write_back.py              # Vault の JSON へ書き戻す
+# Vault で: python3 scripts/build_kin_vault.py → link_lecture_texts_to_vault の update_chapter_hubs / update_rules / update_questions / update_lecture_headers
+python3 tools/vault_sync/merge_analysis.py <分析結果のフォルダ>   # 新しい問題の 1 問分析を足すとき
+node tools/build_grammar_graph.mjs /Users/reiji/projects/English_study
+```
+
+- Vault 側のテストのうち `tests/test_toplevel_drill.py` は、Sub-project 4 の前から落ちている（旧ドリル JSON の件数の想定が古い。対応表に置き換わったので、直すか消すかは未定）。
+- main へのマージ・push（= そのまま Pages で公開）は、本人の許可を取ってから。
 
 ## 範囲外（Sub-project 3）
 

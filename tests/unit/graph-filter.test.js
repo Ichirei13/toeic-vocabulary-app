@@ -240,7 +240,8 @@ test('実データ: all/LOD2 は全ノード、LOD0 に rule・question はな�
   assert.strictEqual(count(l0, 'question'), 0);
   assert.strictEqual(count(l0, 'book'), 4);
   const l1 = realMask(m, { lod: 1 });
-  assert.strictEqual(count(l1, 'rule'), 138);
+  assert.strictEqual(count(l1, 'rule'), REAL.kind.filter(k => REAL.kinds[k] === 'rule').length);
+  assert.ok(count(l1, 'rule') > 100);
   assert.strictEqual(count(l1, 'question'), 0);
 });
 

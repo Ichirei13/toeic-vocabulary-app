@@ -17,6 +17,8 @@ TOEIC・英文法・単語の PWA ドリル（TOEIC Drill）。ビルド処理�
 - 本の復習テストの再掲など、別の ID と同じ問題には `dup`（残す方の ID）を付け、通常の出題・章の一覧・件数・進み具合から外す（`js/grammar-drill.js` の `uniqueGrammar`。苦手リストに入っていれば出題する）。
   ID は学習記録のキーなので消さない。印の正しさは `tools/apply_grammar_patches.py` の `validate_duplicates` が検査する。出題の続きの署名（`js/settings.js`）は再掲も含めた `RAW_GRAMMAR.length` のまま。
 - `data/grammar_graph.js` は**生成物**。手で直さない。`tools/build_grammar_graph.mjs` が Obsidian Vault（`/Users/reiji/projects/English_study`）から作る（`VAULT_DIR` か引数で Vault を指定）。
+  アプリの問題と Vault のノードの対応は `<Vault>/app_question_map.json`（`tools/vault_sync/app_question_map.py` が作る）が正典で、Vault への書き戻し・1 問分析の統合も `tools/vault_sync/` にある。
+  データを直したら対応表 → 書き戻し → Vault の生成器 → グラフの順に作り直す（手順は `docs/grammar-data-repair-remaining.md`）。グラフに再掲（`dup`）は入れない。
 - 試用版「Study Desk」（`next/`）は、機能を現行版へ移植し終えたので 2026-11-23 に削除した（git の履歴には残る）。
   端末に残る試用版の保存キー `toeic_next_v1` は現行版が読まないので、消す処理も入れていない。試用版のキャッシュ（`toeic-next-*`）は `sw.js` の掃除で消える。
 - `archive/`・`*.bak`・`_site/`・`.claude/`・`.superpowers/` は Git の対象外（手元だけ）。

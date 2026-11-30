@@ -117,7 +117,8 @@ test('回答すると、苦手の記録が通常と同じ形で保存され、�
   await startNearDrill(page, 'con:');
   const ids = await poolIds(page);
   const stats0 = JSON.parse((await stored(page, 'toeic_grammar_stats')) || '{}');
-  await page.locator('#choices-container button').first().click();
+  // 近い問題には整序・記述も入るので、形式によらず回答として記録される「わからない」で答える
+  await page.locator('#dont-know-btn').click();
   const stats1 = JSON.parse(await stored(page, 'toeic_grammar_stats'));
   assert.equal(stats1[ids[0]].a, ((stats0[ids[0]] || {}).a || 0) + 1, '解答数が増えていない');
   assert.equal(await stored(page, SESSION_KEY), session0);

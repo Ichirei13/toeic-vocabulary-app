@@ -90,7 +90,8 @@ async function main() {
   }
   const { layout } = await import('./lib/layout.mjs'); // d3-force が要るので、使うときだけ読む
 
-  const app = await loadRawGrammar();
+  // 本の復習テストの再掲（dup 付き）は出題しないので、グラフにも入れない（残す方の問題だけを置く）
+  const app = (await loadRawGrammar()).filter(q => !q.dup);
   const vault = await loadVault(opts.vaultDir);
   const matched = matchQuestions(app, vault.questions, await loadAppQuestionMap(opts.vaultDir));
   const analysisPath = path.join(opts.vaultDir, 'question_analysis.json');

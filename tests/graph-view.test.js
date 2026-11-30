@@ -113,6 +113,15 @@ async function waitFor(page, fn, arg, timeout = 3000) {
   }
 }
 const frames = page => page.evaluate(() => GraphView._debug.frames);
+// カメラの移動が終わる（ノードの画面上の位置が、続けて 2 回読んでも変わらない）まで待つ
+async function cameraStill(page, i) {
+  await page.evaluate(() => { window.__lastScreen = null; });
+  await waitFor(page, i => {
+    const p = GraphView._debug.screenOf(i), q = window.__lastScreen;
+    window.__lastScreen = p;
+    return !!q && Math.abs(p[0] - q[0]) < 0.01 && Math.abs(p[1] - q[1]) < 0.01;
+  }, i);
+}
 async function mountAndWait(page) {
   await page.evaluate(() => window.__mount());
   await waitFor(page, () => GraphView._debug.frames >= 1);
@@ -185,6 +194,9 @@ test('苦手（概念と Trap につながる問題 1 問）を渡すと、概�
   await mountAndWait(page);
   await settled(page); // 苦手があるので力学が回る。色は収まってから読む
   for (const i of [pick.concept, pick.trap]) {
+    // 全体表示では、近くの概念のラベル文字がノードに重なることがあるので、寄せてから色を読む
+    await page.evaluate(i => GraphView._debug.focus(i, 3), i);
+    await cameraStill(page, i);
     const samples = await page.evaluate(i => {
       const [cx, cy] = GraphView._debug.screenOf(i);
       const r = GraphView._debug.screenRadiusOf(i);
@@ -1301,9 +1313,9 @@ test('選択: 浮かび上がらせる線が多い（60 本超）ときは太さ
     const i = await pick(id);
     await page.evaluate(i => GraphView._debug.focus(i, 3), i);
     await waitFor(page, i => GraphView._debug.camera().scale > 0 && GraphView._debug.screenOf(i)[0] > 100, i);
-    const f = await frames(page);
+    await cameraStill(page, i); // 移動中にタップすると、選択前のフレームを読んでしまう
     await tapNode(page, i);
-    await nextFrame(page, f);
+    await waitFor(page, i => GraphView._debug.focusNode === i && GraphView._debug.lastFocusEdgeWidth > 0, i);
     res[id] = await page.evaluate(() => ({ node: GraphView._debug.focusNode, edges: GraphView._debug.focusEdges, width: GraphView._debug.lastFocusEdgeWidth }));
     assert.equal(res[id].node, i, id + ' を選べていない');
     await page.mouse.click(2, 100); // 何もない場所のタップで閉じる
@@ -1709,7 +1721,7 @@ test('文法軸モード: getLayoutCache / setLayoutCache によるキャッシ�
   assert.equal(first.ticks, first.expected);
   assert.equal(first.writes, 1);
   assert.equal(typeof first.sig, 'string');
-  assert.equal(first.len, 1210);
+  assert.equal(first.len, await page.evaluate(() => GRAMMAR_GRAPH.id.length));
   // 3. 同じ条件で再マウント → キャッシュ命中により 0 tick で即表示し、再保存しない
   await page.evaluate(() => { window.__mountCached('grammar'); });
   await settled(page);

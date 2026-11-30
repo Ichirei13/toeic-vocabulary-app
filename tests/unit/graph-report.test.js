@@ -216,7 +216,7 @@ test('computeRadarGeometry: 13 軸のとき、真下に近い 2 軸（代名詞�
   assert.equal(geo.axes[12].textAnchor, 'end');
 });
 
-test('実グラフ (GRAMMAR_GRAPH): 16 概念・18 Trap・4 教材の集計と合計 983 問が一致する', () => {
+test('実グラフ (GRAMMAR_GRAPH): 16 概念・18 Trap・4 教材の集計と合計（出題する全問）が一致する', () => {
   const code = fs.readFileSync(path.join(__dirname, '../../data/grammar_graph.js'), 'utf8');
   const ctx = {};
   vm.runInNewContext(code + '; this.GRAMMAR_GRAPH = GRAMMAR_GRAPH;', ctx);
@@ -224,12 +224,13 @@ test('実グラフ (GRAMMAR_GRAPH): 16 概念・18 Trap・4 教材の集計と�
   const rep = R.computeGraphReport(g, {}, {}, NEVER_DUE, {
     conceptOrder: F.GRAMMAR_CONCEPT_ORDER,
   });
-  assert.equal(rep.summary.total, 983);
+  assert.equal(rep.summary.total, g.qids.length);
+  assert.equal(g.qids.length, 1229); // 2026-11-30 の作り直し（全 1242 件のうち再掲 13 件を除く）
   assert.equal(rep.concepts.length, 16);
   assert.equal(rep.traps.length, 18);
   assert.equal(rep.books.length, 4);
   const bookTotal = rep.books.reduce((s, b) => s + b.total, 0);
-  assert.equal(bookTotal, 983);
+  assert.equal(bookTotal, g.qids.length);
   // 先頭は SVOC
   assert.equal(rep.concepts[0].id, 'con:SVOC（文の骨格）');
 });
