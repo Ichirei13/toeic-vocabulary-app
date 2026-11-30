@@ -146,7 +146,8 @@ def check_map(raw, entries, vault_ids):
     by_ch = {}
     for q in raw:
         e = entries.get(q["id"])
-        if q["b"] == "toplevel" and e and not e.get("new_note") and "dup" not in q:
+        # アプリから作ったノード（_app 付き）は本の順番の番号を持たないので外す
+        if q["b"] == "toplevel" and e and "_app" not in e["vault_id"] and "dup" not in q:
             by_ch.setdefault(q["ch"], []).append((q["seq"], note_number(e["vault_id"])))
     for ch, pairs in by_ch.items():
         nums = [n for _, n in sorted(pairs)]
