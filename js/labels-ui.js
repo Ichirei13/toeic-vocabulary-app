@@ -233,8 +233,7 @@ function renderLabelContents(labelId) {
   const { grammar, words } = labelEntries(labelId);
   const isGrammar = labelListView.tab === 'grammar';
   if (labelListView.sort === 'order') {
-    const bookOrder = ex => { const i = GRAMMAR_BOOK_IDS.indexOf(bookOf(ex)); return i >= 0 ? i : 99; };
-    grammar.sort((a, b) => bookOrder(a.ex) - bookOrder(b.ex) || a.ex.ch - b.ex.ch || a.ex.id - b.ex.id);
+    grammar.sort((a, b) => StudyCore.compareGrammarBookOrder(a.ex, b.ex, GRAMMAR_BOOK_IDS));
     words.sort((a, b) => a.word.w.localeCompare(b.word.w, 'en', { sensitivity: 'base' }));
   }
   const list = isGrammar ? grammar : words;

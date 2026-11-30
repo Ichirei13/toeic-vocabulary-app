@@ -209,8 +209,12 @@ function filteredGrammar() {
 
 function applyGrammarFilters() {
   clearNearDrill(); // フィルターで出題し直すので、近い問題の出題は終わり
-  // 教材順は ID の順（教材ごとに ID の範囲が分かれ、教材の中では ID が問題の順。世界一 → 金 → ポラリス2 → トップレベル）
-  state.grammarPool = arrangePool(filteredGrammar(), state.grammarOrder, ex => ex.id);
+  // 教材順は 本順（GRAMMAR_BOOK_IDS）→ 章（ch）→ 本の問題番号（ポラリス2は rule.number、その他は id）
+  state.grammarPool = arrangePool(
+    filteredGrammar(),
+    state.grammarOrder,
+    (a, b) => StudyCore.compareGrammarBookOrder(a, b, GRAMMAR_BOOK_IDS)
+  );
   resetReview();
   state.currentGrammarIndex = 0;
   state.grammarScore = 0;
@@ -671,8 +675,7 @@ function renderGrammarWeakList() {
     container.innerHTML = obsidianSyncBarHtml() + '<div style="color:var(--muted);text-align:center;padding:20px;">文法の苦手問題はありません</div>';
     return;
   }
-  const bookOrder = ex => { const i = GRAMMAR_BOOK_IDS.indexOf(bookOf(ex)); return i >= 0 ? i : 99; };
-  sortWeakItems(items, (a, b) => bookOrder(a.ex) - bookOrder(b.ex) || a.ex.ch - b.ex.ch || a.ex.id - b.ex.id);
+  sortWeakItems(items, (a, b) => StudyCore.compareGrammarBookOrder(a.ex, b.ex, GRAMMAR_BOOK_IDS));
 
   let html = obsidianSyncBarHtml() + weakListHeader(items, '本・章順');
   items.forEach(({ key, entry, ex }) => {

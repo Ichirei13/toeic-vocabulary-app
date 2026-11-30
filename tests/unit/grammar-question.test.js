@@ -85,3 +85,23 @@ test('checkInputAnswer: 空白・大文字小文字・アポストロフィ・�
   assert.deepEqual(Q.checkInputAnswer(ex, 'cannot help laughing'), { empty: false, ok: true });
   assert.deepEqual(Q.checkInputAnswer(ex, 'could not help laughing'), { empty: false, ok: false });
 });
+
+test('compareGrammarBookOrder: 本順(kin→sekai→polaris2→toplevel) → ch → 本の問題番号(polaris2はrule.number、他はid)で並ぶ', () => {
+  const sample = [
+    { id: 3001, b: 'toplevel', ch: 1, rule: { number: 2 } },
+    { id: 3002, b: 'toplevel', ch: 1, rule: { number: 1 } },
+    { id: 2335, b: 'polaris2', ch: 1, rule: { number: 11 } },
+    { id: 2011, b: 'polaris2', ch: 1, rule: { number: 12 } },
+    { id: 2010, b: 'polaris2', ch: 1, rule: { number: 10 } },
+    { id: 1, b: 'sekai', ch: 1 },
+    { id: 1002, b: 'kin', ch: 1, rule: { number: 1 } },
+    { id: 1001, b: 'kin', ch: 1, rule: { number: 5 } },
+  ];
+  const sorted = sample.slice().sort((a, b) => Q.compareGrammarBookOrder(a, b, ['kin', 'sekai', 'polaris2', 'toplevel']));
+  assert.deepEqual(sorted.map(x => x.id), [
+    1001, 1002,       // kin は rule.number ではなく id 順
+    1,                // sekai
+    2010, 2335, 2011, // polaris2 は 2335 (Q11) が 2010 (Q10) と 2011 (Q12) の間に入る
+    3001, 3002,       // toplevel は現状 rule.number(ポイント番号) ではなく id 順
+  ]);
+});

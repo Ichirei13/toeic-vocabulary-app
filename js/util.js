@@ -38,9 +38,10 @@ function shuffle(array) {
 // 出題順の選択肢。'shuffle'（シャッフル）| 'book'（教材順）
 const POOL_ORDERS = ['shuffle', 'book'];
 
-// 出題する問題を並べる。教材順はデータの並び（rank が小さい順）、それ以外はシャッフル。配列はその場で並べ替えて返す
+// 出題する問題を並べる。教材順は rank（数値ランク関数、または2引数の比較関数）で並べ替え、それ以外はシャッフル。配列はその場で並べ替えて返す
 function arrangePool(array, order, rank) {
   if (order !== 'book') return shuffle(array);
+  if (typeof rank === 'function' && rank.length >= 2) return array.sort(rank);
   return array.sort((a, b) => rank(a) - rank(b));
 }
 

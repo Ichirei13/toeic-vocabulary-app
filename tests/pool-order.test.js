@@ -77,6 +77,37 @@ const wordIndexes = page => page.evaluate(() => state.pool.map(w => WORD_INDEX.g
 const settings = page => page.evaluate(() => JSON.parse(localStorage.getItem('toeic_settings') || '{}'));
 const activeOrder = page => page.evaluate(() => document.querySelector('#order-segments .segment.active')?.dataset.order);
 const isAscending = arr => arr.every((v, i) => i === 0 || arr[i - 1] < v);
+// 実装関数を呼ぶのではなく、本の境界・章の単調増加・ポラリス2の番号順・他本のID順を独立に検証する
+const checkBookOrderInvariants = page => page.evaluate(() => {
+  const pool = state.grammarPool;
+  const bookOrder = ['kin', 'sekai', 'polaris2', 'toplevel'];
+  let prevRank = -1;
+  let prevCh = -1;
+  let prevItem = -1;
+  for (const g of pool) {
+    const b = g.b || 'sekai';
+    const rank = bookOrder.indexOf(b);
+    if (rank < 0) return `未知の本: ${b}`;
+    const itemNum = b === 'polaris2' ? g.rule.number : g.id;
+    if (rank < prevRank) return `本の順が逆転: ${b} (id=${g.id})`;
+    if (rank === prevRank) {
+      if (g.ch < prevCh) return `章が逆転: ${b} id=${g.id} ch=${g.ch} < ${prevCh}`;
+      if (g.ch === prevCh && itemNum <= prevItem) return `問題番号が逆転: ${b} id=${g.id} num=${itemNum} <= ${prevItem}`;
+    }
+    prevRank = rank;
+    prevCh = g.ch;
+    prevItem = itemNum;
+  }
+  const idx2010 = pool.findIndex(g => g.id === 2010);
+  const idx2335 = pool.findIndex(g => g.id === 2335);
+  const idx2011 = pool.findIndex(g => g.id === 2011);
+  if (idx2010 !== -1 && idx2335 !== -1 && idx2011 !== -1) {
+    if (!(idx2010 < idx2335 && idx2335 < idx2011)) {
+      return `ポラリス2 Q11(2335) が Q10(2010)〜Q12(2011) の間にない: ${idx2010}, ${idx2335}, ${idx2011}`;
+    }
+  }
+  return null;
+});
 
 const tests = [];
 const test = (name, fn) => tests.push([name, fn]);
@@ -92,20 +123,20 @@ test('grammar_default_is_shuffle_and_settings_unchanged', () => withPage({}, asy
   assert.ok(!('grammarOrder' in s) && !('vocabOrder' in s), JSON.stringify(Object.keys(s)));
 }));
 
-test('grammar_book_order_sorts_by_id_and_persists', () => withPage({}, async page => {
+test('grammar_book_order_sorts_by_book_and_persists', () => withPage({}, async page => {
   await openGrammar(page);
   await chooseOrder(page, 'book');
   const ids = await grammarIds(page);
   assert.strictEqual(ids.length, GRAMMAR_TOTAL);
-  assert.ok(isAscending(ids), '教材順は ID の順');
-  assert.deepStrictEqual(ids.slice(0, 2), [1, 2]); // 世界一 → 金 → ポラリス2 → トップレベル
+  assert.strictEqual(await checkBookOrderInvariants(page), null);
+  assert.deepStrictEqual(ids.slice(0, 2), [1001, 1002]); // 金の文法 → 世界一 → ポラリス2 → トップレベル
   assert.strictEqual((await settings(page)).grammarOrder, 'book');
   assert.strictEqual(await page.evaluate(() => state.currentGrammarIndex), 0);
   // 開き直しても教材順で、同じ続きから
   await page.reload();
   await dismissNudge(page);
   assert.strictEqual(await page.evaluate(() => state.app), 'grammar');
-  assert.ok(isAscending(await grammarIds(page)));
+  assert.strictEqual(await checkBookOrderInvariants(page), null);
   assert.strictEqual(await activeOrder(page), 'book');
 }));
 
@@ -118,6 +149,9 @@ test('grammar_book_order_respects_filters', () => withPage({}, async page => {
   assert.strictEqual(ids.length, 160);
   assert.strictEqual(ids[0], 1001);
   assert.ok(isAscending(ids));
+  await page.click('#grammar-book-segments .segment[data-gbook="polaris2"]');
+  await dismissNudge(page);
+  assert.strictEqual(await checkBookOrderInvariants(page), null);
 }));
 
 test('grammar_back_to_shuffle_removes_setting', () => withPage({}, async page => {
@@ -173,7 +207,7 @@ test('switching_order_drops_saved_session', () => withPage({
   await dismissNudge(page);
   const ids = await grammarIds(page);
   assert.strictEqual(ids.length, GRAMMAR_TOTAL);
-  assert.ok(isAscending(ids));
+  assert.strictEqual(await checkBookOrderInvariants(page), null);
 }));
 
 test('invalid_saved_order_falls_back_to_shuffle', () => withPage({
@@ -182,6 +216,24 @@ test('invalid_saved_order_falls_back_to_shuffle', () => withPage({
   await dismissNudge(page);
   assert.deepStrictEqual(await page.evaluate(() => [state.grammarOrder, state.vocabOrder]), ['shuffle', 'shuffle']);
   assert.ok(!isAscending(await grammarIds(page)));
+}));
+
+test('label_list_order_sorts_by_book_and_item_number', () => withPage({}, async page => {
+  await openGrammar(page);
+  const lblId = await page.evaluate(() => {
+    const lbl = StudyCore.activeLabels(state.labels)[0];
+    [2011, 2335, 2010, 1, 1001, 3001].forEach((id, idx) => {
+      state.labels = StudyCore.setLabel(state.labels, lbl.id, `g:${id}`, true, 1000 + idx);
+    });
+    toggleLabelList();
+    return lbl.id;
+  });
+  await page.click(`[data-label-open="${lblId}"]`);
+  await page.click('[data-label-sort="order"]');
+  const keys = await page.evaluate(() =>
+    [...document.querySelectorAll('#weak-list-content [data-label-remove]')].map(el => el.dataset.labelRemove)
+  );
+  assert.deepStrictEqual(keys, ['g:1001', 'g:1', 'g:2010', 'g:2335', 'g:2011', 'g:3001']);
 }));
 
 // ==================== 実行 ====================

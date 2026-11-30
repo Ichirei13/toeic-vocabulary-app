@@ -171,12 +171,38 @@
     return { empty: false, ok };
   }
 
+  // 本ごとの問題順番号（ポラリス2は rule.number が問題通し番号、金の文法・トップレベルは別体系のため id を使う）
+  function grammarBookItemNumber(ex) {
+    if (!ex || typeof ex !== 'object') return 0;
+    const book = ex.b || 'sekai';
+    if (book === 'polaris2' && ex.rule && Number.isInteger(ex.rule.number)) {
+      return ex.rule.number;
+    }
+    return Number(ex.id) || 0;
+  }
+
+  function compareGrammarBookOrder(a, b, bookOrderList) {
+    const books = Array.isArray(bookOrderList) ? bookOrderList : ['kin', 'sekai', 'polaris2', 'toplevel'];
+    const rankOf = ex => {
+      const idx = books.indexOf((ex && ex.b) || 'sekai');
+      return idx >= 0 ? idx : 99;
+    };
+    return (
+      rankOf(a) - rankOf(b) ||
+      (Number(a && a.ch) || 0) - (Number(b && b.ch) || 0) ||
+      grammarBookItemNumber(a) - grammarBookItemNumber(b) ||
+      (Number(a && a.id) || 0) - (Number(b && b.id) || 0)
+    );
+  }
+
   return {
     grammarChoiceLabel,
     questionType,
     questionBadge,
     formatGrammarAnswer,
     formatGrammarQuestionHtml,
+    grammarBookItemNumber,
+    compareGrammarBookOrder,
     orderPick,
     orderInsertAt,
     orderMove,

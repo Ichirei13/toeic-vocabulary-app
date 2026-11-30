@@ -90,14 +90,10 @@ test('文法の苦手リストは、問題番号の順と中身が変わらな�
     state.grammarWeakData['999999'] = { streak: 0, added: now, due: now, u: now }; // データにない番号
     renderWeakList();
     const shownIds = [...document.querySelectorAll('#weak-list-content [data-remove-weak]')].map(el => Number(el.dataset.removeWeak));
-    const expectedIds = picks.map(g => g.id).sort((a, b) => {
-      const ga = RAW_GRAMMAR.find(g => g.id === a), gb = RAW_GRAMMAR.find(g => g.id === b);
-      const order = ex => { const i = GRAMMAR_BOOK_IDS.indexOf(bookOf(ex)); return i >= 0 ? i : 99; };
-      return order(ga) - order(gb) || ga.ch - gb.ch || ga.id - gb.id;
-    });
-    return { shownIds, expectedIds, hasUnknown: shownIds.includes(999999) };
+    // 本順(kin→sekai→polaris2) → ch → 本の問題番号(2379はQ205なので2185のQ242より前)
+    return { shownIds, hasUnknown: shownIds.includes(999999) };
   });
-  assert.deepEqual(r.shownIds, r.expectedIds);
+  assert.deepEqual(r.shownIds, [1054, 1151, 1, 98, 2088, 2379, 2185, 2282]);
   assert.equal(r.hasUnknown, false);
 });
 
