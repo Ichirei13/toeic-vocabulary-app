@@ -277,8 +277,10 @@ let state = {
   wordLog: {}, // 今回答えた単語問題の結果（出題順の番号 → 見直し用の記録）
 
   // Grammar state
-  grammarBook: 'all',
+  grammarBooks: [], // 選んだ本の id（複数可。本の並び順）。空なら全部の本。1 冊だけのときの枠は grammarBookKey()
   grammarChapter: [], // 選んだ章 ['kin:2', 'sekai:3']（本:章）。空なら全章
+  grammarConcepts: [], // 選んだ文法テーマ（概念の名前。data/grammar_concepts.js）。空なら全部
+  grammarFormats: [], // 選んだ問題の形式（'choice' | 'order' | 'input' | 'fix'）。空なら全部
   grammarWeakFilter: 'all',
   grammarRule: null, // 金のルール番号で絞り込み中なら数値
   grammarLabel: null, // ラベルで絞り込み中ならラベル ID（ほかの条件は使わない）

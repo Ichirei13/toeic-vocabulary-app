@@ -154,18 +154,26 @@ test('grammar_book_order_sorts_by_book_and_persists', () => withPage({}, async p
 test('grammar_book_order_respects_filters', () => withPage({}, async page => {
   await openGrammar(page);
   await chooseOrder(page, 'book');
-  await page.click('#grammar-book-segments .segment[data-gbook="kin"]');
+  await page.click('#grammar-book-segments [data-gbook="kin"]');
   await dismissNudge(page);
   const ids = await grammarIds(page);
   assert.strictEqual(ids.length, 160);
   assert.strictEqual(ids[0], 1001);
   assert.ok(isAscending(ids));
-  await page.click('#grammar-book-segments .segment[data-gbook="polaris2"]');
+  // 本は複数選べる。外してから次の本を選ぶ（足すと 2 冊になる）
+  await page.click('#grammar-book-segments [data-gbook="kin"]');
+  await page.click('#grammar-book-segments [data-gbook="polaris2"]');
   await dismissNudge(page);
   assert.strictEqual(await checkBookOrderInvariants(page), null);
+  // 2 冊（金の文法 → ポラリス2）でも、本の順 → 章 → 本の問題番号の順に並ぶ
+  await page.click('#grammar-book-segments [data-gbook="kin"]');
+  await dismissNudge(page);
+  assert.strictEqual(await checkBookOrderInvariants(page), null);
+  assert.strictEqual((await grammarIds(page)).length, 160 + 411);
   // 新しい 2 冊は、ID 順ではなく seq（本の通し番号）で並び、ほかの本が混ざらない
   for (const [book, n, firstId, lastId] of [['polaris3', 292, 4001, 4999], ['tokkou', 493, 5001, 5999 + 1000]]) {
-    await page.click(`#grammar-book-segments .segment[data-gbook="${book}"]`);
+    await page.click('#gbook-clear');
+    await page.click(`#grammar-book-segments [data-gbook="${book}"]`);
     await dismissNudge(page);
     assert.strictEqual(await checkBookOrderInvariants(page), null);
     const bookIds = await grammarIds(page);
@@ -262,14 +270,14 @@ test('grammar_book_segment_counts_reflect_raw_grammar', () => withPage({}, async
   const check = await page.evaluate(() => {
     const read = () => {
       const counts = {};
-      document.querySelectorAll('#grammar-book-segments .segment').forEach(el => {
+      document.querySelectorAll('#grammar-book-segments [data-gbook]').forEach(el => {
         counts[el.dataset.gbook] = el.textContent.trim();
       });
       return counts;
     };
     const initial = read();
     // 初期HTMLの直書きではなく動的に更新されていることも確かめるため、要素を書き換えてから再初期化する
-    document.querySelectorAll('#grammar-book-segments .segment span').forEach(s => { s.textContent = '(0)'; });
+    document.querySelectorAll('#grammar-book-segments [data-gbook] .gbook-count').forEach(s => { s.textContent = '(0)'; });
     RAW_GRAMMAR.push({ id: 99999, b: 'toplevel', ch: 1, ch_title: 't', th_title: 't', q: 'dummy question', c: ['a', 'b'], a: 0, exp: 'e', v: [] });
     initGrammarFilters();
     const afterPush = read();
@@ -284,10 +292,10 @@ test('grammar_book_segment_counts_reflect_raw_grammar', () => withPage({}, async
       toplevel: unique.filter(g => bookOf(g) === 'toplevel').length,
     };
   });
-  assert.ok(check.initial.all.includes(`(${check.total})`), check.initial.all);
+  assert.ok(!('all' in check.initial), '「すべて」のボタンは置かない');
+  assert.strictEqual(Object.keys(check.initial).length, 6);
   assert.ok(check.initial.polaris2.includes(`(${check.polaris2})`), check.initial.polaris2);
   assert.ok(check.initial.toplevel.includes(`(${check.toplevel})`), check.initial.toplevel);
-  assert.ok(check.afterPush.all.includes(`(${check.total + 1})`), check.afterPush.all);
   assert.ok(check.afterPush.toplevel.includes(`(${check.toplevel + 1})`), check.afterPush.toplevel);
 }));
 

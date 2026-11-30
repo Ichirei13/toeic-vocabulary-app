@@ -71,8 +71,9 @@ def test_every_data_book_is_defined():
 
 def test_filter_segments_follow_book_order():
     html = (ROOT / "index.html").read_text(encoding="utf-8")
-    block = re.search(r'<div class="segments" id="grammar-book-segments".*?</div>\s*</div>', html, re.DOTALL).group(0)
-    assert re.findall(r'data-gbook="(\w+)"', block) == ["all"] + EXPECTED_ORDER
+    block = re.search(r'<div class="gbook-picker" id="grammar-book-segments".*?<div class="filter-section-label">章', html, re.DOTALL).group(0)
+    # 何も選ばない = すべて。「すべて」のボタンは置かない。TOEIC 用 → 大学入試用の順に、本の定義の順で並ぶ
+    assert re.findall(r'data-gbook="(\w+)"', block) == EXPECTED_ORDER
     assert "🧭 ポラリス3" in block and "📚 特別講座" in block
 
 
@@ -97,7 +98,7 @@ def test_home_course_list_and_tiles():
 
 def test_pomodoro_names_cover_every_book():
     src = (ROOT / "js" / "pomodoro.js").read_text(encoding="utf-8")
-    block = src[src.index("const map = {"):src.index("return map[state.grammarBook]")]
+    block = src[src.index("const map = {"):src.index("return map[grammarBookKey()]")]
     for bid in EXPECTED_ORDER + ["all"]:
         assert re.search(rf"\b{bid}:", block), bid
 

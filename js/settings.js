@@ -19,7 +19,12 @@ function settingsSnapshot() {
   const keys = ['app', 'mode', 'sourceFilter', 'rangeFilter', 'dateFilter', 'posFilter', 'weakFilter',
                 'grammarBook', 'grammarChapter', 'grammarWeakFilter', 'grammarRule', 'grammarLabel', 'vocabLabel', 'lastLabelId', 'weakSort',
                 'wordbookRed', 'wordbookTest', 'weakReviewMode', 'weakIntervalDays', 'weakGraduateStreak'];
-  const snapshot = Object.fromEntries(keys.map(k => [k, state[k]]));
+  // 文法の本は、0・1 冊のときは前の版と同じ 'all' / 本の id で書く（grammarBook）。2 冊以上のときだけ grammarBooks（配列）も書く。
+  // 文法テーマ・問題の形式も、選んでいるときだけ書く（使っていないあいだは前の版と同じ中身にして、無駄な書き込みをしない）
+  const snapshot = Object.fromEntries(keys.map(k => [k, k === 'grammarBook' ? grammarBookKey() : state[k]]));
+  if (state.grammarBooks.length >= 2) snapshot.grammarBooks = state.grammarBooks.slice();
+  if (state.grammarConcepts.length) snapshot.grammarConcepts = state.grammarConcepts.slice();
+  if (state.grammarFormats.length) snapshot.grammarFormats = state.grammarFormats.slice();
   // 出題順は、教材順にしたときだけ書く（シャッフルのままなら前の版と同じ中身にして、無駄な書き込みをしない）
   ['vocabOrder', 'grammarOrder'].forEach(k => { if (state[k] === 'book') snapshot[k] = 'book'; });
   return snapshot;
@@ -57,11 +62,17 @@ function restoreSettings() {
       saveSettings();
     }
   } catch(e) {}
-  state.grammarBook = pick(saved.grammarBook, ['all', ...GRAMMAR_BOOK_IDS], 'all');
-  // 章は「本:章」の配列。前のバージョンは番号1つだけだったので、本が決まっているときはその本の章として読む
+  // 本は配列（複数選択）。前のバージョンは 'all' または本の id の文字列（grammarBook）で保存していたので、それも読める
+  state.grammarBooks = StudyCore.normalizeBooks(saved.grammarBooks, saved.grammarBook, GRAMMAR_BOOK_IDS);
+  // 章は「本:章」の配列。前のバージョンは番号1つだけだったので、本が決まっているときはその本の章として読む。
+  // 本を選んでいるときは、その本の章だけ残す（選んでいない本の章は出題に合わないため）
   const savedChapters = Array.isArray(saved.grammarChapter) ? saved.grammarChapter
-    : (Number.isInteger(saved.grammarChapter) && state.grammarBook !== 'all' ? [`${state.grammarBook}:${saved.grammarChapter}`] : []);
-  state.grammarChapter = getGrammarChaptersList().map(c => c.key).filter(k => k !== 'all' && savedChapters.includes(k));
+    : (Number.isInteger(saved.grammarChapter) && grammarBookKey() !== 'all' ? [`${grammarBookKey()}:${saved.grammarChapter}`] : []);
+  state.grammarChapter = StudyCore.pruneChapters(
+    getGrammarChaptersList('all').map(c => c.key).filter(k => k !== 'all' && savedChapters.includes(k)), state.grammarBooks);
+  const conceptNames = typeof GRAMMAR_CONCEPTS !== 'undefined' ? GRAMMAR_CONCEPTS.names : [];
+  state.grammarConcepts = Array.isArray(saved.grammarConcepts) ? conceptNames.filter(n => saved.grammarConcepts.includes(n)) : [];
+  state.grammarFormats = Array.isArray(saved.grammarFormats) ? StudyCore.FORMATS.filter(f => saved.grammarFormats.includes(f)) : [];
   state.grammarRule = KIN_RULES.some(r => r.number === saved.grammarRule) ? saved.grammarRule : null;
   // ラベルは、今あるラベルの ID のときだけ戻す
   const labelIds = StudyCore.activeLabels(state.labels).map(l => l.id);
@@ -82,8 +93,10 @@ function restoreSettings() {
 // 今の絞り込みを表す値。保存した出題順はこれが一致するときだけ使う（データが増減したときも作り直す）
 function sessionSignature(app) {
   return JSON.stringify(app === 'grammar'
-    ? [RAW_GRAMMAR.length, state.grammarBook, state.grammarChapter, state.grammarRule, state.grammarWeakFilter,
+    ? [RAW_GRAMMAR.length, StudyCore.bookSig(state.grammarBooks), state.grammarChapter, state.grammarRule, state.grammarWeakFilter,
        ...(state.grammarLabel ? ['label', state.grammarLabel] : []), // ラベルを使わないときは今までと同じ値（保存済みの続きを使える）
+       ...(state.grammarConcepts.length ? ['concept', ...state.grammarConcepts] : []), // 文法テーマ・形式も、使わないときは同じ値
+       ...(state.grammarFormats.length ? ['format', ...state.grammarFormats] : []),
        ...(state.grammarOrder === 'book' ? ['order', 'book'] : [])] // シャッフルのときは今までと同じ値。並び順を変えたら出題し直す
     : [RAW_WORDS.length, state.sourceFilter, state.rangeFilter, state.dateFilter, state.posFilter, state.weakFilter,
        ...(state.weakFilter !== 'all' ? [state.mode] : []), // 苦手で絞るときは出題範囲がモードで変わる

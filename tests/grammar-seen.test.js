@@ -671,9 +671,14 @@ test('pos_phrase_group_with_other', () => withPage(settings({ sourceFilter: 'dai
   assert(r.onlyAllowed && r.hasAdverb && r.hasPhrase, JSON.stringify(r));
 }));
 
+// 本の見出しを開く（選んでいない本は閉じて始まる）。複数の本をまたいで章を選べる
+const openBook = (page, b) => page.click(`#grammar-chapter-filters [data-gtoggle-book="${b}"]`);
+
 test('grammar_chapters_across_books', () => withPage({}, async page => {
   await openGrammar(page);
   await openFilters(page);
+  await openBook(page, 'kin');
+  await openBook(page, 'sekai');
   const keys = await page.$$eval('#grammar-chapter-filters [data-gchapter]', els => els.map(e => e.dataset.gchapter));
   assert(keys.includes('kin:2') && keys.includes('sekai:2'), keys.join(','));
   await page.click('#grammar-chapter-filters [data-gchapter="kin:2"]');
@@ -697,21 +702,27 @@ test('grammar_chapters_across_books', () => withPage({}, async page => {
 test('grammar_chapters_list_all_six_books_when_all_is_selected', () => withPage({}, async page => {
   await openGrammar(page);
   await openFilters(page);
+  // 何も選ばない（すべて）では、6 冊の見出しが本の順に並ぶ。本の名前・章数・問題数が出る
+  const heads = await page.$$eval('#grammar-chapter-filters [data-gtoggle-book]', els => els.map(e => [e.dataset.gtoggleBook, e.textContent]));
+  assert.deepStrictEqual(heads.map(h => h[0]), ['kin', 'sekai', 'polaris2', 'polaris3', 'toplevel', 'tokkou']);
+  assert(/ポラリス3/.test(heads[3][1]) && /36Unit/.test(heads[3][1]), heads[3][1]);
+  assert(/世界一 特別講座/.test(heads[5][1]) && /82テーマ/.test(heads[5][1]), heads[5][1]);
+  // 全部開く（区分のある本は、区分も開く）と、章のチップが全冊分並ぶ
+  for (const [b] of heads) await openBook(page, b);
+  for (const g of await page.$$eval('#grammar-chapter-filters [data-gtoggle-group]', els => els.map(e => e.dataset.gtoggleGroup))) {
+    await page.click(`#grammar-chapter-filters [data-gtoggle-group="${g}"]`);
+  }
   const keys = await page.$$eval('#grammar-chapter-filters [data-gchapter]', els => els.map(e => e.dataset.gchapter));
   const per = book => keys.filter(k => k.startsWith(book + ':')).length;
   assert.deepStrictEqual([per('kin'), per('sekai'), per('polaris2'), per('polaris3'), per('toplevel'), per('tokkou')], [7, 14, 6, 36, 24, 82], keys.join(','));
   assert.strictEqual(keys.length, 1 + 7 + 14 + 6 + 36 + 24 + 82);
-  // 本の並びは 金の文法 → 世界一 → ポラリス2 → ポラリス3 → トップレベル → 特別講座
-  const first = ['kin', 'sekai', 'polaris2', 'polaris3', 'toplevel', 'tokkou'].map(b => keys.indexOf(b + ':1'));
-  assert(first.every((v, i) => v >= 0 && (i === 0 || first[i - 1] < v)), first.join(','));
   // 新しい 2 冊は、世界一などの表示に紛れず、本の名前と章の呼び方が付く
   const t3 = await page.$eval('#grammar-chapter-filters [data-gchapter="polaris3:2"]', e => e.textContent);
-  assert(/ポラリス3/.test(t3) && /Unit 2/.test(t3), t3);
+  assert(/Unit 2/.test(t3), t3);
   const tk = await page.$eval('#grammar-chapter-filters [data-gchapter="tokkou:2"]', e => e.textContent);
-  assert(/世界一 特別講座/.test(tk) && /テーマ 2/.test(tk), tk);
-  // チップの文言に本の名前が入る（章の番号は本ごとに重なるため）
+  assert(/テーマ 2/.test(tk), tk);
   const title = await page.$eval('#grammar-chapter-filters [data-gchapter="toplevel:2"]', e => e.textContent);
-  assert(/トップレベル/.test(title) && /Lecture 2/.test(title), title);
+  assert(/Lecture 2/.test(title), title);
   await page.click('#grammar-chapter-filters [data-gchapter="polaris2:2"]');
   await page.click('#grammar-chapter-filters [data-gchapter="toplevel:3"]');
   const r = await page.evaluate(() => ({
@@ -727,17 +738,18 @@ test('grammar_chapters_list_all_six_books_when_all_is_selected', () => withPage(
   assert(r.n > 0);
 }));
 
-test('grammar_book_change_resets_chapters', () => withPage(settings({ app: 'grammar', grammarChapter: ['kin:2', 'sekai:2'] }), async page => {
+// 本を絞ると、選んだ本の章だけが残る（外した本の章の選択は捨てる。複数の本を選べるので、足しただけでは捨てない）
+test('grammar_book_change_prunes_chapters', () => withPage(settings({ app: 'grammar', grammarChapter: ['kin:2', 'sekai:2'] }), async page => {
   assert.deepStrictEqual(await page.evaluate(() => state.grammarChapter), ['kin:2', 'sekai:2']);
   await openFilters(page);
   await page.click('#grammar-book-segments [data-gbook="kin"]');
-  assert.deepStrictEqual(await page.evaluate(() => state.grammarChapter), []);
+  assert.deepStrictEqual(await page.evaluate(() => state.grammarChapter), ['kin:2']);
   await page.click('#grammar-chapter-filters [data-gchapter="kin:3"]');
-  assert.deepStrictEqual(await page.evaluate(() => [...new Set(state.grammarPool.map(g => g.ch))]), [3]);
+  assert.deepStrictEqual(await page.evaluate(() => [...new Set(state.grammarPool.map(g => g.ch))].sort()), [2, 3]);
 }));
 
 test('grammar_rule_drill_clears_chapters', () => withPage(settings({ app: 'grammar', grammarChapter: ['sekai:2'] }), async page => {
-  const r = await page.evaluate(() => { startRuleDrill(KIN_RULES[0].number); return { ch: state.grammarChapter, rule: state.grammarRule, book: state.grammarBook, n: state.grammarPool.length }; });
+  const r = await page.evaluate(() => { startRuleDrill(KIN_RULES[0].number); return { ch: state.grammarChapter, rule: state.grammarRule, book: grammarBookKey(), n: state.grammarPool.length }; });
   assert.deepStrictEqual(r.ch, []);
   assert.strictEqual(r.book, 'kin');
   assert(r.n > 0);

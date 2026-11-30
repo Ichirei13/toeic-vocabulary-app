@@ -61,10 +61,9 @@ function syncFilterUI() {
   mark('#pos-filters .chip', d => d.pos === 'all' ? state.posFilter.length === 0 : state.posFilter.includes(d.pos));
   mark('#range-filters .chip', d => d.range === 'all' ? state.rangeFilter.length === 0 : state.rangeFilter.some(r => `${r.start}-${r.end}` === d.range));
   mark('#weak-segments .segment', d => d.weak === state.weakFilter);
-  mark('#grammar-book-segments .segment', d => d.gbook === state.grammarBook);
   mark('#grammar-weak-segments .segment', d => d.gweak === state.grammarWeakFilter);
   syncOrderUI();
-  renderGrammarChapterFilters();
+  renderGrammarFilterUI();
   updateSourceRows();
   if (typeof renderLabelFilterChip === 'function') renderLabelFilterChip(); // js/labels-ui.js（あとで読み込む）
 }
@@ -185,8 +184,9 @@ function updateFilterSummary() {
   refreshFilterApplyLabel();
   let n = 0;
   if (state.app === 'grammar') {
-    if (state.grammarBook !== 'all') n++;
+    n += state.grammarBooks.length;
     n += state.grammarChapter.length;
+    n += state.grammarConcepts.length + state.grammarFormats.length;
     if (state.grammarRule !== null) n++;
     if (state.grammarWeakFilter !== 'all') n++;
     if (state.grammarLabel) n++;

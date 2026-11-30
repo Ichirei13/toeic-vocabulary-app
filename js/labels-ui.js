@@ -281,7 +281,7 @@ const labelFilterKey = kind => (kind === 'grammar' ? 'grammarLabel' : 'vocabLabe
 function startLabelDrill(kind, labelId) {
   if (state.app !== kind) setApp(kind);
   if (kind === 'grammar') {
-    Object.assign(state, { grammarBook: 'all', grammarChapter: [], grammarRule: null, grammarWeakFilter: 'all' });
+    Object.assign(state, { grammarBooks: [], grammarChapter: [], grammarConcepts: [], grammarFormats: [], grammarRule: null, grammarWeakFilter: 'all' });
   } else {
     Object.assign(state, { sourceFilter: 'all', rangeFilter: [], dateFilter: [], posFilter: [], weakFilter: 'all' });
   }

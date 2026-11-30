@@ -4,7 +4,7 @@ const assert = require('assert');
 const { test, withPage, openPage, run } = require('./labels-harness.cjs');
 
 // 300問以上だと絞り込みを促す画面が上に出るので、金の文法（160問）だけにして解く
-const startGrammar = page => page.evaluate(() => { setApp('grammar'); state.grammarBook = 'kin'; applyGrammarFilters(); });
+const startGrammar = page => page.evaluate(() => { setApp('grammar'); state.grammarBooks = ['kin']; applyGrammarFilters(); });
 // 次の問題に進んだ直後は選択肢が動いていて page.click が待ち続けるので、DOM のクリックで答える
 const answerFirst = page => page.evaluate(() => document.querySelector('#choices-container .choice-btn').click());
 const currentKey = page => page.evaluate(() => `g:${state.grammarPool[state.currentGrammarIndex].id}`);

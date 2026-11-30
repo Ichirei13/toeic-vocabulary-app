@@ -169,17 +169,36 @@
       <div class="filter-row" id="range-filters" style="display:none;"></div>
     </div>
     <div class="filter-section-group" id="grammar-filters" style="display:none;">
-      <div class="filter-section-label">参考書・章</div>
-      <div class="segments" id="grammar-book-segments" style="margin-bottom: 6px;">
-        <div class="segment active" data-gbook="all">すべて <span class="gbook-count" style="font-size:10px;opacity:0.8;"></span></div>
-        <div class="segment" data-gbook="kin">👑 金の文法 <span class="gbook-count" style="font-size:10px;opacity:0.8;"></span></div>
-        <div class="segment" data-gbook="sekai">📖 世界一 <span class="gbook-count" style="font-size:10px;opacity:0.8;"></span></div>
-        <div class="segment" data-gbook="polaris2">🧭 ポラリス2 <span class="gbook-count" style="font-size:10px;opacity:0.8;"></span></div>
-        <div class="segment" data-gbook="polaris3">🧭 ポラリス3 <span class="gbook-count" style="font-size:10px;opacity:0.8;"></span></div>
-        <div class="segment" data-gbook="toplevel">🎓 トップレベル <span class="gbook-count" style="font-size:10px;opacity:0.8;"></span></div>
-        <div class="segment" data-gbook="tokkou">📚 特別講座 <span class="gbook-count" style="font-size:10px;opacity:0.8;"></span></div>
+      <div class="filter-section-label">参考書（複数選べます。選ばなければすべて）<button type="button" class="filter-clear-link" id="gbook-clear" hidden>選択をクリア</button></div>
+      <div class="gbook-picker" id="grammar-book-segments">
+        <div class="gbook-field">
+          <button type="button" class="gbook-field-title" data-gfield="toeic" aria-pressed="false">TOEIC 用</button>
+          <div class="gbook-grid">
+            <button type="button" class="chip gbook-btn" data-gbook="kin" aria-pressed="false">👑 金の文法 <span class="gbook-count"></span></button>
+            <button type="button" class="chip gbook-btn" data-gbook="sekai" aria-pressed="false">📖 世界一 <span class="gbook-count"></span></button>
+          </div>
+        </div>
+        <div class="gbook-field">
+          <button type="button" class="gbook-field-title" data-gfield="univ" aria-pressed="false">大学入試用</button>
+          <div class="gbook-grid">
+            <button type="button" class="chip gbook-btn" data-gbook="polaris2" aria-pressed="false">🧭 ポラリス2 <span class="gbook-count"></span></button>
+            <button type="button" class="chip gbook-btn" data-gbook="polaris3" aria-pressed="false">🧭 ポラリス3 <span class="gbook-count"></span></button>
+            <button type="button" class="chip gbook-btn" data-gbook="toplevel" aria-pressed="false">🎓 トップレベル <span class="gbook-count"></span></button>
+            <button type="button" class="chip gbook-btn" data-gbook="tokkou" aria-pressed="false">📚 特別講座 <span class="gbook-count"></span></button>
+          </div>
+        </div>
       </div>
-      <div class="filter-row" id="grammar-chapter-filters"></div>
+      <div class="filter-section-label">章（本ごとに開閉）</div>
+      <div class="gchap" id="grammar-chapter-filters"></div>
+      <!-- 文法テーマ（概念）と問題の形式。閉じた 1 行に今の選択を出し、開くとチップが出る（js/grammar-filter-ui.js） -->
+      <details class="filter-fold" id="grammar-concept-fold">
+        <summary><span class="filter-fold-title">文法テーマ</span><span class="filter-fold-value" id="grammar-concept-summary">すべて</span></summary>
+        <div class="filter-row-wrap" id="grammar-concept-filters"></div>
+      </details>
+      <details class="filter-fold" id="grammar-format-fold">
+        <summary><span class="filter-fold-title">問題の形式</span><span class="filter-fold-value" id="grammar-format-summary">すべて</span></summary>
+        <div class="filter-row-wrap" id="grammar-format-filters"></div>
+      </details>
     </div>
     <!-- 4つの答えかたの切り替え（単語ドリル時のみ表示） -->
     <div class="filter-section-group" id="sheet-mode-group">
@@ -239,7 +258,7 @@
     2. src/    DOM を触らない純粋ロジック（Node の単体テストあり）
     3. js/util.js → theme-audio → review-interval → word-stats → labels
                共通関数 → テーマ・音 → 復習間隔 → 記録と state の作成（最上位で state を作るので、ここまでが土台）→ ラベルの記録（state.labels）
-    4. js/grammar-drill → filter-sheet → vocab-filter → review-prev → vocab-drill → filter-nudge → settings → rules-guide → weak-list → weak-print → labels-ui
+    4. js/grammar-drill → grammar-filter-ui → filter-sheet → vocab-filter → review-prev → vocab-drill → filter-nudge → settings → rules-guide → weak-list → weak-print → labels-ui
                関数宣言が中心で、動き出すのは boot.js 以降。最上位で実行するのは rules-guide.js（RAW_GRAMMAR から KIN_RULES を作る）と
                weak-list.js・labels-ui.js（シートと 🏷 ボタンのクリック登録）だけ
     5. js/backup-core → gdrive → backup-io → backup-ui   バックアップと Google ドライブ連携
@@ -262,6 +281,7 @@
 <script src="src/sheet-size.js"></script>
 <script src="src/speech.js"></script>
 <script src="src/grammar-question.js"></script>
+<script src="src/grammar-filter.js"></script>
 <script src="js/util.js"></script>
 <script src="js/theme-audio.js"></script>
 <script src="js/review-interval.js"></script>
@@ -269,6 +289,7 @@
 <script src="js/labels.js"></script>
 <script src="js/grammar-order-ui.js"></script>
 <script src="js/grammar-drill.js"></script>
+<script src="js/grammar-filter-ui.js"></script>
 <script src="js/filter-sheet.js"></script>
 <script src="js/vocab-filter.js"></script>
 <script src="js/review-prev.js"></script>

@@ -88,7 +88,7 @@ test('label_name_is_escaped', () => withPage({}, async page => {
   assert.strictEqual(await page.locator(`${section} b`).count(), 0);
   await page.evaluate(() => { switchAppPage('practice'); toggleLabelList(); });
   assert.strictEqual(await page.locator('#weak-list-content b').count(), 0);
-  await page.evaluate(i => { setApp('grammar'); state.grammarBook = 'kin'; applyGrammarFilters(); state.lastLabelId = i; }, id);
+  await page.evaluate(i => { setApp('grammar'); state.grammarBooks = ['kin']; applyGrammarFilters(); state.lastLabelId = i; }, id);
   await page.evaluate(() => document.querySelector('#choices-container .choice-btn').click());
   await page.evaluate(() => openLabelPicker());
   assert.strictEqual(await page.locator('#weak-list-content b').count(), 0);

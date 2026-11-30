@@ -85,7 +85,7 @@ function getAutoPomoSubject() {
       tokkou: '世界一 特別講座',
       all: '文法ドリル',
     };
-    return map[state.grammarBook] || '文法ドリル';
+    return map[grammarBookKey()] || '文法ドリル';
   }
   const vmap = {
     teppan: 'TEPPAN英単語',

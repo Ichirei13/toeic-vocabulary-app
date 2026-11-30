@@ -15,8 +15,9 @@ function saveGrammarWeakData() {
 }
 
 function updateGrammarWeakBadge() {
-  // 「苦手のみ」「要復習」を押したときに出る問題数（今の本・章・ルールの絞り込みを反映）
-  const weak = RAW_GRAMMAR.filter(ex => state.grammarWeakData[ex.id] !== undefined && grammarMatchesBaseFilters(ex));
+  // 「苦手のみ」「要復習」を押したときに出る問題数（今の本・章・ルール・文法テーマ・形式の絞り込みを反映）
+  const match = grammarMatcher();
+  const weak = RAW_GRAMMAR.filter(ex => state.grammarWeakData[ex.id] !== undefined && match(ex));
   setBadge('grammar-weak-badge', weak.length);
   setBadge('grammar-due-badge', weak.filter(ex => isDue(state.grammarWeakData[ex.id])).length);
 }
@@ -28,6 +29,7 @@ function updateGrammarWeakBadge() {
 // ex.b が無い問題は 'sekai'（世界一）として扱う。
 // field: 'toeic'（TOEIC 用）/ 'univ'（大学入試用）。絞り込み画面で本を 2 つに分けて並べるときに使う
 // chapterShort: 章の短い呼び方（ホームの「前回の絞り込み」の要約に使う）
+// groupOf: 章をまとめる区分（絞り込み画面の区分チップ）。ポラリス3は Chapter、特別講座は Section（どちらも rule.category）。無い本は区分なし
 const GRAMMAR_BOOKS = {
   kin: {
     name: '金の文法', icon: '👑', badgeClass: 'badge-kin', field: 'toeic',
@@ -50,6 +52,7 @@ const GRAMMAR_BOOKS = {
   polaris3: {
     name: 'ポラリス3', icon: '🧭', badgeClass: 'badge-polaris3', field: 'univ',
     chapterUnit: 'Unit', chapterPrefix: ch => `Unit ${ch}`, chapterShort: ch => `Unit ${ch}`,
+    groupOf: ex => ex.rule && ex.rule.category,
     ruleIcon: '🧭', ruleBadgeText: ex => 'Unit ' + ex.ch + ' ポイント',
     weakRule: { color: '#0e7490', bg: 'rgba(8,145,178,0.12)', border: 'rgba(8,145,178,0.35)', text: ex => `🧭 ${ex.rule.title}` }
   },
@@ -63,6 +66,7 @@ const GRAMMAR_BOOKS = {
   tokkou: {
     name: '世界一 特別講座', icon: '📚', badgeClass: 'badge-tokkou', field: 'univ',
     chapterUnit: 'テーマ', chapterPrefix: ch => `テーマ ${ch}`, chapterShort: ch => `テーマ${ch}`,
+    groupOf: ex => ex.rule && ex.rule.category,
     ruleIcon: '📚', ruleBadgeText: ex => 'テーマ ' + ex.ch,
     weakRule: { color: '#be123c', bg: 'rgba(225,29,72,0.10)', border: 'rgba(225,29,72,0.35)', text: ex => `📚 ${ex.rule.title}` }
   }
@@ -117,10 +121,10 @@ function grammarChapterKey(ex) {
 }
 
 function getGrammarChaptersList(b) {
-  const book = b || state.grammarBook || 'all';
+  const book = b || 'all';
   const pool = book === 'all' ? uniqueGrammar() : uniqueGrammar().filter(g => bookOf(g) === book);
   if (book === 'all') {
-    // 「すべて」のときは、4 冊の章を本の名前つきで並べる（本をまたいで複数選べる）。key は「本:章」
+    // 「すべて」のときは、6 冊の章を本の名前つきで並べる（本をまたいで複数選べる）。key は「本:章」
     const all = [{ key: 'all', ch: 'all', title: `全問 (${pool.length}問)` }];
     GRAMMAR_BOOK_IDS.forEach(bk => {
       const bookPool = pool.filter(g => bookOf(g) === bk);
@@ -149,102 +153,36 @@ function getGrammarChaptersList(b) {
 }
 const getGrammarChapters = getGrammarChaptersList;
 
-function renderGrammarChapterFilters() {
-  const gcf = document.getElementById('grammar-chapter-filters');
-  if (!gcf) return;
-  
-  const chapters = getGrammarChaptersList();
-  let html = '';
-  if (state.grammarRule !== null) {
-    html += `<button class="chip active rule-filter-chip" data-clear-rule="1">金のルール ${state.grammarRule} で絞り込み中 ✕</button>`;
-  }
-  chapters.forEach(c => {
-    const isActive = state.grammarRule === null && (c.key === 'all' ? state.grammarChapter.length === 0 : state.grammarChapter.includes(c.key));
-    html += `<button class="chip ${isActive ? 'active' : ''}" data-gchapter="${c.key}">${c.title}</button>`;
-  });
-  gcf.innerHTML = html;
-
-  gcf.querySelectorAll('.chip').forEach(btn => {
-    btn.addEventListener('click', e => {
-      const val = e.currentTarget.dataset.gchapter;
-      state.grammarRule = null;
-      if (val === undefined || val === 'all') {
-        state.grammarChapter = [];
-      } else if (state.grammarChapter.includes(val)) {
-        state.grammarChapter = state.grammarChapter.filter(k => k !== val);
-      } else {
-        const order = getGrammarChaptersList().map(c => c.key); // 一覧の並び順にそろえる
-        state.grammarChapter = order.filter(k => k === val || state.grammarChapter.includes(k));
-      }
-      renderGrammarChapterFilters();
-      applyGrammarFilters();
-    });
-  });
+// 1 冊だけ選んでいればその本の id、それ以外（何も選んでいない・複数）は 'all'。
+// ホームのコースの続き・本ごとのプリセット・復習の数え方は、この枠で持つ
+function grammarBookKey() {
+  return StudyCore.bookKey(state.grammarBooks);
 }
 
-// フィルタードロワーの本別ボタンの問題数をデータから数えて書く（index.html には数字を書かない。再掲は数えない）
-function updateGrammarBookSegmentCounts() {
-  const gbs = document.getElementById('grammar-book-segments');
-  if (!gbs) return;
-  const items = uniqueGrammar();
-  gbs.querySelectorAll('.segment').forEach(btn => {
-    const span = btn.querySelector('.gbook-count, span');
-    if (!span) return;
-    const bookId = btn.dataset.gbook;
-    const count = bookId === 'all'
-      ? items.length
-      : items.filter(g => bookOf(g) === bookId).length;
-    span.textContent = `(${count})`;
-  });
+// 絞り込みの画面（js/grammar-filter-ui.js）は、このファイルの後に読み込まれる。ここは条件の判定だけを持つ
+// 今の絞り込みの条件（苦手の絞り込みとラベルは別。本・章・金のルール・文法テーマ・問題の形式）
+function grammarSelection() {
+  return { books: state.grammarBooks, chapters: state.grammarChapter, rule: state.grammarRule, concepts: state.grammarConcepts, formats: state.grammarFormats };
 }
 
-function initGrammarFilters() {
-  updateGrammarBookSegmentCounts();
-  // Book segments
-  const gbs = document.getElementById('grammar-book-segments');
-  if (gbs) {
-    gbs.querySelectorAll('.segment').forEach(btn => {
-      btn.addEventListener('click', e => {
-        gbs.querySelectorAll('.segment').forEach(b => b.classList.remove('active'));
-        const target = e.currentTarget;
-        target.classList.add('active');
-        state.grammarBook = target.dataset.gbook;
-        state.grammarChapter = [];
-        state.grammarRule = null;
-        renderGrammarChapterFilters();
-        applyGrammarFilters();
-      });
-    });
-  }
-
-  renderGrammarChapterFilters();
-
-  document.querySelectorAll('#grammar-weak-segments .segment').forEach(btn => {
-    btn.addEventListener('click', e => {
-      document.querySelectorAll('#grammar-weak-segments .segment').forEach(b => b.classList.remove('active'));
-      e.currentTarget.classList.add('active');
-      state.grammarWeakFilter = e.currentTarget.dataset.gweak;
-      applyGrammarFilters();
-    });
-  });
+// 概念の表（data/grammar_concepts.js）。読み込めていなければ null（文法テーマの絞り込みは無視する）
+function grammarConceptTable() {
+  return typeof GRAMMAR_CONCEPTS !== 'undefined' ? GRAMMAR_CONCEPTS : null;
 }
 
-// 苦手フィルタ以外の絞り込み（本・章・ルール）
-function grammarMatchesBaseFilters(ex) {
-  const itemBook = bookOf(ex);
-  if (state.grammarBook !== 'all' && itemBook !== state.grammarBook) return false;
-  if (state.grammarChapter.length > 0 && !state.grammarChapter.includes(grammarChapterKey(ex))) return false;
-  if (state.grammarRule !== null && ex.rule?.number !== state.grammarRule) return false;
-  return true;
+// 苦手フィルタ以外の絞り込みに合うかを判定する関数を作る。条件を毎回読み直さないよう、問題を回す前に 1 回だけ作る
+function grammarMatcher(selection) {
+  return StudyCore.makeMatcher(selection || grammarSelection(), grammarConceptTable());
 }
 
 // 今の絞り込みに合う文法問題（並べ替える前）
 function filteredGrammar() {
   // ラベルで絞り込み中は、そのラベルの問題のうち、ほかの条件にも合うものだけ
   const labelKeys = state.grammarLabel ? new Set(StudyCore.itemsOf(state.labels, state.grammarLabel).map(x => x.key)) : null;
+  const match = grammarMatcher();
   return RAW_GRAMMAR.filter(ex => {
     if (labelKeys && !labelKeys.has(`g:${ex.id}`)) return false;
-    if (!grammarMatchesBaseFilters(ex)) return false;
+    if (!match(ex)) return false;
     const entry = state.grammarWeakData[ex.id];
     // 再掲は、苦手リストに入っているか、絞り込み中のラベルが付いているときだけ出す
     if (isGrammarRepeat(ex) && !entry && !labelKeys) return false;

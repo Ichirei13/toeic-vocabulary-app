@@ -106,8 +106,10 @@ function renderRuleGuide() {
 }
 
 function startRuleDrill(number) {
-  state.grammarBook = 'kin';
+  state.grammarBooks = ['kin'];
   state.grammarChapter = [];
+  state.grammarConcepts = [];
+  state.grammarFormats = [];
   state.grammarWeakFilter = 'all';
   state.grammarRule = number;
   state.grammarLabel = null; // ラベルの絞り込みをやめる（ほかの条件を使わないため）

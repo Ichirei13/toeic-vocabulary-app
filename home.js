@@ -67,7 +67,7 @@ let goalDialogTrigger = null;
 // 教材を切り替えて戻っても混ざらず、その教材の出題プールを作り直すときだけ戻す
 let sessionReview = {};
 function reviewKey(kind) {
-  return kind === 'grammar' ? `grammar:${state.grammarBook}` : `vocab:${state.sourceFilter}`;
+  return kind === 'grammar' ? `grammar:${grammarBookKey()}` : `vocab:${state.sourceFilter}`;
 }
 function reviewCounter(kind) {
   const key = reviewKey(kind);
@@ -480,7 +480,7 @@ function buildHomePraiseMessages(kind, activeBook, mainProg, allProg) {
   return { streakInfo, list };
 }
 
-// ホームに並べる本。id は state.sourceFilter（単語）/ state.grammarBook（文法）の値と一致させる。
+// ホームに並べる本。id は state.sourceFilter（単語）/ grammarBookKey()（文法。1 冊だけ選んでいればその本、それ以外は 'all'）の値と一致させる。
 // 文法の問題数・冊数と TEPPAN の語数は、データ（RAW_GRAMMAR / GRAMMAR_BOOK_IDS / RAW_WORDS）から数える。章数は手書き
 // 文法の問題数は再掲（dup）を数えない（uniqueGrammar。js/grammar-drill.js）
 const grammarCount = id => uniqueGrammar().filter(g => (g.b || 'sekai') === id).length;
@@ -525,9 +525,7 @@ function loadHomePresets() {
   const initialVocab = (state.sourceFilter && ['teppan', 'daily', 'all'].includes(state.sourceFilter))
     ? (state.sourceFilter === 'all' ? 'teppan' : state.sourceFilter)
     : 'teppan';
-  const initialGrammar = (state.grammarBook && [...GRAMMAR_BOOK_IDS, 'all'].includes(state.grammarBook))
-    ? (state.grammarBook === 'all' ? 'kin' : state.grammarBook)
-    : 'kin';
+  const initialGrammar = grammarBookKey() === 'all' ? 'kin' : grammarBookKey();
 
   if (!raw || typeof raw !== 'object') {
     return {
@@ -554,7 +552,7 @@ function saveHomePresets() {
 function recordCurrentBookPreset(updateLastBook = false) {
   if (!homeState) return;
   if (state.app === 'grammar') {
-    const b = state.grammarBook || 'kin';
+    const b = grammarBookKey();
     if (updateLastBook || b !== 'all') {
       homeState.lastBook.grammar = b;
     }
@@ -586,7 +584,7 @@ function saveBookSessionSnapshot() {
   if (state.app === 'grammar' && state.nearDrill) return;
   const bookSessions = loadJSON(BOOK_SESSIONS_KEY, {});
   if (state.app === 'grammar') {
-    const key = `grammar:${state.grammarBook || 'all'}`;
+    const key = `grammar:${grammarBookKey()}`;
     bookSessions[key] = {
       sig: sessionSignature('grammar'),
       pool: state.grammarPool.map(g => g.id),
@@ -636,7 +634,9 @@ function applySavedBookPresetToState(kind, bookId) {
   saveSettings();
   if (kind === 'grammar') {
     state.app = 'grammar';
-    state.grammarBook = bookId;
+    state.grammarBooks = bookId === 'all' ? [] : [bookId];
+    state.grammarConcepts = []; // 文法テーマ・形式は本ごとのプリセットに入れない（本を選んで解くときはやめる）
+    state.grammarFormats = [];
     if (preset) {
       const validKeys = getGrammarChaptersList(bookId).map(c => c.key);
       state.grammarChapter = Array.isArray(preset.grammarChapter)
@@ -757,7 +757,7 @@ function getBookPresetSummaryText(kind, bookId) {
   const preset = homeState.presets[`${kind}:${bookId}`];
   if (kind === 'grammar') {
     if (!preset) {
-      if (state.grammarBook === bookId) {
+      if (grammarBookKey() === bookId) {
         return formatCurrentGrammarPreset();
       }
       return '全範囲 ・ すべて';
@@ -1881,8 +1881,10 @@ function startWeakDrillFromHome(kind) {
   homeCategory = kind;
   if (kind === 'grammar') {
     state.app = 'grammar';
-    state.grammarBook = 'all';
+    state.grammarBooks = [];
     state.grammarChapter = [];
+    state.grammarConcepts = [];
+    state.grammarFormats = [];
     state.grammarRule = null;
     state.grammarWeakFilter = 'weak_only';
     state.grammarLabel = null; // ラベルの絞り込みをやめる（ほかの条件を使わないため）

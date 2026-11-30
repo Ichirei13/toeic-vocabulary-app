@@ -21,7 +21,10 @@ def test_index_html_has_all_book_badges_and_selectors():
     assert '.badge-toplevel' in html
     assert '.badge-polaris3' in html
     assert '.badge-tokkou' in html
-    assert '#grammar-book-segments' in html
+    assert 'id="grammar-book-segments"' in html
+    # 参考書は複数選択のグリッド（TOEIC 用・大学入試用の 2 区分）。章は本ごとの開閉
+    assert 'data-gfield="toeic"' in html and 'data-gfield="univ"' in html
+    assert 'id="grammar-concept-fold"' in html and 'id="grammar-format-fold"' in html
 
     # 本の定義表に 6 冊とも入っている（保存した設定の検証もこの表の id を使う）
     assert "polaris2: {" in html and "toplevel: {" in html

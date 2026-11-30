@@ -82,7 +82,7 @@ test('rebuilding_a_books_pool_resets_only_that_books_count', () => withPage({}, 
   await answerWeakCorrectly(page, 'kin', 2);
   await page.evaluate(() => startBookFromHome('grammar', 'sekai'));
   await answerWeakCorrectly(page, 'sekai', 4);
-  await page.evaluate(() => { state.grammarBook = 'kin'; applyGrammarFilters(); }); // 金の文法の出題を作り直す
+  await page.evaluate(() => { state.grammarBooks = ['kin']; applyGrammarFilters(); }); // 金の文法の出題を作り直す
   assert.strictEqual(await reviewText(page), '');
   await page.evaluate(() => startBookFromHome('grammar', 'sekai'));
   assert(/4 問/.test(await reviewText(page)), '作り直していない世界一の成果まで消えた: ' + await reviewText(page));

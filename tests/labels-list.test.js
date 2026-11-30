@@ -135,11 +135,11 @@ test('solve_button_disabled_when_empty', () => withPage({}, async page => {
 
 test('solve_this_label_resets_other_filters_and_serves_all_labeled', () => withPage({}, async page => {
   await label(page, ['g:1001', 'g:2005']);
-  await page.evaluate(() => { setApp('grammar'); state.grammarBook = 'sekai'; state.grammarWeakFilter = 'weak_only'; applyGrammarFilters(); state.app = 'grammar'; });
+  await page.evaluate(() => { setApp('grammar'); state.grammarBooks = ['sekai']; state.grammarWeakFilter = 'weak_only'; applyGrammarFilters(); state.app = 'grammar'; });
   await openContents(page);
   await page.click('[data-label-solve]');
   assert.deepStrictEqual(await pool(page), [1001, 2005]);
-  const r = await page.evaluate(() => ({ app: state.app, label: state.grammarLabel, book: state.grammarBook, weak: state.grammarWeakFilter, sheet: isSheetOpen(), saved: JSON.parse(localStorage.getItem('toeic_settings')).grammarLabel }));
+  const r = await page.evaluate(() => ({ app: state.app, label: state.grammarLabel, book: grammarBookKey(), weak: state.grammarWeakFilter, sheet: isSheetOpen(), saved: JSON.parse(localStorage.getItem('toeic_settings')).grammarLabel }));
   assert.deepStrictEqual(r, { app: 'grammar', label: 'default', book: 'all', weak: 'all', sheet: false, saved: 'default' });
 }));
 
@@ -172,11 +172,11 @@ test('vocab_label_drill_uses_current_mode', () => withPage({}, async page => {
 
 test('filter_sheet_label_row_selects_and_clears_label', () => withPage({}, async page => {
   await label(page, ['g:1001', 'g:1002']);
-  await page.evaluate(() => { setApp('grammar'); state.grammarBook = 'kin'; applyGrammarFilters(); openFilterSheet(); });
+  await page.evaluate(() => { setApp('grammar'); state.grammarBooks = ['kin']; applyGrammarFilters(); openFilterSheet(); });
   const row = await page.textContent('#label-filter-chip');
   assert(row.includes('ラベル') && row.includes('あとで見る'), row);
   await page.click('#label-filter-chip [data-label-filter="default"]');
-  let r = await page.evaluate(() => ({ label: state.grammarLabel, book: state.grammarBook, saved: JSON.parse(localStorage.getItem('toeic_settings')).grammarLabel }));
+  let r = await page.evaluate(() => ({ label: state.grammarLabel, book: grammarBookKey(), saved: JSON.parse(localStorage.getItem('toeic_settings')).grammarLabel }));
   assert.deepStrictEqual(r, { label: 'default', book: 'kin', saved: 'default' });
   assert.deepStrictEqual(await pool(page), [1001, 1002]);
   assert.strictEqual(await page.evaluate(() => document.querySelector('#label-filter-chip [data-label-filter="default"]').classList.contains('active')), true);
@@ -187,7 +187,7 @@ test('filter_sheet_label_row_selects_and_clears_label', () => withPage({}, async
 }));
 
 test('label_row_counts_follow_label_changes', () => withPage({}, async page => {
-  await page.evaluate(() => { setApp('grammar'); state.grammarBook = 'kin'; applyGrammarFilters(); });
+  await page.evaluate(() => { setApp('grammar'); state.grammarBooks = ['kin']; applyGrammarFilters(); });
   const count = () => page.textContent('#label-filter-chip [data-label-filter="default"] .label-chip-count');
   assert.strictEqual(await count(), '0');
   await label(page, ['g:1001', 'g:1002']);
@@ -250,7 +250,7 @@ for (const [name, start, kind] of [
 
 test('session_signature_unchanged_without_label_filter', () => withPage({}, async page => {
   const r = await page.evaluate(() => {
-    const oldGrammar = JSON.stringify([RAW_GRAMMAR.length, state.grammarBook, state.grammarChapter, state.grammarRule, state.grammarWeakFilter]);
+    const oldGrammar = JSON.stringify([RAW_GRAMMAR.length, grammarBookKey(), state.grammarChapter, state.grammarRule, state.grammarWeakFilter]);
     const oldVocab = JSON.stringify([RAW_WORDS.length, state.sourceFilter, state.rangeFilter, state.dateFilter, state.posFilter, state.weakFilter,
       ...(state.weakFilter !== 'all' ? [state.mode] : [])]);
     return [sessionSignature('grammar') === oldGrammar, sessionSignature('vocab') === oldVocab];

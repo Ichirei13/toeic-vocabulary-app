@@ -110,9 +110,9 @@ def test_repeats_marked_and_valid():
 def test_book_count_placeholders_are_empty():
     """本ごとの件数は起動時に数えて書く。index.html に数字を書くと、データを足すたびにずれる。"""
     html = (ROOT / "index.html").read_text(encoding="utf-8")
-    block = re.search(r'<div class="segments" id="grammar-book-segments".*?</div>\s*</div>', html, re.DOTALL).group(0)
+    block = re.search(r'<div class="gbook-picker" id="grammar-book-segments".*?<div class="filter-section-label">章', html, re.DOTALL).group(0)
     spans = re.findall(r'<span class="gbook-count"[^>]*>(.*?)</span>', block)
-    assert len(spans) == 7 and all(x == "" for x in spans), spans
+    assert len(spans) == 6 and all(x == "" for x in spans), spans
 
 
 def test_toplevel_all_lectures_repaired():

@@ -13,7 +13,8 @@ const NUDGE_MIN_POOL = 300;
 
 function getFilterStateKey() {
   if (state.app === 'grammar') {
-    return `g_${state.grammarBook}_${state.grammarChapter.join(',') || 'all'}_${state.grammarRule || 'none'}_${state.grammarWeakFilter}${state.grammarLabel ? `_label:${state.grammarLabel}` : ''}`;
+    const extra = (state.grammarConcepts.length ? `_concept:${state.grammarConcepts.join(',')}` : '') + (state.grammarFormats.length ? `_format:${state.grammarFormats.join(',')}` : '');
+    return `g_${StudyCore.bookSig(state.grammarBooks)}_${state.grammarChapter.join(',') || 'all'}_${state.grammarRule || 'none'}_${state.grammarWeakFilter}${state.grammarLabel ? `_label:${state.grammarLabel}` : ''}${extra}`;
   }
   const dates = (state.dateFilter || []).slice().sort().join(',');
   const range = state.rangeFilter.map(r => `${r.start}-${r.end}`).join(',') || 'none';
