@@ -1,0 +1,431 @@
+[
+ {
+  "id": 3284,
+  "seq": 1,
+  "th_title": "形容詞の語順: 大小 → 色 → 材料・種類",
+  "rule": {
+   "number": 1,
+   "title": "形容詞 ポイント【1】",
+   "category": "形容詞"
+  },
+  "type": "choice",
+  "q": "The Browns live in a ------- house.",
+  "c": [
+   "big, white, two-story",
+   "two-story, white, big",
+   "white, big, two-story",
+   "white, two-story, big"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【1】形容詞の語順: 大小 → 色 → 材料・種類\n複数の形容詞を並べるときは、おおむね「主観・大小 → 形・新旧 → 色 → 出所・材料（種類）→ 名詞」の順になり、名詞の性質に近い語ほど名詞の近くに置きます。big（大小）→ white（色）→ two-story（2 階建ての＝家の種類）の順の (A) が正解です。(B)(C)(D) はいずれもこの順番を崩しています。\n\n和訳: ブラウンさん一家は大きな白い 2 階建ての家に住んでいます。"
+ },
+ {
+  "id": 3285,
+  "seq": 2,
+  "th_title": "convenient は人を主語にしない — if it is convenient for you",
+  "rule": {
+   "number": 1,
+   "title": "形容詞 ポイント【1】",
+   "category": "形容詞"
+  },
+  "type": "choice",
+  "q": "A: When shall we meet next week?\nB: How about Friday?\nA: Fine. What time?\nB: I would say at lunch time -------.",
+  "c": [
+   "if it is convenience for you.",
+   "if you are convenience for you.",
+   "if it is convenient for you.",
+   "if you are convenient for it."
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【1】convenient は人を主語にしない — if it is convenient for you\nconvenient（都合がよい）は人を主語にできず、<it is convenient for 人>（人にとって都合がよい）の形で使います。よって (C) if it is convenient for you が正解です。(D) は人（you）を主語にしているので誤り、(A)(B) の convenience は名詞「便利さ」なので be 動詞の補語として「都合がよい」の意味になりません。\n\n和訳: A：来週のいつ会おうか？\nB：金曜日はどう？\nA：いいよ。何時？\nB：都合がよければ，お昼なんかどうでしょう？"
+ },
+ {
+  "id": 3286,
+  "seq": 3,
+  "th_title": "convenient は人を主語にしない → 人が主語なら free",
+  "rule": {
+   "number": 1,
+   "title": "形容詞 ポイント【1】",
+   "category": "形容詞"
+  },
+  "type": "choice",
+  "q": "When are you ------- ?\n「あなたのご都合がいいのはいつですか？」",
+  "c": [
+   "convenient",
+   "free",
+   "on",
+   "all right"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【1】convenient は人を主語にしない → 人が主語なら free\nconvenient（都合がよい）は「物事が人にとって都合がよい」という意味で、人を主語にできません（When is it convenient for you? なら可）。人を主語にして「都合がつく・暇だ」を表すのは (B) free です。(A) convenient は人が主語なので不可、(C) on・(D) all right は「都合がよい」の意味になりません。\n\n和訳: あなたのご都合がいいのはいつですか？"
+ },
+ {
+  "id": 3287,
+  "seq": 4,
+  "th_title": "<数字-名詞> の形容詞は単数形（a two-week vacation）",
+  "rule": {
+   "number": 1,
+   "title": "形容詞 ポイント【1】",
+   "category": "形容詞"
+  },
+  "type": "choice",
+  "q": "Some people have a ------- vacation in spring.",
+  "c": [
+   "two-week",
+   "two-weeks",
+   "two weeks",
+   "two weeks long"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【1】<数字-名詞> の形容詞は単数形（a two-week vacation）\n数字とハイフンで作った形容詞が名詞の前から修飾するときは、名詞は単数形にします。a two-week vacation「2 週間の休暇」となる (A) が正解です。(B) two-weeks は複数形にしているので誤り、(C) two weeks・(D) two weeks long はハイフンが無く、a と vacation の間に入れられません（a vacation two weeks long の語順なら可）。\n\n和訳: 春に 2 週間の休みがある人もいる。"
+ },
+ {
+  "id": 3288,
+  "seq": 5,
+  "th_title": "<数字-名詞> の形容詞は名詞を単数形にする（four-leaf）",
+  "rule": {
+   "number": 1,
+   "title": "形容詞 ポイント【1】",
+   "category": "形容詞"
+  },
+  "type": "choice",
+  "q": "You can rarely find a ------- clover. If you did, you'd be very fortunate.\n「四葉のクローバーはめったに見つけられない。もし見つけたら，とても運がいい。」",
+  "c": [
+   "four-leaves",
+   "four-leaving",
+   "four-leaf",
+   "four-leafing"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【1】<数字-名詞> の形容詞は名詞を単数形にする（four-leaf）\n数字とハイフンで名詞を前から修飾する形容詞を作るときは、名詞は単数形のままにします（a two-week vacation, a ten-year-old boy）。「四葉の」は four-leaf なので (C) が正解です。(A) four-leaves は複数形にしているので誤り、(B) four-leaving・(D) four-leafing は -ing 形で意味をなしません。\n\n和訳: 四葉のクローバーはめったに見つけられない。もし見つけたら，とても運がいい。"
+ },
+ {
+  "id": 3479,
+  "b": "toplevel",
+  "ch": 19,
+  "ch_title": "形容詞",
+  "th_title": "forget の形容詞は forgetful「忘れっぽい」",
+  "seq": 6,
+  "v": [],
+  "type": "input",
+  "q": "（ ）内の単語を適切な形に直しなさい。\nYou should bring your shoes home from school at the weekend — you're so ( forget ) !",
+  "ans": "forgetful",
+  "exp": "▶ ポイント【2】forget の形容詞は forgetful「忘れっぽい」\nbe 動詞 are と副詞 so の後なので、補語になる形容詞が必要です。forget の形容詞は forgetful（忘れっぽい）で、「靴を持ち帰らないと、お前は本当に忘れっぽいね」となります。forgettable（忘れられやすい）と混同しないよう注意します。\n\n和訳: 週末には学校から家に靴を持ち帰らないと。お前は本当に忘れっぽいね！\n\n正解: forgetful",
+  "prompt": "適切な形を入力",
+  "rule": {
+   "number": 2,
+   "title": "形容詞 ポイント【2】",
+   "category": "形容詞"
+  }
+ },
+ {
+  "id": 3289,
+  "seq": 7,
+  "th_title": "まぎらわしい形容詞 respectful「敬意を払う」",
+  "rule": {
+   "number": 2,
+   "title": "形容詞 ポイント【2】",
+   "category": "形容詞"
+  },
+  "type": "choice",
+  "q": "We always try to be ------- of each other's opinions, no matter how much we disagree.",
+  "c": [
+   "respective",
+   "respectful",
+   "respecting",
+   "respectable"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】まぎらわしい形容詞 respectful「敬意を払う」\nrespect から派生した形容詞は意味が分かれます。respectful は「（人が）敬意を払う」、respectable は「（尊敬されるほど）立派な」、respective は「それぞれの」です。<be respectful of 〜>（〜を尊重する）で「お互いの意見を尊重する」となる (B) respectful が正解です。(A) respective・(D) respectable は意味が合わず、(C) respecting は前置詞「〜に関して」として使います。\n\n和訳: たとえどんなに意見が食い違っても，私たちはいつもお互いの意見を尊重するように努めている。"
+ },
+ {
+  "id": 3290,
+  "seq": 8,
+  "th_title": "respectively「それぞれ」（前の順番どおりに対応させる）",
+  "rule": {
+   "number": 2,
+   "title": "形容詞 ポイント【2】",
+   "category": "形容詞"
+  },
+  "type": "choice",
+  "q": "In the cross-country race, Michael and Ben came first and third -------.",
+  "c": [
+   "comparatively",
+   "respectively",
+   "comparably",
+   "respectfully"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】respectively「それぞれ」（前の順番どおりに対応させる）\nrespectively は「それぞれ（前に挙げた順番どおりに）」という副詞で、Michael and Ben came first and third respectively で「マイケルが 1 位、ベンが 3 位」と対応させます。よって (B) が正解です。(A) comparatively（比較的）・(C) comparably（同程度に）・(D) respectfully（丁寧に）は意味が合いません。\n\n和訳: クロスカントリー・レースでは，それぞれマイケルが 1 位，ベンが 3 位だった。"
+ },
+ {
+  "id": 3480,
+  "b": "toplevel",
+  "ch": 19,
+  "ch_title": "形容詞",
+  "th_title": "enjoyable は「（物事が）楽しい」で人の気分には使わない",
+  "seq": 9,
+  "v": [],
+  "type": "choice",
+  "q": "【不適当なものを選択】空欄に入れるのに不適切なものを 1 つ選びなさい。\nListening to jazz music always makes me feel -------.",
+  "c": [
+   "energetic",
+   "enjoyable",
+   "happy",
+   "relaxed",
+   "sleepy"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】enjoyable は「（物事が）楽しい」で人の気分には使わない\n<make 人 feel 形容詞> で「人に〜な気分にさせる」なので、空所には人の気分を表す形容詞が入ります。enjoyable は「（物事が）楽しめる・楽しい」という意味で、人を主語にして気分を表すことはできないので、(B) enjoyable が不適切です。(A) energetic（元気な）、(C) happy、(D) relaxed（くつろいだ）、(E) sleepy（眠い）はいずれも人の状態を表せます。\n\n和訳: ジャズを聞くといつも，エネルギッシュな／幸せな／リラックスした／眠い気分になる。",
+  "rule": {
+   "number": 2,
+   "title": "形容詞 ポイント【2】",
+   "category": "形容詞"
+  }
+ },
+ {
+  "id": 3291,
+  "seq": 10,
+  "th_title": "available「（物が）手に入る・利用できる」",
+  "rule": {
+   "number": 2,
+   "title": "形容詞 ポイント【2】",
+   "category": "形容詞"
+  },
+  "type": "choice",
+  "q": "There were no tickets ------- for Friday's concert.",
+  "c": [
+   "useful",
+   "available",
+   "optional",
+   "profitable"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】available「（物が）手に入る・利用できる」\navailable は物について「手に入る・利用できる」という意味で、no tickets available で「手に入るチケットが無い」となります。よって (B) が正解です。(A) useful（役に立つ）、(C) optional（選択の）、(D) profitable（利益が出る）では意味がおかしくなります。\n\n和訳: 金曜日のコンサートのチケットは 1 枚も手に入らなかった。"
+ },
+ {
+  "id": 3481,
+  "b": "toplevel",
+  "ch": 19,
+  "ch_title": "形容詞",
+  "th_title": "人が主語の available は「手が空いている」（＝ free）",
+  "seq": 11,
+  "v": [],
+  "type": "choice",
+  "q": "下線部の意味に最も近い語を 1 つ選びなさい。\nAre you <u>available</u> this afternoon?",
+  "c": [
+   "helpful",
+   "useful",
+   "sleepy",
+   "free"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【2】人が主語の available は「手が空いている」（＝ free）\navailable は物なら「手に入る」ですが、人が主語のときは「（人が）手が空いている・都合がつく」という意味になります。Are you available this afternoon? は「今日の午後は空いていますか」なので、最も近いのは (D) free です。(A) helpful（役に立つ）・(B) useful（便利な）・(C) sleepy（眠い）は意味が合いません。\n\n和訳: 今日の午後は空いていますか。",
+  "rule": {
+   "number": 2,
+   "title": "形容詞 ポイント【2】",
+   "category": "形容詞"
+  }
+ },
+ {
+  "id": 3292,
+  "seq": 12,
+  "th_title": "traffic は heavy / light で多い・少ないを表す",
+  "rule": {
+   "number": 2,
+   "title": "形容詞 ポイント【2】",
+   "category": "形容詞"
+  },
+  "type": "choice",
+  "q": "I arrived here early today because the traffic was ------- than usual.",
+  "c": [
+   "busier",
+   "heavier",
+   "lighter",
+   "weaker"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【2】traffic は heavy / light で多い・少ないを表す\ntraffic（交通量）の多い・少ないは heavy / light で表すのがコロケーションです（busy・weak は使わない）。早く着いたのは道がすいていたからなので、「いつもより交通量が少ない」の (C) lighter が正解です。(B) heavier は「混んでいた」となり理由として合わず、(A) busier・(D) weaker は traffic と結びつきません。\n\n和訳: いつもより道路がすいていたから今日はここに早く着いた。"
+ },
+ {
+  "id": 3482,
+  "b": "toplevel",
+  "ch": 19,
+  "ch_title": "形容詞",
+  "th_title": "quite a few「かなり多くの」（＝ a large number of）",
+  "seq": 13,
+  "v": [],
+  "type": "choice",
+  "q": "以下の文に最も近い意味を持つものを 1 つ選びなさい。\nShe knows quite a few of the people who work at the university.",
+  "c": [
+   "She knows only one or two of the people who work at the university.",
+   "She knows very few of the people working for the university.",
+   "She knows a large number of the university employees.",
+   "She hardly knows any one of the university employees."
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【3】quite a few「かなり多くの」（＝ a large number of）\nquite a few は「少しではない」から「かなり多くの」を表す数量の表現で、a large number of と同じ意味です。よって「大学職員をたくさん知っている」の (C) が正解です。(A) only one or two（1、2 人だけ）・(B) very few（ほとんどいない）・(D) hardly any（ほとんど知らない）はいずれも少ないことを表します。\n\n和訳: 彼女はその大学で働いている人をたくさん知っている。",
+  "rule": {
+   "number": 3,
+   "title": "形容詞 ポイント【3】",
+   "category": "形容詞"
+  }
+ },
+ {
+  "id": 3483,
+  "b": "toplevel",
+  "ch": 19,
+  "ch_title": "形容詞",
+  "th_title": "every の後は単数名詞 — every people は不可",
+  "seq": 14,
+  "v": [],
+  "type": "choice",
+  "q": "【不適当なものを選択】空欄に入れるのに不適切なものを 1 つ選びなさい。\n------- eat too much fat and sugar but not enough fruit and vegetables.",
+  "c": [
+   "Every people",
+   "Many people",
+   "Most people",
+   "People",
+   "Some people"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【3】every の後は単数名詞 — every people は不可\nevery は「どの〜も」と 1 つずつ見る語なので、後ろには単数名詞がきて、動詞も単数で受けます。people は複数扱いの名詞なので every people とは言えず、(A) が不適切です。(B) Many people、(C) Most people、(D) People、(E) Some people はいずれも複数扱いで動詞 eat と合います。\n\n和訳: 脂質や糖質をたくさん摂取するが，果物や野菜を十分に食べない人が多い／人が大半だ／のが普通の人だ／人もいる。",
+  "rule": {
+   "number": 3,
+   "title": "形容詞 ポイント【3】",
+   "category": "形容詞"
+  }
+ },
+ {
+  "id": 3293,
+  "seq": 15,
+  "th_title": "<each of the 複数名詞> は単数扱い",
+  "rule": {
+   "number": 3,
+   "title": "形容詞 ポイント【3】",
+   "category": "形容詞"
+  },
+  "type": "choice",
+  "q": "------- a car.",
+  "c": [
+   "Each of the brothers has",
+   "Each of brothers have",
+   "The brothers each has",
+   "Each brothers have"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【3】<each of the 複数名詞> は単数扱い\n<each of the 複数名詞>（〜のそれぞれ）は each が主語なので単数扱いで、動詞は has になります。よって (A) が正解です。(B) は of の後に the が無く、動詞も have で誤り、(C) は主語 The brothers が複数なので has と合わず（The brothers each have なら可）、(D) は each の後が複数形で誤りです。\n\n和訳: 兄弟たちみんながそれぞれ車を持っています。"
+ },
+ {
+  "id": 3294,
+  "seq": 16,
+  "th_title": "<either 単数名詞（side / end / hand）>「両方の〜」",
+  "rule": {
+   "number": 3,
+   "title": "形容詞 ポイント【3】",
+   "category": "形容詞"
+  },
+  "type": "choice",
+  "q": "The street was lined with spectators on ------- side.",
+  "c": [
+   "opposite",
+   "both",
+   "two",
+   "either"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【3】<either 単数名詞（side / end / hand）>「両方の〜」\n空所の後は単数形の side なので、複数名詞が必要な (B) both・(C) two は使えません。either は直後に side・end・hand など「対になる語」がくると「両方の」という意味になり、on either side で「両側に」となるので (D) either が正解です。(A) opposite は the opposite side（反対側）としないと使えません。\n\n和訳: 道路の両側には見物者が列をなしていた。"
+ },
+ {
+  "id": 3484,
+  "b": "toplevel",
+  "ch": 19,
+  "ch_title": "形容詞",
+  "th_title": "<every 数字 複数名詞>「〜おきに・〜ごとに」",
+  "seq": 17,
+  "v": [],
+  "type": "choice",
+  "q": "During the first week of the experiment, the mice were fed ------- three hours.",
+  "c": [
+   "no",
+   "few",
+   "most",
+   "every",
+   "whenever"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【3】<every 数字 複数名詞>「〜おきに・〜ごとに」\nevery は「〜ごとに」の意味で、<every 数字 複数名詞> の形をとると「〜おきに」を表します（every three hours「3 時間おきに」）。every の後に複数名詞がくる例外的な形です。よって (D) every が正解です。(A) no・(B) few・(C) most は「〜おきに」の意味にならず、(E) whenever は接続詞なので後ろに文が必要です。\n\n和訳: 実験の最初の 1 週間は，マウスは 3 時間おきにエサを与えられた。",
+  "rule": {
+   "number": 3,
+   "title": "形容詞 ポイント【3】",
+   "category": "形容詞"
+  }
+ },
+ {
+  "id": 3485,
+  "b": "toplevel",
+  "ch": 19,
+  "ch_title": "形容詞",
+  "th_title": "<every 序数 単数名詞>「〜人に 1 人」",
+  "seq": 18,
+  "v": [],
+  "type": "choice",
+  "q": "The questionnaire revealed that ------- third student has a car.",
+  "c": [
+   "all",
+   "another",
+   "both",
+   "every",
+   "some"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【3】<every 序数 単数名詞>「〜人に 1 人」\nevery は <every 序数 単数名詞> の形でも「〜ごとに」を表し、every third student で「3 人目ごとの学生」＝「3 人に 1 人の学生」になります。単数名詞 student と単数の動詞 has とも合う (D) every が正解です。(A) all・(C) both は複数名詞に付け、(B) another・(E) some では「3 人に 1 人」の意味になりません。\n\n和訳: アンケートでは，3 人に 1 人の学生が車を持っていることが明らかになった。",
+  "rule": {
+   "number": 3,
+   "title": "形容詞 ポイント【3】",
+   "category": "形容詞"
+  }
+ },
+ {
+  "id": 3295,
+  "seq": 19,
+  "th_title": "convenient は人を主語にしない → 人が主語なら free",
+  "rule": {
+   "number": 3,
+   "title": "形容詞 ポイント【3】",
+   "category": "形容詞"
+  },
+  "type": "choice",
+  "q": "When are you ------- ?\n「あなたのご都合がいいのはいつですか？」",
+  "c": [
+   "convenient",
+   "free",
+   "on",
+   "all right"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【3】convenient は人を主語にしない → 人が主語なら free\nconvenient（都合がよい）は「物事が人にとって都合がよい」という意味で、人を主語にできません（When is it convenient for you? なら可）。人を主語にして「都合がつく・暇だ」を表すのは (B) free です。(A) convenient は人が主語なので不可、(C) on・(D) all right は「都合がよい」の意味になりません。\n\n和訳: あなたのご都合がいいのはいつですか？",
+  "dup": 3286
+ },
+ {
+  "id": 3296,
+  "seq": 20,
+  "th_title": "<数字-名詞> の形容詞は名詞を単数形にする（four-leaf）",
+  "rule": {
+   "number": 3,
+   "title": "形容詞 ポイント【3】",
+   "category": "形容詞"
+  },
+  "type": "choice",
+  "q": "You can rarely find a ------- clover. If you did, you'd be very fortunate.\n「四葉のクローバーはめったに見つけられない。もし見つけたら，とても運がいい。」",
+  "c": [
+   "four-leaves",
+   "four-leaving",
+   "four-leaf",
+   "four-leafing"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【3】<数字-名詞> の形容詞は名詞を単数形にする（four-leaf）\n数字とハイフンで名詞を前から修飾する形容詞を作るときは、名詞は単数形のままにします（a two-week vacation, a ten-year-old boy）。「四葉の」は four-leaf なので (C) が正解です。(A) four-leaves は複数形にしているので誤り、(B) four-leaving・(D) four-leafing は -ing 形で意味をなしません。\n\n和訳: 四葉のクローバーはめったに見つけられない。もし見つけたら，とても運がいい。",
+  "dup": 3288
+ }
+]
