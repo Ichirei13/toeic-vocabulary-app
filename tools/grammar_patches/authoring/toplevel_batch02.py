@@ -1,0 +1,182 @@
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from toplevel_common import TL_CHOICE, TL_INPUT, TL_ORDER, write_tl
+
+items = [
+    # ポイント【1】完了形はイメージで考える（日本語訳では考えない）
+    TL_CHOICE(
+        "toplevel_ch02_01", 2, 1, 1,
+        "Mr. Anderson ------- president for six years before he passed away.",
+        ["was being", "would be", "had been", "has been"], 3,
+        "過去の基準時（passed away）までの継続は過去完了 had p.p.",
+        "before he passed away（彼が亡くなる前＝過去の基準時）までに 6 年間社長を務めていたという「過去の基準点までの継続」を表すため、過去完了形 (C) had been が正解です。(D) has been は現在完了形のため過去の基準時 passed away と合わず不可、(A) was being は一時的状態の進行形で不自然、(B) would be は過去の習慣・推量となり継続期間 for six years と噛み合いません。",
+        "アンダーソンさんは，亡くなるまで 6 年間社長を務めた。",
+    ),
+    TL_CHOICE(
+        "toplevel_ch02_02", 2, 2, 1,
+        "I didn't see him when I arrived at the party. He ------- home.",
+        ["was leaving and going", "will leave and go", "had left and gone", "leaves and goes"], 3,
+        "大過去（過去の基準点 arrived より前）は過去完了 had p.p.",
+        "パーティー会場に着いた時点（when I arrived＝過去の基準時）ですでに彼は見当たらなかったことから、到着より前に「すでに会場を後にして帰宅していた（大過去）」を表すため、過去完了形 (C) had left and gone が正解です。(A) was leaving and going は今まさに立ち去りつつある進行動作で「見かけなかった」と矛盾、(B) will leave and go は未来形、(D) leaves and goes は現在形で過去の文脈に合いません。",
+        "私がパーティー会場に着いたとき，彼を見かけなかった。すでに会場を後にしていた。",
+    ),
+    TL_INPUT(
+        None, 2, 3, 1,
+        "日本文に合うように、与えられた語句を用いて 13 語の英文にしなさい。\n「彼女はサーカスを見るまで、象を一度も見たことがなかった。」\n[ an elephant / at the circus / until / one ]",
+        "She had never seen an elephant until she saw one at the circus.",
+        "過去のある時点までの経験は過去完了（had never p.p.）",
+        "「サーカス（で象）を見るまで（＝過去の基準時）」の時点で、それ以前からずっと「象を一度も見たことがなかった」という経験を表すため、過去完了形 <had never seen> を使います。後半は過去の出来事を表す単純過去形 <until she saw one at the circus> とし、an elephant の反復を避ける代名詞 one を用いて 13 語にまとめます。",
+        note="not ... until 〜 でも意味は近くなりますが、「一度も〜なかった」を明確に表す never を使うことでちょうど 13 語になります。",
+        prompt="13語の英文を入力",
+    ),
+    TL_CHOICE(
+        "toplevel_ch02_04", 2, 4, 1,
+        "By next April Jane ------- the guitar for seven years.",
+        ["will learn", "has learned", "will be learning", "will have been learning"], 4,
+        "未来の基準点までの動作の継続は未来完了進行形",
+        "By next April（来年の4月までには＝未来の基準点）と for seven years（7年間）が揃っているため、「未来のある時点までずっと動作が継続していることになる」を表す未来完了進行形 (D) will have been learning が正解です。(A) will learn は単なる未来で継続期間を表せず、(B) has learned は現在完了で未来の基準点と矛盾、(C) will be learning は未来進行形で期間の継続を表せません。",
+        "今度の 4 月で，ジェーンは 7 年間ギターを習っていることになる。",
+    ),
+    TL_CHOICE(
+        None, 2, 5, 1,
+        "日本文に合う英文を選びなさい。\n「私は 8 月にこの本を書き始めました。年末には 6 ヵ月以上執筆にかかっていることになります。」",
+        [
+            "I started writing this book in August. About the end of this year, I'll be writing it for more than six months.",
+            "I started writing this book in August. Till the end of this year, I'll be writing it for more than six months.",
+            "I started writing this book in August. At the end of this year, I'll have written it for more than six months.",
+            "I started writing this book in August. By the end of this year, I'll have been writing it for more than six months.",
+        ], 4,
+        "未来完了進行形と期限の by",
+        "「年末には（＝年末の時点までに）」という未来の基準時を示すには前置詞 by（By the end of this year）を用います。さらに「6 ヵ月以上ずっと書き続けていることになる」という未完の動作の継続を表すため、未来完了進行形 <will have been -ing> を使った (D) が正解です。(A) About と (B) Till は未来進行形になっており「6 ヵ月以上の継続」を表せず、(C) At ... I'll have written だと「書き終えてしまっている」という完了になり「執筆にかかっている」に合いません。",
+        "私は 8 月にこの本を書き始めました。年末には 6 ヵ月以上執筆にかかっていることになります。",
+    ),
+    TL_INPUT(
+        None, 2, 6, 1,
+        "日本文に合うように、与えられた語句を用いて 10 語の英文にしなさい。\n「君が戻って来るころには、僕は出かけてしまっているよ。」\n[ By / back / gone ]",
+        [
+            "By the time you come back, I'll have gone out.",
+            "By the time you come back, I will have gone.",
+        ],
+        "「〜するころには」は By the time + 現在形，主節は未来完了形",
+        "「君が戻ってくるころには」は時を表す副詞節 By the time you come back とし、未来のことであっても副詞節の中なので現在形 come を使います（第 1 講のポイント）。主節は「戻ってくる時点（未来の基準時）までに出かけてしまっている」という完了・結果を表すため、未来完了形 <will have gone (out)> にします。",
+        note="10 語の指定に合わせるため、短縮形 I'll を使う場合は gone out、短縮せず I will とする場合は out を省いた形がどちらも 10 語になります。",
+        prompt="10語の英文を入力",
+    ),
+    TL_CHOICE(
+        "toplevel_ch02_07", 2, 7, 1,
+        "I ------- here for more than 10 years now.",
+        ["have lived", "had lived", "live", "am living"], 1,
+        "現在完了形は「過去から現在へ迫ってくる矢印」",
+        "for more than 10 years（10 年以上）と now（現在）があることから、過去に始まって「現在までずっと住み続けている」という過去から現在への継続を表す現在完了形 (A) have lived が正解です。(B) had lived は過去完了で基準となる過去の時点がなく不可、(C) live や (D) am living では「過去からの期間の継続」を表せません。",
+        "現在，10 年以上ここに住んでいる。",
+    ),
+    TL_CHOICE(
+        "toplevel_ch02_08", 2, 8, 1,
+        "Saki, why don't you take some time off? You ------- too hard lately.",
+        ["would work", "had worked", "should have worked", "have been working"], 4,
+        "現在完了進行形は「最近ずっと〜し続けている」",
+        "lately（最近）とともに、過去から現在にかけてずっと働き詰めである一時的動作の継続を表すため、現在完了進行形 (D) have been working が正解です。「少し休んだらどう？」という現在の提案の根拠を示しています。(A) would work は過去の習慣や推量、(B) had worked は過去完了、(C) should have worked は「働くべきだったのに（しなかった）」となり文脈に合いません。",
+        "サキ，少し休んだらどう？ 最近頑張りすぎだよ。",
+    ),
+    TL_ORDER(
+        None, 2, 9, 1,
+        "日本文に合うように、[ ]内の語句を並べかえて正しい英文を完成させなさい。（※2語不要）",
+        "「彼とはずいぶん長い間会っていません。」",
+        "[ ------- ].",
+        ["saw", "I", "ages", "didn't", "him", "haven't", "seen", "for"],
+        ["I", "haven't", "seen", "him", "for", "ages"],
+        "現在完了形の継続否定「ずっと〜していない」と for ages",
+        "「ずいぶん長い間（ずっと今まで）会っていない」と過去から現在までの継続を表すため、過去形（didn't / saw）ではなく現在完了形 <haven't seen> を使います。主語 I に続けて haven't seen him、最後に「長い間」を表す定番表現 for ages を置いて I haven't seen him for ages と完成させます。",
+        "彼とはずいぶん長い間会っていません。",
+        note="不要な 2 語は過去形の saw と didn't です。",
+    ),
+    TL_INPUT(
+        None, 2, 10, 1,
+        "与えられた語句を用いて、9 語の英文にしなさい。\n「私たちは 20 年以上の付き合いです。」\n[ friends / years ]",
+        "We have been friends for more than twenty years.",
+        "「〜以上の付き合い」は現在完了形 have been friends",
+        "①「20 年以上の付き合い」とは「20 年以上ずっと今まで友達である」ということなので、現在完了形 <have been friends> を使います（「あなたと私」の 2 人が関わるため複数形の friends にします）。②「〜以上」には over と more than がありますが、9 語の指定に合わせるため 2 語の more than と twenty を用いて We have been friends for more than twenty years. とします。",
+        prompt="9語の英文を入力",
+    ),
+    TL_CHOICE(
+        "toplevel_ch02_11", 2, 11, 1,
+        "A: Are John and Mary still living in New York?\nB: No, they ------- to Dallas.",
+        ["are just moved", "had just moved", "have just moved", "will just move"], 3,
+        "have just p.p. は現在に迫る完了・結果",
+        "「まだニューヨークに住んでいるの？」という現在の質問に対し、「いや、ちょうどダラスへ引っ越したところだよ（だから今はニューヨークにはいない）」と現在への結果・影響を示すため、現在完了形 (C) have just moved が正解です。(B) had just moved は過去の基準点が必要な過去完了で不適、(A) are just moved は受動態で意味不成立、(D) will just move は未来形で噛み合いません。",
+        "A: ジョンとメアリーはまだニューヨークに住んでるの？\nB: いや，ダラスに引っ越したよ。",
+    ),
+    TL_CHOICE(
+        "toplevel_ch02_12", 2, 12, 1,
+        "A: Did you know that Albert Einstein, the famous physicist, ------- meat?\nB: Yes, if my memory serves, he became a strict vegetarian one year before he died.",
+        ["hadn't stopped eating", "has been stopped from eating", "has stopped eating", "stopped eating"], 4,
+        "故人の過去の出来事には現在完了不可で「過去形」",
+        "アインシュタインはすでに亡くなっており、「現在」とつながる矢印（現在完了）は使えません。歴史上の過去の事実として述べる単純過去形 (D) stopped eating が正解です。(C) has stopped eating は現在完了形で故人に使うのは誤り、(A) hadn't stopped eating は「厳格なベジタリアンになった」という B の返答と矛盾、(B) has been stopped from eating は受動態かつ現在完了で不適です。",
+        "A: 有名な物理学者のアルバート・アインシュタインが肉を食べるのをやめたって知ってる？\nB: 知ってるよ。私の記憶が正しければ，彼は死ぬ 1 年前に厳格なベジタリアンになったんだよね。",
+    ),
+    # ポイント【2】完了形の慣用表現
+    TL_INPUT(
+        None, 2, 13, 2,
+        "次の A と B がほぼ同じ意味になるように、各空欄に最も適切な 1 語を入れ、3 語をスペース区切りで答えなさい。ただし、省略形を使わないこと。\nA. It has been twenty-five years since John Lennon died.\nB. Twenty-five years ------- ------- ------- John Lennon died.",
+        "have passed since",
+        "「〜してから年月が経つ」＝ <年月> have passed since S V（過去形）",
+        "「〜してから（年月）が経ちます」を表す 3 つの定番表現（① It has been <年月> since S V(過去形) / ② It is <年月> since S V(過去形) / ③ <年月> have passed since S V(過去形)）の書き換えです。B は主語が Twenty-five years（複数扱い）なので、助動詞は has ではなく have を選び、have passed since とします。",
+        "ジョン・レノンが亡くなってから 25 年になる。",
+        note="since 節の中の動詞は「〜した時点から」を表すため必ず過去形（died）になります。",
+        prompt="3語をスペース区切りで入力",
+    ),
+    TL_CHOICE(
+        "toplevel_ch02_14", 2, 14, 2,
+        "How long ------- since you first started studying Chinese?",
+        ["have passed", "has it passed", "has been", "has it been"], 4,
+        "「〜してからどれくらい経つか」の疑問文は How long has it been since ...?",
+        "「〜してから年月が経ちます」の構文 <It has been <年月> since S V(過去形)> で、年月を How long に変えて疑問文の語順にした形です。非人称の主語 it を使って疑問文にした (D) has it been が正解です。(A)(B) pass は年月そのものを主語にとる動詞のため it を主語にできず不可（主語がないため have passed も不成立）、(C) has been は主語 it が欠けています。",
+        "あなたが最初に中国語を勉強し始めてからどれくらいになりますか？",
+    ),
+    TL_CHOICE(
+        "toplevel_ch02_15", 2, 15, 2,
+        "His mother ------- for two years.",
+        ["has been dead", "has died", "has dyed", "is dead"], 1,
+        "状態の継続は has been dead（has died は不可）",
+        "die（死ぬ）は「5 秒ごとにやり直せない」瞬間動詞なので、for two years（2 年間）のような継続期間と一緒に <has died for two years> とすることはできません。「死んでいる状態」が 2 年間続いていることは、形容詞 dead を用いて <has been dead> で表すため (A) が正解です。(C) has dyed は dye（染める）の活用で無関係、(D) is dead は現在形のため「2 年間ずっと」を表せません。",
+        "彼の母が亡くなって 2 年になる。",
+    ),
+    # ポイント【3】超難問対策：完了形には「基準」が必要
+    TL_CHOICE(
+        "toplevel_ch02_16", 2, 16, 3,
+        "I ------- in China for three years when I was a child, but I can't speak Chinese at all.",
+        ["have been", "have once stayed", "lived", "went"], 3,
+        "明確な過去の副詞節 when I was a child と現在完了は共存不可",
+        "for three years を見ると現在完了を選びたくなりますが、when I was a child（子どものころ＝明確な過去の一時期）があるため、現在に迫る現在完了形は使えず単純過去形の (C) lived が正解です（現在と切り離された過去の 3 年間）。(A) have been や (B) have once stayed は過去の副詞節と併用不可、(D) went（行った）では「3 年間住んでいた」になりません。",
+        "子供のころ中国に 3 年間住んでいたけど，私は中国語が全く話せない。",
+    ),
+    TL_CHOICE(
+        "toplevel_ch02_17", 2, 17, 3,
+        "When I was a child, I ------- the piano.",
+        ["was playing", "had played", "had been playing", "played"], 4,
+        "過去の習慣は単なる「過去形」（基準がないのに完了形にしない）",
+        "When I was a child（子どものころ）という過去の一時期における習慣的な動作を述べるだけなので、単純過去形の (D) played が正解です。(B) had played や (C) had been playing（過去完了）は「別の過去の基準時」が存在して初めて使える時制であり、ここには基準となる別の過去時点がありません。(A) was playing は「その瞬間弾いていた最中だった」となり不適です。",
+        "子供のころ，私はピアノを弾いていた。",
+    ),
+    TL_CHOICE(
+        "toplevel_ch02_18", 2, 18, 3,
+        "A: Have you ever seen that movie?\nB: Yes. When I was in Tokyo, I ------- it three times.",
+        ["had seen", "have seen", "saw", "would see"], 3,
+        "When 節（過去の一点）があるため単純過去形 saw",
+        "three times（3 回）につられて現在完了形を選びたくなりますが、直前に When I was in Tokyo（東京にいたとき）という過去の明確な時を表す副詞節があるため、現在完了形は使えず単純過去形の (C) saw が正解です。(B) have seen は過去の副詞節と共存不可、(A) had seen は大過去の基準となる別時点がなく不適、(D) would see は過去の習慣・推量で「3 回見た」に合いません。",
+        "A: その映画を見たことある？\nB: うん。東京にいるとき，3 回見たよ。",
+    ),
+    # 復習テスト（既存 ID 3039 は学習記録互換のため保持。残りの (2)〜(7) は前半問題と重複のため除外）
+    TL_CHOICE(
+        "toplevel_ch02_19", 2, 19, 3,
+        "I didn't see him when I arrived at the party. He ------- home.",
+        ["was leaving and going", "will leave and go", "had left and gone", "leaves and goes"], 3,
+        "大過去には過去の基準時（arrived）が必要",
+        "when I arrived at the party（私がパーティーに着いたとき＝過去の基準時）よりも前の出来事（すでに帰宅してしまっていたこと＝大過去）を表すため、過去完了形 (C) had left and gone が正解です。過去完了は単独では使えず、arrived のような過去の基準時があることで成立します。(A) was leaving... は帰宅途中の進行動作、(B) will leave... は未来形、(D) leaves... は現在形で不適です。",
+        "私がパーティー会場に着いたとき，彼を見かけなかった。すでに会場を後にしていた。",
+    ),
+]
+
+write_tl("toplevel_batch02.json", items)

@@ -1,0 +1,188 @@
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from toplevel_common import TL_CHOICE, TL_ORDER, write_tl
+
+items = [
+    # ポイント【1】【2】（その1）仮定法の「公式」（仮定法過去・仮定法過去完了・混合文）
+    TL_CHOICE(
+        "toplevel_ch03_01", 3, 1, 2,
+        "If Americans ate fewer foods with sugar and salt, their general health ------- better.",
+        ["be", "is", "will be", "would be"], 4,
+        "仮定法過去の公式 <If S 過去形, S would 原形>",
+        "if 節の動詞が ate（過去形）なので、「現在の事実とは異なる妄想（現実からの距離）」を表す仮定法過去の構文です。主節には <助動詞の過去形＋動詞の原形> が必要となるため、(D) would be が正解です。(A) be は助動詞がなく不適、(B) is や (C) will be は直説法のため仮定法過去の if 節と呼応しません。",
+        "もしアメリカ人が砂糖と塩の摂取をもう少し控えれば，全体的にもっと健康になるのに。",
+    ),
+    TL_CHOICE(
+        "toplevel_ch03_02", 3, 2, 2,
+        "If I ------- you, I would start looking for another job.",
+        ["am", "is", "were", "will be"], 3,
+        "仮定法過去の be 動詞は原則 were",
+        "主節が I would start（助動詞の過去形＋原形）であることから、「もし私があなたなら」という現在の妄想を表す仮定法過去と見抜きます。仮定法過去の if 節の be 動詞には人称に関わらず were を用いるのが定番なので (C) were が正解です。(A) am や (B) is は直説法現在形、(D) will be は未来形のため仮定法構文に合いません。",
+        "もし君の立場だったら，別の仕事を探し始めているだろうね。",
+    ),
+    TL_CHOICE(
+        "toplevel_ch03_03", 3, 3, 2,
+        "If you had prepared for the exam, you ------- have passed it.",
+        ["can", "could", "need to", "will"], 2,
+        "仮定法過去完了の公式 <If S had p.p., S could have p.p.>",
+        "if 節が had prepared（過去完了形）なので、「過去の事実と反対の妄想」を表す仮定法過去完了の構文です。主節には <助動詞の過去形＋ have ＋ 過去分詞> が必要なので、助動詞の過去形である (B) could が正解です。(A) can や (D) will は現在形のため不可、(C) need to は助動詞の過去形でないため構文として成立しません。",
+        "試験の対策をしていたら，合格できただろうに。",
+    ),
+    TL_CHOICE(
+        None, 3, 4, 2,
+        "-------, the picnic would have been called off.",
+        [
+            "If it would have been raining for another 10 minutes",
+            "If it rained for another 10 minutes",
+            "If it would rain for another 10 minutes",
+            "If it had rained for another 10 minutes",
+            "If it was raining for another 10 minutes",
+        ], 4,
+        "主節 would have p.p. から仮定法過去完了の if 節を導く",
+        "主節が would have been called off（助動詞の過去形＋ have ＋ 過去分詞）なので、過去の事実と反対の妄想を表す仮定法過去完了の文です。条件節は <If S had p.p.> の形をとるため、(D) If it had rained for another 10 minutes が正解です。(A)(C) は条件の if 節内に仮定の would を入れており誤り、(B)(E) は過去形（仮定法過去）のため主節の過去完了と時制が一致しません。",
+        "もう 10 分雨が降っていたら，ピクニックは中止されただろうに。",
+    ),
+    TL_CHOICE(
+        None, 3, 5, 2,
+        "日本文に合う英文を選びなさい。\n「電話一本くれればすぐにでも行ってあげたのに。今からでも行きましょうか。」",
+        [
+            "If you'd called me, I would have come right over. Do you still want me to come?",
+            "If you'd given me a call, I would have gone soon. Shall I go even now?",
+            "If you telephoned me, I would go immediately. Would you like me to come from now?",
+            "If you'd rung me up, I had gone as quickly as possible. Shall I come over now?",
+            "If you phoned me, I would immediately come over to you. Do you still want me to go?",
+        ], 1,
+        "仮定法過去完了の構文と「相手のもとへ行く」come の使い分け",
+        "「電話をくれていたら行ってあげたのに」は過去の事実と反対の仮定なので、前半は仮定法過去完了 <If S had p.p., S would have p.p.> を用い、かつ聞き手のもとへ駆けつける行為には go ではなく come を使います。後半の「今からでも行きましょうか」も相手側へ行くため come になるため、(A) が正解です。(B)(E) は come ではなく go を使っており不自然、(C)(E) は過去の仮定なのに仮定法過去（telephoned / phoned ... would 原形）にしており誤り、(D) は主節に助動詞の過去形がなく had gone となっており構文誤りです。",
+        "電話一本くれればすぐにでも行ってあげたのに。今からでも行きましょうか。",
+    ),
+    TL_CHOICE(
+        None, 3, 6, 2,
+        "If I had worked harder in my twenties, I ------- much richer now.",
+        ["am", "would be", "will be", "would have been", "would"], 2,
+        "混合文（過去の条件 had p.p. ＋ 現在の結果 would 原形）",
+        "if 節が had worked（in my twenties「20代の頃」＝過去の妄想）である一方、主節の末尾に now「今頃」があるため、「もし過去に〜していたら、今は〜なのに」という混合文です。主節は仮定法過去の <助動詞の過去形＋動詞の原形> となるため、(B) would be が正解です。(A)(C) は直説法で不可、(D) would have been は過去の帰結になり now と矛盾、(E) would は補語 richer をとる動詞 be が欠けています。",
+        "20 代の頃もっと一生懸命働いていれば，今頃もっとお金持ちなのになあ。",
+    ),
+    TL_CHOICE(
+        "toplevel_ch03_07", 3, 7, 2,
+        "If I ------- a computer last year, I'd still be using my old typewriter.",
+        ["hadn't bought", "haven't bought", "shouldn't buy", "wouldn't buy"], 1,
+        "混合文 <If S had p.p. (last year), S would still be -ing>",
+        "条件節に last year（去年＝過去の妄想）があり、主節には still（今でも）を伴う I'd still be using（現在の妄想）があるため、「過去の条件＋現在の結果」の混合文と見抜きます。if 節には過去完了 <had p.p.> が入るため (A) hadn't bought が正解です。(B) haven't bought は直説法現在完了、(C) shouldn't buy と (D) wouldn't buy は過去の仮定条件を表せず不適です。",
+        "もし去年コンピューターを買わなかったら，まだ古いタイプライターを使っているだろうに。",
+    ),
+    TL_CHOICE(
+        None, 3, 8, 2,
+        "日本文に合う英文を選びなさい。\n「もしあの先生に診てもらっていなければ，恐らく私は今ここにこうしていないでしょう。」",
+        [
+            "If I did not consult that doctor, I probably wouldn't have been like this.",
+            "Had I not been treated by that doctor, I would have recovered like this.",
+            "If I haven't been examined by that doctor, I wouldn't probably been here like this.",
+            "Not having consulted with that doctor, I will not probably be here like this.",
+            "Had I not seen that doctor, I wouldn't probably be here like this.",
+        ], 5,
+        "混合文（if 省略倒置の過去完了 ＋ 現在の結果 would 原形）と consult の語法",
+        "「あの先生に診てもらっていなければ（過去＝仮定法過去完了）、今ここにこうしていない（現在＝仮定法過去）」という混合文を表す英文を選びます。if を省略した倒置の仮定法過去完了 Had I not seen... と、現在の帰結 wouldn't probably be... を組み合わせた (E) が正解です（see a doctor で「医者に診てもらう」）。(A) は過去と現在の時制が逆転、(B) は「回復していただろう」と意味が逆、(C) は if 節が直説法現在完了で主節も have 欠落、(D) は他動詞 consult に不要な with を付けかつ直説法 will を使っており誤りです。",
+        "もしあの先生に診てもらっていなければ，恐らく私は今ここにこうしていないでしょう。",
+    ),
+    # ポイント【2】（その2）仮定法の「公式」仮定法未来
+    TL_CHOICE(
+        "toplevel_ch03_09", 3, 9, 2,
+        "If you ------- have any other questions, please do not hesitate to contact us.",
+        ["should", "will", "could", "must"], 1,
+        "仮定法未来 should は「万が一〜なら」",
+        "「万が一、他にご質問がありましたら」という可能性の低い未来の仮定を表す仮定法未来 <If S should 原形> の構文です。主節が命令文（please do not hesitate...）になっている点も should 型の特徴と一致するため、(A) should が正解です。(B) will や (D) must は if 節で低い可能性の仮定を表せず、(C) could は能力や過去の推量となり文脈に合いません。",
+        "万が一他に質問があるなら，どうぞ遠慮せずに連絡ください。",
+    ),
+    TL_CHOICE(
+        "toplevel_ch03_10", 3, 10, 2,
+        "If the sun ------- to rise in the west, I would not change my mind.",
+        ["is", "were", "are", "be"], 2,
+        "仮定法未来 were to は完全な妄想（純粋な仮定）",
+        "「太陽が西から昇る」というあり得ない仮定・完全な妄想の世界を表す仮定法未来 <If S were to 原形> の構文です。主節も <would + 原形> となっており、公式通り (B) were が正解です。(A) is や (C) are は直説法現在形、(D) be は原形で構文として成立しません。",
+        "太陽が西から昇ったとしても，僕は考えを変えない。",
+    ),
+    # ポイント【3】「倒置」をマスターする
+    TL_CHOICE(
+        "toplevel_ch03_11", 3, 11, 3,
+        "Had Nixon not been politically destroyed by Watergate, he ------- to renew bombing in 1975 to forestall South Vietnamese defeat.",
+        ["might try", "might be tried", "might have tried", "might have been tried"], 3,
+        "Had S not p.p. は if 省略の倒置（仮定法過去完了）",
+        "文頭の Had Nixon not been は <If Nixon had not been> の if が省略されて倒置が起きた形です。1975 年という過去の事実に対する妄想（仮定法過去完了）なので、主節には <助動詞の過去形＋ have p.p.> の能動態（try to 原形「〜しようとする」）が必要となり、(C) might have tried が正解です。(A) might try は仮定法過去、(B)(D) は受動態で文意に合いません。",
+        "もしニクソンがウォーターゲート事件で失脚していなかったら，彼は南ベトナムの敗北を未然に防ぐために，1975 年に爆撃を再開しようとしていたかもしれない。",
+    ),
+    TL_ORDER(
+        None, 3, 12, 3,
+        "日本文に合うように、[ ]内の語句を並べかえて正しい英文を完成させなさい。",
+        "「結果をもっと早く知っておれば，それをあなたの代わりにしていたでしょう。」",
+        "[ ------- ], I would have done it for you.",
+        ["known", "earlier", "I", "result", "the", "had"],
+        ["Had", "I", "known", "the", "result", "earlier"],
+        "if 省略の倒置による仮定法過去完了 <Had S p.p.>",
+        "主節が I would have done it for you（仮定法過去完了）であり、与えられた語群に if がなく had があることから、<If I had known the result earlier> の if を省略して倒置した <Had I known the result earlier> を作ります。know the result earlier で「結果をもっと早く知る」となります。",
+        "結果をもっと早く知っておれば，それをあなたの代わりにしていたでしょう。",
+    ),
+    TL_CHOICE(
+        "toplevel_ch03_13", 3, 13, 3,
+        "He would have come ------- he been invited.\n「もし招待されたら，彼は来ただろう。」",
+        ["if", "had", "should", "when"], 2,
+        "文中の if 省略倒置 <had he been invited>",
+        "主節が He would have come（仮定法過去完了）で、後半が he been invited と「主語＋過去分詞」の語順になっていることから、<if he had been invited> の if が省略されて倒置が起きた形と見抜きます。したがって (B) had が正解です。(A) if だと had が欠落し、(C) should や (D) when も後ろに過去分詞 been を続けられず構文不成立です。",
+        "もし招待されたら，彼は来ただろう。",
+    ),
+    TL_ORDER(
+        None, 3, 14, 3,
+        "[ ]内の語句を並べかえて正しい英文を完成させなさい。",
+        "There was a phone call from someone whose number you didn't recognize, so you didn't answer it. However, it was from someone inviting you to a party. You could express your regret by saying:",
+        "I [ ------- ] answered the phone yesterday.",
+        ["could", "had", "have", "I", "joined", "the party"],
+        ["could", "have", "joined", "the party", "had", "I"],
+        "文末への仮定法過去完了の倒置 <could have p.p. had I p.p.>",
+        "先行の文から「昨日電話に出ていたらパーティーに参加できたのに」という過去の事実と反対の後悔を表します。文頭の I に続けて主節 I could have joined the party を作り、後ろの answered the phone yesterday につなぐために if 省略の倒置 <had I> を置いて <had I answered the phone yesterday> とします。",
+        "電話があったが，知らない番号からだったので，出なかった。しかしそれはパーティー招待の電話だった。次のように言って後悔を表すことができます：もし昨日電話に出ていたら，パーティーに参加できたのに。",
+    ),
+    TL_CHOICE(
+        "toplevel_ch03_15", 3, 15, 3,
+        "------- you need any help, just let me know.",
+        ["Could", "Had", "Should", "Would"], 3,
+        "文頭の Should は if 省略の倒置（仮定法未来）",
+        "末尾に ? がない平叙文で、主節が命令文（just let me know）であることから、<If you should need...> の if が省略されて倒置が起きた仮定法未来の形と見抜きます。したがって (C) Should が正解です。(A) Could や (D) Would は文頭で条件節の倒置を作れず、(B) Had は後ろに過去分詞が必要（need は原形）なため文法違反です。",
+        "万一助けが必要であれば，すぐに知らせてね。",
+    ),
+    TL_CHOICE(
+        "toplevel_ch03_16", 3, 16, 3,
+        "------- an earthquake to occur, we would have to take immediate action.",
+        ["If", "Should", "Unless", "Were"], 4,
+        "Were S to 原形 は <If S were to 原形> の倒置",
+        "後ろに to occur があり、主節が we would have to であることから、<If an earthquake were to occur> の if が省略されて倒置が起きた仮定法未来と見抜きます。したがって (D) Were が正解です。(A) If や (C) Unless を入れると動詞（were）が欠落し、(B) Should は後ろに原形（to なし）をとるため矛盾します。",
+        "もし地震が起こったら，迅速な対応をしなくてはいけないだろう。",
+    ),
+    TL_CHOICE(
+        None, 3, 17, 3,
+        "次の英文の和訳として最も適切なものを選びなさい。\nIt would be better were she to stay at a hotel.",
+        [
+            "彼女がホテルに泊まっていたら，もっとよかっただろうに。",
+            "彼女がホテルにでも泊まってくれればいいのだが。",
+            "彼女がホテルに泊まるべきだったので，その方がよかったのだろう。",
+            "彼女はホテルに泊まったほうがよかったのだろうか。",
+        ], 2,
+        "if 省略の倒置を含む仮定法未来 <were S to 原形>",
+        "後半の were she to stay at a hotel は <If she were to stay at a hotel> の if が省略されて倒置が起きた仮定法未来の条件節です。主節 It would be better とあわせて「もし彼女がホテルに泊まるなら，その方がよいのに（＝ホテルにでも泊まってくれればいいのだが）」を表す (B) が正解です。(A) は仮定法過去完了（過去への後悔）との混同、(C) は be to 不定詞の直説法過去と誤解した誤訳、(D) は were she を過去の疑問文と誤認した誤訳です。",
+        "彼女がホテルにでも泊まってくれればいいのだが。",
+        badge="英文和訳",
+    ),
+    # 復習テスト（学習記録互換のため既存 ID 3050 を修復・保持、他 6 問は重複のため除外）
+    TL_CHOICE(
+        "toplevel_ch03_20", 3, 18, 2,
+        "If you ------- have any other questions, please do not hesitate to contact us.",
+        ["should", "will", "could", "must"], 1,
+        "仮定法未来 should（万が一〜なら）と命令文の呼応",
+        "if 節中の should は「万が一〜なら」と可能性の低い未来の仮定を表し、主節の丁寧な命令（please do not hesitate...）と呼応します。したがって (A) should が正解です。(B) will や (D) must は条件節で低い可能性の仮定を表せず、(C) could は能力・過去の推量となり文脈に合いません。",
+        "万が一他に質問があるなら，どうぞ遠慮せずに連絡ください。",
+    ),
+]
+
+write_tl("toplevel_batch03.json", items)

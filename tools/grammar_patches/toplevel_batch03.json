@@ -1,0 +1,413 @@
+[
+ {
+  "id": 3040,
+  "seq": 1,
+  "th_title": "仮定法過去の公式 <If S 過去形, S would 原形>",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑴ ポイント【2】",
+   "category": "仮定法⑴"
+  },
+  "type": "choice",
+  "q": "If Americans ate fewer foods with sugar and salt, their general health ------- better.",
+  "c": [
+   "be",
+   "is",
+   "will be",
+   "would be"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【2】仮定法過去の公式 <If S 過去形, S would 原形>\nif 節の動詞が ate（過去形）なので、「現在の事実とは異なる妄想（現実からの距離）」を表す仮定法過去の構文です。主節には <助動詞の過去形＋動詞の原形> が必要となるため、(D) would be が正解です。(A) be は助動詞がなく不適、(B) is や (C) will be は直説法のため仮定法過去の if 節と呼応しません。\n\n和訳: もしアメリカ人が砂糖と塩の摂取をもう少し控えれば，全体的にもっと健康になるのに。"
+ },
+ {
+  "id": 3041,
+  "seq": 2,
+  "th_title": "仮定法過去の be 動詞は原則 were",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑴ ポイント【2】",
+   "category": "仮定法⑴"
+  },
+  "type": "choice",
+  "q": "If I ------- you, I would start looking for another job.",
+  "c": [
+   "am",
+   "is",
+   "were",
+   "will be"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【2】仮定法過去の be 動詞は原則 were\n主節が I would start（助動詞の過去形＋原形）であることから、「もし私があなたなら」という現在の妄想を表す仮定法過去と見抜きます。仮定法過去の if 節の be 動詞には人称に関わらず were を用いるのが定番なので (C) were が正解です。(A) am や (B) is は直説法現在形、(D) will be は未来形のため仮定法構文に合いません。\n\n和訳: もし君の立場だったら，別の仕事を探し始めているだろうね。"
+ },
+ {
+  "id": 3042,
+  "seq": 3,
+  "th_title": "仮定法過去完了の公式 <If S had p.p., S could have p.p.>",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑴ ポイント【2】",
+   "category": "仮定法⑴"
+  },
+  "type": "choice",
+  "q": "If you had prepared for the exam, you ------- have passed it.",
+  "c": [
+   "can",
+   "could",
+   "need to",
+   "will"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】仮定法過去完了の公式 <If S had p.p., S could have p.p.>\nif 節が had prepared（過去完了形）なので、「過去の事実と反対の妄想」を表す仮定法過去完了の構文です。主節には <助動詞の過去形＋ have ＋ 過去分詞> が必要なので、助動詞の過去形である (B) could が正解です。(A) can や (D) will は現在形のため不可、(C) need to は助動詞の過去形でないため構文として成立しません。\n\n和訳: 試験の対策をしていたら，合格できただろうに。"
+ },
+ {
+  "id": 3360,
+  "b": "toplevel",
+  "ch": 3,
+  "ch_title": "仮定法⑴",
+  "th_title": "主節 would have p.p. から仮定法過去完了の if 節を導く",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "-------, the picnic would have been called off.",
+  "c": [
+   "If it would have been raining for another 10 minutes",
+   "If it rained for another 10 minutes",
+   "If it would rain for another 10 minutes",
+   "If it had rained for another 10 minutes",
+   "If it was raining for another 10 minutes"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【2】主節 would have p.p. から仮定法過去完了の if 節を導く\n主節が would have been called off（助動詞の過去形＋ have ＋ 過去分詞）なので、過去の事実と反対の妄想を表す仮定法過去完了の文です。条件節は <If S had p.p.> の形をとるため、(D) If it had rained for another 10 minutes が正解です。(A)(C) は条件の if 節内に仮定の would を入れており誤り、(B)(E) は過去形（仮定法過去）のため主節の過去完了と時制が一致しません。\n\n和訳: もう 10 分雨が降っていたら，ピクニックは中止されただろうに。",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑴ ポイント【2】",
+   "category": "仮定法⑴"
+  }
+ },
+ {
+  "id": 3361,
+  "b": "toplevel",
+  "ch": 3,
+  "ch_title": "仮定法⑴",
+  "th_title": "仮定法過去完了の構文と「相手のもとへ行く」come の使い分け",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "日本文に合う英文を選びなさい。\n「電話一本くれればすぐにでも行ってあげたのに。今からでも行きましょうか。」",
+  "c": [
+   "If you'd called me, I would have come right over. Do you still want me to come?",
+   "If you'd given me a call, I would have gone soon. Shall I go even now?",
+   "If you telephoned me, I would go immediately. Would you like me to come from now?",
+   "If you'd rung me up, I had gone as quickly as possible. Shall I come over now?",
+   "If you phoned me, I would immediately come over to you. Do you still want me to go?"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【2】仮定法過去完了の構文と「相手のもとへ行く」come の使い分け\n「電話をくれていたら行ってあげたのに」は過去の事実と反対の仮定なので、前半は仮定法過去完了 <If S had p.p., S would have p.p.> を用い、かつ聞き手のもとへ駆けつける行為には go ではなく come を使います。後半の「今からでも行きましょうか」も相手側へ行くため come になるため、(A) が正解です。(B)(E) は come ではなく go を使っており不自然、(C)(E) は過去の仮定なのに仮定法過去（telephoned / phoned ... would 原形）にしており誤り、(D) は主節に助動詞の過去形がなく had gone となっており構文誤りです。\n\n和訳: 電話一本くれればすぐにでも行ってあげたのに。今からでも行きましょうか。",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑴ ポイント【2】",
+   "category": "仮定法⑴"
+  }
+ },
+ {
+  "id": 3362,
+  "b": "toplevel",
+  "ch": 3,
+  "ch_title": "仮定法⑴",
+  "th_title": "混合文（過去の条件 had p.p. ＋ 現在の結果 would 原形）",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "If I had worked harder in my twenties, I ------- much richer now.",
+  "c": [
+   "am",
+   "would be",
+   "will be",
+   "would have been",
+   "would"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】混合文（過去の条件 had p.p. ＋ 現在の結果 would 原形）\nif 節が had worked（in my twenties「20代の頃」＝過去の妄想）である一方、主節の末尾に now「今頃」があるため、「もし過去に〜していたら、今は〜なのに」という混合文です。主節は仮定法過去の <助動詞の過去形＋動詞の原形> となるため、(B) would be が正解です。(A)(C) は直説法で不可、(D) would have been は過去の帰結になり now と矛盾、(E) would は補語 richer をとる動詞 be が欠けています。\n\n和訳: 20 代の頃もっと一生懸命働いていれば，今頃もっとお金持ちなのになあ。",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑴ ポイント【2】",
+   "category": "仮定法⑴"
+  }
+ },
+ {
+  "id": 3043,
+  "seq": 7,
+  "th_title": "混合文 <If S had p.p. (last year), S would still be -ing>",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑴ ポイント【2】",
+   "category": "仮定法⑴"
+  },
+  "type": "choice",
+  "q": "If I ------- a computer last year, I'd still be using my old typewriter.",
+  "c": [
+   "hadn't bought",
+   "haven't bought",
+   "shouldn't buy",
+   "wouldn't buy"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【2】混合文 <If S had p.p. (last year), S would still be -ing>\n条件節に last year（去年＝過去の妄想）があり、主節には still（今でも）を伴う I'd still be using（現在の妄想）があるため、「過去の条件＋現在の結果」の混合文と見抜きます。if 節には過去完了 <had p.p.> が入るため (A) hadn't bought が正解です。(B) haven't bought は直説法現在完了、(C) shouldn't buy と (D) wouldn't buy は過去の仮定条件を表せず不適です。\n\n和訳: もし去年コンピューターを買わなかったら，まだ古いタイプライターを使っているだろうに。"
+ },
+ {
+  "id": 3363,
+  "b": "toplevel",
+  "ch": 3,
+  "ch_title": "仮定法⑴",
+  "th_title": "混合文（if 省略倒置の過去完了 ＋ 現在の結果 would 原形）と consult の語法",
+  "seq": 8,
+  "v": [],
+  "type": "choice",
+  "q": "日本文に合う英文を選びなさい。\n「もしあの先生に診てもらっていなければ，恐らく私は今ここにこうしていないでしょう。」",
+  "c": [
+   "If I did not consult that doctor, I probably wouldn't have been like this.",
+   "Had I not been treated by that doctor, I would have recovered like this.",
+   "If I haven't been examined by that doctor, I wouldn't probably been here like this.",
+   "Not having consulted with that doctor, I will not probably be here like this.",
+   "Had I not seen that doctor, I wouldn't probably be here like this."
+  ],
+  "a": 4,
+  "exp": "▶ ポイント【2】混合文（if 省略倒置の過去完了 ＋ 現在の結果 would 原形）と consult の語法\n「あの先生に診てもらっていなければ（過去＝仮定法過去完了）、今ここにこうしていない（現在＝仮定法過去）」という混合文を表す英文を選びます。if を省略した倒置の仮定法過去完了 Had I not seen... と、現在の帰結 wouldn't probably be... を組み合わせた (E) が正解です（see a doctor で「医者に診てもらう」）。(A) は過去と現在の時制が逆転、(B) は「回復していただろう」と意味が逆、(C) は if 節が直説法現在完了で主節も have 欠落、(D) は他動詞 consult に不要な with を付けかつ直説法 will を使っており誤りです。\n\n和訳: もしあの先生に診てもらっていなければ，恐らく私は今ここにこうしていないでしょう。",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑴ ポイント【2】",
+   "category": "仮定法⑴"
+  }
+ },
+ {
+  "id": 3044,
+  "seq": 9,
+  "th_title": "仮定法未来 should は「万が一〜なら」",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑴ ポイント【2】",
+   "category": "仮定法⑴"
+  },
+  "type": "choice",
+  "q": "If you ------- have any other questions, please do not hesitate to contact us.",
+  "c": [
+   "should",
+   "will",
+   "could",
+   "must"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【2】仮定法未来 should は「万が一〜なら」\n「万が一、他にご質問がありましたら」という可能性の低い未来の仮定を表す仮定法未来 <If S should 原形> の構文です。主節が命令文（please do not hesitate...）になっている点も should 型の特徴と一致するため、(A) should が正解です。(B) will や (D) must は if 節で低い可能性の仮定を表せず、(C) could は能力や過去の推量となり文脈に合いません。\n\n和訳: 万が一他に質問があるなら，どうぞ遠慮せずに連絡ください。"
+ },
+ {
+  "id": 3045,
+  "seq": 10,
+  "th_title": "仮定法未来 were to は完全な妄想（純粋な仮定）",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑴ ポイント【2】",
+   "category": "仮定法⑴"
+  },
+  "type": "choice",
+  "q": "If the sun ------- to rise in the west, I would not change my mind.",
+  "c": [
+   "is",
+   "were",
+   "are",
+   "be"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】仮定法未来 were to は完全な妄想（純粋な仮定）\n「太陽が西から昇る」というあり得ない仮定・完全な妄想の世界を表す仮定法未来 <If S were to 原形> の構文です。主節も <would + 原形> となっており、公式通り (B) were が正解です。(A) is や (C) are は直説法現在形、(D) be は原形で構文として成立しません。\n\n和訳: 太陽が西から昇ったとしても，僕は考えを変えない。"
+ },
+ {
+  "id": 3046,
+  "seq": 11,
+  "th_title": "Had S not p.p. は if 省略の倒置（仮定法過去完了）",
+  "rule": {
+   "number": 3,
+   "title": "仮定法⑴ ポイント【3】",
+   "category": "仮定法⑴"
+  },
+  "type": "choice",
+  "q": "Had Nixon not been politically destroyed by Watergate, he ------- to renew bombing in 1975 to forestall South Vietnamese defeat.",
+  "c": [
+   "might try",
+   "might be tried",
+   "might have tried",
+   "might have been tried"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【3】Had S not p.p. は if 省略の倒置（仮定法過去完了）\n文頭の Had Nixon not been は <If Nixon had not been> の if が省略されて倒置が起きた形です。1975 年という過去の事実に対する妄想（仮定法過去完了）なので、主節には <助動詞の過去形＋ have p.p.> の能動態（try to 原形「〜しようとする」）が必要となり、(C) might have tried が正解です。(A) might try は仮定法過去、(B)(D) は受動態で文意に合いません。\n\n和訳: もしニクソンがウォーターゲート事件で失脚していなかったら，彼は南ベトナムの敗北を未然に防ぐために，1975 年に爆撃を再開しようとしていたかもしれない。"
+ },
+ {
+  "id": 3364,
+  "b": "toplevel",
+  "ch": 3,
+  "ch_title": "仮定法⑴",
+  "th_title": "if 省略の倒置による仮定法過去完了 <Had S p.p.>",
+  "seq": 12,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内の語句を並べかえて正しい英文を完成させなさい。\n「結果をもっと早く知っておれば，それをあなたの代わりにしていたでしょう。」\n[ ------- ], I would have done it for you.",
+  "tokens": [
+   "known",
+   "earlier",
+   "I",
+   "result",
+   "the",
+   "had"
+  ],
+  "ans": [
+   "Had",
+   "I",
+   "known",
+   "the",
+   "result",
+   "earlier"
+  ],
+  "exp": "▶ ポイント【3】if 省略の倒置による仮定法過去完了 <Had S p.p.>\n主節が I would have done it for you（仮定法過去完了）であり、与えられた語群に if がなく had があることから、<If I had known the result earlier> の if を省略して倒置した <Had I known the result earlier> を作ります。know the result earlier で「結果をもっと早く知る」となります。\n\n和訳: 結果をもっと早く知っておれば，それをあなたの代わりにしていたでしょう。\n\n正解: Had I known the result earlier",
+  "rule": {
+   "number": 3,
+   "title": "仮定法⑴ ポイント【3】",
+   "category": "仮定法⑴"
+  }
+ },
+ {
+  "id": 3047,
+  "seq": 13,
+  "th_title": "文中の if 省略倒置 <had he been invited>",
+  "rule": {
+   "number": 3,
+   "title": "仮定法⑴ ポイント【3】",
+   "category": "仮定法⑴"
+  },
+  "type": "choice",
+  "q": "He would have come ------- he been invited.\n「もし招待されたら，彼は来ただろう。」",
+  "c": [
+   "if",
+   "had",
+   "should",
+   "when"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【3】文中の if 省略倒置 <had he been invited>\n主節が He would have come（仮定法過去完了）で、後半が he been invited と「主語＋過去分詞」の語順になっていることから、<if he had been invited> の if が省略されて倒置が起きた形と見抜きます。したがって (B) had が正解です。(A) if だと had が欠落し、(C) should や (D) when も後ろに過去分詞 been を続けられず構文不成立です。\n\n和訳: もし招待されたら，彼は来ただろう。"
+ },
+ {
+  "id": 3365,
+  "b": "toplevel",
+  "ch": 3,
+  "ch_title": "仮定法⑴",
+  "th_title": "文末への仮定法過去完了の倒置 <could have p.p. had I p.p.>",
+  "seq": 14,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内の語句を並べかえて正しい英文を完成させなさい。\nThere was a phone call from someone whose number you didn't recognize, so you didn't answer it. However, it was from someone inviting you to a party. You could express your regret by saying:\nI [ ------- ] answered the phone yesterday.",
+  "tokens": [
+   "could",
+   "had",
+   "have",
+   "I",
+   "joined",
+   "the party"
+  ],
+  "ans": [
+   "could",
+   "have",
+   "joined",
+   "the party",
+   "had",
+   "I"
+  ],
+  "exp": "▶ ポイント【3】文末への仮定法過去完了の倒置 <could have p.p. had I p.p.>\n先行の文から「昨日電話に出ていたらパーティーに参加できたのに」という過去の事実と反対の後悔を表します。文頭の I に続けて主節 I could have joined the party を作り、後ろの answered the phone yesterday につなぐために if 省略の倒置 <had I> を置いて <had I answered the phone yesterday> とします。\n\n和訳: 電話があったが，知らない番号からだったので，出なかった。しかしそれはパーティー招待の電話だった。次のように言って後悔を表すことができます：もし昨日電話に出ていたら，パーティーに参加できたのに。\n\n正解: could have joined the party had I",
+  "rule": {
+   "number": 3,
+   "title": "仮定法⑴ ポイント【3】",
+   "category": "仮定法⑴"
+  }
+ },
+ {
+  "id": 3048,
+  "seq": 15,
+  "th_title": "文頭の Should は if 省略の倒置（仮定法未来）",
+  "rule": {
+   "number": 3,
+   "title": "仮定法⑴ ポイント【3】",
+   "category": "仮定法⑴"
+  },
+  "type": "choice",
+  "q": "------- you need any help, just let me know.",
+  "c": [
+   "Could",
+   "Had",
+   "Should",
+   "Would"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【3】文頭の Should は if 省略の倒置（仮定法未来）\n末尾に ? がない平叙文で、主節が命令文（just let me know）であることから、<If you should need...> の if が省略されて倒置が起きた仮定法未来の形と見抜きます。したがって (C) Should が正解です。(A) Could や (D) Would は文頭で条件節の倒置を作れず、(B) Had は後ろに過去分詞が必要（need は原形）なため文法違反です。\n\n和訳: 万一助けが必要であれば，すぐに知らせてね。"
+ },
+ {
+  "id": 3049,
+  "seq": 16,
+  "th_title": "Were S to 原形 は <If S were to 原形> の倒置",
+  "rule": {
+   "number": 3,
+   "title": "仮定法⑴ ポイント【3】",
+   "category": "仮定法⑴"
+  },
+  "type": "choice",
+  "q": "------- an earthquake to occur, we would have to take immediate action.",
+  "c": [
+   "If",
+   "Should",
+   "Unless",
+   "Were"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【3】Were S to 原形 は <If S were to 原形> の倒置\n後ろに to occur があり、主節が we would have to であることから、<If an earthquake were to occur> の if が省略されて倒置が起きた仮定法未来と見抜きます。したがって (D) Were が正解です。(A) If や (C) Unless を入れると動詞（were）が欠落し、(B) Should は後ろに原形（to なし）をとるため矛盾します。\n\n和訳: もし地震が起こったら，迅速な対応をしなくてはいけないだろう。"
+ },
+ {
+  "id": 3366,
+  "b": "toplevel",
+  "ch": 3,
+  "ch_title": "仮定法⑴",
+  "th_title": "if 省略の倒置を含む仮定法未来 <were S to 原形>",
+  "seq": 17,
+  "v": [],
+  "type": "choice",
+  "q": "次の英文の和訳として最も適切なものを選びなさい。\nIt would be better were she to stay at a hotel.",
+  "c": [
+   "彼女がホテルに泊まっていたら，もっとよかっただろうに。",
+   "彼女がホテルにでも泊まってくれればいいのだが。",
+   "彼女がホテルに泊まるべきだったので，その方がよかったのだろう。",
+   "彼女はホテルに泊まったほうがよかったのだろうか。"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【3】if 省略の倒置を含む仮定法未来 <were S to 原形>\n後半の were she to stay at a hotel は <If she were to stay at a hotel> の if が省略されて倒置が起きた仮定法未来の条件節です。主節 It would be better とあわせて「もし彼女がホテルに泊まるなら，その方がよいのに（＝ホテルにでも泊まってくれればいいのだが）」を表す (B) が正解です。(A) は仮定法過去完了（過去への後悔）との混同、(C) は be to 不定詞の直説法過去と誤解した誤訳、(D) は were she を過去の疑問文と誤認した誤訳です。\n\n和訳: 彼女がホテルにでも泊まってくれればいいのだが。",
+  "badge": "英文和訳",
+  "rule": {
+   "number": 3,
+   "title": "仮定法⑴ ポイント【3】",
+   "category": "仮定法⑴"
+  }
+ },
+ {
+  "id": 3050,
+  "seq": 18,
+  "th_title": "仮定法未来 should（万が一〜なら）と命令文の呼応",
+  "rule": {
+   "number": 2,
+   "title": "仮定法⑴ ポイント【2】",
+   "category": "仮定法⑴"
+  },
+  "type": "choice",
+  "q": "If you ------- have any other questions, please do not hesitate to contact us.",
+  "c": [
+   "should",
+   "will",
+   "could",
+   "must"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【2】仮定法未来 should（万が一〜なら）と命令文の呼応\nif 節中の should は「万が一〜なら」と可能性の低い未来の仮定を表し、主節の丁寧な命令（please do not hesitate...）と呼応します。したがって (A) should が正解です。(B) will や (D) must は条件節で低い可能性の仮定を表せず、(C) could は能力・過去の推量となり文脈に合いません。\n\n和訳: 万が一他に質問があるなら，どうぞ遠慮せずに連絡ください。"
+ }
+]
