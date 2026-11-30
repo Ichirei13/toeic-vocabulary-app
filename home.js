@@ -482,7 +482,8 @@ function buildHomePraiseMessages(kind, activeBook, mainProg, allProg) {
 
 // ホームに並べる本。id は state.sourceFilter（単語）/ state.grammarBook（文法）の値と一致させる。
 // 文法の問題数・冊数と TEPPAN の語数は、データ（RAW_GRAMMAR / GRAMMAR_BOOK_IDS / RAW_WORDS）から数える。章数は手書き
-const grammarCount = id => RAW_GRAMMAR.filter(g => (g.b || 'sekai') === id).length;
+// 文法の問題数は再掲（dup）を数えない（uniqueGrammar。js/grammar-drill.js）
+const grammarCount = id => uniqueGrammar().filter(g => (g.b || 'sekai') === id).length;
 const teppanWordCount = dedupeWords(RAW_WORDS.filter(w => w.s === 'teppan')).length;
 const HOME_BOOKS = {
   vocab: [
@@ -495,7 +496,7 @@ const HOME_BOOKS = {
     { id: 'sekai', mascot: 'course-sekaiichi', title: '世界一わかりやすい英文法', sub: `全14章・基礎〜実践 (${grammarCount('sekai')}問)` },
     { id: 'polaris2', mascot: 'course-polaris', title: '英文法ポラリス2', sub: `全6 Unit・応用レベル (${grammarCount('polaris2')}問)` },
     { id: 'toplevel', mascot: 'course-toplevel', title: '高3 トップレベル英語', sub: `全24 Lecture・実戦演習 (${grammarCount('toplevel')}問)` },
-    { id: 'all', mascot: 'neutral', title: 'すべての文法問題', sub: `全${GRAMMAR_BOOK_IDS.length}冊 ${RAW_GRAMMAR.length}問 横断演習` },
+    { id: 'all', mascot: 'neutral', title: 'すべての文法問題', sub: `全${GRAMMAR_BOOK_IDS.length}冊 ${uniqueGrammar().length}問 横断演習` },
   ],
 };
 
@@ -680,8 +681,8 @@ function applySavedBookPresetToState(kind, bookId) {
 function getBookProgress(kind, bookId) {
   if (kind === 'grammar') {
     const items = bookId === 'all'
-      ? RAW_GRAMMAR
-      : RAW_GRAMMAR.filter(g => (g.b || 'sekai') === bookId);
+      ? uniqueGrammar()
+      : uniqueGrammar().filter(g => (g.b || 'sekai') === bookId);
     const total = items.length;
     let mastered = 0;
     let weak = 0;

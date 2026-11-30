@@ -27,6 +27,13 @@ VAULT2ID = (
 _NEW = {}
 _META = {}
 
+# 本の「復習テスト」などで同じ問題が 2 回出るもの: 再掲側のアプリ ID → 残す方のアプリ ID。
+# 既存 ID（3001〜3348）は学習記録のキーなので消さず、再掲側に dup を付けて通常の出題と件数から外す
+# （新規 3349〜 では重複そのものを登録しない）。dup の正しさは apply_grammar_patches.py が検査する
+REPEAT_OF = {
+    3039: 3028, 3050: 3044, 3067: 3054, 3068: 3060, 3069: 3062, 3097: 3091, 3172: 3170,
+}
+
 
 def circ(s):
     """解説文中の丸数字①〜⑥を Ⓐ〜Ⓕ に置き換える。"""
@@ -94,6 +101,8 @@ def _build(vault_id, ch, seq, point, heading, body_dict):
             **body_dict,
             "rule": rule,
         }
+    if item["id"] in REPEAT_OF:
+        item["dup"] = REPEAT_OF[item["id"]]
     _META[item["id"]] = (vault_id, ch, seq)
     return item
 

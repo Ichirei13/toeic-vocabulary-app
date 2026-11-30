@@ -84,3 +84,25 @@ def test_toplevel_ch01_complete_and_clean():
     assert "退院しているだろう" in q3019["exp"]
     q3026 = next(q for q in ch1 if q["id"] == 3026)
     assert "過去問を復習する" in q3026["exp"]
+
+
+def test_repeats_marked_and_valid():
+    """本の復習テストの再掲（同じ問題の 2 つ目）には dup が付いていて、印の先と同じ問題である。"""
+    sys.path.insert(0, str(ROOT / "tools" / "grammar_patches" / "authoring"))
+    import toplevel_common as tc
+
+    content = (ROOT / "data" / "grammar.js").read_text(encoding="utf-8")
+    data = json.loads(re.search(r"const RAW_GRAMMAR = (\[.*?\]);\s*\n\s*const KIN_PHASES", content, re.DOTALL).group(1))
+    assert agp.validate_duplicates(data) == []
+    marked = {q["id"]: q["dup"] for q in data if "dup" in q}
+    assert marked == tc.REPEAT_OF
+    # 残す方は再掲より前（小さい ID）で、既存 ID（学習記録のキー）の範囲にある
+    assert all(keep < rep <= 3348 for rep, keep in marked.items())
+
+
+def test_book_count_placeholders_are_empty():
+    """本ごとの件数は起動時に数えて書く。index.html に数字を書くと、データを足すたびにずれる。"""
+    html = (ROOT / "index.html").read_text(encoding="utf-8")
+    block = re.search(r'<div class="segments" id="grammar-book-segments".*?</div>\s*</div>', html, re.DOTALL).group(0)
+    spans = re.findall(r'<span class="gbook-count"[^>]*>(.*?)</span>', block)
+    assert len(spans) == 5 and all(x == "" for x in spans), spans

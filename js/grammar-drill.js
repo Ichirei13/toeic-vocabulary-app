@@ -57,6 +57,18 @@ function bookOf(ex) {
   return ex.b || 'sekai';
 }
 
+// 別の ID と同じ問題（本の復習テストの再掲など。データの dup が残す方の ID）。通常の出題・章の一覧・
+// 本ごとの件数・進み具合には数えない。データと ID は残すので、苦手リスト・ラベル・出題の続きからは
+// 今までどおり引ける（学習記録は書き換えない）。苦手リストに入っているものは、苦手として出題もする
+function isGrammarRepeat(ex) {
+  return Boolean(ex && ex.dup);
+}
+
+// 再掲を除いた文法問題（件数と章の一覧の母集団）。テストが RAW_GRAMMAR を書き換えるので、毎回数える
+function uniqueGrammar() {
+  return RAW_GRAMMAR.filter(g => !isGrammarRepeat(g));
+}
+
 // 本の設定。知らない本は世界一として扱う（本ごとの表示が揃わない問題でも落ちないように）
 function grammarBook(b) {
   return GRAMMAR_BOOKS[b] || GRAMMAR_BOOKS.sekai;
@@ -89,12 +101,12 @@ function grammarChapterKey(ex) {
 
 function getGrammarChaptersList(b) {
   const book = b || state.grammarBook || 'all';
-  const pool = book === 'all' ? RAW_GRAMMAR : RAW_GRAMMAR.filter(g => bookOf(g) === book);
+  const pool = book === 'all' ? uniqueGrammar() : uniqueGrammar().filter(g => bookOf(g) === book);
   if (book === 'all') {
     // 「すべて」のときは、4 冊の章を本の名前つきで並べる（本をまたいで複数選べる）。key は「本:章」
     const all = [{ key: 'all', ch: 'all', title: `全問 (${pool.length}問)` }];
     GRAMMAR_BOOK_IDS.forEach(bk => {
-      const bookPool = RAW_GRAMMAR.filter(g => bookOf(g) === bk);
+      const bookPool = pool.filter(g => bookOf(g) === bk);
       const seenCh = new Set();
       bookPool.forEach(g => {
         if (seenCh.has(g.ch)) return;
@@ -153,17 +165,18 @@ function renderGrammarChapterFilters() {
   });
 }
 
-// フィルタードロワーの本別ボタンの問題数を RAW_GRAMMAR から動的に反映する
+// フィルタードロワーの本別ボタンの問題数をデータから数えて書く（index.html には数字を書かない。再掲は数えない）
 function updateGrammarBookSegmentCounts() {
   const gbs = document.getElementById('grammar-book-segments');
   if (!gbs) return;
+  const items = uniqueGrammar();
   gbs.querySelectorAll('.segment').forEach(btn => {
     const span = btn.querySelector('.gbook-count, span');
     if (!span) return;
     const bookId = btn.dataset.gbook;
     const count = bookId === 'all'
-      ? RAW_GRAMMAR.length
-      : RAW_GRAMMAR.filter(g => bookOf(g) === bookId).length;
+      ? items.length
+      : items.filter(g => bookOf(g) === bookId).length;
     span.textContent = `(${count})`;
   });
 }
@@ -216,6 +229,8 @@ function filteredGrammar() {
     if (labelKeys && !labelKeys.has(`g:${ex.id}`)) return false;
     if (!grammarMatchesBaseFilters(ex)) return false;
     const entry = state.grammarWeakData[ex.id];
+    // 再掲は、苦手リストに入っているか、絞り込み中のラベルが付いているときだけ出す
+    if (isGrammarRepeat(ex) && !entry && !labelKeys) return false;
     if (state.grammarWeakFilter === 'weak_only' && !entry) return false;
     if (state.grammarWeakFilter === 'weak_unlearned' && !entry && state.grammarSeen.has(ex.id)) return false;
     if (state.grammarWeakFilter === 'due' && !(entry && isDue(entry))) return false;

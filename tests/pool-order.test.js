@@ -8,8 +8,11 @@ const assert = require('assert');
 const { chromium } = require('playwright');
 
 const ROOT = path.resolve(__dirname, '..');
-// 文法の総問題数。データが増えても追従するよう data/grammar.js から数える
-const GRAMMAR_TOTAL = new Function(fs.readFileSync(path.join(ROOT, 'data', 'grammar.js'), 'utf8') + '; return RAW_GRAMMAR.length;')();
+// 文法の総問題数。データが増えても追従するよう data/grammar.js から数える。再掲（dup 付き）は出題しないので数えない
+const RAW = new Function(fs.readFileSync(path.join(ROOT, 'data', 'grammar.js'), 'utf8') + '; return RAW_GRAMMAR;')();
+const GRAMMAR_TOTAL = RAW.filter(g => !g.dup).length;
+const REPEATS = RAW.filter(g => g.dup);
+// 出題の続きの署名（js/settings.js）は、再掲も含めた RAW_GRAMMAR.length のまま（前の版で保存した続きを捨てないため）
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json', '.webmanifest': 'application/json', '.png': 'image/png' };
 
 function startServer() {
@@ -200,7 +203,7 @@ test('vocab_book_order_and_independent_from_grammar', () => withPage({}, async p
 test('shuffle_session_saved_by_previous_version_is_restored', () => withPage({
   // 前の版で保存した続き（並び順の項目なし）
   toeic_settings: JSON.stringify({ app: 'grammar', grammarBook: 'all', grammarChapter: [], grammarWeakFilter: 'all', grammarRule: null }),
-  toeic_session: JSON.stringify({ grammar: { sig: JSON.stringify([GRAMMAR_TOTAL, 'all', [], null, 'all']), pool: [3, 1, 2], index: 1, score: 1, answered: 1 } }),
+  toeic_session: JSON.stringify({ grammar: { sig: JSON.stringify([RAW.length, 'all', [], null, 'all']), pool: [3, 1, 2], index: 1, score: 1, answered: 1 } }),
 }, async page => {
   await dismissNudge(page);
   assert.deepStrictEqual(await grammarIds(page), [3, 1, 2]);
@@ -210,7 +213,7 @@ test('shuffle_session_saved_by_previous_version_is_restored', () => withPage({
 test('switching_order_drops_saved_session', () => withPage({
   toeic_settings: JSON.stringify({ app: 'grammar', grammarBook: 'all', grammarChapter: [], grammarWeakFilter: 'all', grammarRule: null, grammarOrder: 'book' }),
   // シャッフルで保存した続きは、教材順のときは使わない
-  toeic_session: JSON.stringify({ grammar: { sig: JSON.stringify([GRAMMAR_TOTAL, 'all', [], null, 'all']), pool: [3, 1, 2], index: 1, score: 1, answered: 1 } }),
+  toeic_session: JSON.stringify({ grammar: { sig: JSON.stringify([RAW.length, 'all', [], null, 'all']), pool: [3, 1, 2], index: 1, score: 1, answered: 1 } }),
 }, async page => {
   await dismissNudge(page);
   const ids = await grammarIds(page);
@@ -262,12 +265,13 @@ test('grammar_book_segment_counts_reflect_raw_grammar', () => withPage({}, async
     const afterPush = read();
     RAW_GRAMMAR.pop();
     initGrammarFilters();
+    const unique = RAW_GRAMMAR.filter(g => !g.dup);
     return {
       initial,
       afterPush,
-      total: RAW_GRAMMAR.length,
-      polaris2: RAW_GRAMMAR.filter(g => bookOf(g) === 'polaris2').length,
-      toplevel: RAW_GRAMMAR.filter(g => bookOf(g) === 'toplevel').length,
+      total: unique.length,
+      polaris2: unique.filter(g => bookOf(g) === 'polaris2').length,
+      toplevel: unique.filter(g => bookOf(g) === 'toplevel').length,
     };
   });
   assert.ok(check.initial.all.includes(`(${check.total})`), check.initial.all);
@@ -275,6 +279,45 @@ test('grammar_book_segment_counts_reflect_raw_grammar', () => withPage({}, async
   assert.ok(check.initial.toplevel.includes(`(${check.toplevel})`), check.initial.toplevel);
   assert.ok(check.afterPush.all.includes(`(${check.total + 1})`), check.afterPush.all);
   assert.ok(check.afterPush.toplevel.includes(`(${check.toplevel + 1})`), check.afterPush.toplevel);
+}));
+
+// 本の復習テストの再掲（dup 付き）は、通常の出題・章の一覧・件数に出さない。苦手リストに入っていれば出す
+test('grammar_repeats_are_hidden_unless_weak', () => withPage({}, async page => {
+  assert.ok(REPEATS.length >= 7, `再掲が見つからない: ${REPEATS.length}`);
+  await openGrammar(page);
+  const repeatIds = REPEATS.map(g => g.id);
+  const check = await page.evaluate(ids => {
+    const inPool = () => ids.filter(id => state.grammarPool.some(g => g.id === id));
+    const shown = inPool();
+    // 苦手リストに入っている再掲は、苦手として出題する（記録を残したまま解けるように）
+    state.grammarWeakData[ids[0]] = { streak: 0, added: 1, due: 1 };
+    applyGrammarFilters();
+    const weakShown = inPool();
+    state.grammarWeakFilter = 'weak_only';
+    applyGrammarFilters();
+    const weakOnly = state.grammarPool.map(g => g.id);
+    delete state.grammarWeakData[ids[0]];
+    state.grammarWeakFilter = 'all';
+    applyGrammarFilters();
+    const rep = GRAMMAR_BY_ID.get(ids[0]);
+    const chapters = getGrammarChaptersList('toplevel');
+    const chapter = chapters.find(c => c.ch === rep.ch);
+    return {
+      shown,
+      weakShown,
+      weakOnly,
+      lookup: Boolean(rep),
+      chapterTitle: chapter && chapter.title,
+      chapterCount: RAW_GRAMMAR.filter(g => g.b === 'toplevel' && g.ch === rep.ch && !g.dup).length,
+      homeAll: HOME_BOOKS.grammar.find(b => b.id === 'all').sub.includes(` ${RAW_GRAMMAR.filter(g => !g.dup).length}問 横断演習`),
+    };
+  }, repeatIds);
+  assert.deepStrictEqual(check.shown, []);
+  assert.deepStrictEqual(check.weakShown, [repeatIds[0]]);
+  assert.ok(check.weakOnly.includes(repeatIds[0]), JSON.stringify(check.weakOnly.slice(0, 5)));
+  assert.ok(check.lookup, '再掲も ID で引ける（苦手リスト・ラベルの表示用）');
+  assert.ok(check.chapterTitle && check.chapterTitle.includes(`(${check.chapterCount}問)`), check.chapterTitle);
+  assert.ok(check.homeAll, 'ホームの「すべて」の問題数も再掲を数えない');
 }));
 
 // ==================== 実行 ====================

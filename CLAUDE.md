@@ -14,6 +14,8 @@ TOEIC・英文法・単語の PWA ドリル（TOEIC Drill）。ビルド処理�
   （開いたときに `home.js` の `RADAR_SCRIPTS` を差し込む。概念の並び順は `src/graph-report.js` の `DEFAULT_CONCEPT_ORDER` で、`GRAMMAR_CONCEPT_ORDER` と同じことを `tests/unit/graph-report.test.js` が確かめる）。
   下から出る詳細シートは `js/graph-sheet.js`（`GraphSheet`）をグラフと共用する。入口はホーム（文法）のカード・復習・グラフの見出し。2026-11-23 まではグラフの 3 つ目のモードだった。
 - `data/`: `words.js` / `grammar.js`（983問。教材ごとに ID 範囲が分かれる: 1〜、1001〜、2001〜、3001〜）/ `tips.js` / `grammar_graph.js`。
+- 本の復習テストの再掲など、別の ID と同じ問題には `dup`（残す方の ID）を付け、通常の出題・章の一覧・件数・進み具合から外す（`js/grammar-drill.js` の `uniqueGrammar`。苦手リストに入っていれば出題する）。
+  ID は学習記録のキーなので消さない。印の正しさは `tools/apply_grammar_patches.py` の `validate_duplicates` が検査する。出題の続きの署名（`js/settings.js`）は再掲も含めた `RAW_GRAMMAR.length` のまま。
 - `data/grammar_graph.js` は**生成物**。手で直さない。`tools/build_grammar_graph.mjs` が Obsidian Vault（`/Users/reiji/projects/English_study`）から作る（`VAULT_DIR` か引数で Vault を指定）。
 - 試用版「Study Desk」（`next/`）は、機能を現行版へ移植し終えたので 2026-11-23 に削除した（git の履歴には残る）。
   端末に残る試用版の保存キー `toeic_next_v1` は現行版が読まないので、消す処理も入れていない。試用版のキャッシュ（`toeic-next-*`）は `sw.js` の掃除で消える。

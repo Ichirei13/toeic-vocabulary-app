@@ -537,7 +537,8 @@
    "would have gone"
   ],
   "a": 3,
-  "exp": "▶ ポイント【1】Otherwise（そうでなければ）＋ last night（過去の妄想）\n前文の I was very tired（直説法過去）を受け、Otherwise（もし疲れていなかったら＝さもなければ）が if 節を代用しています。last night についての過去の妄想（仮定法過去完了）なので、<助動詞の過去形＋ have p.p.> の (D) would have gone が正解です。(C) would go は現在の妄想、(B) went は直説法、(A) had gone は助動詞を欠きます。\n\n和訳: 私はとても疲れていた。そうでなければ，昨夜のパーティーに君と一緒に行ったのに。"
+  "exp": "▶ ポイント【1】Otherwise（そうでなければ）＋ last night（過去の妄想）\n前文の I was very tired（直説法過去）を受け、Otherwise（もし疲れていなかったら＝さもなければ）が if 節を代用しています。last night についての過去の妄想（仮定法過去完了）なので、<助動詞の過去形＋ have p.p.> の (D) would have gone が正解です。(C) would go は現在の妄想、(B) went は直説法、(A) had gone は助動詞を欠きます。\n\n和訳: 私はとても疲れていた。そうでなければ，昨夜のパーティーに君と一緒に行ったのに。",
+  "dup": 3054
  },
  {
   "id": 3068,
@@ -557,7 +558,8 @@
    "will stay"
   ],
   "a": 1,
-  "exp": "▶ ポイント【2】過去に対する「できたなら」は I wish S could have p.p.\n前文が The beach was beautiful!（過去形）であることから、過去の滞在について「もっと長く滞在できたらよかったのに」という後悔・過去の妄想と見抜きます。<could have + 過去分詞> の (B) could have stayed が正解です。(A) have stayed は直説法完了形、(C) can stay や (D) will stay は直説法で不可です。\n\n和訳: ビーチは綺麗だった。もっと長く滞在できたらなあ。"
+  "exp": "▶ ポイント【2】過去に対する「できたなら」は I wish S could have p.p.\n前文が The beach was beautiful!（過去形）であることから、過去の滞在について「もっと長く滞在できたらよかったのに」という後悔・過去の妄想と見抜きます。<could have + 過去分詞> の (B) could have stayed が正解です。(A) have stayed は直説法完了形、(C) can stay や (D) will stay は直説法で不可です。\n\n和訳: ビーチは綺麗だった。もっと長く滞在できたらなあ。",
+  "dup": 3060
  },
  {
   "id": 3069,
@@ -577,6 +579,7 @@
    "without"
   ],
   "a": 2,
-  "exp": "▶ ポイント【2】Were it not for 〜（If it were not for 〜 の倒置）\n主節に would relieve（仮定法過去）があり、直後に for music が続くことから、「もし音楽がなければ」を表す <If it were not for 〜> の if 省略倒置と判断します。よって (C) were it not が正解です。(D) without は for と前置詞が重複、(A)(B) は文法的に for と繋がりません。\n\n和訳: 音楽がなければ，ストレスを解消する方法がわからない。"
+  "exp": "▶ ポイント【2】Were it not for 〜（If it were not for 〜 の倒置）\n主節に would relieve（仮定法過去）があり、直後に for music が続くことから、「もし音楽がなければ」を表す <If it were not for 〜> の if 省略倒置と判断します。よって (C) were it not が正解です。(D) without は for と前置詞が重複、(A)(B) は文法的に for と繋がりません。\n\n和訳: 音楽がなければ，ストレスを解消する方法がわからない。",
+  "dup": 3062
  }
 ]

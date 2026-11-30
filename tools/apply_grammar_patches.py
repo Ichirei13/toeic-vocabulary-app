@@ -5,6 +5,8 @@
   - 同じ id が grammar.js にあれば、パッチのフィールドで上書きする（書いていないフィールドは元のまま。
     type が order / input のときは元の c / a / fix を消す）。無ければ追加する（全フィールドが要る）
   - 当てた後の全問題を validate_question() で検査し、1 件でも不正なら書き込まず終了する
+  - 別の ID と同じ問題（本の復習テストの再掲など）には dup（残す方の ID）を付ける。validate_duplicates() が
+    印の先が同じ本・同じ章・同じ問題かを確かめる（アプリは dup 付きを通常の出題と件数から外す）
   - KIN_PHASES など RAW_GRAMMAR 以外の部分は一切変えない
 
 使い方:
@@ -113,6 +115,38 @@ def validate_question(q):
     return errs
 
 
+# dup（同じ問題の印）で一致を確かめる項目。解説（exp）や seq は違ってよい
+DUP_SAME_KEYS = ("b", "ch", "type", "q", "c", "a", "fix", "tokens", "ans", "ansAlt")
+
+
+def validate_duplicates(questions):
+    """dup の印が正しいか（印の先があり、印の先自身は dup でなく、同じ本・章・問題か）を検査する。"""
+    by_id = {q["id"]: q for q in questions}
+    errs = []
+    for q in questions:
+        if "dup" not in q:
+            continue
+        tag = f"ID {q['id']}"
+        target_id = q["dup"]
+        if not isinstance(target_id, int) or isinstance(target_id, bool) or target_id == q["id"]:
+            errs.append(f"{tag}: dup が不正: {target_id!r}")
+            continue
+        target = by_id.get(target_id)
+        if target is None:
+            errs.append(f"{tag}: dup の先 ID {target_id} が無い")
+            continue
+        if "dup" in target:
+            errs.append(f"{tag}: dup の先 ID {target_id} も dup 付き（残す方を直接指す）")
+            continue
+        for key in DUP_SAME_KEYS:
+            mine = q.get(key, "choice") if key == "type" else q.get(key)
+            theirs = target.get(key, "choice") if key == "type" else target.get(key)
+            if mine != theirs:
+                errs.append(f"{tag}: dup の先 ID {target_id} と {key} が違う")
+                break
+    return errs
+
+
 def load_grammar_js(path=GRAMMAR_JS):
     text = path.read_text(encoding="utf-8")
     m = RAW_PATTERN.search(text)
@@ -159,6 +193,7 @@ def main(argv):
     merged = apply_patches(raw, patches)
     patched_ids = {p["id"] for p in patches}
     errors = [e for q in merged if q["id"] in patched_ids or "--strict" in argv for e in validate_question(q)]
+    errors += validate_duplicates(merged)
     leftover = [e for q in merged if q["id"] not in patched_ids for e in validate_question(q)]
     if errors:
         print(f"不正な問題が {len(errors)} 件あります（書き込みません）:")

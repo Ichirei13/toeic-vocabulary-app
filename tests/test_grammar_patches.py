@@ -80,6 +80,35 @@ def test_seq_must_be_positive_integer_when_present():
     assert any("seq" in e for e in agp.validate_question(base(b="toplevel", seq=True, c=["a", "b"], a=0)))
 
 
+def test_duplicates_ok_when_same_question():
+    a = base(id=9001, c=["go", "goes"], a=1)
+    b = base(id=9002, c=["go", "goes"], a=1, exp="別の解説", seq=9, dup=9001)
+    assert agp.validate_duplicates([a, b]) == []
+
+
+@pytest.mark.parametrize("dup, change, msg", [
+    (9999, {}, "無い"),
+    (9002, {}, "dup が不正"),
+    (9001, {"a": 0}, "a が違う"),
+    (9001, {"ch": 2}, "ch が違う"),
+    (9001, {"q": "She ------- to work."}, "q が違う"),
+    ("9001", {}, "dup が不正"),
+])
+def test_duplicates_rejects_wrong_target(dup, change, msg):
+    a = base(id=9001, c=["go", "goes"], a=1)
+    b = base(**{"id": 9002, "c": ["go", "goes"], "a": 1, "dup": dup, **change})
+    errs = agp.validate_duplicates([a, b])
+    assert errs and msg in errs[0], errs
+
+
+def test_duplicates_rejects_chain():
+    a = base(id=9001, c=["go", "goes"], a=1)
+    b = base(id=9002, c=["go", "goes"], a=1, dup=9001)
+    c = base(id=9003, c=["go", "goes"], a=1, dup=9002)
+    errs = agp.validate_duplicates([a, b, c])
+    assert len(errs) == 1 and "ID 9003" in errs[0] and "dup 付き" in errs[0]
+
+
 def test_apply_patches_replaces_adds_and_sorts():
     raw = [base(id=2, c=["a", "b"], a=0), base(id=1, c=["a", "b"], a=0)]
     patches = [base(id=2, c=["x", "y"], a=1), base(id=3, c=["p", "q"], a=0)]

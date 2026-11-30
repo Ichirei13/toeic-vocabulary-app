@@ -124,7 +124,8 @@ async function setStorageAndReload(page, items) {
   await page.reload();
 }
 
-const allGrammarIds = page => page.evaluate(() => RAW_GRAMMAR.map(g => g.id));
+// 出題の対象になる文法問題の ID（本の復習テストの再掲 = dup 付きは、苦手リストに無ければ出題しない）
+const allGrammarIds = page => page.evaluate(() => RAW_GRAMMAR.filter(g => !g.dup).map(g => g.id));
 
 test('filter_weak_unlearned_pool', () => withPage({}, async page => {
   const all = await allGrammarIds(page);
@@ -703,7 +704,8 @@ test('grammar_chapters_list_all_four_books_when_all_is_selected', () => withPage
     chapters: state.grammarChapter,
     books: [...new Set(state.grammarPool.map(g => g.b || 'sekai'))].sort(),
     n: state.grammarPool.length,
-    expected: RAW_GRAMMAR.filter(g => ((g.b === 'polaris2') && g.ch === 2) || ((g.b === 'toplevel') && g.ch === 3)).length,
+    // 本の復習テストの再掲（dup 付き）は出題しない
+    expected: RAW_GRAMMAR.filter(g => !g.dup && (((g.b === 'polaris2') && g.ch === 2) || ((g.b === 'toplevel') && g.ch === 3))).length,
   }));
   assert.deepStrictEqual(r.chapters, ['polaris2:2', 'toplevel:3']); // 一覧の並び順にそろう
   assert.deepStrictEqual(r.books, ['polaris2', 'toplevel']);
