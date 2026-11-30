@@ -106,3 +106,17 @@ def test_book_count_placeholders_are_empty():
     block = re.search(r'<div class="segments" id="grammar-book-segments".*?</div>\s*</div>', html, re.DOTALL).group(0)
     spans = re.findall(r'<span class="gbook-count"[^>]*>(.*?)</span>', block)
     assert len(spans) == 5 and all(x == "" for x in spans), spans
+
+
+def test_toplevel_all_lectures_repaired():
+    """トップレベル全 24 講が紙面から修復済み: どの講も seq が 1 から欠けずに並び、件数が修復後の値と一致する。"""
+    content = (ROOT / "data" / "grammar.js").read_text(encoding="utf-8")
+    data = json.loads(re.search(r"const RAW_GRAMMAR = (\[.*?\]);\s*\n\s*const KIN_PHASES", content, re.DOTALL).group(1))
+    toplevel = [q for q in data if q["b"] == "toplevel"]
+    for ch in range(1, 25):
+        seqs = sorted(q.get("seq", 0) for q in toplevel if q["ch"] == ch)
+        assert seqs == list(range(1, len(seqs) + 1)), f"第{ch}講の seq が欠けている: {seqs[:5]}..."
+    # 2026-11-30 に第 13〜24 講を修復して確定した件数（再掲 dup は出題しないが、学習記録のキーとして残す）
+    assert len(toplevel) == 530
+    assert sum(1 for q in toplevel if "dup" in q) == 13
+    assert max(q["id"] for q in toplevel) == 3530

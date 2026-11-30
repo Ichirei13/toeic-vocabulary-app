@@ -13,7 +13,7 @@ TOEIC・英文法・単語の PWA ドリル（TOEIC Drill）。ビルド処理�
 - レーダー: ページ `radar`（`#radar-page`）の中身は `js/radar-view.js`（`RadarView`）。グラフ本体（`js/graph-view.js`）・`graph-filter` / `graph-geometry` / `graph-near`・d3・`src/graph-force.js` は読まない
   （開いたときに `home.js` の `RADAR_SCRIPTS` を差し込む。概念の並び順は `src/graph-report.js` の `DEFAULT_CONCEPT_ORDER` で、`GRAMMAR_CONCEPT_ORDER` と同じことを `tests/unit/graph-report.test.js` が確かめる）。
   下から出る詳細シートは `js/graph-sheet.js`（`GraphSheet`）をグラフと共用する。入口はホーム（文法）のカード・復習・グラフの見出し。2026-11-23 まではグラフの 3 つ目のモードだった。
-- `data/`: `words.js` / `grammar.js`（983問。教材ごとに ID 範囲が分かれる: 1〜、1001〜、2001〜、3001〜）/ `tips.js` / `grammar_graph.js`。
+- `data/`: `words.js` / `grammar.js`（1242 件・出題 1229 問。教材ごとに ID 範囲が分かれる: 1〜、1001〜、2001〜、3001〜）/ `tips.js` / `grammar_graph.js`。
 - 本の復習テストの再掲など、別の ID と同じ問題には `dup`（残す方の ID）を付け、通常の出題・章の一覧・件数・進み具合から外す（`js/grammar-drill.js` の `uniqueGrammar`。苦手リストに入っていれば出題する）。
   ID は学習記録のキーなので消さない。印の正しさは `tools/apply_grammar_patches.py` の `validate_duplicates` が検査する。出題の続きの署名（`js/settings.js`）は再掲も含めた `RAW_GRAMMAR.length` のまま。
 - `data/grammar_graph.js` は**生成物**。手で直さない。`tools/build_grammar_graph.mjs` が Obsidian Vault（`/Users/reiji/projects/English_study`）から作る（`VAULT_DIR` か引数で Vault を指定）。
