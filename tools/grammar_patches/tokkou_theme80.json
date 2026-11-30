@@ -1,0 +1,135 @@
+[
+ {
+  "id": 6581,
+  "b": "tokkou",
+  "ch": 80,
+  "ch_title": "「許す」の識別／「願う」の識別",
+  "th_title": "「許す」の識別／「願う」の識別",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部と最も近い内容を表すものを選びなさい。\nYour father won't permit you to travel alone.",
+  "c": [
+   "encourage",
+   "ask",
+   "persuade",
+   "allow"
+  ],
+  "a": 3,
+  "exp": "permit 人 to ～＝allow 人 to～「人が～するのを許可する」ですね。\n【補足】下線部は permit\n\n和訳: 君のお父さんは、君がひとりで旅行するのを絶対に許さないよ",
+  "rule": {
+   "number": 1,
+   "title": "「許す」の識別／「願う」の識別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6582,
+  "b": "tokkou",
+  "ch": 80,
+  "ch_title": "「許す」の識別／「願う」の識別",
+  "th_title": "「許す」の識別／「願う」の識別",
+  "seq": 2,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように，[ ]内を並べ替えなさい。\n私は彼のしたことが許せなかった",
+  "tokens": [
+   "he",
+   "for",
+   "had",
+   "him",
+   "done",
+   "what",
+   "forgive",
+   "couldn't"
+  ],
+  "ans": [
+   "couldn't",
+   "forgive",
+   "him",
+   "for",
+   "what",
+   "he",
+   "had",
+   "done"
+  ],
+  "exp": "forgiveに注目です。forgive 人 for ～ の形にすればOKです。\n\n正解: couldn't forgive him for what he had done",
+  "rule": {
+   "number": 2,
+   "title": "「許す」の識別／「願う」の識別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6583,
+  "b": "tokkou",
+  "ch": 80,
+  "ch_title": "「許す」の識別／「願う」の識別",
+  "th_title": "「許す」の識別／「願う」の識別",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI ( ) you will pass the entrance examination.",
+  "c": [
+   "like",
+   "wish",
+   "want",
+   "hope"
+  ],
+  "a": 3,
+  "exp": "空所直後にyou will pass ～ というSVがきています。後ろにthat節をとるのは，Ⓑ wish（仮定法），Ⓓ hope（直説法）で，今回はwillがあるのでhope that S will ～ のパターン，つまりⒹ hopeが正解です。Ⓒ wantはthat節をとれませんね。\n\n和訳: 君が入試に合格することを願っています",
+  "rule": {
+   "number": 3,
+   "title": "「許す」の識別／「願う」の識別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6584,
+  "b": "tokkou",
+  "ch": 80,
+  "ch_title": "「許す」の識別／「願う」の識別",
+  "th_title": "「許す」の識別／「願う」の識別",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nWe ( ) world peace.",
+  "c": [
+   "hope",
+   "hope to",
+   "hope for",
+   "am hoping"
+  ],
+  "a": 2,
+  "exp": "空所直後に名詞（world peace）がきています。hope for 名詞 の形です。\n\n和訳: 我々は世界平和を願っている",
+  "rule": {
+   "number": 4,
+   "title": "「許す」の識別／「願う」の識別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6585,
+  "b": "tokkou",
+  "ch": 80,
+  "ch_title": "「許す」の識別／「願う」の識別",
+  "th_title": "「許す」の識別／「願う」の識別",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI ( ) I had bought the bag.",
+  "c": [
+   "wish",
+   "want",
+   "hope",
+   "am afraid"
+  ],
+  "a": 0,
+  "exp": "空所直後がI had boughtです。仮定法I wish S had p.p. です（→テーマ07）。\n\n和訳: あのバッグを買っていたらなぁ",
+  "rule": {
+   "number": 5,
+   "title": "「許す」の識別／「願う」の識別",
+   "category": "いろいろな語法"
+  }
+ }
+]

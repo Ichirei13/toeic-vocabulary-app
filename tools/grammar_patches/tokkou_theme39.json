@@ -1,0 +1,198 @@
+[
+ {
+  "id": 5761,
+  "b": "tokkou",
+  "ch": 39,
+  "ch_title": "名詞",
+  "th_title": "名詞",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "（ ）に適するものを選びなさい。\nYou've got ( ) on your tie. Did you have fried eggs for breakfast?",
+  "c": [
+   "a few eggs",
+   "an egg",
+   "some egg",
+   "some eggs"
+  ],
+  "a": 2,
+  "exp": "“egg”と裸の状態で使うと、卵の「量」になります（ここでは「卵の黄身」）。Ⓐa few eggs「複数の卵」、Ⓑ an egg「1個の卵」、Ⓓ some eggs「複数の卵」はそれぞれ、卵が丸々ネクタイにくっついていることになっちゃいます。\n\n和訳: ネクタイに卵がついてるよ。朝ごはん、目玉焼きだったの？",
+  "rule": {
+   "number": 1,
+   "title": "名詞",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5762,
+  "b": "tokkou",
+  "ch": 39,
+  "ch_title": "名詞",
+  "th_title": "名詞",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び、適する形にしなさい。\nYou should Ⓐ<u>go to the bed</u> early and Ⓑ<u>get up</u> early tomorrow morning Ⓒ<u>so as to</u> be Ⓓ<u>on time for</u> the first train.",
+  "c": [
+   "go to the bed",
+   "get up",
+   "so as to",
+   "on time for"
+  ],
+  "a": 0,
+  "exp": "go to bed「寝る」と教わったはずですが、bedは本来「数える」名詞です。でもaもtheもない“bed”は「bedの目的」つまり「睡眠」という意味なんです。\n【補足】go to the bedのままでは「ベッドのほうに行く」になっちゃいます。ちなみに、Ⓒso as to ～は「～するために」です（→テーマ21）。\n\n和訳: 時間どおりに始発列車に乗るために、早く寝て、明日の朝早く起きなさい",
+  "fix": "go to bed",
+  "rule": {
+   "number": 2,
+   "title": "名詞",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5763,
+  "b": "tokkou",
+  "ch": 39,
+  "ch_title": "名詞",
+  "th_title": "名詞",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "（ ）に適するものを選びなさい。\nMr. Tanaka changed ( ) at Kanayama for Toyohashi.",
+  "c": [
+   "train",
+   "a train",
+   "its train",
+   "trains"
+  ],
+  "a": 3,
+  "exp": "change trains「電車を乗り換える」です。今乗ってきた電車とこれから乗る電車で、複数あるからtrainsになるわけです。\n\n和訳: 田中さんは豊橋行きの電車に金山駅で乗り換えた",
+  "rule": {
+   "number": 3,
+   "title": "名詞",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5764,
+  "b": "tokkou",
+  "ch": 39,
+  "ch_title": "名詞",
+  "th_title": "名詞",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び、適する形にしなさい。\nMy new computer's hard drive Ⓐ<u>is capable of</u> storing Ⓑ<u>millions of</u> Ⓒ<u>pieces of</u> Ⓓ<u>informations</u>.",
+  "c": [
+   "is capable of",
+   "millions of",
+   "pieces of",
+   "informations"
+  ],
+  "a": 3,
+  "exp": "information「情報」は目に見えないので数えないんです。\n\n和訳: 私の新しいコンピューターのハードドライブは何百万もの情報を保存することができる",
+  "fix": "information",
+  "rule": {
+   "number": 4,
+   "title": "名詞",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5765,
+  "b": "tokkou",
+  "ch": 39,
+  "ch_title": "名詞",
+  "th_title": "名詞",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部の語の文脈上の意味を考え、それに最も近い英英辞典の定義を選びなさい。\nThe museum has many works by Vincent van Gogh as well as other modern painters.",
+  "c": [
+   "a thing or things that are produced as a result of work",
+   "the job that a person does especially in order to earn money",
+   "the duties that you have and the activities that you do as part of your job",
+   "tasks that need to be done"
+  ],
+  "a": 0,
+  "exp": "下線部worksに注目です。「仕事」なら不可算名詞のはずですよね。\n下線部worksには「複数のs」があるので、「作品」という意味です（Gogh「ゴッホ」があるので誰でも「作品」とわかっちゃうのが悲しいですが）。正解はⒶ a thing or things that are produced as a result of workです。こういった単語定義の問題は、選択肢の最初の単語が重要です。Ⓐ a thing, Ⓑ the job, Ⓒ the duties, Ⓓ tasksだけ見ても解けちゃいます。\n\n和訳: その美術館には、フィンセント・ファン・ゴッホをはじめとする現代画家の作品が数多く所蔵されている。",
+  "rule": {
+   "number": 5,
+   "title": "名詞",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5766,
+  "b": "tokkou",
+  "ch": 39,
+  "ch_title": "名詞",
+  "th_title": "名詞",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "（ ）に適するものを選びなさい。\nThere ( ) furniture in my room.",
+  "c": [
+   "aren't a large number of",
+   "aren't a lot of",
+   "isn't many",
+   "isn't much"
+  ],
+  "a": 3,
+  "exp": "空所直後furnitureに注目です。furnitureは「家具ひとまとめ／家具一式」という意味で、もともと「ひとまとめ」なので数えません。\n\n和訳: 私の部屋には家具があまりない",
+  "rule": {
+   "number": 6,
+   "title": "名詞",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5767,
+  "b": "tokkou",
+  "ch": 39,
+  "ch_title": "名詞",
+  "th_title": "名詞",
+  "seq": 7,
+  "v": [],
+  "type": "choice",
+  "q": "（ ）に適するものを選びなさい。\nGerry bought ( ) at that store.",
+  "c": [
+   "a lot of equipment",
+   "a lot of equipments",
+   "many equipment",
+   "many equipments",
+   "much equipments",
+   "much of equipment"
+  ],
+  "a": 0,
+  "exp": "選択肢のequipmentは「設備一式」という意味で数えません。Ⓕ much of equipmentがやっかいですね。much ofの後ろにはtheが必要です（テーマ43で理由を説明します）。\n\n和訳: ゲリーはそのお店でたくさんの備品を購入した",
+  "rule": {
+   "number": 7,
+   "title": "名詞",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5768,
+  "b": "tokkou",
+  "ch": 39,
+  "ch_title": "名詞",
+  "th_title": "名詞",
+  "seq": 8,
+  "v": [],
+  "type": "choice",
+  "q": "（ ）に適するものを選びなさい。\n( ) knowledge of a foreign language will help you a great deal.",
+  "c": [
+   "Few",
+   "Many",
+   "A little",
+   "A lot"
+  ],
+  "a": 2,
+  "exp": "空所直後knowledgeに注目です。knowledgeはもちろん「目に見えない」ので「不可算名詞」ですが、もしⒶ Few, Ⓑ Manyだったら、knowledgesにならないといけませんよね。\n【補足】Ⓓ A lotは、A lot ofなら正解です。このひっかけ、よく出ます。\n\n和訳: 外国語の知識が少しでもあると、大いに君の役に立つはずだ",
+  "rule": {
+   "number": 8,
+   "title": "名詞",
+   "category": "冠詞・名詞・代名詞"
+  }
+ }
+]

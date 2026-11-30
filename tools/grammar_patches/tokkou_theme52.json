@@ -1,0 +1,146 @@
+[
+ {
+  "id": 6021,
+  "b": "tokkou",
+  "ch": 52,
+  "ch_title": "等位接続詞",
+  "th_title": "等位接続詞",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThey want to visit the church and ( ) the famous painting.",
+  "c": [
+   "saw",
+   "seen",
+   "seeing",
+   "see"
+  ],
+  "a": 3,
+  "exp": "空所直前andに注目です。visit the church and see the～で、andが動詞の原形を結んでいます。\n【補足】メインはand / but / orの3つ。さらに、forにも接続詞の役割があります。\"SV, for ～\"「SVだ。というのは～だから」という意味です。\n\n和訳: 彼らはその教会に行って、有名な絵画を見たいと思っている",
+  "rule": {
+   "number": 1,
+   "title": "等位接続詞",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 6022,
+  "b": "tokkou",
+  "ch": 52,
+  "ch_title": "等位接続詞",
+  "th_title": "orを「さもないと」と訳す理由",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nYou had better leave now, ( ) you will be late for the game.",
+  "c": [
+   "because",
+   "so",
+   "and",
+   "or"
+  ],
+  "a": 3,
+  "exp": "▶ orを「さもないと」と訳す理由\n命令文 and ～ は「…しなさい。そうすれば～」\n命令文 or ～ は「…しなさい。さもないと～」\norは、もともとは\"A or B\"で「AもしくはB」ですよね。\nSpeak more loudly, or nobody can hear you. の or は、もともと「もっと声を出す もしくは 誰も聞こえない」のどちらかを選ぶ形です。ここから「もっと大きな声で話しなさい。さもないと誰も聞こえないよ」と訳すようになっただけなんです。\n前半のYou had better leave now「今、出かけなさい」が命令文と同じ意味になっています。Ⓒ and「そうすれば」, Ⓓ or「さもないと」のうち、文脈にあうのはⒹ orですね。\n\n和訳: 今、出かけなさい。さもないと試合に遅れるよ",
+  "rule": {
+   "number": 2,
+   "title": "orを「さもないと」と訳す理由",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 6023,
+  "b": "tokkou",
+  "ch": 52,
+  "ch_title": "等位接続詞",
+  "th_title": "等位接続詞",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nLiving in a city has both advantages ( ) disadvantages.",
+  "c": [
+   "and",
+   "as",
+   "but",
+   "or"
+  ],
+  "a": 0,
+  "exp": "bothに注目です。both A and B「AとB両方」の形ですね。\n\n和訳: 都会生活には、良いことも悪いことも両方ある",
+  "rule": {
+   "number": 3,
+   "title": "等位接続詞",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 6024,
+  "b": "tokkou",
+  "ch": 52,
+  "ch_title": "等位接続詞",
+  "th_title": "等位接続詞",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nYou can have ( ) chicken or fish, but I would recommend the chicken.",
+  "c": [
+   "both",
+   "either",
+   "neither",
+   "some"
+  ],
+  "a": 1,
+  "exp": "orに注目です。either A or B「AかBどちらか」の形です。\n\n和訳: チキンか魚、どちらかを選べますが、お勧めはチキンです",
+  "rule": {
+   "number": 4,
+   "title": "等位接続詞",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 6025,
+  "b": "tokkou",
+  "ch": 52,
+  "ch_title": "等位接続詞",
+  "th_title": "等位接続詞",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\n( ) Ken nor Julia will join us for the party next week.",
+  "c": [
+   "Either",
+   "Both",
+   "Neither",
+   "Also"
+  ],
+  "a": 2,
+  "exp": "norに注目です。neither A nor B「AもBもどちらも～でない」です。\n\n和訳: ケンもジュリアも来週のパーティーには参加しない",
+  "rule": {
+   "number": 5,
+   "title": "等位接続詞",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 6026,
+  "b": "tokkou",
+  "ch": 52,
+  "ch_title": "等位接続詞",
+  "th_title": "等位接続詞",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nCoal and diamonds are both forms ( ) carbon.",
+  "c": [
+   "and",
+   "or",
+   "of",
+   "by"
+  ],
+  "a": 2,
+  "exp": "あまりに簡単な問題が続いたので、ひっかけを入れました。Ⓐ andを選ぶと、(×) both forms (and) carbon「形態と炭素の両方」となり意味不明ですね。今回bothは「主語の同格」で、なくてもOKな要素と考えます。Coal and diamonds are {both} forms ( ) carbon. ということです。forms of carbon「炭素の形態」だけが意味が通ります。\n【補足】いやらしい問題ですが、授業では「どんなに簡単に見えても全力で取り組め」と言っています。この姿勢でいれば、ケアレスミスは激減するはずです。\n\n和訳: 石炭もダイヤモンドも炭素の一形態である",
+  "rule": {
+   "number": 6,
+   "title": "等位接続詞",
+   "category": "接続詞"
+  }
+ }
+]

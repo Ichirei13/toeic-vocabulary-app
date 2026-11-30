@@ -1,0 +1,188 @@
+[
+ {
+  "id": 6121,
+  "b": "tokkou",
+  "ch": 57,
+  "ch_title": "否定",
+  "th_title": "否定",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nHe left school without exchanging a word with ( ).",
+  "c": [
+   "no one",
+   "someone",
+   "other",
+   "anyone"
+  ],
+  "a": 3,
+  "exp": "without は「notの仲間」なので、後ろに any を必要とします。\n【補足】not ～ any = no の3ポイント: Ⓐ any は「どれも」（not ～ any は直訳「どれも～でない」）、Ⓑ not ～ any の語順が正しい（×any ～ not はダメ）、Ⓒ not 以外の否定語でも、後ろには any がくる。\n\n和訳: 彼は誰とも言葉を交わさずに、学校を出て行った。",
+  "rule": {
+   "number": 1,
+   "title": "否定",
+   "category": "否定・疑問・倒置"
+  }
+ },
+ {
+  "id": 6122,
+  "b": "tokkou",
+  "ch": 57,
+  "ch_title": "否定",
+  "th_title": "否定",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI cannot listen to this song ( ) of my childhood.",
+  "c": [
+   "as to think",
+   "in thinking",
+   "without thinking",
+   "by thinking"
+  ],
+  "a": 2,
+  "exp": "cannot に注目です。cannot ～ without -ing という二重否定にします。直訳は「子どもの頃を思い出すことなく、この歌を聴くことはできない」ですが、意訳するときは「この歌を聴くと必ず子どもの頃を思い出す」と前から訳すとキレイになります。\n【補足】二重否定: never [cannot] ～ without -ing「～すると必ず…する」／ never fail to ～「必ず～する」\n\n和訳: この歌を聴くと必ず子どもの頃を思い出す。",
+  "rule": {
+   "number": 2,
+   "title": "否定",
+   "category": "否定・疑問・倒置"
+  }
+ },
+ {
+  "id": 6123,
+  "b": "tokkou",
+  "ch": 57,
+  "ch_title": "否定",
+  "th_title": "否定",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "日本文に合うように、( )に適するものを選びなさい。\n誰もが夏に浜辺へ行きたがるわけではない\n( ) wants to go to the beach in the summer.",
+  "c": [
+   "Nobody",
+   "Not anyone",
+   "Not all",
+   "Not everyone"
+  ],
+  "a": 3,
+  "exp": "問題文「誰もが～行きたがるわけではない」から「部分否定」だとわかりますね。部分否定は、Ⓒ Not all、Ⓓ Not everyone です。空所直後 wants に注目して、「単数扱い」なので everyone が入ります。「3つの“e-”は単数扱い」でしたね（→テーマ46）。\n【補足】部分否定: not ＋ 全部を表す語（all / every / both / always / necessarily / completely など）＝部分否定。訳し方は「全部が全部～というわけじゃない」。",
+  "rule": {
+   "number": 3,
+   "title": "否定",
+   "category": "否定・疑問・倒置"
+  }
+ },
+ {
+  "id": 6124,
+  "b": "tokkou",
+  "ch": 57,
+  "ch_title": "否定",
+  "th_title": "否定",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI didn't like ( ) of the two pictures.",
+  "c": [
+   "other",
+   "either",
+   "neither",
+   "another"
+  ],
+  "a": 1,
+  "exp": "not ～ either は「全体否定」で、「両方とも好きじゃない」になります。\n【補足】not ～ either ＝ neither と英語で覚えたほうが混乱しない。\n\n和訳: その2つの絵の両方とも好きじゃない。",
+  "rule": {
+   "number": 4,
+   "title": "否定",
+   "category": "否定・疑問・倒置"
+  }
+ },
+ {
+  "id": 6125,
+  "b": "tokkou",
+  "ch": 57,
+  "ch_title": "否定",
+  "th_title": "否定",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nHe is the ( ) person to tell a lie.",
+  "c": [
+   "last",
+   "late",
+   "latter",
+   "least"
+  ],
+  "a": 0,
+  "exp": "the last 名詞 to ～ は「最も～しそうにない名詞だ」です。「last に否定の意味がある」なんて習いますが、そんな意味はありません！ last はあくまで「ラスト」です。the last person to tell a lie は「（知り合いの中の）ウソつきランキングで last」→「一番ウソをつかなそう」になるだけ。\n【補足】英文法の核心: （×）last に否定の意味がある／（◎）last は「ランキングで最後」→「最も～しそうにない」\n\n和訳: 彼は決してウソをつきそうにない人だ。",
+  "rule": {
+   "number": 5,
+   "title": "否定",
+   "category": "否定・疑問・倒置"
+  }
+ },
+ {
+  "id": 6126,
+  "b": "tokkou",
+  "ch": 57,
+  "ch_title": "否定",
+  "th_title": "否定",
+  "seq": 6,
+  "v": [],
+  "type": "input",
+  "q": "各文がほぼ同じ意味になるように、( )に適する語を入れなさい。\nHe is ( ) from diligent.",
+  "ans": "far",
+  "exp": "anything but ～ / far from ～ で「決して～ではない」という熟語です。anything but ～ は「～以外（but）、何でもあり（anything）」です。anything but diligent なら「diligent 以外何と言ってもいい（カッコイイでも優しいでも）。でも diligent だけはやめて」→「絶対に勤勉じゃない」です。but は前置詞で「～以外」です。\nまた、far from diligent は「diligent からほど遠い」→「まったく勤勉ではない」になります。\n【補足】(a) He is anything but diligent. ／ 発展事項: anything but も far from も前置詞の後ろには名詞がくるはずですが、この表現のときは diligent みたいに形容詞もOK。おそらくネイティブのアタマの中で、“anything but / far from = not” って認識されちゃったんだと思います。\n\n和訳: 彼はまったく勤勉ではない。\n\n正解: far",
+  "rule": {
+   "number": 6,
+   "title": "否定",
+   "category": "否定・疑問・倒置"
+  }
+ },
+ {
+  "id": 6127,
+  "b": "tokkou",
+  "ch": 57,
+  "ch_title": "否定",
+  "th_title": "否定",
+  "seq": 7,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe operation is quite free ( ) danger.",
+  "c": [
+   "in",
+   "from",
+   "off",
+   "without"
+  ],
+  "a": 1,
+  "exp": "さっきの設問(2)で free と書いた人はホントに惜しかったんです。far from ＝ not ですが、be free from ＝ don't have と考えてください。free は本来「もっていない」という意味です（「自由」は「束縛をもっていない」）。今回の問題は「手術には danger がない（危険性をもっていない）」なので、be free from になっているわけです。\n\n和訳: その手術にはまったく危険がない。",
+  "rule": {
+   "number": 7,
+   "title": "否定",
+   "category": "否定・疑問・倒置"
+  }
+ },
+ {
+  "id": 6128,
+  "b": "tokkou",
+  "ch": 57,
+  "ch_title": "否定",
+  "th_title": "否定",
+  "seq": 8,
+  "v": [],
+  "type": "choice",
+  "q": "次の文とほぼ同じ意味を表す英文を選びなさい。\nI have yet to send him an e-mail.",
+  "c": [
+   "I have already sent an e-mail to him.",
+   "I regret having sent an e-mail to him.",
+   "I still have not sent an e-mail to him.",
+   "I am waiting for an e-mail from him."
+  ],
+  "a": 2,
+  "exp": "have yet to ～ で「まだ～してない」という熟語です。have to の真ん中に yet が割り込んだだけです。have {yet} to ～ は「{まだ}～しなきゃいけない状態」→「まだ～してない」になりました。たとえば「まだメールしなきゃいけない状態」→「まだメールしてない」ですね。「メールしてない」という意味はⒸ I still have not sent an e-mail to him. だけですね。\n【補足】notを使わない「否定表現」: the last 名詞 to ～（最も～しそうにない名詞だ）／ anything but ～ / far from ～（決して～ではない）／ remain to be p.p.（まだ～されていない）／ be yet to ～ / have yet to ～（まだ～してない）\n\n和訳: 私はまだ彼にメールを送っていない。／Ⓐ私はすでに彼にメールを送った。／Ⓑ私は彼にメールを送ったことを後悔している。／Ⓓ私は彼からのメールを待っている。",
+  "rule": {
+   "number": 8,
+   "title": "否定",
+   "category": "否定・疑問・倒置"
+  }
+ }
+]

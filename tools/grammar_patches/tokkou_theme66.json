@@ -1,0 +1,117 @@
+[
+ {
+  "id": 6301,
+  "b": "tokkou",
+  "ch": 66,
+  "ch_title": "prevent型",
+  "th_title": "prevent型",
+  "seq": 1,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように，[ ]内を並べ替えなさい。\n雪がとてもひどく降ったので，残念ながら間に合わなかった",
+  "tokens": [
+   "me",
+   "prevented",
+   "from",
+   "arriving",
+   "heavy snowfall"
+  ],
+  "ans": [
+   "heavy snowfall",
+   "prevented",
+   "me",
+   "from",
+   "arriving"
+  ],
+  "exp": "選択肢preventedに注目です。\nS prevent 人 from -ing「Sによって人は-ingしない」の形にすればOKですね。\n【補足】ちなみに，文頭のTo my regretのtoは「結果のto」ですね（→テーマ50）。\n\n正解: heavy snowfall prevented me from arriving",
+  "rule": {
+   "number": 1,
+   "title": "prevent型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6302,
+  "b": "tokkou",
+  "ch": 66,
+  "ch_title": "prevent型",
+  "th_title": "prevent型",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nYou put the potatoes in salted water to ( ) them from turning black.",
+  "c": [
+   "keep",
+   "have",
+   "make",
+   "get",
+   "let"
+  ],
+  "a": 0,
+  "exp": "選択肢（keep / have / make / get / let）だけ見るとSVOCの問題かと思っちゃいますが，空所直後がthem from turningで，人 from -ingの形になっています。\nprevent型の動詞は，Ⓐ keepだけです。\n【補足】keep 人 from -ingはよく出ます（preventと同じ意味）。preventと違って，keepという単語自体はよく見かけるがゆえに，かえって気づかないので注意！\n\n和訳: 変色するのを防ぐためには，ジャガイモを塩水につけます",
+  "rule": {
+   "number": 2,
+   "title": "prevent型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6303,
+  "b": "tokkou",
+  "ch": 66,
+  "ch_title": "prevent型",
+  "th_title": "prevent型",
+  "seq": 3,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内を並べ替えなさい。",
+  "tokens": [
+   "system",
+   "collapsing",
+   "the",
+   "stop",
+   "to",
+   "pension",
+   "from"
+  ],
+  "ans": [
+   "to",
+   "stop",
+   "the",
+   "pension",
+   "system",
+   "from",
+   "collapsing"
+  ],
+  "exp": "選択肢stopとfromから，prevent型（stop 人 from -ing）を予想します。今回は人のところにthe pension system「年金制度」がきているだけです。\n\n和訳: 日本で出生率が下がり続ければ，年金制度の崩壊をくい止めるのは難しい\n\n正解: to stop the pension system from collapsing",
+  "rule": {
+   "number": 3,
+   "title": "prevent型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6304,
+  "b": "tokkou",
+  "ch": 66,
+  "ch_title": "prevent型",
+  "th_title": "prevent型",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nMy parents are trying to ( ) me from moving to London, but I'm planning to go anyway.",
+  "c": [
+   "discourage",
+   "recall",
+   "observe",
+   "relieve"
+  ],
+  "a": 0,
+  "exp": "空所直後me from movingに注目です。prevent型の動詞は，Ⓐ discourage「やめさせる」だけです。\n【補足】大半の受験生は「訳して」解きますが，皆さんはこの機会に，discourage 人 from -ingの形を覚えてくださいね。次はfromが空所になるかもしれないですから。\n\n和訳: 両親は私がロンドンに行くのをやめさせようとしているが，私は何が何でも行くつもりだ",
+  "rule": {
+   "number": 4,
+   "title": "prevent型",
+   "category": "「型」でマスターできる語法"
+  }
+ }
+]

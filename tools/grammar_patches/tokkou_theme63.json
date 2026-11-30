@@ -1,0 +1,148 @@
+[
+ {
+  "id": 6241,
+  "b": "tokkou",
+  "ch": 63,
+  "ch_title": "give型とtake型",
+  "th_title": "give型とtake型",
+  "seq": 1,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ] 内を並べ替えなさい。\n「試しにやってみなさい」",
+  "tokens": [
+   "a",
+   "it",
+   "try",
+   "give"
+  ],
+  "ans": [
+   "Give",
+   "it",
+   "a",
+   "try"
+  ],
+  "exp": "giveに注目です。“give 人 物”の形を考えます。「それ（it）に、1回試し（a try）を与える」→「試しにやってみる」と考えればOKです。\n【補足】「人」のところにitがきているだけです。Give it a try. は会話でよく使います。\n\n正解: Give it a try",
+  "rule": {
+   "number": 1,
+   "title": "give型とtake型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6242,
+  "b": "tokkou",
+  "ch": 63,
+  "ch_title": "give型とtake型",
+  "th_title": "give型とtake型",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThese books ( ) young people great harm.",
+  "c": [
+   "do",
+   "make",
+   "have",
+   "give"
+  ],
+  "a": 0,
+  "exp": "空所直後が“人（young people）物（great harm）”の形です。harmに注目して、doを選びます。\n【補足】このパターンでは、選択肢にⒹ giveがあります。ひっかからないように！\n\n和訳: こういった本は、若者に対して本当に有害になる",
+  "rule": {
+   "number": 2,
+   "title": "give型とtake型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6243,
+  "b": "tokkou",
+  "ch": 63,
+  "ch_title": "give型とtake型",
+  "th_title": "give型とtake型",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nOur car broke down and it took ( ) to repair it.",
+  "c": [
+   "of us two days",
+   "us two days",
+   "two days of us",
+   "two days us"
+  ],
+  "a": 1,
+  "exp": "It takes 人 時間 to ～「人が～するのに時間がかかる」（Itは仮S、to ～が真S）という公式を覚えさせられたと思います。でもそんな公式はいったん忘れて、“take 人 物”「人から物を奪う」で考えてください。問題の英文は it took us two days to repair it「それを修理することは、私たちから2日間を奪った」→「修理に2日かかった」になります。\n\n和訳: 車が故障してしまって、修理に2日かかった",
+  "rule": {
+   "number": 3,
+   "title": "give型とtake型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6244,
+  "b": "tokkou",
+  "ch": 63,
+  "ch_title": "give型とtake型",
+  "th_title": "give型とtake型",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe accident almost ( ) him his life.",
+  "c": [
+   "cost",
+   "robbed",
+   "lost",
+   "deprived"
+  ],
+  "a": 0,
+  "exp": "空所直後が“人（him）物（his life）”の形です。cost 人 命の形で、「彼から命を奪う」→「彼の命が犠牲になる」です。\n\n和訳: その事故で彼は死にかけた",
+  "rule": {
+   "number": 4,
+   "title": "give型とtake型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6245,
+  "b": "tokkou",
+  "ch": 63,
+  "ch_title": "give型とtake型",
+  "th_title": "give型とtake型",
+  "seq": 5,
+  "v": [],
+  "type": "input",
+  "q": "日本文に合うように、( )に適する語を入れなさい。\n「彼が電話をしてきたので、電子メールを書かずに済んだ」\nHis call ( ) me the trouble of e-mailing him.",
+  "ans": [
+   "saved",
+   "spared"
+  ],
+  "exp": "日本文「書かずに済んだ」→「書く troubleを奪った」と考えて、save [spare] 人 手間「人から手間を奪う」→「人の手間が省ける」です。\n\n正解: saved / spared",
+  "rule": {
+   "number": 5,
+   "title": "give型とtake型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6246,
+  "b": "tokkou",
+  "ch": 63,
+  "ch_title": "give型とtake型",
+  "th_title": "give型とtake型",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nCould you ( ) me a few minutes?",
+  "c": [
+   "borrow",
+   "take",
+   "spare",
+   "make"
+  ],
+  "a": 2,
+  "exp": "空所直後me a few minutesに注目です。spare 人 時間の形です。「私に数分を与える」→「数分割く」という意味になります。\n【補足】spare「割く」なんて覚える必要はなく、「割く」=「時間を与える」で解決します。\n\n和訳: 少しだけお時間よろしいでしょうか？",
+  "rule": {
+   "number": 6,
+   "title": "give型とtake型",
+   "category": "「型」でマスターできる語法"
+  }
+ }
+]

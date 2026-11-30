@@ -1,0 +1,141 @@
+[
+ {
+  "id": 5281,
+  "b": "tokkou",
+  "ch": 15,
+  "ch_title": "受動態の考え方",
+  "th_title": "受動態の考え方",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe answers must ( ) on one side of the paper only.",
+  "c": [
+   "write",
+   "be writing",
+   "be written",
+   "have written"
+  ],
+  "a": 2,
+  "exp": "must be written という“助動詞 be p.p.”の形です。\n直訳「書かれなければいけない」ですが、「Sを言いたくない（Sは受験者に決まってるので）」からbe＋p.p.を使ってるだけです。訳すときは能動態で「書かないといけない」としたほうが自然なんです。\n\n和訳: 「答えは解答用紙の片面にだけ書くこと」",
+  "rule": {
+   "number": 1,
+   "title": "受動態の考え方",
+   "category": "受動態"
+  }
+ },
+ {
+  "id": 5282,
+  "b": "tokkou",
+  "ch": 15,
+  "ch_title": "受動態の考え方",
+  "th_title": "受動態の考え方",
+  "seq": 2,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n建物の中には、大量の食料が蓄えられている",
+  "tokens": [
+   "been",
+   "stored",
+   "large",
+   "of",
+   "has",
+   "food",
+   "amount",
+   "a"
+  ],
+  "ans": [
+   "A",
+   "large",
+   "amount",
+   "of",
+   "food",
+   "has",
+   "been",
+   "stored"
+  ],
+  "exp": "日本文「蓄えられている」はhas been storedです。現在完了が受動態になった“have been p.p.”の形です。\n▶ 日本語訳「蓄えられている」の「られる」をそのまま訳しても変じゃないのは「食糧が蓄えられる」は「利益」を表すからなんです。\n【補足】文末 in the building. は紙面で [ ] の外に固定。\n\n正解: A large amount of food has been stored",
+  "rule": {
+   "number": 2,
+   "title": "受動態の考え方",
+   "category": "受動態"
+  }
+ },
+ {
+  "id": 5283,
+  "b": "tokkou",
+  "ch": 15,
+  "ch_title": "受動態の考え方",
+  "th_title": "受動態の考え方",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nLuxury houses with ocean views are currently ( ) in southern India.",
+  "c": [
+   "being built",
+   "building",
+   "builds",
+   "having built"
+  ],
+  "a": 0,
+  "exp": "“be being p.p.”（進行形＋受動態）です。be＋-ing（進行形）と be＋p.p.（受動態）を足すと、be being p.p. ができあがります。\n問題文のSはLuxury houses with ocean viewsなので、「houseはbuildされる」で、are currently being builtになります。「建設されている途中」という意味です。Ⓐ以外の選択肢では「受動の関係」にはなりません。\n\n和訳: 「海の見える豪華な住宅が南インドで現在建設中だ」",
+  "rule": {
+   "number": 3,
+   "title": "受動態の考え方",
+   "category": "受動態"
+  }
+ },
+ {
+  "id": 5284,
+  "b": "tokkou",
+  "ch": 15,
+  "ch_title": "受動態の考え方",
+  "th_title": "受動態の考え方",
+  "seq": 4,
+  "v": [],
+  "type": "input",
+  "q": "各文の( )に共通の1語を入れなさい。\nMost men will be ( ) by their wives.",
+  "ans": "survived",
+  "exp": "(b)のon waterは「依存のon」で、直訳「水に頼って」→「水を飲みながら」という意味です。この文と(c)の英文からsurviveが浮かべばOKです。“survive 事故”「事故を生き延びる」って意味です。\n▶ 本来surviveは「～より長生きする」ですから、「事故より長生きする」→「事故を生き延びる」になります。\nただ、この問題は難しいと思います。普通の受験生には、(a)の英文be survived by「～によって長生きされる」が意味不明だからです。\n▶ みなさんなら、もうわかるでしょうが、この英文は「S↔Oの順番を変えたい」がゆえの受動態なんです。\n能動態は“A survive B”「AはBより長生きする」です。たとえばAさんが80歳で亡くなるとすれば、Bさんの寿命は80歳未満ですから、仮に60歳とします。\nA (80) survive B (60). 「A(80)はB(60)より長生きする」\n普通は左から「1, 2…… 60…… 80」と読んでいくわけですから、この英文の「80→60」という順番はわかりにくい。そこで数字を入れ替えるのが「受動態」なんです。B (60) is survived by A (80). にすると「60→80」の順番どおりになります。問題文を訳すときも「B→A」の順番を意識して「B(男性）が先に亡くなり、次にA(奥さん)」というイメージで訳すんです。\n【補足】設問 (a)(b)(c) の答えは共通の 1 語 survived。解説は紙面で (a)(b)(c) 共通の 1 つ（この欄に載せ、(b)(c) の解説欄は空）。\n\n和訳: (a)「大半の男性より、その奥さんのほうが長生きするものだ。」\n\n正解: survived",
+  "rule": {
+   "number": 4,
+   "title": "受動態の考え方",
+   "category": "受動態"
+  }
+ },
+ {
+  "id": 5285,
+  "b": "tokkou",
+  "ch": 15,
+  "ch_title": "受動態の考え方",
+  "th_title": "受動態の考え方",
+  "seq": 5,
+  "v": [],
+  "type": "input",
+  "q": "各文の( )に共通の1語を入れなさい。\nHe ( ) in the desert for a week on water.",
+  "ans": "survived",
+  "exp": "【補足】設問 (b)。解説は設問 (a) の欄に共通で載っている。\n\n和訳: (b)「彼は水を飲みながら、砂漠で1週間生き延びた。」\n\n正解: survived",
+  "rule": {
+   "number": 5,
+   "title": "受動態の考え方",
+   "category": "受動態"
+  }
+ },
+ {
+  "id": 5286,
+  "b": "tokkou",
+  "ch": 15,
+  "ch_title": "受動態の考え方",
+  "th_title": "受動態の考え方",
+  "seq": 6,
+  "v": [],
+  "type": "input",
+  "q": "各文の( )に共通の1語を入れなさい。\nThe girl is among the lucky passengers who ( ) the plane crash.",
+  "ans": "survived",
+  "exp": "【補足】設問 (c)。解説は設問 (a) の欄に共通で載っている。(be among ～ = be one of ～ で、テーマ51で扱う、と紙面にあり)\n\n和訳: (c)「その女の子は、飛行機事故を生き延びた幸運な乗客の1人だ。」\n\n正解: survived",
+  "rule": {
+   "number": 6,
+   "title": "受動態の考え方",
+   "category": "受動態"
+  }
+ }
+]

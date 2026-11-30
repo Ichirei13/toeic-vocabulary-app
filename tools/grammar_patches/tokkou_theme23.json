@@ -1,0 +1,153 @@
+[
+ {
+  "id": 5441,
+  "b": "tokkou",
+  "ch": 23,
+  "ch_title": "動名詞の「基本」と「バリエーション」",
+  "th_title": "動名詞は「名詞のカタマリ」",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nHe is fond of ( ) soccer.",
+  "c": [
+   "to play",
+   "play",
+   "playing",
+   "played"
+  ],
+  "a": 2,
+  "exp": "▶ 動名詞は「名詞のカタマリ」\n動名詞は「名詞のカタマリ」を作るので、S・O・Cになります。\n空所直前ofに注目です。前置詞の後ろには名詞がくるはずです。今回はplayingという動名詞が正解です。\n【補足】to playも「名詞的用法」であれば名詞の働きではありますが、「前置詞の後ろは名詞・動名詞だけ」です。\n\n和訳: 彼はサッカーをするのが好きだ",
+  "rule": {
+   "number": 1,
+   "title": "動名詞は「名詞のカタマリ」",
+   "category": "動名詞"
+  }
+ },
+ {
+  "id": 5442,
+  "b": "tokkou",
+  "ch": 23,
+  "ch_title": "動名詞の「基本」と「バリエーション」",
+  "th_title": "動名詞の否定形は「notを-ingの前に置く」",
+  "seq": 2,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n彼はガールフレンドと野球の試合に行かなかったことをすまないと思った",
+  "tokens": [
+   "for",
+   "not",
+   "to",
+   "going",
+   "felt",
+   "sorry"
+  ],
+  "ans": [
+   "felt",
+   "sorry",
+   "for",
+   "not",
+   "going",
+   "to"
+  ],
+  "exp": "▶ 動名詞の否定形は「notを-ingの前に置く」\n動名詞の否定形は「notを-ingの前に置く」だけです。日本文「～をすまないと思った」はHe felt sorry for ～ です。そして、going toの前にnotを置けばOKです。\n\n正解: felt sorry for not going to",
+  "rule": {
+   "number": 2,
+   "title": "動名詞の否定形は「notを-ingの前に置く」",
+   "category": "動名詞"
+  }
+ },
+ {
+  "id": 5443,
+  "b": "tokkou",
+  "ch": 23,
+  "ch_title": "動名詞の「基本」と「バリエーション」",
+  "th_title": "動名詞の「意味上の主語」は「所有格・目的格」",
+  "seq": 3,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n彼女は、その交通事故に対して彼が全責任を負うことを主張した",
+  "tokens": [
+   "the traffic",
+   "for",
+   "insisted",
+   "his",
+   "full",
+   "on",
+   "responsibility",
+   "taking"
+  ],
+  "ans": [
+   "insisted",
+   "on",
+   "his",
+   "taking",
+   "full",
+   "responsibility",
+   "for",
+   "the traffic"
+  ],
+  "exp": "▶ 動名詞の「意味上の主語」は「所有格・目的格」\n動名詞の「意味上の主語（誰が-ingをするのか?）」を示すときは、「所有格か目的格」を-ingの前に置きます。\nもしShe insisted on taking ～ にしちゃうと、「彼女が主張／彼女が責任を負う」になってしまいます。問題文は「彼女が主張／彼が責任を負う」なので、takingの前に「意味上の主語」hisを置きます。\n【補足】発展事項：基本は所有格ですが、my fatherのような単語だと、所有格がゴチャゴチャした感じになる（my father's -ing）ので、目的格（my father -ing）がよく使われます。ただし目的格は制限があるので（他動詞・前置詞の後ろのみ使える）、英作文では、いつでも使える「所有格」を使ってください。\ntake responsibility for ～「～に対する責任をとる」です。\n\n正解: insisted on his taking full responsibility for the traffic",
+  "rule": {
+   "number": 3,
+   "title": "動名詞の「意味上の主語」は「所有格・目的格」",
+   "category": "動名詞"
+  }
+ },
+ {
+  "id": 5444,
+  "b": "tokkou",
+  "ch": 23,
+  "ch_title": "動名詞の「基本」と「バリエーション」",
+  "th_title": "動名詞の「基本」と「バリエーション」",
+  "seq": 4,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n父が社長に選ばれると思うだけで、私はうれしかった",
+  "tokens": [
+   "idea",
+   "being",
+   "of",
+   "my father",
+   "elected",
+   "president"
+  ],
+  "ans": [
+   "idea",
+   "of",
+   "my father",
+   "being",
+   "elected",
+   "president"
+  ],
+  "exp": "The mere idea of ～「～という単なる考え」→「思うだけで」です。ofの後ろにbeing elected（動名詞の受動態）を置きたいところですが、「父が社長に選ばれる」なので、その前に意味上の主語my fatherを置きましょう。\n\n正解: idea of my father being elected president",
+  "rule": {
+   "number": 4,
+   "title": "動名詞の「基本」と「バリエーション」",
+   "category": "動名詞"
+  }
+ },
+ {
+  "id": 5445,
+  "b": "tokkou",
+  "ch": 23,
+  "ch_title": "動名詞の「基本」と「バリエーション」",
+  "th_title": "動名詞の「基本」と「バリエーション」",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\n( ) to the party hurt my feelings.",
+  "c": [
+   "Being not invited",
+   "Having not invited",
+   "Not having been invited",
+   "Not inviting"
+  ],
+  "a": 2,
+  "exp": "Ⓐ Being not invitedとⒷ Having not invitedは、notの位置がダメです（-ingの前に置くべき）。また、Ⓑ Having not invitedは能動（招待する）なので、意味も変です。Ⓓ Not invitingも能動でアウト。残ったⒸ Not having been invitedが正解です。\n【補足】Ⓒ Not having been invitedには「動名詞のバリエーション（notの位置、動名詞の完了形、動名詞の受動態）」が3つも含まれています。\n\n和訳: パーティーに招かれなくて、私は傷ついた",
+  "rule": {
+   "number": 5,
+   "title": "動名詞の「基本」と「バリエーション」",
+   "category": "動名詞"
+  }
+ }
+]

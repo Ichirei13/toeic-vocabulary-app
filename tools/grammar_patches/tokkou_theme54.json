@@ -1,0 +1,151 @@
+[
+ {
+  "id": 6061,
+  "b": "tokkou",
+  "ch": 54,
+  "ch_title": "従属接続詞（副詞節を作るもの）",
+  "th_title": "従属接続詞（副詞節を作るもの）",
+  "seq": 1,
+  "v": [],
+  "type": "input",
+  "q": "各文がほぼ同じ意味になるように，( )に適するものを入れなさい。\n(a) As soon as she came home, she began to cry.\n(b) The ( ) she came home, she began to cry.",
+  "ans": [
+   "moment",
+   "minute",
+   "instant"
+  ],
+  "exp": "as soon asと同じ意味の接続詞は the moment[minute / instant] です。\n【補足】(a) は書き換えの見本文。\n\n和訳: 彼女は家に帰るとすぐに泣き出した\n\n正解: moment / minute / instant",
+  "rule": {
+   "number": 1,
+   "title": "従属接続詞（副詞節を作るもの）",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 6062,
+  "b": "tokkou",
+  "ch": 54,
+  "ch_title": "従属接続詞（副詞節を作るもの）",
+  "th_title": "従属接続詞（副詞節を作るもの）",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nAny bread will do as ( ) as it's fresh.",
+  "c": [
+   "many",
+   "far",
+   "much",
+   "long"
+  ],
+  "a": 3,
+  "exp": "Ⓓ long を入れてみて，as long as it's fresh「パンが新鮮である時間内は，どのパンでもOK」で十分自然なので，これが正解になります。\n【補足】▶ 逆に言えば，「時間がたって，新鮮じゃないパンはダメ」という意味です。\n\n和訳: 新鮮ならどんなパンでもかまわない",
+  "rule": {
+   "number": 2,
+   "title": "従属接続詞（副詞節を作るもの）",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 6063,
+  "b": "tokkou",
+  "ch": 54,
+  "ch_title": "従属接続詞（副詞節を作るもの）",
+  "th_title": "従属接続詞（副詞節を作るもの）",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\n( ) as I know, the game will be played as scheduled.",
+  "c": [
+   "As long",
+   "To say",
+   "So far",
+   "As well"
+  ],
+  "a": 2,
+  "exp": "もし As long as I know だと「私が知っている時間内は」という（まるで記憶の時間が限られてるような）変な意味になっちゃいます。ですから As far as I know と同じ意味の So far as I know「私が知っている範囲内では」が正解です。\n\n和訳: 私が知っている限り，その試合は予定どおり行われる",
+  "rule": {
+   "number": 3,
+   "title": "従属接続詞（副詞節を作るもの）",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 6064,
+  "b": "tokkou",
+  "ch": 54,
+  "ch_title": "従属接続詞（副詞節を作るもの）",
+  "th_title": "従属接続詞（副詞節を作るもの）",
+  "seq": 4,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように，[ ]内を並べ替えなさい。\n私たちが，来週，学校を休んだら，先生はなんて言うだろう",
+  "tokens": [
+   "school",
+   "we are",
+   "from",
+   "absent",
+   "suppose"
+  ],
+  "ans": [
+   "Suppose",
+   "we are",
+   "absent",
+   "from",
+   "school"
+  ],
+  "exp": "日本文「学校を休んだら」で接続詞 suppose を考えます。suppose＝if なので，Suppose sv, SV. の形にすればOKです。\n【補足】▶ if と同じ意味になる\"suppose / supposing / provided / providing\"は呪文のように何度も口ずさんでくださいね。 紙面では next week, what will our teacher say? が [ ] の外にあり，q にはその部分を写した。\n\n正解: Suppose we are absent from school",
+  "rule": {
+   "number": 4,
+   "title": "従属接続詞（副詞節を作るもの）",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 6065,
+  "b": "tokkou",
+  "ch": 54,
+  "ch_title": "従属接続詞（副詞節を作るもの）",
+  "th_title": "従属接続詞（副詞節を作るもの）",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThey will not sign the shipping contract ( ) those conditions are met.",
+  "c": [
+   "unless",
+   "without",
+   "whether",
+   "despite"
+  ],
+  "a": 0,
+  "exp": "空所直後 those conditions are met という sv に注目です。接続詞は，Ⓐunless「〜しない限り」，Ⓒ whether「〜であろうとなかろうと」です（Ⓑ without とⒹ despite は前置詞）。文脈に合うのはⒶ unless です。\n【補足】▶ ship は「船で運ぶ」→「(車でも飛行機でも）配送する」になります。ビジネスでは常識なので，今後は受験でも増えるはずです。\n\n和訳: その条件が満たされない限り，彼らは出荷契約にサインするつもりはない",
+  "rule": {
+   "number": 5,
+   "title": "従属接続詞（副詞節を作るもの）",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 6066,
+  "b": "tokkou",
+  "ch": 54,
+  "ch_title": "従属接続詞（副詞節を作るもの）",
+  "th_title": "従属接続詞（副詞節を作るもの）",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nLet's get going now in case the bus ( ) early.",
+  "c": [
+   "doesn't leave",
+   "leaves",
+   "will leave",
+   "won't leave"
+  ],
+  "a": 1,
+  "exp": "in case に注目です。not も will もいらないので，正解はⒷ leaves です。\n【補足】▶ in case は「時・条件の副詞節」なので，未来のことでも現在形で表す。\n\n和訳: バスが早く出てしまうといけないから，今すぐ行きましょう",
+  "rule": {
+   "number": 6,
+   "title": "従属接続詞（副詞節を作るもの）",
+   "category": "接続詞"
+  }
+ }
+]

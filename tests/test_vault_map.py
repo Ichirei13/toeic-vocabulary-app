@@ -21,13 +21,17 @@ def tq(i, ch, seq, **kw):
 def test_sekai_kin_polaris_rules():
     raw = [{"id": 5, "b": "sekai"}, {"id": 1003, "b": "kin"},
            {"id": 2001, "b": "polaris2", "rule": {"number": 1}},
-           {"id": 2335, "b": "polaris2", "rule": {"number": 11}}]
-    vault = {"sekai_5", "kin_3", "polaris2_001"}
+           {"id": 2335, "b": "polaris2", "rule": {"number": 11}},
+           {"id": 4001, "b": "polaris3", "rule": {"number": 1}},
+           {"id": 5001, "b": "tokkou", "ch": 1, "seq": 1}]
+    vault = {"sekai_5", "kin_3", "polaris2_001", "polaris3_001"}
     q = aqm.build_map(raw, vault, {})["questions"]
     assert q["5"] == {"vault_id": "sekai_5", "book": "sekai"}
     assert q["1003"]["vault_id"] == "kin_3"
     assert q["2001"] == {"vault_id": "polaris2_001", "book": "polaris2"}
     assert q["2335"] == {"vault_id": "polaris2_011", "book": "polaris2", "new_note": True}
+    assert q["4001"] == {"vault_id": "polaris3_001", "book": "polaris3"}
+    assert q["5001"] == {"vault_id": "tokkou_ch01_01", "book": "tokkou", "new_note": True}
 
 
 def test_toplevel_fills_gaps_between_anchors_in_book_order():

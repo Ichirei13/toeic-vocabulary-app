@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """修復済みの文法問題（data/grammar.js）を Vault の教材 JSON に書き戻す（Sub-project 4 の段 2）。
 
-対象: <Vault>/polaris2_grammar.json と <Vault>/toplevel_grammar.json（Vault の生成器 scripts/build_kin_vault.py の入力）。
+対象: <Vault>/polaris2_grammar.json・toplevel_grammar.json・polaris3_grammar.json・tokkou_grammar.json（Vault の生成器 scripts/build_kin_vault.py の入力）。
 対応はアプリが作った <Vault>/app_question_map.json（tools/vault_sync/app_question_map.py）に従う。
 
   - 対応表に載っている問題: 問題・選択肢・正解・和訳・解説をアプリのデータで置き換え、practice_id をアプリの id にする。
@@ -91,24 +91,54 @@ def new_polaris_entry(q, number):
     }
 
 
-def write_back(raw, app_map, polaris_items, toplevel_items, pairs):
-    """JSON の項目（リスト）をその場で書き換え、件数の集計を返す。"""
+def new_polaris3_entry(q):
+    """ポラリス3 の新しいノードの項目。"""
+    num = q["rule"]["number"]
+    return {
+        "id": None, "book": "polaris3", "chapter": q["ch"], "chapter_title": q["ch_title"],
+        "section": q["rule"].get("category") or f"Unit {q['ch']}", "number": num,
+        "rule_number": num, "rule_title": q["rule"].get("title") or f"ポラリス3 問題 {num}",
+        "vocabulary": [],
+    }
+
+
+def new_tokkou_entry(q):
+    """世界一 特別講座の新しいノードの項目（1 テーマ = 1 章・1 ルール）。"""
+    return {
+        "id": None, "book": "tokkou", "chapter": q["ch"], "chapter_title": q["ch_title"],
+        "section": q["rule"].get("category") or f"テーマ {q['ch']}", "number": q["seq"],
+        "rule_number": q["ch"], "rule_title": q["ch_title"],
+        "vocabulary": [],
+    }
+
+
+def write_back(raw, app_map, books, pairs=None, _pairs=None):
+    """JSON の項目（リスト）をその場で書き換え、件数の集計を返す。
+    旧呼び出し write_back(raw, app_map, polaris_items, toplevel_items, pairs) も受け付ける。
+    """
+    if isinstance(books, list):
+        books = {"polaris2": books, "toplevel": pairs}
+        pairs = _pairs or []
     stats = {"updated": 0, "added": 0, "copied_review": 0}
-    books = {"polaris2": polaris_items, "toplevel": toplevel_items}
     by_id = {b: {x["id"]: x for x in items} for b, items in books.items()}
     for q in raw:
-        if q["b"] not in books:
+        b = q["b"]
+        if b not in books:
             continue
         vid = app_map[str(q["id"])]["vault_id"]
-        entry = by_id[q["b"]].get(vid)
+        entry = by_id[b].get(vid)
         if entry is None:
-            if q["b"] == "toplevel":
-                entry = new_toplevel_entry(q, toplevel_items)
-            else:
+            if b == "toplevel":
+                entry = new_toplevel_entry(q, books["toplevel"])
+            elif b == "polaris2":
                 entry = new_polaris_entry(q, int(vid.rsplit("_", 1)[1]))
+            elif b == "polaris3":
+                entry = new_polaris3_entry(q)
+            else:
+                entry = new_tokkou_entry(q)
             entry["id"] = vid
-            books[q["b"]].append(entry)
-            by_id[q["b"]][vid] = entry
+            books[b].append(entry)
+            by_id[b][vid] = entry
             stats["added"] += 1
         else:
             stats["updated"] += 1
@@ -129,11 +159,17 @@ def main(argv):
     vault = Path(args[0]) if args else DEFAULT_VAULT
     _, _, raw = agp.load_grammar_js()
     app_map = json.loads((vault / "app_question_map.json").read_text(encoding="utf-8"))["questions"]
-    paths = {"polaris2": vault / "polaris2_grammar.json", "toplevel": vault / "toplevel_grammar.json"}
-    items = {b: json.loads(p.read_text(encoding="utf-8")) for b, p in paths.items()}
-    stats = write_back(raw, app_map, items["polaris2"], items["toplevel"], duplicate_pairs(vault))
+    paths = {
+        "polaris2": vault / "polaris2_grammar.json",
+        "toplevel": vault / "toplevel_grammar.json",
+        "polaris3": vault / "polaris3_grammar.json",
+        "tokkou": vault / "tokkou_grammar.json",
+    }
+    items = {b: (json.loads(p.read_text(encoding="utf-8")) if p.exists() else []) for b, p in paths.items()}
+    stats = write_back(raw, app_map, items, duplicate_pairs(vault))
     print(f"更新 {stats['updated']}・追加 {stats['added']}・復習テスト側へ写した {stats['copied_review']}"
-          f"（ポラリス2 {len(items['polaris2'])} 件・トップレベル {len(items['toplevel'])} 件）")
+          f"（ポラリス2 {len(items['polaris2'])}・トップレベル {len(items['toplevel'])}"
+          f"・ポラリス3 {len(items['polaris3'])}・特別講座 {len(items['tokkou'])}）")
     if "--check" in argv:
         return 0
     for b, p in paths.items():

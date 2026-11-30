@@ -1,0 +1,125 @@
+[
+ {
+  "id": 5961,
+  "b": "tokkou",
+  "ch": 49,
+  "ch_title": "「意味」がねらわれる副詞",
+  "th_title": "「意味」がねらわれる副詞",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び、適する形にしなさい。\nHe Ⓐ<u>can't</u> hardly remember the accident because he was only a Ⓑ<u>four-year-old</u> boy Ⓒ<u>when</u> Ⓓ<u>it</u> occurred.",
+  "c": [
+   "can't",
+   "four-year-old",
+   "when",
+   "it"
+  ],
+  "a": 0,
+  "exp": "hardlyに注目です。hardlyは「ほとんど～ない」というnotの仲間ですから、直前にcan'tがあると、否定がダブってしまいます。\n【補足】Ⓑfour-year-old「4歳の」はハイフンで結ばれて形容詞化して、直後のboyを修飾しています（→テーマ44）。\n\n和訳: 事故が起こったとき彼はまだ4歳だったので、その事故のことをほとんど覚えていない",
+  "fix": "can",
+  "rule": {
+   "number": 1,
+   "title": "「意味」がねらわれる副詞",
+   "category": "形容詞・副詞"
+  }
+ },
+ {
+  "id": 5962,
+  "b": "tokkou",
+  "ch": 49,
+  "ch_title": "「意味」がねらわれる副詞",
+  "th_title": "「意味」がねらわれる副詞",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び、適する形にしなさい。\nI often arrive Ⓐ<u>lately</u> for Ⓑ<u>the first-period class</u> on Monday, Ⓒ<u>even though</u> I think I Ⓓ<u>leave my dormitory</u> Ⓔ<u>in plenty of time</u>.",
+  "c": [
+   "lately",
+   "the first-period class",
+   "even though",
+   "leave my dormitory",
+   "in plenty of time"
+  ],
+  "a": 0,
+  "exp": "文頭のI often arrive latelyでは「最近よく到着する」で意味不明です。\n\n和訳: 時間に余裕をもって寮を出ていると思っても、月曜日の1限に遅刻することがよくある",
+  "fix": "late",
+  "rule": {
+   "number": 2,
+   "title": "「意味」がねらわれる副詞",
+   "category": "形容詞・副詞"
+  }
+ },
+ {
+  "id": 5963,
+  "b": "tokkou",
+  "ch": 49,
+  "ch_title": "「意味」がねらわれる副詞",
+  "th_title": "「意味」がねらわれる副詞",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "日本文に合うように、( )に適するものを選びなさい。\nほとんどすべての教師がそのプランに賛成した\n( ) all the teachers agreed to the plan.",
+  "c": [
+   "Barely",
+   "Hardly",
+   "Mainly",
+   "Nearly"
+  ],
+  "a": 3,
+  "exp": "「ほとんど（すべて）」に注目して、Ⓓ Nearlyを選びます。nearly＝almostです。",
+  "rule": {
+   "number": 3,
+   "title": "「意味」がねらわれる副詞",
+   "category": "形容詞・副詞"
+  }
+ },
+ {
+  "id": 5964,
+  "b": "tokkou",
+  "ch": 49,
+  "ch_title": "「意味」がねらわれる副詞",
+  "th_title": "nearlyやalmostが動詞を修飾すると……",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nJune is still at the airport because she ( ) her plane to Paris.",
+  "c": [
+   "almost missed",
+   "is almost missing",
+   "is just missing",
+   "just missed"
+  ],
+  "a": 3,
+  "exp": "▶ nearlyやalmostが動詞を修飾すると……\nⒶalmost missed、Ⓑis almost missingのalmostに注目です。almost missは「もう少しで逃しそう（でも逃さないのでギリギリ間に合う）」という意味なので、前半のJune is still at the airportという文脈に合いません。Ⓒis just missingは「進行形（逃しつつある途中だ）」なので「まだ逃してない」ことになります。「（完全に）逃した」という意味は、Ⓓjust missedだけです。\n\n和訳: パリ行きの飛行機に間に合わなかったので、ジューンはまだ空港にいる",
+  "rule": {
+   "number": 4,
+   "title": "nearlyやalmostが動詞を修飾すると……",
+   "category": "形容詞・副詞"
+  }
+ },
+ {
+  "id": 5965,
+  "b": "tokkou",
+  "ch": 49,
+  "ch_title": "「意味」がねらわれる副詞",
+  "th_title": "「意味」がねらわれる副詞",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nHe is ( ) not intending to return to his country again.",
+  "c": [
+   "reporting",
+   "reportedly",
+   "to be reported",
+   "to report"
+  ],
+  "a": 1,
+  "exp": "reportedlyは「報道によると」という意味の副詞です。入試ではまだあまり見かけない単語ですが、英字新聞では必ず使われる単語です。reportedly＝according to a news reportなんですが、reportedlyを使えば語数が省けるので、新聞ではよく使われます。\n【補足】「新傾向」として、今後ブレイクすると思いますし、将来使える単語ですので、ぜひ覚えておいてください。\n\n和訳: 報道によると、彼は二度と故郷に帰るつもりはないとのことだ",
+  "rule": {
+   "number": 5,
+   "title": "「意味」がねらわれる副詞",
+   "category": "形容詞・副詞"
+  }
+ }
+]

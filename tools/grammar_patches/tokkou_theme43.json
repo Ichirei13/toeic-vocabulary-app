@@ -1,0 +1,125 @@
+[
+ {
+  "id": 5841,
+  "b": "tokkou",
+  "ch": 43,
+  "ch_title": "代名詞④",
+  "th_title": "代名詞④",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に「不適切」なものを選びなさい。\n( ) families in my hometown own at least one car.",
+  "c": [
+   "Almost",
+   "Many",
+   "Most",
+   "Not many",
+   "Only a few"
+  ],
+  "a": 0,
+  "exp": "空所直後familiesに注目です。almostは名詞を修飾できませんね。\n\n和訳: 私の故郷に住んでいる [Ⓑ 多くの家族は／Ⓒ 大半の家族は／Ⓓ そう多くはない家族が／Ⓔ ほんの少しの家族が] 少なくとも1台は車を所有している",
+  "rule": {
+   "number": 1,
+   "title": "代名詞④",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5842,
+  "b": "tokkou",
+  "ch": 43,
+  "ch_title": "代名詞④",
+  "th_title": "代名詞④",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nIt was after eight o'clock and ( ) shops were closed.",
+  "c": [
+   "almost of",
+   "almost of the",
+   "most of",
+   "most of the"
+  ],
+  "a": 3,
+  "exp": "Ⓐ almost of、Ⓑ almost of the は即アウト。Ⓒ most ofの後ろに「特定名詞（theなど）」がないので、これもアウト。正解はⒹ most of the です。\n\n和訳: 8時過ぎだったので、ほとんどのお店が閉店していた",
+  "rule": {
+   "number": 2,
+   "title": "代名詞④",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5843,
+  "b": "tokkou",
+  "ch": 43,
+  "ch_title": "代名詞④",
+  "th_title": "代名詞④",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nIn Japan ( ) people go on to senior high school after finishing junior high school.",
+  "c": [
+   "almost",
+   "almost of",
+   "most",
+   "most of"
+  ],
+  "a": 2,
+  "exp": "Ⓓ most ofの後ろにはtheが必要ですね。正解はⒸ mostになります。most peopleのmostは「形容詞のmost」で、実は中学レベルの問題でした。\n\n和訳: 日本では、大半の人は中学を卒業した後、高校に進学する",
+  "rule": {
+   "number": 3,
+   "title": "代名詞④",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5844,
+  "b": "tokkou",
+  "ch": 43,
+  "ch_title": "代名詞④",
+  "th_title": "代名詞④",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\n( ) students in the classroom looked older than me.",
+  "c": [
+   "Almost all the",
+   "Almost every",
+   "Most of",
+   "Most the"
+  ],
+  "a": 0,
+  "exp": "Almost all the でもOK。Ⓑ Almost every だと、(×) Almost every students となってしまうのでアウトです（everyの後ろは単数形だけ。テーマ46でやります）。\n\n和訳: 教室のほとんど全員が私より年上に見えた",
+  "rule": {
+   "number": 4,
+   "title": "代名詞④",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5845,
+  "b": "tokkou",
+  "ch": 43,
+  "ch_title": "代名詞④",
+  "th_title": "代名詞④",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び、適する形にしなさい。\nⒶ<u>Despite</u> the rumor Ⓑ<u>to</u> the contrary, Ⓒ<u>most of</u> teachers at the university care about their Ⓓ<u>students'</u> Ⓔ<u>progress</u>.",
+  "c": [
+   "Despite",
+   "to",
+   "most of",
+   "students'",
+   "progress"
+  ],
+  "a": 2,
+  "exp": "「部分のofの後ろを「特定名詞」にする問題ですね。\n【補足】参考: most teachersという直し方も英語としてはアリですが、most teachersは「（漠然と）大半の先生」、most of the teachersは「特定の先生のうちの大半」です。今回はmost of the teachersのほうが文脈上いいですが、早稲田もそこまでは要求してませんので、誤った箇所を指摘できれば十分です。ちなみに、前半はdespite 名詞 to the contrary「（正反対のことを示す）名詞にもかかわらず」という表現です。これも最近の難解大入試でよくねらわれています。解答は most of teachers → most of the teachers。\n\n和訳: 正反対の噂はあるものの、大学の大半の教授が学生の成長を気にかけている",
+  "fix": "most of the",
+  "rule": {
+   "number": 5,
+   "title": "代名詞④",
+   "category": "冠詞・名詞・代名詞"
+  }
+ }
+]

@@ -1,0 +1,123 @@
+[
+ {
+  "id": 5481,
+  "b": "tokkou",
+  "ch": 25,
+  "ch_title": "-ingとtoを両方とる動詞",
+  "th_title": "-ingとtoを両方とる動詞",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nWhen you use this old car for the first time in the morning, remember ( ) it up for a few minutes before you drive it.",
+  "c": [
+   "to have warmed",
+   "to warm",
+   "warm",
+   "warming"
+  ],
+  "a": 1,
+  "exp": "空所直前 remember に注目です。remember to warm it up「これからそれを暖めるのを覚えておく」という意味です。\n【補足】remember to ～「（これから）～するのを覚えている」／ remember -ing「（過去に）～したのを覚えている」\n\n和訳: 朝、最初にこの古い車を使うときは、必ず数分間エンジンを暖めてから運転するんだよ。",
+  "rule": {
+   "number": 1,
+   "title": "-ingとtoを両方とる動詞",
+   "category": "動名詞"
+  }
+ },
+ {
+  "id": 5482,
+  "b": "tokkou",
+  "ch": 25,
+  "ch_title": "-ingとtoを両方とる動詞",
+  "th_title": "-ingとtoを両方とる動詞",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的な誤りがあるものを1つ選び、適する形にしなさい。\nI'll never forget Ⓐ<u>to get</u> lost Ⓑ<u>when</u> we Ⓒ<u>were climbing</u> in Ⓓ<u>the</u> Alps last year.",
+  "c": [
+   "to get",
+   "when",
+   "were climbing",
+   "the"
+  ],
+  "a": 0,
+  "exp": "現状のforget to get lostだと「これから迷子になるのを忘れる」になっちゃいます。文末のwhen we were climbing ～ last yearから、迷子になったのは「過去のこと」なので、過去を表すgettingに直します。\n【補足】forget to ～「（これから）～するのを忘れる」／ forget -ing「（過去に）～したのを忘れる」\n\n和訳: 昨年アルプス山脈で登山中に道に迷ったことは決して忘れないでしょう。",
+  "fix": "getting",
+  "rule": {
+   "number": 2,
+   "title": "-ingとtoを両方とる動詞",
+   "category": "動名詞"
+  }
+ },
+ {
+  "id": 5483,
+  "b": "tokkou",
+  "ch": 25,
+  "ch_title": "-ingとtoを両方とる動詞",
+  "th_title": "-ingとtoを両方とる動詞",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI regret ( ) him my dictionary. I cannot do my work without that.",
+  "c": [
+   "lent",
+   "to lend",
+   "lending",
+   "to have lent"
+  ],
+  "a": 2,
+  "exp": "空所直前 regret に注目です。regret lending「過去に貸したのを後悔する」とするのが自然です。\n【補足】regret to ～「残念ながら～する」（直訳は「これから～するのを後悔する」）／ regret -ing「（過去に）～したのを後悔する」\n\n和訳: 彼に辞書を貸したことを後悔している。あの辞書がないと勉強ができない。",
+  "rule": {
+   "number": 3,
+   "title": "-ingとtoを両方とる動詞",
+   "category": "動名詞"
+  }
+ },
+ {
+  "id": 5484,
+  "b": "tokkou",
+  "ch": 25,
+  "ch_title": "-ingとtoを両方とる動詞",
+  "th_title": "-ingとtoを両方とる動詞",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThey had walked a long distance and so stopped ( ).",
+  "c": [
+   "to eat lunch",
+   "eating lunch",
+   "to have eaten lunch",
+   "having lunch eaten"
+  ],
+  "a": 0,
+  "exp": "空所直前 stopped に注目です。Ⓐ to eat lunch を選んで「ランチのために立ち止まる」にすればOKです（この stop は「立ち止まる」、to は副詞的用法「～するために」）。もしⒷ eating lunch だと「ランチを中断する」になっちゃうので、この文脈ではダメですね。\n【補足】stop to ～「立ち止まって～する・ちょっと～する」／ stop -ing「～するのをやめる」\n\n和訳: 彼らは長い距離を歩いてきたので、一度進むのをやめて、昼食を食べた。",
+  "rule": {
+   "number": 4,
+   "title": "-ingとtoを両方とる動詞",
+   "category": "動名詞"
+  }
+ },
+ {
+  "id": 5485,
+  "b": "tokkou",
+  "ch": 25,
+  "ch_title": "-ingとtoを両方とる動詞",
+  "th_title": "-ingとtoを両方とる動詞",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nHe tried ( ) the piano, but he couldn't.",
+  "c": [
+   "having played",
+   "playing of",
+   "to have played",
+   "to play"
+  ],
+  "a": 3,
+  "exp": "空所直前 tried に注目です。tried to play「演奏しようとした」です。\n【補足】try to ～「～しようとする」と try -ing「試しに～してみる」の区別は従来の参考書にも必ず載っていますが、僕の知る限り、実際の入試では try to～ しか出ていません！\n\n和訳: 彼はピアノを演奏しようとしたが、できなかった。",
+  "rule": {
+   "number": 5,
+   "title": "-ingとtoを両方とる動詞",
+   "category": "動名詞"
+  }
+ }
+]

@@ -1,0 +1,199 @@
+[
+ {
+  "id": 6481,
+  "b": "tokkou",
+  "ch": 75,
+  "ch_title": "自動詞と他動詞の判別",
+  "th_title": "自動詞と他動詞の判別",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nAs soon as he entered his room, Kerry ( ) down on the bed.",
+  "c": [
+   "laid",
+   "lain",
+   "lay",
+   "lie",
+   "lied",
+   "lying"
+  ],
+  "a": 2,
+  "exp": "空所直後downは副詞，on the bedは副詞句なので，空所には自動詞lieの過去形Ⓒ layが入ります。Ⓓ lieなら，せめて3単現のsが必要ですね。\n\n和訳: 部屋に入るとすぐに，ケリーはベッドに横になった",
+  "rule": {
+   "number": 1,
+   "title": "自動詞と他動詞の判別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6482,
+  "b": "tokkou",
+  "ch": 75,
+  "ch_title": "自動詞と他動詞の判別",
+  "th_title": "自動詞と他動詞の判別",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "日本文に合うように，( )に適するものを選びなさい。\n彼は，その企画の基盤を作った\nHe ( ) the foundation of that project.",
+  "c": [
+   "lay",
+   "laid",
+   "lied",
+   "lain"
+  ],
+  "a": 1,
+  "exp": "空所直後にthe foundationという名詞があるので，他動詞layが入ります。日本文が「作った」と過去形なので，Ⓑ laidが正解です。",
+  "rule": {
+   "number": 2,
+   "title": "自動詞と他動詞の判別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6483,
+  "b": "tokkou",
+  "ch": 75,
+  "ch_title": "自動詞と他動詞の判別",
+  "th_title": "自動詞と他動詞の判別",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び，適する形にしなさい。\nRoughly 20 to 30% of all species Ⓐ<u>are</u> going to be at risk of extinction Ⓑ<u>if</u> the average global temperature Ⓒ<u>raises</u> Ⓓ<u>by</u> 1.5 to 2.5℃ above 1990 levels.",
+  "c": [
+   "are",
+   "if",
+   "raises",
+   "by"
+  ],
+  "a": 2,
+  "exp": "もしⒸraisesが正しいなら，その直後には「名詞」がこないといけないはずですが，後ろには，by 1.5 to 2.5℃とabove 1990 levelsという「副詞句」しかありません。他動詞raisesを「自動詞rises」に直します。\n\n和訳: 地球の平均気温が1990年の水準より1.5から2.5度上がると，およそ20から30パーセントの生物が絶滅の危機に瀕することになる",
+  "fix": "rises",
+  "rule": {
+   "number": 3,
+   "title": "自動詞と他動詞の判別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6484,
+  "b": "tokkou",
+  "ch": 75,
+  "ch_title": "自動詞と他動詞の判別",
+  "th_title": "自動詞と他動詞の判別",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nGeorge was ( ) to a position of greater responsibility.",
+  "c": [
+   "arose",
+   "raised",
+   "raising",
+   "risen"
+  ],
+  "a": 1,
+  "exp": "was raisedは，raise［人］「［人］を上げる」➡「昇進させる」の受動態です。Ⓒ raisingだと後ろに名詞が必要です。Ⓐ aroseは動詞ariseの過去形です。\n【補足】【発展】arise\narise（自動詞）「起こる／生じる」 arise-arose-arisen\n▶ arise＝riseと考えて大丈夫です（強調のa＋rise＝ariseです）。\n例 A new problem has arisen.「新たな問題が生じた」\n\n和訳: ジョージはより責任が問われる地位に昇進した",
+  "rule": {
+   "number": 4,
+   "title": "自動詞と他動詞の判別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6485,
+  "b": "tokkou",
+  "ch": 75,
+  "ch_title": "自動詞と他動詞の判別",
+  "th_title": "自動詞と他動詞の判別",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び，適する形にしなさい。\nⒶ<u>Due to</u> my overseas appointment, both of my children Ⓑ<u>were grown up</u> Ⓒ<u>in the suburbs</u> Ⓓ<u>of Los Angeles</u>.",
+  "c": [
+   "Due to",
+   "were grown up",
+   "in the suburbs",
+   "of Los Angeles"
+  ],
+  "a": 1,
+  "exp": "Ⓑwere grown upが変です。自動詞grow upが受動態になるわけがありません。他動詞bring upを使うか，普通に能動態grew upに直します。\n\n和訳: 海外に派遣されたことにより，子ども2人はロサンゼルスの郊外で育った",
+  "fix": "were brought upもしくはgrew up",
+  "rule": {
+   "number": 5,
+   "title": "自動詞と他動詞の判別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6486,
+  "b": "tokkou",
+  "ch": 75,
+  "ch_title": "自動詞と他動詞の判別",
+  "th_title": "自動詞と他動詞の判別",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nWe ( ) about the problems regarding the new project.",
+  "c": [
+   "discussed",
+   "mentioned",
+   "answered",
+   "talked"
+  ],
+  "a": 3,
+  "exp": "空所直後aboutに注目です。Ⓐ discussed，Ⓑ mentioned，Ⓒ answeredすべて他動詞です。discuss＝talk about［over］です。\n\n和訳: 我々はその新しい計画に関する諸問題について話し合った",
+  "rule": {
+   "number": 6,
+   "title": "自動詞と他動詞の判別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6487,
+  "b": "tokkou",
+  "ch": 75,
+  "ch_title": "自動詞と他動詞の判別",
+  "th_title": "自動詞と他動詞の判別",
+  "seq": 7,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThis is your captain speaking. We are now ( ) O'Hare Airport.",
+  "c": [
+   "approaching",
+   "arriving",
+   "stopping",
+   "turning in"
+  ],
+  "a": 0,
+  "exp": "空所直後O'Hare Airportという名詞に注目。Ⓑ arrivingは自動詞（arrive at［in］の形）。残った選択肢で意味が通るのはⒶ approaching「～に近づく」だけです。Ⓒ stopping「止める」，Ⓓ turning in「提出する」です。\n\n和訳: こちらは機長です。ただいまオヘア空港に到着するところです",
+  "rule": {
+   "number": 7,
+   "title": "自動詞と他動詞の判別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6488,
+  "b": "tokkou",
+  "ch": 75,
+  "ch_title": "自動詞と他動詞の判別",
+  "th_title": "自動詞と他動詞の判別",
+  "seq": 8,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び，適する形にしなさい。\nJerry stopped Ⓐ<u>contacting to</u> me because Ⓑ<u>he had moved to</u> Osaka and Ⓒ<u>he was</u> very busy Ⓓ<u>getting used to</u> his new school.",
+  "c": [
+   "contacting to",
+   "he had moved to",
+   "he was",
+   "getting used to"
+  ],
+  "a": 0,
+  "exp": "Ⓐのcontactは他動詞です。toを削除します。最近よく出ます。\n▶ I'll contact you later.「後で連絡するね」という例文では，contact youが「コンタクチュー」ってくっつくので，音読しておけばcontactの後ろに前置詞を入れるミスはなくなります。\n\n和訳: ジェリーは私に連絡をよこさなくなった。なぜなら，彼は大阪に引っ越してしまって，新しい学校に慣れるのに忙しかったからだ",
+  "fix": "contacting",
+  "rule": {
+   "number": 8,
+   "title": "自動詞と他動詞の判別",
+   "category": "いろいろな語法"
+  }
+ }
+]

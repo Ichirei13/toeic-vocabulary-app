@@ -1,0 +1,123 @@
+[
+ {
+  "id": 5741,
+  "b": "tokkou",
+  "ch": 38,
+  "ch_title": "冠詞",
+  "th_title": "theは「共通認識」",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nA: ( )\nB: It's eleven twenty.\nA: Thank you.\nB: You're welcome.",
+  "c": [
+   "Do you have time?",
+   "Do you have the time?",
+   "How much do you have?",
+   "How many people are there?"
+  ],
+  "a": 1,
+  "exp": "▶ theは「共通認識」\nDo you have the time?「今、何時ですか？」という意味です。the timeは「みんなで共通認識できる時間」→「共有している時間」→「今現在の時刻」になります。Do you have the time? で「現時刻を何らかの手段で所有してますか（してたら教えて）」になるんです。\n▶ 会話表現もこうやって文法から攻めれば、丸暗記する必要はないんです。\n\n和訳: A：今、何時ですか？／B：11時20分です。／A：どうもありがとう。／B：どういたしまして",
+  "rule": {
+   "number": 1,
+   "title": "theは「共通認識」",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5742,
+  "b": "tokkou",
+  "ch": 38,
+  "ch_title": "冠詞",
+  "th_title": "“the+複数形”は「特定集団」",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nIn ( ) 1930s there was a lot of unemployment.",
+  "c": [
+   "a",
+   "an",
+   "the",
+   "無冠詞"
+  ],
+  "a": 2,
+  "exp": "▶ “the+複数形”は「特定集団」\nthe 1930sで「1930年代」という意味になります。「1930～1939年までの特定集団」→「1930年代」になりました。\n\n和訳: 1930年代は失業者が多かった",
+  "rule": {
+   "number": 2,
+   "title": "“the+複数形”は「特定集団」",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5743,
+  "b": "tokkou",
+  "ch": 38,
+  "ch_title": "冠詞",
+  "th_title": "“the+形容詞”の考え方",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "次の日本文にあう英文を選びなさい。\n「中国人は美食家だと評されています」",
+  "c": [
+   "A Chinese is reputed to like good food.",
+   "The Chinese is reputed to like good food.",
+   "The Chinese are reputed to like good food.",
+   "Chinese is reputed to like good food."
+  ],
+  "a": 2,
+  "exp": "▶ “the+形容詞”の考え方\n日本文の「中国人」はthe Chineseになります。Ⓓ Chineseは「中国語」という意味。Ⓑ The Chinese is～、Ⓒ The Chinese are～ が残ります。the Chinese＝Chinese peopleなので「複数扱い」です。したがってⒸ The Chinese are～ が正解です。\n【補足】従来の参考書では「the+国民名」という特別な覚え方をさせられますが、「the+形容詞」なので、the richと同じ流れで理解すればカンタンです。",
+  "rule": {
+   "number": 3,
+   "title": "“the+形容詞”の考え方",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5744,
+  "b": "tokkou",
+  "ch": 38,
+  "ch_title": "冠詞",
+  "th_title": "「正体不明」なものにはaをつける",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "下線部の語が、問題文の下線部の語とほぼ同じ意味と用法をもつ英文を選びなさい。\nThese desks are all of a size.",
+  "c": [
+   "Birds of a feather flock together.",
+   "The distance is only a mile or so.",
+   "An apple a day drives away the doctor.",
+   "There is a Mr. Jones on the phone for you."
+  ],
+  "a": 0,
+  "exp": "▶ 「正体不明」なものにはaをつける\n問題文of a sizeは「（たくさんある中から）1つのサイズ」→「同じサイズ」です。aは「同じ」という意味です。Ⓐ Birds of a featherは「1つの羽の鳥」→「同じ羽の鳥」で、これが正解。Ⓑ a mileは「1マイル」です。Ⓒ An apple a dayは「1日につき1個のリンゴ」です。Ⓓ a Mr. Jonesは「たくさんいるJonesさんという名前の中のひとり」→「Jonesさんとかいう人」になります。\n\n和訳: この机はすべて同じ大きさです。／Ⓐ 同じ種類の羽を持つ鳥は群れを成す（類は友を呼ぶ）。／Ⓑ 距離は、ほんの1マイル程度です。／Ⓒ 1日1個のリンゴで医者いらず（毎日リンゴを食べれば健康になる）。／Ⓓ ジョーンズさんという方から電話です",
+  "rule": {
+   "number": 4,
+   "title": "「正体不明」なものにはaをつける",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5745,
+  "b": "tokkou",
+  "ch": 38,
+  "ch_title": "冠詞",
+  "th_title": "「正体不明」なものにはaをつける",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び、適する形にしなさい。\n“Ken, I Ⓐ<u>know that</u> you really like films. Ⓑ<u>How often</u> do you go to the movies?” “Well, let me think. I'd Ⓒ<u>guess I go</u> about once Ⓓ<u>month</u>.”",
+  "c": [
+   "know that",
+   "How often",
+   "guess I go",
+   "month"
+  ],
+  "a": 3,
+  "exp": "▶ 「正体不明」なものにはaをつける\nonce a month「1ヵ月につき1回」です。\n\n和訳: ケン、君が映画がホントに好きって知ってるよ。どのくらいの頻度で映画を見に行くんだい？／えっと、月に1回くらいかな",
+  "fix": "a month",
+  "rule": {
+   "number": 5,
+   "title": "「正体不明」なものにはaをつける",
+   "category": "冠詞・名詞・代名詞"
+  }
+ }
+]

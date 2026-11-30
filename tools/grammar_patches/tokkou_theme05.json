@@ -1,0 +1,132 @@
+[
+ {
+  "id": 5081,
+  "b": "tokkou",
+  "ch": 5,
+  "ch_title": "仮定法の倒置",
+  "th_title": "仮定法の倒置",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\n( ) you asked me what was going on, I would have told you the whole story.",
+  "c": [
+   "If",
+   "Had",
+   "Having",
+   "Supposing"
+  ],
+  "a": 1,
+  "exp": "Ⓐ Ifを選ばないように注意です。If you asked me だと「仮定法過去」になるので主節には S would 原形 がくるべきですが、この問題は I would have told（仮定法過去完了）になってますね。この問題は「倒置」です。もとの文は If you had asked ～ です。\n【補足】▶「混合文」ではありません。混合文は If s had p.p., S would 原形です。\n\n和訳: 「もし何が起きているのか、君が聞いてきたら、私はすべてのことを話していただろうに」",
+  "rule": {
+   "number": 1,
+   "title": "仮定法の倒置",
+   "category": "仮定法"
+  }
+ },
+ {
+  "id": 5082,
+  "b": "tokkou",
+  "ch": 5,
+  "ch_title": "仮定法の倒置",
+  "th_title": "仮定法の倒置",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\n( ) you have any questions, please do not hesitate to contact us.",
+  "c": [
+   "Would",
+   "Should",
+   "Could",
+   "Might"
+  ],
+  "a": 1,
+  "exp": "未来の仮定法の倒置で、Should s 原形, please ～ の形です。もとの文は If you should have any questions, ～ です。\n\n和訳: 「万一、質問がありましたら、遠慮なくご連絡ください」",
+  "rule": {
+   "number": 2,
+   "title": "仮定法の倒置",
+   "category": "仮定法"
+  }
+ },
+ {
+  "id": 5083,
+  "b": "tokkou",
+  "ch": 5,
+  "ch_title": "仮定法の倒置",
+  "th_title": "仮定法の倒置",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\n( ) an earthquake to occur, we would have to take immediate action.",
+  "c": [
+   "If",
+   "Should",
+   "Unless",
+   "Were"
+  ],
+  "a": 3,
+  "exp": "これも未来の仮定法の倒置です。空所の後ろに to occur があるので、were to を使います。もとの文は If an earthquake were to occur, ～. です。\n\n和訳: 「もし地震が起こったら、迅速な対応をしなくてはいけないだろう」",
+  "rule": {
+   "number": 3,
+   "title": "仮定法の倒置",
+   "category": "仮定法"
+  }
+ },
+ {
+  "id": 5084,
+  "b": "tokkou",
+  "ch": 5,
+  "ch_title": "仮定法の倒置",
+  "th_title": "仮定法の倒置",
+  "seq": 4,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内を並べ替えなさい。",
+  "tokens": [
+   "could",
+   "had",
+   "have",
+   "I",
+   "joined",
+   "the party"
+  ],
+  "ans": [
+   "could",
+   "have",
+   "joined",
+   "the party",
+   "had",
+   "I"
+  ],
+  "exp": "その2009年の問題です。もとの文は I could have joined the party if I had answered the phone yesterday. です。\n\n和訳: 「電話があったが、知らない番号からだったので出なかった。しかし、それはパーティー招待の電話だった。後悔しながら、こう言うだろう。『もし昨日電話に出ていたら、パーティーに参加できたのに』」\n\n正解: could have joined the party had I",
+  "rule": {
+   "number": 4,
+   "title": "仮定法の倒置",
+   "category": "仮定法"
+  }
+ },
+ {
+  "id": 5085,
+  "b": "tokkou",
+  "ch": 5,
+  "ch_title": "仮定法の倒置",
+  "th_title": "仮定法の倒置",
+  "seq": 5,
+  "v": [],
+  "badge": "英文和訳",
+  "type": "choice",
+  "q": "次の英文の意味として最も適切なものを選びなさい。\nIt would be better were she to stay at a hotel.",
+  "c": [
+   "彼女がホテルにでも泊まってくれればいいのだが。",
+   "彼女がホテルに泊まったほうがよかったのに。",
+   "彼女がホテルに泊まったことは喜ばしい。",
+   "彼女はホテルに泊まるべきだったと言われている。"
+  ],
+  "a": 0,
+  "exp": "未来の仮定法（were to）で「ifが省略→倒置」が起きた文です。もとの文は It would be better if she were to stay at a hotel. です。直訳は「もし彼女がホテルに泊まってくれれば、もっといいのだろうに」です。\n【補足】▶ It は「状況の it」で訳す必要はありません。この文は決して It ～ to … 構文ではありません（to stay は、were to stay というカタマリになるから）。\n\n和訳: 彼女がホテルにでも泊まってくれればいいのだが。",
+  "rule": {
+   "number": 5,
+   "title": "仮定法の倒置",
+   "category": "仮定法"
+  }
+ }
+]

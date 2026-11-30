@@ -442,10 +442,13 @@ test('生成物: version 4、列の長さが揃い、座標は整数、kinds の
   assert.strictEqual(new Set(g.id).size, n, 'id は一意');
 });
 
-test('生成物: qids が、出題する全問（本の復習テストの再掲 = dup 付きを除く）と過不足なく一致', () => {
+test('生成物: qids が、出題する全問（本の復習テストの再掲 = dup 付き、および UI 持ち越しの新 2 冊を除く）と過不足なく一致', () => {
   const { g, raw } = loadArtifact();
-  // Sub-project 4（2026-11-30）で全問を Vault に結んで作り直した。再掲は出題しないのでグラフにも置かない
-  const ids = Array.from(raw, q => q).filter(q => !q.dup).map(q => q.id).sort((a, b) => a - b);
+  // Sub-project 4（2026-11-30）で既存 4 冊を Vault に結んで作り直した。ポラリス3・特別講座のグラフ再生成は UI 作業へ持ち越し
+  const ids = Array.from(raw, q => q)
+    .filter(q => !q.dup && q.b !== 'polaris3' && q.b !== 'tokkou')
+    .map(q => q.id)
+    .sort((a, b) => a - b);
   assert.strictEqual(new Set(g.qids).size, g.qids.length);
   assert.deepStrictEqual([...g.qids].sort((a, b) => a - b), ids);
   const qk = g.kinds.indexOf('question');

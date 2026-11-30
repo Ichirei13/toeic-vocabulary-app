@@ -1,0 +1,99 @@
+[
+ {
+  "id": 5921,
+  "b": "tokkou",
+  "ch": 47,
+  "ch_title": "副詞の基本",
+  "th_title": "副詞の基本",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び, 適する形にしなさい。\nMy dream is Ⓐ<u>to go to abroad</u> as Ⓑ<u>an overseas exchange student</u> during Ⓒ<u>my time at university</u>.",
+  "c": [
+   "to go to abroad",
+   "an overseas exchange student",
+   "my time at university"
+  ],
+  "a": 0,
+  "exp": "Ⓐ to go to abroadに注目です。abroadは「副詞」で, 前置詞toは不要です。\n【補足】▶ Ⓑのoverseasは形容詞「海外の」で, exchange studentという名詞のカタマリを修飾しています。\n\n和訳: 私の夢は, 大学生のうちに交換留学生として海外に行くことだ",
+  "fix": "to go abroad",
+  "rule": {
+   "number": 1,
+   "title": "副詞の基本",
+   "category": "形容詞・副詞"
+  }
+ },
+ {
+  "id": 5922,
+  "b": "tokkou",
+  "ch": 47,
+  "ch_title": "副詞の基本",
+  "th_title": "副詞の基本",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び, 適する形にしなさい。\nⒶ<u>Now that the war has ended</u>, Ⓑ<u>soldiers will come to home</u> Ⓒ<u>and everything should</u> Ⓓ<u>be all right</u>.",
+  "c": [
+   "Now that the war has ended",
+   "soldiers will come to home",
+   "and everything should",
+   "be all right"
+  ],
+  "a": 1,
+  "exp": "Ⓑ soldiers will come to homeに注目です。homeは「副詞」です。\n【補足】▶ homeには「名詞」もありますが, 試験には出ないので無視して大丈夫です。\n\n和訳: 戦争はもう終わったので, 兵士は故郷へ戻り, 万事うまくいくはずだ",
+  "fix": "soldiers will come home",
+  "rule": {
+   "number": 2,
+   "title": "副詞の基本",
+   "category": "形容詞・副詞"
+  }
+ },
+ {
+  "id": 5923,
+  "b": "tokkou",
+  "ch": 47,
+  "ch_title": "副詞の基本",
+  "th_title": "副詞の基本",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nSoccer is the biggest sport in Britain. (　　), in the United States it is not so popular.",
+  "c": [
+   "And",
+   "Although",
+   "However",
+   "Moreover"
+  ],
+  "a": 2,
+  "exp": "空所の後ろに注目してください。“(副詞), SV.”の形ですね。Ⓑ Althoughは「従属接続詞」なのでダメです。副詞は, Ⓒ However「しかし」, Ⓓ Moreover「さらに」です。文脈からⒸHoweverが正解です。ちなみにⒶ Andは「等位接続詞」です。“And SV.”の形はアリですが, 「そして」という意味がおかしいのでアウトです。\n【補足】▶ 副詞はたくさんあるので, 出てくるたびに少しずつ覚えていってください。\n\n和訳: サッカーはイギリスでは最も人気のあるスポーツだ。しかしながら, アメリカではそこまで人気ではない",
+  "rule": {
+   "number": 3,
+   "title": "副詞の基本",
+   "category": "形容詞・副詞"
+  }
+ },
+ {
+  "id": 5924,
+  "b": "tokkou",
+  "ch": 47,
+  "ch_title": "副詞の基本",
+  "th_title": "副詞の基本",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nA: Fine day!\nB: Yes! A bit cold, (　　).",
+  "c": [
+   "though",
+   "although",
+   "but",
+   "yet"
+  ],
+  "a": 0,
+  "exp": "文の形は“SV,(副詞).”の形です。本来は“{It is} A bit cold,(　　).”という形です。選択肢で「副詞」になれるのは, Ⓐ thoughとⒹ yetです。「ちょっと寒いけどね」となるⒶthoughが正解です。\n【補足】▶ 「副詞」のyetは「もう／まだ」という意味です。\n\n和訳: A：いい日ですね。／B：そうですね。ちょっと寒いですけどね",
+  "rule": {
+   "number": 4,
+   "title": "副詞の基本",
+   "category": "形容詞・副詞"
+  }
+ }
+]

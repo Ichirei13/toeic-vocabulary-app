@@ -1,0 +1,132 @@
+[
+ {
+  "id": 6561,
+  "b": "tokkou",
+  "ch": 79,
+  "ch_title": "「似合う」の識別／「責める」の識別",
+  "th_title": "「似合う」の識別／「責める」の識別",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nA: Japanese women in kimonos look very beautiful and graceful.\nB: Yes. Kimonos really do ( ) them very well.",
+  "c": [
+   "suit",
+   "resemble",
+   "agree",
+   "charm"
+  ],
+  "a": 0,
+  "exp": "空所直後them（Japanese women）に注目です。“物 suit 人”です。\n▶ suitは原義「都合がよい（バッチリ合う）」➡「似合う」になりました。ちなみに、空所直前のdoは単なる強調です。\n\n和訳: A：着物を着た日本人女性はとてもきれいで上品に見えますね。／B：そうですね。日本人女性には着物がすごく似合います",
+  "rule": {
+   "number": 1,
+   "title": "「似合う」の識別／「責める」の識別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6562,
+  "b": "tokkou",
+  "ch": 79,
+  "ch_title": "「似合う」の識別／「責める」の識別",
+  "th_title": "「似合う」の識別／「責める」の識別",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI am looking for a coat to ( ) this skirt.",
+  "c": [
+   "come on",
+   "look like",
+   "go with",
+   "seem like",
+   "take off"
+  ],
+  "a": 2,
+  "exp": "空所直後this skirtに注目です。“物 go with 物”の形です。\n\n和訳: このスカートに合うコートを探しています",
+  "rule": {
+   "number": 2,
+   "title": "「似合う」の識別／「責める」の識別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6563,
+  "b": "tokkou",
+  "ch": 79,
+  "ch_title": "「似合う」の識別／「責める」の識別",
+  "th_title": "「似合う」の識別／「責める」の識別",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部と最も近い内容を表すものを選びなさい。\nAccording to today's paper, the company was accused of mishandling its customers' money.",
+  "c": [
+   "accustomed to",
+   "charged with",
+   "forgiven for",
+   "praised for"
+  ],
+  "a": 1,
+  "exp": "上のまとめを見ておけば楽勝ですね。受動態になっているだけです。\n▶ ちなみに、これは法学部の問題です。「非難する／告発する」という単語は法学部では常識のはずですよね。\n【補足】下線部は accused of（問題文の下線）\n\n和訳: 今日の新聞によると、顧客のお金の取り扱いを誤って、その会社は訴えられたそうだ",
+  "rule": {
+   "number": 3,
+   "title": "「似合う」の識別／「責める」の識別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6564,
+  "b": "tokkou",
+  "ch": 79,
+  "ch_title": "「似合う」の識別／「責める」の識別",
+  "th_title": "「似合う」の識別／「責める」の識別",
+  "seq": 4,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n持ち場を離れたことで、上司は私を責めた",
+  "tokens": [
+   "blamed",
+   "for",
+   "having",
+   "left",
+   "me",
+   "my post"
+  ],
+  "ans": [
+   "blamed",
+   "me",
+   "for",
+   "having",
+   "left",
+   "my post"
+  ],
+  "exp": "blamedに注目です。blame 人 for ～ の形にすればOKです。後ろは動名詞の完了形（having p.p.）です。\n【補足】紙面では My boss が [ ] の前に固定。解答は My boss blamed me for having left my post.\n\n正解: blamed me for having left my post",
+  "rule": {
+   "number": 4,
+   "title": "「似合う」の識別／「責める」の識別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6565,
+  "b": "tokkou",
+  "ch": 79,
+  "ch_title": "「似合う」の識別／「責める」の識別",
+  "th_title": "「似合う」の識別／「責める」の識別",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI know it was your fault. How can you ( ) it on her? She has nothing to do with it.",
+  "c": [
+   "suggest",
+   "accuse",
+   "prove",
+   "blame"
+  ],
+  "a": 3,
+  "exp": "難問です。blame 人 for ～ ＝ blame ～ on 人「～を人のせいにする」です。blame it on herで「それを彼女の上に（on）なすりつける」感じです。\n\n和訳: それは君の過ちだということはわかっている。どうして彼女のせいにできるんだ？ 彼女はそのことには無関係だろ",
+  "rule": {
+   "number": 5,
+   "title": "「似合う」の識別／「責める」の識別",
+   "category": "いろいろな語法"
+  }
+ }
+]

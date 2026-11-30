@@ -1,0 +1,98 @@
+[
+ {
+  "id": 6261,
+  "b": "tokkou",
+  "ch": 64,
+  "ch_title": "thank型",
+  "th_title": "thank型",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI can hardly thank you enough ( ) your help.",
+  "c": [
+   "by",
+   "for",
+   "over",
+   "with"
+  ],
+  "a": 1,
+  "exp": "thank you forに注目です。thank you for ～ の形です。ちなみにこの文は、直訳「十分に感謝することなどほとんどできない」→「いくら感謝してもしきれない」という意味になります。\n\n和訳: 助けてくれたことに、いくら感謝してもしきれないよ",
+  "rule": {
+   "number": 1,
+   "title": "thank型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6262,
+  "b": "tokkou",
+  "ch": 64,
+  "ch_title": "thank型",
+  "th_title": "thank型",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nWe are very ( ) to you for having made time to see us today.",
+  "c": [
+   "pleasant",
+   "thanked",
+   "glad",
+   "grateful"
+  ],
+  "a": 3,
+  "exp": "空所直後to you for ～ という形になっています。be grateful to 人 for ～「～で人に感謝している」です。gratefulは形容詞なので、後ろには“to 人”という前置詞toが必要です。\n【補足】gratefulのgraは「感謝」という意味です。「グラッチェ（イタリア語）」「グラーシャス（スペイン語）」は「ありがとう」という意味です。\n\n和訳: 今日は会う時間を作ってくれてありがとう",
+  "rule": {
+   "number": 2,
+   "title": "thank型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6263,
+  "b": "tokkou",
+  "ch": 64,
+  "ch_title": "thank型",
+  "th_title": "thank型",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe teacher apologized ( ) not announcing the test earlier.",
+  "c": [
+   "for",
+   "in",
+   "of",
+   "to"
+  ],
+  "a": 0,
+  "exp": "空所直前apologizedに注目です。apologizeはsay型とthank型なので、apologize to 人 for ～「～で人に謝る」の形でしたね。でもこの問題、すぐにⒹ toに飛びつかないようにしてください。toの後ろは「謝る相手」がくるはずです。今回はnot announcing「伝えなかったこと」という「謝る理由」ですね。apologize {to 人} for ～ と、to 人が省略されてます。\n\n和訳: もっと早くテストのことを伝えなかった件で、教師は謝った",
+  "rule": {
+   "number": 3,
+   "title": "thank型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6264,
+  "b": "tokkou",
+  "ch": 64,
+  "ch_title": "thank型",
+  "th_title": "thank型",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe politician was ( ) for driving over the speed limit.",
+  "c": [
+   "is covered",
+   "fined",
+   "founded",
+   "prevailed"
+  ],
+  "a": 1,
+  "exp": "空所前後は“人 is( ) for ～”の形です。thank型の動詞Ⓑfinedを選んで、fine 人 for ～「～で人に罰金を科す」の受動態、人 is fined for ～「～で人は罰金を科される」とすればOKです。\n【補足】fineはfinishと語源が同じで、本来は「最後の」を表します（「最後は立派」→「立派な」の意味が有名）。「最後にケジメをとるためのお金」→「罰金（を科す）」となったわけです。\n\n和訳: その政治家は制限速度を超えて運転したため罰金を科された",
+  "rule": {
+   "number": 4,
+   "title": "thank型",
+   "category": "「型」でマスターできる語法"
+  }
+ }
+]

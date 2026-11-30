@@ -1,0 +1,123 @@
+[
+ {
+  "id": 5901,
+  "b": "tokkou",
+  "ch": 46,
+  "ch_title": "「数量」を表す形容詞",
+  "th_title": "「数量」を表す形容詞",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び, 適する形にしなさい。\nI've Ⓐ<u>only lived in</u> Tokyo Ⓑ<u>a few</u> weeks and I sometimes Ⓒ<u>feel lonely</u> because I have Ⓓ<u>little friends</u> here.",
+  "c": [
+   "only lived in",
+   "a few",
+   "feel lonely",
+   "little friends"
+  ],
+  "a": 3,
+  "exp": "friendsは可算名詞ですから, littleではなくfewを使います。\n\n和訳: 東京に住んでまだ数週間だが, たまにさみしくなる。ほとんど友達がいないからだ",
+  "fix": "few friends",
+  "rule": {
+   "number": 1,
+   "title": "「数量」を表す形容詞",
+   "category": "形容詞・副詞"
+  }
+ },
+ {
+  "id": 5902,
+  "b": "tokkou",
+  "ch": 46,
+  "ch_title": "「数量」を表す形容詞",
+  "th_title": "「数量」を表す形容詞",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nWhen Jimmy arrived, he found the lecture hall crowded with (　　) students.",
+  "c": [
+   "only a few",
+   "very few",
+   "few",
+   "quite a few"
+  ],
+  "a": 3,
+  "exp": "crowded with ～「～で混んでいた」とあるので, 文脈からⒹ quite a few「たくさんの」が入ります。それぞれ, Ⓐ only a few「ほんの少し」, Ⓑ very few「ほとんどいない」, Ⓒ few「ほとんどいない」という意味です。\n【補足】▶ Ⓑ very fewは, few「ほとんど～ない」にveryがくっついて強調されただけです。very few ≒ fewです。\n\n和訳: ジミーが着いたときには, 講義室はたくさんの生徒で埋まっていた",
+  "rule": {
+   "number": 2,
+   "title": "「数量」を表す形容詞",
+   "category": "形容詞・副詞"
+  }
+ },
+ {
+  "id": 5903,
+  "b": "tokkou",
+  "ch": 46,
+  "ch_title": "「数量」を表す形容詞",
+  "th_title": "「数量」を表す形容詞",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nEvery girl and boy (　　) invited.",
+  "c": [
+   "is",
+   "are",
+   "am",
+   "be"
+  ],
+  "a": 0,
+  "exp": "文頭Every girl and boyに注目です。動詞は単数扱いでisにします。ちなみに, 直後のgirl and boyも単数形になっていますね。\n\n和訳: 女の子も男の子もみんな招待されている",
+  "rule": {
+   "number": 3,
+   "title": "「数量」を表す形容詞",
+   "category": "形容詞・副詞"
+  }
+ },
+ {
+  "id": 5904,
+  "b": "tokkou",
+  "ch": 46,
+  "ch_title": "「数量」を表す形容詞",
+  "th_title": "「数量」を表す形容詞",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\n(　　) computer, printer, and monitor is checked every week.",
+  "c": [
+   "All",
+   "Each",
+   "Most",
+   "Some"
+  ],
+  "a": 1,
+  "exp": "空所直後computer, printer, and monitorが単数形, 動詞はisです。設問(1)と似てますが, 選択肢にEveryはないので, 同じ働きのⒷ Eachが正解です。\n\n和訳: どのコンピューター, プリンター, モニターも毎週チェックを受ける",
+  "rule": {
+   "number": 4,
+   "title": "「数量」を表す形容詞",
+   "category": "形容詞・副詞"
+  }
+ },
+ {
+  "id": 5905,
+  "b": "tokkou",
+  "ch": 46,
+  "ch_title": "「数量」を表す形容詞",
+  "th_title": "「数量」を表す形容詞",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nThe street was lined with spectators on (　　) side.",
+  "c": [
+   "opposite",
+   "both",
+   "two",
+   "either"
+  ],
+  "a": 3,
+  "exp": "空所直後sideに注目です。もし, Ⓑ bothだと, both sidesになるはずです。単数形をとるのはⒹ eitherですね。\n【補足】▶ ちなみに, eitherの後ろにペアの単語(side)がくると, eitherは「両方」という意味になります（→テーマ42）。\n\n和訳: 道路の両側には見物者が列をなしていた",
+  "rule": {
+   "number": 5,
+   "title": "「数量」を表す形容詞",
+   "category": "形容詞・副詞"
+  }
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": 6101,
+  "b": "tokkou",
+  "ch": 56,
+  "ch_title": "「接続詞内での省略」と「asの判別」",
+  "th_title": "「接続詞内での省略」と「asの判別」",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nEven cancer can be cured if ( ) in time.",
+  "c": [
+   "discover",
+   "discovered",
+   "discovering",
+   "to discover"
+  ],
+  "a": 1,
+  "exp": "空所直前ifに注目です。ifは接続詞ですから、直後にSVがくるはずですが、選択肢にSVはありません。したがって「s+beの省略」を考えます。主語はcancerですから「がんが発見される」でⒷ discoveredが正解です。Even cancer can be cured if {cancer is} discovered in time. ということです。\n\n和訳: 早期発見されれば、がんでも治すことができる",
+  "rule": {
+   "number": 1,
+   "title": "「接続詞内での省略」と「asの判別」",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 6102,
+  "b": "tokkou",
+  "ch": 56,
+  "ch_title": "「接続詞内での省略」と「asの判別」",
+  "th_title": "「接続詞内での省略」と「asの判別」",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nWe can get serious diseases such as liver cancer, which, ( ) rare in the past, are increasing in the present.",
+  "c": [
+   "although",
+   "as",
+   "even",
+   "for"
+  ],
+  "a": 0,
+  "exp": "関係代名詞whichに対して、少し後ろにareがあります。ということは、“( ) rare in the past”は「余分なカタマリ（副詞のカタマリ）」になるはずです。Ⓐ although, Ⓑ asが「接続詞」で「副詞節」を作ります。\n▶ Ⓒ evenはこれ自体が「副詞」です。Ⓓ forは「前置詞」なので、後ろに形容詞rareはきません。\nⒶ although, Ⓑ asの後ろに主語とbe動詞（serious diseases are）を補ってみて、意味が通るのは、Ⓐ althoughです。\n〜, which, (although {they are} rare in the past), are increasing 〜.\nthey＝serious diseasesです。ちなみにwhichの先行詞はserious diseases such as liver cancerです（whichの動詞がareなので、先行詞も複数形になるはず）。\n\n和訳: 私たちは肝臓がんのような重い病気にかかる可能性がある。そういった病気は昔は珍しいことだったが、現在では増加している",
+  "rule": {
+   "number": 2,
+   "title": "「接続詞内での省略」と「asの判別」",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 6103,
+  "b": "tokkou",
+  "ch": 56,
+  "ch_title": "「接続詞内での省略」と「asの判別」",
+  "th_title": "「接続詞内での省略」と「asの判別」",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部とほぼ同じ意味と用法をもつ語を含む英文を選びなさい。\nAs time passed, things seemed to get worse.",
+  "c": [
+   "Angry as he was, he managed to speak calmly.",
+   "You will grow wiser as you grow older.",
+   "I received the same grade as you did.",
+   "Do as the Romans do when you are in Rome."
+  ],
+  "a": 1,
+  "exp": "試験でねらわれる「比例・様態・譲歩」が、この問題に全部出てきます。\n問題文As time passed, things seemed to get worse. にはpass（移動動詞）, get（変化動詞）, worse（比較級）があるので、どう考えても「比例のas（〜するにつれて）」です。\nⒶ Angry as he was 〜. ▶「譲歩」\nⒷ You will grow wiser as you grow older. ▶「比例」\nⒸ I received the same grade as you did. ▶「関係代名詞」のas\nⒹ Do as the Romans do when you are in Rome. ▶「様態」\nⒹは、doという「同じ内容の反復」です（このdoは「行動する」という意味で、代動詞doではありません、念のため）。\n【補足】下線部は問題文が As、選択肢Ⓐ〜Ⓓがそれぞれ as\n\n和訳: 時間が経つにつれて、事態はさらに悪化したようだ。／Ⓐ 彼は怒っていたが、なんとか冷静に話をした。／Ⓑ 年を重ねるにつれ、賢くなるものだ。／Ⓒ 私はあなたと同じ成績をとった。／Ⓓ 郷に入っては郷に従え",
+  "rule": {
+   "number": 3,
+   "title": "「接続詞内での省略」と「asの判別」",
+   "category": "接続詞"
+  }
+ }
+]

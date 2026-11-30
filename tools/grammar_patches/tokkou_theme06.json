@@ -1,0 +1,141 @@
+[
+ {
+  "id": 5101,
+  "b": "tokkou",
+  "ch": 6,
+  "ch_title": "ifなし仮定法",
+  "th_title": "ifなし仮定法",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\n( ) this medicine, I might have been hospitalized.",
+  "c": [
+   "Instead of",
+   "Otherwise",
+   "Suppose",
+   "Without"
+  ],
+  "a": 3,
+  "exp": "代用表現「Ⓑwith / without」のパターンです。主節I might have been hospitalizedを見て「仮定法」と考えればOKです（ここでは助動詞の過去形mightが使われています）。ちなみに、ⒷOtherwiseもif節の代用表現の働きがありますが、副詞として使うので直後の名詞とセットにはなりません。\n\n和訳: この薬がなければ、私は入院していたかもしれない。",
+  "rule": {
+   "number": 1,
+   "title": "ifなし仮定法",
+   "category": "仮定法"
+  }
+ },
+ {
+  "id": 5102,
+  "b": "tokkou",
+  "ch": 6,
+  "ch_title": "ifなし仮定法",
+  "th_title": "ifなし仮定法",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "各文がほぼ同じ意味になるように、( )に適するものを選びなさい。\nIf ( ) us walking together, they would take you for my sister.",
+  "c": [
+   "they had taken",
+   "they have seen",
+   "they saw",
+   "they would see",
+   "they would take"
+  ],
+  "a": 2,
+  "exp": "「Ⓒ不定詞（副詞的用法）」のパターンです。文頭のto不定詞（副詞的用法）は、「目的（〜するために）」か「仮定法ifの代用（もし〜すれば）」のどちらかです。主節they would 〜 から「仮定法」と考えます。(b)の文は公式どおりですね。\n【補足】参照文 (a): To see us walking together, they would take you for my sister.\n\n和訳: もし私たちが一緒に歩いているのを見たら、あなたは私の姉だと思われるでしょうに。",
+  "rule": {
+   "number": 2,
+   "title": "ifなし仮定法",
+   "category": "仮定法"
+  }
+ },
+ {
+  "id": 5103,
+  "b": "tokkou",
+  "ch": 6,
+  "ch_title": "ifなし仮定法",
+  "th_title": "ifなし仮定法",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "問題文の下線部と同じ用法の下線部を含む文を1つ選びなさい。\nWhat would you do in my place?",
+  "c": [
+   "He is a man of his word.",
+   "It is of no use to try to persuade him.",
+   "I kept it in secret that I was sick.",
+   "With your assistance, I should succeed."
+  ],
+  "a": 3,
+  "exp": "「Ⓓ時・場所の副詞」のパターンです。wouldを見て「仮定法」を予想します。in my placeという副詞句が「if節の代用表現」です。選択肢の中でif節の代用になれるのは、Ⓓ With your assistanceだけです。\n【補足】問題文の下線部: in my place。選択肢の下線部: Ⓐof his word Ⓑof no use Ⓒin secret ⒹWith your assistance。▶ Ⓓの主節にはshouldが使われています。shouldは珍しいですが、ほかの選択肢に「助動詞の過去形」はありませんね。和訳（選択肢）: Ⓐ「彼は約束を守る人だ」（→形容詞句。manを修飾）／Ⓑ「彼を説得しようとするのはムダだ」（→形容詞句。Cになる）／Ⓒ「私は気分が悪いことを秘密にした」（→副詞句。keptを修飾）／Ⓓ「もしあなたの助けがあれば、私は成功するだろう」\n\n和訳: もし私の立場だったら、どうする？",
+  "rule": {
+   "number": 3,
+   "title": "ifなし仮定法",
+   "category": "仮定法"
+  }
+ },
+ {
+  "id": 5104,
+  "b": "tokkou",
+  "ch": 6,
+  "ch_title": "ifなし仮定法",
+  "th_title": "ifなし仮定法",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nKen must have had an accident on his way home; ( ), he would have been here by now.",
+  "c": [
+   "otherwise",
+   "if",
+   "but",
+   "for"
+  ],
+  "a": 0,
+  "exp": "「Ⓔotherwise」のパターンです。空所直後のhe would have beenが「仮定法」なので、代用表現otherwise「そうでなければ」を入れます。otherwiseは「長いif節がotherwise 1語にギュッと凝縮した」イメージです。\nIf Ken hadn't had an accident, he would have ～.（if節がotherwise 1語に）→ Otherwise, he would have been here by now.\nちなみに、空所前はmust have p.p.「〜だったにちがいない」の形です（→テーマ13）。\n\n和訳: ケンは家に戻る途中で事故にあったに違いない。そうでなければ、今頃はここにいるだろうに。",
+  "rule": {
+   "number": 4,
+   "title": "ifなし仮定法",
+   "category": "仮定法"
+  }
+ },
+ {
+  "id": 5105,
+  "b": "tokkou",
+  "ch": 6,
+  "ch_title": "ifなし仮定法",
+  "th_title": "ifなし仮定法",
+  "seq": 5,
+  "v": [],
+  "type": "input",
+  "q": "各文がほぼ同じ意味になるように、( )に適する語を書きなさい。\n(b) ( ) he were a wise man, he would not do such a thing.",
+  "ans": "If",
+  "exp": "「⑦A＋名詞 would 〜」のパターンです。文頭A wise man wouldがA＋名詞 would 〜の形ですね。空所には公式どおりIfを入れればOKです。A＋名詞は「どれでもいいから1つ名詞を浮かべてごらん。その名詞だったら〜」という仮定の意味になるんです。\n【補足】参照文 (a): A wise man would not do such a thing.。▶ A＋名詞 would 〜 のパターンは初めて聞いたかもしれませんが、この入試問題が証明しているように、大学の先生は「A wise man would 〜 を見たら仮定法を考えてね」と受験生に伝えているわけです。\n\n和訳: もし賢い人なら、そんなことはしないだろうに。\n\n正解: If",
+  "rule": {
+   "number": 5,
+   "title": "ifなし仮定法",
+   "category": "仮定法"
+  }
+ },
+ {
+  "id": 5106,
+  "b": "tokkou",
+  "ch": 6,
+  "ch_title": "ifなし仮定法",
+  "th_title": "ifなし仮定法",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI ( ) happy to see him, but I didn't have time.",
+  "c": [
+   "will have been",
+   "would be",
+   "will be",
+   "would have been"
+  ],
+  "a": 3,
+  "exp": "「⑧if節そのものがなくなる」のパターンです。後半I didn't have time「時間がなかった」ということは、前半のhappy to see himは「現実には起きてない（=仮定法）」はずです。「過去の妄想」は「仮定法過去完了」ですから、Ⓓ would have beenが正解です。\n【補足】▶ この⑧のパターンは下線部和訳でよく出ます。これができるようになると、強力な得点源になりますよ。\n\n和訳: （仮定の話では）彼に会えたらうれしかっただろうが、（現実には）時間がなかったんだ。",
+  "rule": {
+   "number": 6,
+   "title": "ifなし仮定法",
+   "category": "仮定法"
+  }
+ }
+]

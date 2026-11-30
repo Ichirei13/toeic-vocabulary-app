@@ -1,0 +1,92 @@
+[
+ {
+  "id": 6541,
+  "b": "tokkou",
+  "ch": 78,
+  "ch_title": "「思いつく」の識別",
+  "th_title": "「思いつく」の識別",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nOne day the gentleman hit ( ) an idea.",
+  "c": [
+   "on",
+   "at",
+   "for",
+   "away"
+  ],
+  "a": 0,
+  "exp": "hit on an idea「ある考えを思いつく」です。「頭にヒットして、その考えに接触（on）」というイメージです。\n\n和訳: ある日、その男性はある考えを思いついた",
+  "rule": {
+   "number": 1,
+   "title": "「思いつく」の識別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6542,
+  "b": "tokkou",
+  "ch": 78,
+  "ch_title": "「思いつく」の識別",
+  "th_title": "「思いつく」の識別",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nIt never ( ) to me that you might be waiting in the rain for such a long time!",
+  "c": [
+   "happened",
+   "thought",
+   "concerned",
+   "occurred"
+  ],
+  "a": 3,
+  "exp": "考え occur to 人 の形です。この英文のように、仮主語It・真主語thatを使って、It occur to 人 that ～「～という考えが人の心に浮かんだ」という形になることが多いです。\n\n和訳: 君がそんな長い時間、雨の中で待っているなんて、思いもしなかった",
+  "rule": {
+   "number": 2,
+   "title": "「思いつく」の識別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6543,
+  "b": "tokkou",
+  "ch": 78,
+  "ch_title": "「思いつく」の識別",
+  "th_title": "「思いつく」の識別",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "各文がほぼ同じ意味になるように、( )に適するものを選びなさい。\n(a) I met an old friend of mine by chance yesterday.\n(b) I ( ) to meet an old friend of mine yesterday.",
+  "c": [
+   "occurred",
+   "happened",
+   "came up",
+   "got up"
+  ],
+  "a": 1,
+  "exp": "空所直後がto meetなので、happen to V「たまたま～する」を使います。\n(a)のby chance「偶然にも」がヒントです。\n▶ occur to 人「人の心に浮かぶ」とhappen to V「たまたま～する」をキッチリ区別しましょう。\n\n和訳: 昨日、偶然旧友に会った",
+  "rule": {
+   "number": 3,
+   "title": "「思いつく」の識別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6544,
+  "b": "tokkou",
+  "ch": 78,
+  "ch_title": "「思いつく」の識別",
+  "th_title": "「思いつく」の識別",
+  "seq": 4,
+  "v": [],
+  "type": "input",
+  "q": "日本文に合うように、( )にsで始まる語を入れなさい。\n彼女の発言は私には奇妙に思われた\nHer remarks (s ) me as strange.",
+  "ans": "struck",
+  "exp": "strike 人 as ～「人に～という印象を与える」です。過去形struckをきちんと書けるようにしておきましょう。\n\n正解: struck",
+  "rule": {
+   "number": 4,
+   "title": "「思いつく」の識別",
+   "category": "いろいろな語法"
+  }
+ }
+]

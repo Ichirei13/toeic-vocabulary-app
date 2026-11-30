@@ -1,0 +1,158 @@
+[
+ {
+  "id": 6221,
+  "b": "tokkou",
+  "ch": 62,
+  "ch_title": "rob型",
+  "th_title": "rob型",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThey robbed ( ) on his way home from the office.",
+  "c": [
+   "his money",
+   "his money of him",
+   "him from his money",
+   "him of his money"
+  ],
+  "a": 3,
+  "exp": "空所直前 robbed に注目です。rob 人 of 物 の形を選べばOKですね。\n\n和訳: 「会社から帰る途中、彼はお金を盗まれた」",
+  "rule": {
+   "number": 1,
+   "title": "rob型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6222,
+  "b": "tokkou",
+  "ch": 62,
+  "ch_title": "rob型",
+  "th_title": "rob型",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nAkiko had her bag ( ) and lost all her money.",
+  "c": [
+   "steal",
+   "stole",
+   "stealing",
+   "stolen"
+  ],
+  "a": 3,
+  "exp": "空所の前にある had her bag に注目です。have 物 stolen です。\n\n和訳: 「アキコはバッグを盗まれ、お金が全部なくなった」",
+  "rule": {
+   "number": 2,
+   "title": "rob型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6223,
+  "b": "tokkou",
+  "ch": 62,
+  "ch_title": "rob型",
+  "th_title": "rob型",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI hear that the men who ( ) the bank last week have been arrested.",
+  "c": [
+   "robbed",
+   "stole",
+   "murdered",
+   "defeated"
+  ],
+  "a": 0,
+  "exp": "ちょっと特殊な問題です。空所直後 the bank に注目です。「銀行強盗をする」は rob the bank {of much money} で、the bank が「人」扱いなわけです。of much money は省略します（奪うのはお金に決まっているので）。\n【補足】ちなみに「銀行強盗」は bank robber と言います。\n\n和訳: 「先週、銀行に強盗に入った集団が逮捕されたらしい」",
+  "rule": {
+   "number": 3,
+   "title": "rob型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6224,
+  "b": "tokkou",
+  "ch": 62,
+  "ch_title": "rob型",
+  "th_title": "rob型",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThey deprived him ( ) his liberty.",
+  "c": [
+   "of",
+   "off",
+   "on",
+   "onto"
+  ],
+  "a": 0,
+  "exp": "deprived に注目です。deprive 人 of 物「人から物を奪う」の形です。\n\n和訳: 「彼らは彼から自由を奪った」",
+  "rule": {
+   "number": 4,
+   "title": "rob型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6225,
+  "b": "tokkou",
+  "ch": 62,
+  "ch_title": "rob型",
+  "th_title": "rob型",
+  "seq": 5,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n「この薬でお父さんの病気は治るでしょう」",
+  "tokens": [
+   "your",
+   "medicine",
+   "father",
+   "this",
+   "of",
+   "will",
+   "cure"
+  ],
+  "ans": [
+   "this",
+   "medicine",
+   "will",
+   "cure",
+   "your",
+   "father",
+   "of"
+  ],
+  "exp": "cure に注目です。cure 人 of 病気「人から病気を奪う」→「人の病気を治す」の形にすればOKです。「治す」の主語は This medicine ですね。\n【補足】解答: This medicine will cure your father of that disease.\n\n正解: this medicine will cure your father of",
+  "rule": {
+   "number": 5,
+   "title": "rob型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6226,
+  "b": "tokkou",
+  "ch": 62,
+  "ch_title": "rob型",
+  "th_title": "rob型",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nYou had better get ( ) of the bad habit as soon as possible.",
+  "c": [
+   "away",
+   "it",
+   "on",
+   "rid",
+   "up"
+  ],
+  "a": 3,
+  "exp": "get rid of～「～を取り除く」という熟語で習いますが、rid は rob 型なんです。get rid of the bad habit で「その悪いクセを取り除く」→「クセを直す」という意味です。\n【補足】get rid of～ の成り立ち: 基本形 rid 人 of 物「人から物を奪う」／受動態 人 is rid of 物「人には物がない」／頻出形 人 get rid of 物「人は物を取り除く」。be p.p. → get p.p. になっただけです（「動作」を強調する get）。\n\n和訳: 「できるだけ早く、その悪いクセを直しなさい」",
+  "rule": {
+   "number": 6,
+   "title": "rob型",
+   "category": "「型」でマスターできる語法"
+  }
+ }
+]

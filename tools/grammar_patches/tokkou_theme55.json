@@ -1,0 +1,179 @@
+[
+ {
+  "id": 6081,
+  "b": "tokkou",
+  "ch": 55,
+  "ch_title": "従属接続詞（名詞節を作るもの）",
+  "th_title": "従属接続詞（名詞節を作るもの）",
+  "seq": 1,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内を並べ替えなさい。",
+  "tokens": [
+   "me",
+   "surprised",
+   "that",
+   "was"
+  ],
+  "ans": [
+   "surprised",
+   "me",
+   "was",
+   "that"
+  ],
+  "exp": "文頭がWhatなので、what節が主語と考えます。What surprised me「私を驚かせたこと」です。\n関係代名詞whatの後ろは「不完全」、接続詞thatの後ろは「完全」でしたね。\n【補足】What was surprisedにしちゃうと、meが余っちゃいますよね。 〈What surprised me〉was〈that he was a famous doctor〉. 関係代名詞 what vs. 接続詞 that の表（テーマ34の復習）: 何節を作る? 関係代名詞whatは名詞節、接続詞thatは名詞節。後ろの形は、whatは不完全、thatは完全。\n\n和訳: 私が驚いたのは、彼が有名な医者だったということだ\n\n正解: surprised me was that",
+  "rule": {
+   "number": 1,
+   "title": "従属接続詞（名詞節を作るもの）",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 6082,
+  "b": "tokkou",
+  "ch": 55,
+  "ch_title": "従属接続詞（名詞節を作るもの）",
+  "th_title": "従属接続詞（名詞節を作るもの）",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nBirds differ from many other animals ( ) that they can fly.",
+  "c": [
+   "to",
+   "on",
+   "at",
+   "in"
+  ],
+  "a": 3,
+  "exp": "空所直後thatに注目です。前置詞+thatの形になるのはin that ～ だけですね。「飛べるという点において」という意味ですが、「～だから」を使って「飛べるから」と訳してもOKです。\n【補足】「前置詞＋接続詞that」の特殊なパターン: Ⓐ in that ～「～という点において／～だから」 Ⓑ except that ～「～ということを除いて」。接続詞thatは「前置詞の目的語になれない」（(×) of that ～ はアウト）。\n\n和訳: 鳥は飛べるという点でほかの多くの動物とは違う",
+  "rule": {
+   "number": 2,
+   "title": "従属接続詞（名詞節を作るもの）",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 6083,
+  "b": "tokkou",
+  "ch": 55,
+  "ch_title": "従属接続詞（名詞節を作るもの）",
+  "th_title": "従属接続詞（名詞節を作るもの）",
+  "seq": 3,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n当地はとても温暖なので、真冬でもめったに雪は降らない",
+  "tokens": [
+   "even",
+   "in",
+   "it",
+   "place",
+   "seldom",
+   "snows",
+   "so",
+   "that",
+   "this",
+   "warm"
+  ],
+  "ans": [
+   "so",
+   "warm",
+   "in",
+   "this",
+   "place",
+   "that",
+   "it",
+   "seldom",
+   "snows",
+   "even"
+  ],
+  "exp": "問題文「とても温暖なので」に注目です。so ～ that ... の形にします。また、seldomはnotの仲間なので「notと同じ位置（→テーマ48）」で、一般動詞snowsの前に置きます。「真冬でも」はeven in midwinterです。\n【補足】解答: It is so warm in this place that it seldom snows even in midwinter.\n\n正解: so warm in this place that it seldom snows even",
+  "rule": {
+   "number": 3,
+   "title": "従属接続詞（名詞節を作るもの）",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 6084,
+  "b": "tokkou",
+  "ch": 55,
+  "ch_title": "従属接続詞（名詞節を作るもの）",
+  "th_title": "従属接続詞（名詞節を作るもの）",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部と最も近い内容を表すものを選びなさい。\nI am wondering if you'd look after the children while I go shopping.",
+  "c": [
+   "how",
+   "that",
+   "when",
+   "whether"
+  ],
+  "a": 3,
+  "exp": "wonderは「他動詞」です。他動詞の後ろにくるのは「名詞」ですから、ifのカタマリは「名詞節」になります。名詞節の場合「if＝whether」です。\nこのように「副詞節と名詞節の判別」は「形から」攻めます。いちいち訳してから品詞を考えると、無駄に時間がかかります。\n【補足】下線部は if。if / whether の意味: 副詞節「もし～／たとえ～でも」「～であろうとなかろうと」、名詞節「～かどうか」（名詞節のときは if も whether も「～かどうか」）。\n\n和訳: 私が買い物に行っている間、子どもたちの面倒を見ていただけないでしょうか",
+  "rule": {
+   "number": 4,
+   "title": "従属接続詞（名詞節を作るもの）",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 6085,
+  "b": "tokkou",
+  "ch": 55,
+  "ch_title": "従属接続詞（名詞節を作るもの）",
+  "th_title": "従属接続詞（名詞節を作るもの）",
+  "seq": 5,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n真理子が姿を見せようと見せまいと、どうでもよいことです",
+  "tokens": [
+   "makes",
+   "Mariko",
+   "no",
+   "whether",
+   "it",
+   "will",
+   "difference"
+  ],
+  "ans": [
+   "It",
+   "makes",
+   "no",
+   "difference",
+   "whether",
+   "Mariko",
+   "will"
+  ],
+  "exp": "「姿を見せようと見せまいと」→「姿を見せるかどうかは」で、仮主語It・真主語whetherという形にします。「どうでもよい」はmake no differenceです（直訳は「違いを作らない」）。\n【補足】紙面の it は小文字。解答は文頭なので It。解答: It makes no difference whether Mariko will show up or not.\n\n正解: It makes no difference whether Mariko will",
+  "rule": {
+   "number": 5,
+   "title": "従属接続詞（名詞節を作るもの）",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 6086,
+  "b": "tokkou",
+  "ch": 55,
+  "ch_title": "従属接続詞（名詞節を作るもの）",
+  "th_title": "従属接続詞（名詞節を作るもの）",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nMy aunt likes to tell jokes ( ) they are funny or not.",
+  "c": [
+   "even",
+   "if",
+   "though",
+   "whether"
+  ],
+  "a": 3,
+  "exp": "文末or notに注目です。whether～ or not「～であっても、そうでなくても」という意味です。このwhetherは「副詞節」になります。\n【補足】My aunt likes to tell jokesで「文が完成」してるので、whetherは「副詞節」になるわけです。\n\n和訳: 私のおばは、うけるかどうかにかかわらず、ジョークを言うのが好きだ",
+  "rule": {
+   "number": 6,
+   "title": "従属接続詞（名詞節を作るもの）",
+   "category": "接続詞"
+  }
+ }
+]

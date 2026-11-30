@@ -1,0 +1,173 @@
+[
+ {
+  "id": 5261,
+  "b": "tokkou",
+  "ch": 14,
+  "ch_title": "助動詞を使った慣用表現",
+  "th_title": "助動詞を使った慣用表現",
+  "seq": 1,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n彼女が息子のことを心配するのも無理はない",
+  "tokens": [
+   "about",
+   "well",
+   "anxious",
+   "may",
+   "be"
+  ],
+  "ans": [
+   "may",
+   "well",
+   "be",
+   "anxious",
+   "about"
+  ],
+  "exp": "日本文「無理はない」から、may well を作ります。be anxious about ～ は「～を心配して」です。\n\n正解: may well be anxious about",
+  "rule": {
+   "number": 1,
+   "title": "助動詞を使った慣用表現",
+   "category": "助動詞"
+  }
+ },
+ {
+  "id": 5262,
+  "b": "tokkou",
+  "ch": 14,
+  "ch_title": "助動詞を使った慣用表現",
+  "th_title": "助動詞を使った慣用表現",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nIt's not very important. We might ( ) forget about it.",
+  "c": [
+   "as much",
+   "as possibly",
+   "as quickly",
+   "as well"
+  ],
+  "a": 3,
+  "exp": "may = might ですから、may as well = might as well です。might as well forget about it「それに関しては、忘れても忘れなくても同じ、もしくは忘れてもいいだろう」という意味です。\n\n和訳: それはあまり重要ではない。まあ、忘れてもいいだろう。",
+  "rule": {
+   "number": 2,
+   "title": "助動詞を使った慣用表現",
+   "category": "助動詞"
+  }
+ },
+ {
+  "id": 5263,
+  "b": "tokkou",
+  "ch": 14,
+  "ch_title": "助動詞を使った慣用表現",
+  "th_title": "助動詞を使った慣用表現",
+  "seq": 3,
+  "v": [],
+  "type": "order",
+  "q": "正しい文になるように、[ ]内を並べ替えなさい。",
+  "tokens": [
+   "money",
+   "your",
+   "into",
+   "well",
+   "might",
+   "as",
+   "throw"
+  ],
+  "ans": [
+   "might",
+   "as",
+   "well",
+   "throw",
+   "your",
+   "money",
+   "into"
+  ],
+  "exp": "まったく同じ英文ですね。選択肢の単語を眺めた瞬間に「あ、might as well ～ as ... だ」と考えて一気に解きたい問題です。\n\n和訳: 彼に金を貸すくらいなら、海に捨てるほうがましだよ。\n\n正解: might as well throw your money into",
+  "rule": {
+   "number": 3,
+   "title": "助動詞を使った慣用表現",
+   "category": "助動詞"
+  }
+ },
+ {
+  "id": 5264,
+  "b": "tokkou",
+  "ch": 14,
+  "ch_title": "助動詞を使った慣用表現",
+  "th_title": "助動詞を使った慣用表現",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "日本文に合うように、[ ]内に適するものを選びなさい。\nこのあたりは、暗くなってからのジョギングはやめたほうがいいよ\nYou ( ) go jogging after dark in this neighborhood.",
+  "c": [
+   "had not better",
+   "had better not",
+   "not had better",
+   "had not better to"
+  ],
+  "a": 1,
+  "exp": "“had better not 原形”の語順です。notの位置ばかり気にしていると、Ⓓ had not better to にひっかかっちゃいますので注意してください。",
+  "rule": {
+   "number": 4,
+   "title": "助動詞を使った慣用表現",
+   "category": "助動詞"
+  }
+ },
+ {
+  "id": 5265,
+  "b": "tokkou",
+  "ch": 14,
+  "ch_title": "助動詞を使った慣用表現",
+  "th_title": "助動詞を使った慣用表現",
+  "seq": 5,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n通りを横断するときには、いくら注意してもしすぎることはない",
+  "tokens": [
+   "be",
+   "cannot",
+   "careful",
+   "crossing",
+   "too",
+   "when"
+  ],
+  "ans": [
+   "cannot",
+   "be",
+   "too",
+   "careful",
+   "when",
+   "crossing"
+  ],
+  "exp": "日本文「いくら注意してもしすぎることはない」なので、cannot be too careful にします。後半 when {you are} crossing は、you are が省略されています（→テーマ56）。\n\n正解: cannot be too careful when crossing",
+  "rule": {
+   "number": 5,
+   "title": "助動詞を使った慣用表現",
+   "category": "助動詞"
+  }
+ },
+ {
+  "id": 5266,
+  "b": "tokkou",
+  "ch": 14,
+  "ch_title": "助動詞を使った慣用表現",
+  "th_title": "助動詞を使った慣用表現",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部の文法的用法に最も近いものを選びなさい。\nNeed I return the book today?",
+  "c": [
+   "I don't need to go out this evening.",
+   "There is no need to attend the meeting if you don't want to.",
+   "What this town really needs is a good library.",
+   "Your sister need not come."
+  ],
+  "a": 3,
+  "exp": "下線のNeedは助動詞（疑問文で前に出ている）です。選択肢は、Ⓐは一般動詞（don'tがある）、Ⓑは名詞（noがある）、Ⓒは一般動詞（3単現のs）、Ⓓは助動詞（need notの語順）です。\n【補足】下線部は Need（Need の下線）\n\n和訳: 今日、本を返す必要がありますか？／Ⓐ 今夜、私は外出する必要はない。／Ⓑ 出たくないなら、会議に出る必要はない。／Ⓒ この街に本当に必要なものは良い図書館だ。／Ⓓ 君の妹は来る必要がない。",
+  "rule": {
+   "number": 6,
+   "title": "助動詞を使った慣用表現",
+   "category": "助動詞"
+  }
+ }
+]

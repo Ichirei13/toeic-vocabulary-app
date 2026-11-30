@@ -1,0 +1,112 @@
+[
+ {
+  "id": 6461,
+  "b": "tokkou",
+  "ch": 74,
+  "ch_title": "V A as B",
+  "th_title": "V A as B",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI don't want people to ( ) me as being too serious, so I sometimes wear comic T-shirts.",
+  "c": [
+   "consider on",
+   "reflect on",
+   "think of",
+   "understand by"
+  ],
+  "a": 2,
+  "exp": "空所直後me as ～ に注目です。think of A as Bの形です。ほかの選択肢はすべて前置詞が余計で、まともな選択肢はⒸ think ofしかありません。\n\n和訳: 「私が真面目すぎるとみんなに思ってほしくない。だから私は、笑えるTシャツを着ることもある」",
+  "rule": {
+   "number": 1,
+   "title": "V A as B",
+   "category": "SVOCの語法"
+  }
+ },
+ {
+  "id": 6462,
+  "b": "tokkou",
+  "ch": 74,
+  "ch_title": "V A as B",
+  "th_title": "V A as B",
+  "seq": 2,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n「古代ギリシアの哲学者は、議論が実験よりすぐれていると考えた」",
+  "tokens": [
+   "debate",
+   "as",
+   "to",
+   "philosophers",
+   "regarded",
+   "superior",
+   "experiment"
+  ],
+  "ans": [
+   "philosophers",
+   "regarded",
+   "debate",
+   "as",
+   "superior",
+   "to",
+   "experiment"
+  ],
+  "exp": "regardedに注目です。regard A as Bの形を予想します。asの後ろにsuperiorという形容詞がきてます。\n\n正解: philosophers regarded debate as superior to experiment",
+  "rule": {
+   "number": 2,
+   "title": "V A as B",
+   "category": "SVOCの語法"
+  }
+ },
+ {
+  "id": 6463,
+  "b": "tokkou",
+  "ch": 74,
+  "ch_title": "V A as B",
+  "th_title": "V A as B",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び、適する形にしなさい。\nEnglish is usually Ⓐ<u>thought</u> as a language Ⓑ<u>which</u> requires subjects Ⓒ<u>to</u> be Ⓓ<u>present</u> at all times.",
+  "c": [
+   "thought",
+   "which",
+   "to",
+   "present"
+  ],
+  "a": 0,
+  "exp": "Ⓐ 直後のasに注目です。もともとはthink of A as Bの形ですから、受動態でofが消えるのは変ですよね。A is thought of as B「AはBとみなされている」になります。このように受動態の形でもよく出ます。\n\n和訳: 「英語は常に主語がないといけない言語だと、一般にみなされている」",
+  "fix": "thought ofもしくはregarded",
+  "rule": {
+   "number": 3,
+   "title": "V A as B",
+   "category": "SVOCの語法"
+  }
+ },
+ {
+  "id": 6464,
+  "b": "tokkou",
+  "ch": 74,
+  "ch_title": "V A as B",
+  "th_title": "V A as B",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び、適する形にしなさい。\nDespite the brilliant way Ⓐ<u>in which</u> the camel's body can deal with the difficulties of desert living, it has hardly ever been Ⓑ<u>looking upon</u> as a noble animal, Ⓒ<u>like the horse</u>. In fact, many people have expressed disgust when Ⓓ<u>encountering the camel</u> for the first time. It has often been Ⓔ<u>described as</u> smelly, noisy, stubborn, stupid and ugly.",
+  "c": [
+   "in which",
+   "looking upon",
+   "like the horse",
+   "encountering the camel",
+   "described as"
+  ],
+  "a": 1,
+  "exp": "正誤問題は、長いときほど「構文を正確に」確認していってください。\nⒷ looking uponの後ろに目的語（Aに相当するもの）がないのは変ですね。目的語がないので、受動態A is looked upon as B「AはBとみなされている」と考えます。ちなみに、Ⓔはdescribe A as B「AをBと言う」の受動態です。\n\n和訳: 「ラクダの体は砂漠で生きていくうえで生じる問題に、見事に対処できるにもかかわらず、今まで馬のように優れた動物とみなされることはほとんどなかった。実際、初めてラクダを見ると、嫌悪感を示す人も多い。においがきつく、やかましく、言うことをきかず、頭が悪く、かわいくないとよく言われる」",
+  "fix": "looked upon",
+  "rule": {
+   "number": 4,
+   "title": "V A as B",
+   "category": "SVOCの語法"
+  }
+ }
+]

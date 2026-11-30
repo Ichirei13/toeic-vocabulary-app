@@ -1,0 +1,103 @@
+[
+ {
+  "id": 6381,
+  "b": "tokkou",
+  "ch": 70,
+  "ch_title": "seem型",
+  "th_title": "seem型",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び、適する形にしなさい。\nⒶ<u>While</u> the proposal seemed Ⓑ<u>acceptably</u> to student leaders, the president considered Ⓒ<u>it</u> Ⓓ<u>impractical</u>.",
+  "c": [
+   "While",
+   "acceptably",
+   "it",
+   "impractical"
+  ],
+  "a": 1,
+  "exp": "seemedに注目です。直後には、副詞（acceptably）ではなく、形容詞（acceptable）がきます。\n\n和訳: その提案が学生の代表たちに受け入れられる様子だった一方で、学長はその提案が非現実的であると考えていた",
+  "fix": "acceptable",
+  "rule": {
+   "number": 1,
+   "title": "seem型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6382,
+  "b": "tokkou",
+  "ch": 70,
+  "ch_title": "seem型",
+  "th_title": "seem型",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び、適する形にしなさい。\nBecky's Ⓐ<u>old job</u> was Ⓑ<u>very stressful</u>, but she Ⓒ<u>feels comfortably</u> at her Ⓓ<u>new one</u>.",
+  "c": [
+   "old job",
+   "very stressful",
+   "feels comfortably",
+   "new one"
+  ],
+  "a": 2,
+  "exp": "feelsに注目です。副詞（comfortably）ではなく、形容詞（comfortable）がきます。ちなみにwasの後ろのⒷ very stressfulという形容詞はバッチリOKですね。\n\n和訳: ベッキーの前の仕事はひどくストレスの多いものだったが、新しい仕事には満足している",
+  "fix": "feels comfortable",
+  "rule": {
+   "number": 2,
+   "title": "seem型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6383,
+  "b": "tokkou",
+  "ch": 70,
+  "ch_title": "seem型",
+  "th_title": "seem型",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び、適する形にしなさい。\nWe really like Ⓐ<u>our</u> history teacher Ⓑ<u>because</u> she is Ⓒ<u>kindness</u>, Ⓓ<u>sincere</u> and Ⓔ<u>friendly</u>.",
+  "c": [
+   "our",
+   "because",
+   "kindness",
+   "sincere",
+   "friendly"
+  ],
+  "a": 2,
+  "exp": "Ⓒ直前のisに注目です。she＝kind（「優しい」状態）であって、she＝kindness（「優しさ」という名詞）ではありませんね。\n▶「-ly」で終わる単語は副詞になることがほとんどですが、Ⓔfriendlyは形容詞です。「-ly」がつくと「名詞→形容詞→副詞」と品詞が1つズレる、という法則があります。名詞friendに「-ly」がつくと、形容詞friendlyになるわけです。\n\n和訳: 私たちは歴史の先生がすごく好きだ。というのは、彼女は優しくて、誠実で、親しみやすいからだ",
+  "fix": "kind",
+  "rule": {
+   "number": 3,
+   "title": "seem型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6384,
+  "b": "tokkou",
+  "ch": 70,
+  "ch_title": "seem型",
+  "th_title": "seem型",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び、適する形にしなさい。\nIf you Ⓐ<u>look careful</u> at a tree that is Ⓑ<u>right in</u> the middle of a forest, you Ⓒ<u>may</u> be able to notice that many of the insects on the tree are exactly the same color Ⓓ<u>as</u> the tree trunk.",
+  "c": [
+   "look careful",
+   "right in",
+   "may",
+   "as"
+  ],
+  "a": 0,
+  "exp": "ひっかけ問題です。よくある出題パターンはlook carefully → look careful「注意深く見える」にするものですが、今回は最初からlook carefulになっています。ここで普通は行き詰まってしまうわけです。でもlook careful「注意深い人に見える」が正しいとすると、その直後のatが意味不明なんです。\n実はこれ、look at ～「～を見る」なんです。そのlookとatの間に割り込めるのは「副詞」だけです。ですから、今回はcarefulをcarefullyに変えるという難問でした。\n\n和訳: 森のちょうど真ん中にある木を注意深く見れば、その木にいる昆虫の多くが木の幹とまったく同じ色であると気づくことができるだろう",
+  "fix": "look carefully",
+  "rule": {
+   "number": 4,
+   "title": "seem型",
+   "category": "「型」でマスターできる語法"
+  }
+ }
+]

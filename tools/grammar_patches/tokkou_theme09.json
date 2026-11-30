@@ -1,0 +1,262 @@
+[
+ {
+  "id": 5161,
+  "b": "tokkou",
+  "ch": 9,
+  "ch_title": "比較級",
+  "th_title": "比較級",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThis problem is ( ) to solve than you realize. Just think about it for a while.",
+  "c": [
+   "easier",
+   "easily",
+   "as easy",
+   "much easy"
+  ],
+  "a": 0,
+  "exp": "空所の後ろにthanがあります。当然比較級easierが正解です。\n【補足】TOEICテストという資格試験でこういう問題が出るので、それをマネしたのか、大学入試でもこんな問題が出るようになりました。簡単すぎて逆にアセることのないように。\n\n和訳: この問題は君が思っているより、解くのは簡単だよ。少し考えてごらん",
+  "rule": {
+   "number": 1,
+   "title": "比較級",
+   "category": "比較"
+  }
+ },
+ {
+  "id": 5162,
+  "b": "tokkou",
+  "ch": 9,
+  "ch_title": "比較級",
+  "th_title": "比較級",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nOur house is smaller than ( ).",
+  "c": [
+   "you",
+   "your",
+   "your one",
+   "yours"
+  ],
+  "a": 3,
+  "exp": "「比較の相手はそろえる」のが決まりです。主語のOur houseと比べるのはyour houseで、your house＝yoursですね。\n【補足】「所有格＋one」という言い方はないので、Ⓒ your oneはアウトです（my oneとか聞いたことないですよね）。\n\n和訳: 私たちの家はあなたがたのより小さい",
+  "rule": {
+   "number": 2,
+   "title": "比較級",
+   "category": "比較"
+  }
+ },
+ {
+  "id": 5163,
+  "b": "tokkou",
+  "ch": 9,
+  "ch_title": "比較級",
+  "th_title": "比較級",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nTom is ( ) a hard-working student than a mathematical genius; he always gets high scores in math without studying very hard.",
+  "c": [
+   "less",
+   "more",
+   "not",
+   "rather"
+  ],
+  "a": 0,
+  "exp": "Ⓑmoreというミスが多い問題です。moreやlessは「不等号で考える」のがオススメです。もしmore a hard-working student than a mathematical geniusだと「勤勉＞天才」になっちゃいます。これでは後半の「勉強しないでハイスコア」と矛盾しますね。不等号を逆にして「勤勉＜天才」になるlessが正解です。\n\n和訳: 彼は勤勉なのではなく、数学の天才なのだ。あまり熱心に勉強しないのに、いつも数学で高得点をとる",
+  "rule": {
+   "number": 3,
+   "title": "比較級",
+   "category": "比較"
+  }
+ },
+ {
+  "id": 5164,
+  "b": "tokkou",
+  "ch": 9,
+  "ch_title": "比較級",
+  "th_title": "比較級",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nMary is beautiful, but her sister is ( ) more beautiful.",
+  "c": [
+   "most",
+   "much",
+   "so",
+   "very"
+  ],
+  "a": 1,
+  "exp": "空所直後のmore beautifulに注目です。比較級の強調はmuchですね。\n\n和訳: メアリーは美しいが、彼女の姉ははるかにもっと美しい",
+  "rule": {
+   "number": 4,
+   "title": "比較級",
+   "category": "比較"
+  }
+ },
+ {
+  "id": 5165,
+  "b": "tokkou",
+  "ch": 9,
+  "ch_title": "比較級",
+  "th_title": "比較級",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe great difference between North and South became ( ) greater.",
+  "c": [
+   "even",
+   "less",
+   "more",
+   "most"
+  ],
+  "a": 0,
+  "exp": "muchだけじゃなく、still / even / by farも「比較級を強調」できます。空所直後のgreaterを強調できるのは、Ⓐ evenです。\n\n和訳: 南北間の大きな格差がよりいっそう大きくなった",
+  "rule": {
+   "number": 5,
+   "title": "比較級",
+   "category": "比較"
+  }
+ },
+ {
+  "id": 5166,
+  "b": "tokkou",
+  "ch": 9,
+  "ch_title": "比較級",
+  "th_title": "比較級",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI can't speak German, ( ) write it.",
+  "c": [
+   "no less",
+   "little less",
+   "much less",
+   "more less"
+  ],
+  "a": 2,
+  "exp": "Ⓒ much lessで、「話せない。書くことは、はるかにもっとできない」→「話せない。書くことはもっとできない」という意味になります。\n【補足】ちなみに、much lessと同じ意味でstill less / even lessというのもありますが、much lessばかり出ます。\n\n和訳: 私はドイツ語が話せないし、書くことはもっとできない",
+  "rule": {
+   "number": 6,
+   "title": "比較級",
+   "category": "比較"
+  }
+ },
+ {
+  "id": 5167,
+  "b": "tokkou",
+  "ch": 9,
+  "ch_title": "比較級",
+  "th_title": "比較級",
+  "seq": 7,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nOf the two dogs, Roger is ( ) behaved.",
+  "c": [
+   "more",
+   "the more",
+   "better",
+   "the better"
+  ],
+  "a": 3,
+  "exp": "the 比較級 of the twoで、of the twoが文頭に出たパターンです。Ⓑthe moreかⒹthe betterにしぼります。次に空所直後behavedに注目です。well behaved「行儀がよい」という熟語なので、wellの比較級betterを選びます。goodと同じように、wellはwell-better-bestと変化しますね。\n\n和訳: その2匹の犬のうち、ロジャーのほうが行儀がいい",
+  "rule": {
+   "number": 7,
+   "title": "比較級",
+   "category": "比較"
+  }
+ },
+ {
+  "id": 5168,
+  "b": "tokkou",
+  "ch": 9,
+  "ch_title": "比較級",
+  "th_title": "比較級",
+  "seq": 8,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n私は彼女に弱点があるので、よりいっそう好きだ",
+  "tokens": [
+   "weak",
+   "the",
+   "points",
+   "for",
+   "better",
+   "her"
+  ],
+  "ans": [
+   "the",
+   "better",
+   "for",
+   "her",
+   "weak",
+   "points"
+  ],
+  "exp": "日本文「弱点があるので、よりいっそう」から、all the better for ～ の形にすればOKです。\n【補足】この日本文「彼女に弱点がある」っていう格闘家みたいな訳、もうちょっと自然にしてほしかったですね。「欠点」「ドジなところ」と訳したほうがいいですね。\n\n正解: the better for her weak points",
+  "rule": {
+   "number": 8,
+   "title": "比較級",
+   "category": "比較"
+  }
+ },
+ {
+  "id": 5169,
+  "b": "tokkou",
+  "ch": 9,
+  "ch_title": "比較級",
+  "th_title": "比較級",
+  "seq": 9,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内を並べ替えなさい。",
+  "tokens": [
+   "are",
+   "to",
+   "the",
+   "we",
+   "likely",
+   "get",
+   "more"
+  ],
+  "ans": [
+   "the",
+   "more",
+   "likely",
+   "we",
+   "are",
+   "to",
+   "get"
+  ],
+  "exp": "よくあるミスが(×)the more we are likely to get～です。問題文は「よい席に座れる確率が増すだろう」なので、likelyを比較級（more likely）にするわけです。このmore likelyを「まとめて前へ出す」ので、the more likely we are to get～が正解です。\n\n和訳: コンサート会場に着くのが早ければ早いほど、よい席に座れるだろう\n\n正解: the more likely we are to get",
+  "rule": {
+   "number": 9,
+   "title": "比較級",
+   "category": "比較"
+  }
+ },
+ {
+  "id": 5170,
+  "b": "tokkou",
+  "ch": 9,
+  "ch_title": "比較級",
+  "th_title": "比較級",
+  "seq": 10,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThis car is superior in design ( ) other cars.",
+  "c": [
+   "than",
+   "to",
+   "as",
+   "that"
+  ],
+  "a": 1,
+  "exp": "本来は、be superior to ～ にin ... がくっついて、be superior to ～ in ...「…において～より優れている」という形でした。ところがto ～ が後ろに移動してbe superior in ... to ～ になっているところに注意してください。\n\n和訳: この車はほかの車よりデザインがいい",
+  "rule": {
+   "number": 10,
+   "title": "比較級",
+   "category": "比較"
+  }
+ }
+]

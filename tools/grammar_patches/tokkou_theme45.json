@@ -1,0 +1,122 @@
+[
+ {
+  "id": 5881,
+  "b": "tokkou",
+  "ch": 45,
+  "ch_title": "「意味」がねらわれる形容詞",
+  "th_title": "「意味」がねらわれる形容詞",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nPaul left his book at home again. He's so ( ).",
+  "c": [
+   "forgetful",
+   "forgettable",
+   "forgetting",
+   "forgottene"
+  ],
+  "a": 0,
+  "exp": "Ⓐ forgetfulは「能動」，つまり「忘れっぽい」という意味です。Ⓑforgettableは「受動」，つまり「忘れられる／影が薄い」になるんです。Paul left his book at home again.「ポールはまた本を忘れた」という文脈なので，Ⓐ forgetfulが正解です。\n\n和訳: 「ポールはまた家に本を置いてきちゃった。すごく忘れっぽい」",
+  "rule": {
+   "number": 1,
+   "title": "「意味」がねらわれる形容詞",
+   "category": "形容詞・副詞"
+  }
+ },
+ {
+  "id": 5882,
+  "b": "tokkou",
+  "ch": 45,
+  "ch_title": "「意味」がねらわれる形容詞",
+  "th_title": "「意味」がねらわれる形容詞",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nA ( ) person is considered to be fair and honest, and is someone who is trusted by everyone in society.",
+  "c": [
+   "respect",
+   "respectable",
+   "respectful",
+   "respective"
+  ],
+  "a": 1,
+  "exp": "空所直後のpersonを修飾する単語が入ります。空所後の「公正で正直な人だと思われる／社会の誰からも信頼される」と合うⒷ respectableが正解です。respectableは「受動」なので，「尊敬されている」→「立派な」となります。一方，Ⓒ respectfulは「能動」なので，「尊敬している」→「敬意を示す」です。▶ちなみに，Ⓓ respective「それぞれの」だけは覚えてください。respectには「尊敬」以外に「点」という意味もあって，「点」から生まれたのがrespective「それぞれの（点において）」なんです。もともと「点」という名詞なので「能動・受動」なんてあるわけないんですよね。\n\n和訳: 「立派な人とは，公正で正直な人だと思われ，社会の誰からも信頼される人である」",
+  "rule": {
+   "number": 2,
+   "title": "「意味」がねらわれる形容詞",
+   "category": "形容詞・副詞"
+  }
+ },
+ {
+  "id": 5883,
+  "b": "tokkou",
+  "ch": 45,
+  "ch_title": "「意味」がねらわれる形容詞",
+  "th_title": "「意味」がねらわれる形容詞",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部と最も近い内容を表すものを選びなさい。\nA wide variety of accommodations are available to the modern tourist.",
+  "c": [
+   "take advantage of",
+   "make use of",
+   "can be used by",
+   "are advantageous to"
+  ],
+  "a": 2,
+  "exp": "この問題，ただavailableの意味だけを覚えている大半の受験生は苦労するでしょうが，語尾（available）に注目して「受動」を知っていれば，Ⓒ can be used byがすぐに選べます。\n【補足】下線部は are available to。\n\n和訳: 「現代の旅行者はいろいろな宿泊施設を利用できる」",
+  "rule": {
+   "number": 3,
+   "title": "「意味」がねらわれる形容詞",
+   "category": "形容詞・副詞"
+  }
+ },
+ {
+  "id": 5884,
+  "b": "tokkou",
+  "ch": 45,
+  "ch_title": "「意味」がねらわれる形容詞",
+  "th_title": "「意味」がねらわれる形容詞",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nCar traffic in Bangkok is four times ( ) today than it was ten years ago.",
+  "c": [
+   "bigger",
+   "heavier",
+   "larger",
+   "more crowded"
+  ],
+  "a": 1,
+  "exp": "主語のtrafficに注目です。「交通量が多い」にはheavyを使います。▶パソコンの動作が遅いとき「重い」と言いますね。あれは言ってみればパソコンが「渋滞」を起こしているわけです。そこから，heavyは「重い」→「渋滞」と関連づけるとカンタンに覚えられます。補足ですが，trafficは「交通量」という意味の「不可算名詞」です。ですから，冠詞a，複数のsがつくことはありません（→テーマ39）。▶ちなみに，この英文は“X times 比較級”という，倍数表現の発展形です（→テーマ08）。\n\n和訳: 「現在のバンコクの交通量は，10年前の4倍も多くなっている」",
+  "rule": {
+   "number": 4,
+   "title": "「意味」がねらわれる形容詞",
+   "category": "形容詞・副詞"
+  }
+ },
+ {
+  "id": 5885,
+  "b": "tokkou",
+  "ch": 45,
+  "ch_title": "「意味」がねらわれる形容詞",
+  "th_title": "「意味」がねらわれる形容詞",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\n( ) do you think the population of Tokyo is?",
+  "c": [
+   "How large",
+   "How much",
+   "How many",
+   "What number"
+  ],
+  "a": 0,
+  "exp": "populationに注目です。「人口が多い」にはlargeを使います。population「人口」の場合，「たくさん人がいて，その人たちの占有面積が“大きい（large）／小さい（small）”」という発想です。\n\n和訳: 「東京の人口はどれくらいだと思いますか」",
+  "rule": {
+   "number": 5,
+   "title": "「意味」がねらわれる形容詞",
+   "category": "形容詞・副詞"
+  }
+ }
+]

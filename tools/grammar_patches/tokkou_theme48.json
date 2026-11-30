@@ -1,0 +1,199 @@
+[
+ {
+  "id": 5941,
+  "b": "tokkou",
+  "ch": 48,
+  "ch_title": "「位置」がねらわれる副詞",
+  "th_title": "「頻度の副詞」はnotと同じ位置！",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\n( ) clearly when you make a speech in public.",
+  "c": [
+   "Always speak",
+   "Speak always",
+   "Not speak",
+   "Speak never"
+  ],
+  "a": 0,
+  "exp": "▶ 「頻度の副詞」はnotと同じ位置！\nalwaysやneverの位置は「notと同じ位置」ですね。一般動詞speakの前にalwaysを置きます。Ⓒ Not speakは、そもそもこんな形は存在しません（Don't speakですよね）。\n\n和訳: 人前で話すときは、常にはっきりと話しなさい",
+  "rule": {
+   "number": 1,
+   "title": "「頻度の副詞」はnotと同じ位置！",
+   "category": "形容詞・副詞"
+  }
+ },
+ {
+  "id": 5942,
+  "b": "tokkou",
+  "ch": 48,
+  "ch_title": "「位置」がねらわれる副詞",
+  "th_title": "enoughは「後ろから」",
+  "seq": 2,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように，[ ]内を並べ替えなさい。\n彼は愚かにも車にロックをしていなかった",
+  "tokens": [
+   "leave",
+   "to",
+   "enough",
+   "foolish"
+  ],
+  "ans": [
+   "foolish",
+   "enough",
+   "to",
+   "leave"
+  ],
+  "exp": "▶ enoughは「後ろから」\nenoughは「後ろから」です。形容詞・副詞 enough to ～ の語順ですね。\n\n正解: foolish enough to leave",
+  "rule": {
+   "number": 2,
+   "title": "enoughは「後ろから」",
+   "category": "形容詞・副詞"
+  }
+ },
+ {
+  "id": 5943,
+  "b": "tokkou",
+  "ch": 48,
+  "ch_title": "「位置」がねらわれる副詞",
+  "th_title": "代名詞を挟む熟語",
+  "seq": 3,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように，[ ]内を並べ替えなさい。\nマイクは駅に行く途中で，私を車に乗せてくれました",
+  "tokens": [
+   "me",
+   "to",
+   "up",
+   "his way",
+   "on",
+   "picked"
+  ],
+  "ans": [
+   "picked",
+   "me",
+   "up",
+   "on",
+   "his way",
+   "to"
+  ],
+  "exp": "▶ 代名詞を挟む熟語\n語群のpickedとupに注目します。pick upは「動詞＋副詞」の熟語で、代名詞の目的語を挟み、picked me upとします。その後はon one's way to ～「～に行く途中で」という熟語です。\n【補足】ちなみにpick upは本来「拾い（pick）上げる（up）」で、ここでは「人を車で拾い上げる」→「車に乗せる」です。他に、「買い物途中で商品を拾い上げる」→「手に入れる・途中で買う」、「知識を拾い上げる」→「身につける」などの意味もあります。\n\n正解: picked me up on his way to",
+  "rule": {
+   "number": 3,
+   "title": "代名詞を挟む熟語",
+   "category": "形容詞・副詞"
+  }
+ },
+ {
+  "id": 5944,
+  "b": "tokkou",
+  "ch": 48,
+  "ch_title": "「位置」がねらわれる副詞",
+  "th_title": "わがまま副詞",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nHe leads ( ) life to have much time for relaxation.",
+  "c": [
+   "a so busy",
+   "so busy a",
+   "a too busy",
+   "too busy a"
+  ],
+  "a": 3,
+  "exp": "▶ わがまま副詞\nわがまま副詞の語順で正しいのは、Ⓑ so busy a、Ⓓ too busy aです。空所の後ろにto haveがあるので、too ～ to ... 構文にします。\n【補足】このように、選択肢にわがまま副詞を2つ置いて、「後ろとのつながり」で選ばせる問題がよく出ます。\n\n和訳: 彼はあまりに忙しい生活を送っているので、息抜きする時間がない",
+  "rule": {
+   "number": 4,
+   "title": "わがまま副詞",
+   "category": "形容詞・副詞"
+  }
+ },
+ {
+  "id": 5945,
+  "b": "tokkou",
+  "ch": 48,
+  "ch_title": "「位置」がねらわれる副詞",
+  "th_title": "「位置」がねらわれる副詞",
+  "seq": 5,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように，[ ]内を並べ替えなさい。\nこの問題ははじめに思ったほど難しくない",
+  "tokens": [
+   "a",
+   "as",
+   "as it",
+   "at",
+   "difficult",
+   "is",
+   "not",
+   "question",
+   "seemed"
+  ],
+  "ans": [
+   "is",
+   "not",
+   "as",
+   "difficult",
+   "a",
+   "question",
+   "as it",
+   "seemed",
+   "at"
+  ],
+  "exp": "「…ほど～ない」はnot as ～ as …ですね（→テーマ08）。でも not as a difficult question というミスが多いんです。「asはわがまま」なので、not as difficult a questionの語順にしてください。\n\n正解: is not as difficult a question as it seemed at",
+  "rule": {
+   "number": 5,
+   "title": "「位置」がねらわれる副詞",
+   "category": "形容詞・副詞"
+  }
+ },
+ {
+  "id": 5946,
+  "b": "tokkou",
+  "ch": 48,
+  "ch_title": "「位置」がねらわれる副詞",
+  "th_title": "「位置」がねらわれる副詞",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nPopulation density tells how ( ).",
+  "c": [
+   "an area is crowded",
+   "crowded an area is",
+   "crowded is an area",
+   "is an area crowded"
+  ],
+  "a": 1,
+  "exp": "空所直前howに注目です。「howはわがまま」ですからcrowdedを引きずり出して、how crowdedの語順にしてください。\n【補足】「how sv」という形ですから、Ⓒ crowded is an area はダメですね。\n\n和訳: 人口密度とは、ある地域にどれくらい人が密集しているかを教えてくれるものだ",
+  "rule": {
+   "number": 6,
+   "title": "「位置」がねらわれる副詞",
+   "category": "形容詞・副詞"
+  }
+ },
+ {
+  "id": 5947,
+  "b": "tokkou",
+  "ch": 48,
+  "ch_title": "「位置」がねらわれる副詞",
+  "th_title": "such を使った「ひっかけ問題」",
+  "seq": 7,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI think he is ( ) teacher.",
+  "c": [
+   "a so patient",
+   "such a patient",
+   "so a patient",
+   "a such patient"
+  ],
+  "a": 1,
+  "exp": "▶ such を使った「ひっかけ問題」\nⒷ such a patient以外は全部変な語順です。Ⓐ a so patientとⒸ so a patientは明らかに「わがまま副詞」のひっかけですね。\n\n和訳: 彼はとても忍耐強い教師だと思う",
+  "rule": {
+   "number": 7,
+   "title": "such を使った「ひっかけ問題」",
+   "category": "形容詞・副詞"
+  }
+ }
+]

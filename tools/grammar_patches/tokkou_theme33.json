@@ -1,0 +1,122 @@
+[
+ {
+  "id": 5641,
+  "b": "tokkou",
+  "ch": 33,
+  "ch_title": "関係代名詞の省略／所有格",
+  "th_title": "関係代名詞の省略／所有格",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nSome women cannot get all the nutrition their bodies ( ) from the food they eat.",
+  "c": [
+   "require",
+   "requires",
+   "requiring",
+   "to require"
+  ],
+  "a": 0,
+  "exp": "名詞が2個続くところで「名詞＋SV」を考えます。\ntheir bodiesの動詞になれるのはⒶ require ですね。Ⓑ requiresの3単現のsは不要。Ⓒ requiring, Ⓓ to require は述語動詞にはなれません。\nちなみに、最後の the food they eat も「名詞＋SV」の形ですね。\n\n和訳: 女性の中には、身体が必要とするすべての栄養を、食べ物から摂取できない人もいる",
+  "rule": {
+   "number": 1,
+   "title": "関係代名詞の省略／所有格",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5642,
+  "b": "tokkou",
+  "ch": 33,
+  "ch_title": "関係代名詞の省略／所有格",
+  "th_title": "関係代名詞の省略／所有格",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThis is the man ( ) was talking about.",
+  "c": [
+   "that",
+   "who",
+   "which",
+   "I"
+  ],
+  "a": 3,
+  "exp": "選択肢（Ⓐ that, Ⓑ who, Ⓒ which, Ⓓ I）を見てください。こうやって並べられると、Ⓐ that、Ⓑ who、Ⓒ whichばかりに意識がいっちゃいますが、空所直後をよ〜く見てください。\nThis is the man [ ( ) was talking about ]. aboutのOが不足\n「目的語が欠けている」ので「目的格」が入るはずです。that / who / which どれを入れても主格になっちゃいます（直後のwasの主語が欠けていることになっちゃうので）。おまけに、2ヵ所も不完全なのは変ですね。\nthat / who / which を入れた場合 → 2ヵ所も不完全なのはダメ（×） This is the man that was talking about. Sが不足、Oが不足。\n消去法で、Ⓓ I が正解です。the man {whom} I was talking about で、関係代名詞が省略されていたわけです。\n\n和訳: こちらが、私が話題にしていた方です",
+  "rule": {
+   "number": 2,
+   "title": "関係代名詞の省略／所有格",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5643,
+  "b": "tokkou",
+  "ch": 33,
+  "ch_title": "関係代名詞の省略／所有格",
+  "th_title": "関係代名詞の省略／所有格",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\n( ) I could do was to apologize.",
+  "c": [
+   "All",
+   "Some",
+   "Any",
+   "Every"
+  ],
+  "a": 0,
+  "exp": "All {that} I could do「私にできたすべてのこと」になります。直訳「私にできたすべてのことは謝ること」→「できるのは謝ることだけ」になります。allは「これで全部（ほかにない）」→「〜だけ」と意訳するとキレイになることがよくあります。\n\n和訳: 私にできることは謝ることだけだった",
+  "rule": {
+   "number": 3,
+   "title": "関係代名詞の省略／所有格",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5644,
+  "b": "tokkou",
+  "ch": 33,
+  "ch_title": "関係代名詞の省略／所有格",
+  "th_title": "関係代名詞の省略／所有格",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nAn elephant is an animal ( ) nose is very long.",
+  "c": [
+   "that",
+   "whose",
+   "whom",
+   "which"
+  ],
+  "a": 1,
+  "exp": "空所直後にnose「鼻」という「(体の) 部分」を表す無冠詞名詞があるので、whoseを入れてみます。an animal whose nose「動物の鼻」という所有関係が成り立つので、Ⓑ whoseが正解です。\n\n和訳: 象は鼻がとても長い動物です",
+  "rule": {
+   "number": 4,
+   "title": "関係代名詞の省略／所有格",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5645,
+  "b": "tokkou",
+  "ch": 33,
+  "ch_title": "関係代名詞の省略／所有格",
+  "th_title": "関係代名詞の省略／所有格",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nShe goes to an English school ( ) is high.",
+  "c": [
+   "whose tuition",
+   "which tuition",
+   "the tuition of whose",
+   "the tuition of that"
+  ],
+  "a": 0,
+  "exp": "「英語学校の授業料」という所有関係が成り立ちますね。\n\n和訳: 彼女は授業料が高い英語学校に通っている",
+  "rule": {
+   "number": 5,
+   "title": "関係代名詞の省略／所有格",
+   "category": "関係詞"
+  }
+ }
+]

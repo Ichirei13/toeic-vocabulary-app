@@ -1,0 +1,143 @@
+[
+ {
+  "id": 5421,
+  "b": "tokkou",
+  "ch": 22,
+  "ch_title": "「難易形容詞」の使い方",
+  "th_title": "「難易形容詞」の使い方",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe river on the outskirts of this village is dangerous to ( ) in August.",
+  "c": [
+   "being swum",
+   "swim in",
+   "swim it",
+   "swimming"
+  ],
+  "a": 1,
+  "exp": "dangerous に注目です。難易形容詞の後ろは「to不定詞」で「不完全」がくるはずです。swim in の in の後ろが「不完全」ですね。\n【補足】難易形容詞の使い方: ❶ It is 難易 to ～（完全文・仮主語 It / 真主語 to の形。入試では出ない）、❷ S is 難易 to ～（不完全文。入試で出る）。❶から❷へは、❶の this river を❷の先頭に移す（後ろははがれっぱなし）。\n\n和訳: この村のはずれにある川は、8月に泳ぐのは危険だ",
+  "rule": {
+   "number": 1,
+   "title": "「難易形容詞」の使い方",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5422,
+  "b": "tokkou",
+  "ch": 22,
+  "ch_title": "「難易形容詞」の使い方",
+  "th_title": "「難易形容詞」の使い方",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nMary is ( ) to talk to.",
+  "c": [
+   "eager",
+   "smart",
+   "hard",
+   "afraid"
+  ],
+  "a": 2,
+  "exp": "空所直後 to talk to が「不完全」な形ですね。空所には難易形容詞が入るはずです。もとの文は It is hard to talk to Mary. です。\n【補足】よくあるウソ: 「hardやimpossibleは人を主語にしない」は誤り。「hardやimpossible（つまり難易形容詞）は人を主語にできる。できるけど、後ろは“不完全”な形になる」が本当のルール。\n\n和訳: メアリーには話しかけにくい",
+  "rule": {
+   "number": 2,
+   "title": "「難易形容詞」の使い方",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5423,
+  "b": "tokkou",
+  "ch": 22,
+  "ch_title": "「難易形容詞」の使い方",
+  "th_title": "「難易形容詞」の使い方",
+  "seq": 3,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内を並べ替えなさい。ただし、不要なものが1つ含まれています。",
+  "tokens": [
+   "a man",
+   "difficult",
+   "so",
+   "to be pleased",
+   "to please"
+  ],
+  "ans": [
+   "a man",
+   "so",
+   "difficult",
+   "to please"
+  ],
+  "exp": "文の後半が must be ですので、並べ替える部分は「主語（＝名詞のカタマリ）」になるはずです。まず A man を先頭に置きます。次に difficult に注目。難易形容詞ですから、直後に「to不定詞」で「不完全」がくるはずです。to please が「不完全」ですね。please は「喜ばせる」という他動詞なので、このままで「目的語が欠けた不完全な状態」です。一方、to be pleased は「完全な状態」です。please は、テーマ28で解説する感情動詞です。A man を so difficult to please が後ろから修飾します。ちなみに、この問題が粋なのは、後半に be hard to work with という難易形容詞がもう1つあるところです。\n\n和訳: 気難しい人と一緒に働くのは、きっと大変でしょう\n\n正解: a man so difficult to please",
+  "rule": {
+   "number": 3,
+   "title": "「難易形容詞」の使い方",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5424,
+  "b": "tokkou",
+  "ch": 22,
+  "ch_title": "「難易形容詞」の使い方",
+  "th_title": "「難易形容詞」の使い方",
+  "seq": 4,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n近頃では子どもは以前より気難しい",
+  "tokens": [
+   "easy",
+   "in",
+   "not",
+   "nowadays",
+   "as",
+   "so",
+   "they",
+   "to please",
+   "were"
+  ],
+  "ans": [
+   "not",
+   "so",
+   "easy",
+   "to please",
+   "nowadays",
+   "as",
+   "they",
+   "were",
+   "in"
+  ],
+  "exp": "日本文「気難しい」から、not so easy as ～「～ほど易しくない」にします。次に難易形容詞 easy は後ろに「to不定詞・不完全」ですから、so easy to please になります。最後は nowadays ですが、as they were in the past の部分は「以前」の話なので、ここに nowadays が入る余地はありません。not so easy to please nowadays にします。\n【補足】please「喜ばせる」という動詞と pleasant という難易形容詞がごっちゃになる受験生が多いので注意！\n\n正解: not so easy to please nowadays as they were in",
+  "rule": {
+   "number": 4,
+   "title": "「難易形容詞」の使い方",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5425,
+  "b": "tokkou",
+  "ch": 22,
+  "ch_title": "「難易形容詞」の使い方",
+  "th_title": "「難易形容詞」の使い方",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nMade of wood, Japanese houses ( ).",
+  "c": [
+   "are easily to burn",
+   "are easy to burn them",
+   "burn ease",
+   "burn easily"
+  ],
+  "a": 3,
+  "exp": "最後はひっかけ問題です。Ⓐ are easily to burn、Ⓑ are easy to burn them は両方とも難易形容詞を正しく使えていませんね（もし are easy to burn「燃やしやすい」なら、意味はともかく形はOK）。ということで、答えは単純な Ⓓ burn easily でした。\n\n和訳: 日本の家屋は木でできているので、燃えやすい",
+  "rule": {
+   "number": 5,
+   "title": "「難易形容詞」の使い方",
+   "category": "不定詞"
+  }
+ }
+]

@@ -1,0 +1,243 @@
+[
+ {
+  "id": 6001,
+  "b": "tokkou",
+  "ch": 51,
+  "ch_title": "その他の前置詞",
+  "th_title": "overは「上を覆う」",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nMy friend and I chatted ( ) a cup of coffee on an early Sunday morning.",
+  "c": [
+   "on",
+   "over",
+   "through",
+   "with"
+  ],
+  "a": 1,
+  "exp": "▶ overは「上を覆う」\noverの核心イメージは「上を覆う」です。たとえば、over the summer「夏を覆うように」→「夏の間ずっと」という意味になります。\nchat over a cup of coffee「コーヒーを飲みながら話す」という意味です。「会話がコーヒーの上を覆うように行き交う」イメージから、overには「食べながら／飲みながら」という意味が生まれました。\n\n和訳: 友人と私は日曜の早朝にコーヒーを飲みながらおしゃべりをした",
+  "rule": {
+   "number": 1,
+   "title": "overは「上を覆う」",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 6002,
+  "b": "tokkou",
+  "ch": 51,
+  "ch_title": "その他の前置詞",
+  "th_title": "underは「下」→「被支配」",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nHe was ( ) the influence of alcohol.",
+  "c": [
+   "active",
+   "pressing",
+   "under",
+   "on"
+  ],
+  "a": 2,
+  "exp": "▶ underは「下」→「被支配」\nunderの核心イメージは「下」で、そこから「被支配（支配されている）」になります。たとえばunder control「支配下で」という意味です。さらに「（支配されている）最中」→「～中」って意味が生まれます。たとえば、under construction「建設中」です。\nunder the influence of alcohol「酔っぱらって」という熟語です。「アルコールの影響の支配下で」→「酔っぱらって」になります。さらに、of alcoholが省略されてunder the influenceでも使われます。\n【補足】日本語でも、いちいち「酒に酔って」と言わずに「酔って」だけで使われますよね。英語でも同じなんです。\n\n和訳: 彼は酔っぱらっていた",
+  "rule": {
+   "number": 2,
+   "title": "underは「下」→「被支配」",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 6003,
+  "b": "tokkou",
+  "ch": 51,
+  "ch_title": "その他の前置詞",
+  "th_title": "aboutは「周辺」",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nSusan is worried ( ) her final exam in physics.",
+  "c": [
+   "to fail",
+   "to failing",
+   "about failing",
+   "with failing"
+  ],
+  "a": 2,
+  "exp": "▶ aboutは「周辺」\naboutの核心イメージは「周辺（モヤモヤとまわりに）」です。「まわりに」→「約～／～について」という意味になったんです。\nbe worried about ～「～を心配している」って熟語です。aboutは「～について」でも説明がつきますが、「モヤモヤした感じ」と「心配・不安」の感じがピッタリなんです。\n【補足】be worried about ～ = be concerned about ～ = be anxious about ～ です。よく出ますよ。全部「モヤモヤ」のaboutです。\n\n和訳: スーザンは物理の期末テストを落とさないか心配している",
+  "rule": {
+   "number": 3,
+   "title": "aboutは「周辺」",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 6004,
+  "b": "tokkou",
+  "ch": 51,
+  "ch_title": "その他の前置詞",
+  "th_title": "betweenは「2つの間」",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nIt is very easy (a)( ) people to tell male and female lions apart. Lions are the only kind of cat that shows this strong difference (b)( ) males and females.",
+  "c": [
+   "(a) for / (b) between",
+   "(a) to / (b) between",
+   "(a) for / (b) with",
+   "(a) to / (b) with"
+  ],
+  "a": 0,
+  "exp": "▶ betweenは「2つの間」\nbetweenの核心は「2つの間」です。between you and me「私たち2人の間のこと」→「内緒だけど」という熟語です。\n(a)は「不定詞の意味上の主語」のforです（→テーマ20）。\n(b)は直前differenceに注目してください。日本語では「AとBの違い」と言いますが、英語ではdifference between A and B「AとBの間における違い」→「AとBの違い」になります。\n【補足】長文の空所補充問題でよく出ます。\n\n和訳: ヒトが、ライオンのオス・メスを見分けるのはとても簡単だ。ライオンはネコ科の動物でオスとメスの間に大きな違いが見られる唯一の動物だ",
+  "rule": {
+   "number": 4,
+   "title": "betweenは「2つの間」",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 6005,
+  "b": "tokkou",
+  "ch": 51,
+  "ch_title": "その他の前置詞",
+  "th_title": "amongは「仲間に囲まれて」",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe pyramids of Egypt are ( ) the Seven Wonders of the World.",
+  "c": [
+   "among",
+   "around",
+   "in",
+   "on",
+   "with"
+  ],
+  "a": 0,
+  "exp": "▶ amongは「仲間に囲まれて」\namongは「（3つ以上の）間」と習いますが、これではamongの正確なイメージはつかめません。amongの核心イメージは「仲間に囲まれて」です。人混みの中にポツンといる感じです。\n直前にareがあります。be among ～「～の1つ」という意味です。be among ～ = be one of ～ です。「7つの不思議があって、その中に1つポツンと交じってる」感じです。\n\n和訳: エジプトのピラミッドは世界の七不思議の1つです",
+  "rule": {
+   "number": 5,
+   "title": "amongは「仲間に囲まれて」",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 6006,
+  "b": "tokkou",
+  "ch": 51,
+  "ch_title": "その他の前置詞",
+  "th_title": "beyondは「超越」",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThis question is difficult to solve. It is quite ( ) me.",
+  "c": [
+   "below",
+   "beyond",
+   "near",
+   "beside"
+  ],
+  "a": 1,
+  "exp": "▶ beyondは「超越」\nbeyondの核心イメージは「超越（～を超えて）」です。はるか彼方に超えていく感じです。\nbeyond me「私には理解できない」という熟語です。「私（の理解力）をはるかに超えて」→「私には理解できない」です。beyond my understanding / beyond my comprehensionも同じ意味です。\n【補足】授業で、無意識に「beyondはビヨ～ンと超えて」と言ったら、オヤジギャグだと思われて女の子が吹き出した、悲しい思い出のbeyond。\n\n和訳: この問題を解くのは難しいです。私はまったくお手上げです",
+  "rule": {
+   "number": 6,
+   "title": "beyondは「超越」",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 6007,
+  "b": "tokkou",
+  "ch": 51,
+  "ch_title": "その他の前置詞",
+  "th_title": "aboveは「上方」",
+  "seq": 7,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nYou must try to win, but ( ) all, you must play fairly.",
+  "c": [
+   "with",
+   "out of",
+   "above",
+   "at"
+  ],
+  "a": 2,
+  "exp": "▶ aboveは「上方」\naboveの核心イメージは「上方（上の方に）」です。\n空所直後allに注目です。above all「何よりもまず／とりわけ」という熟語です。直訳「すべての上にある」→「何よりも優先して／とりわけ」という意味になりました。\n\n和訳: 勝つ努力をしないといけない。だがそれよりも公平に勝負しないといけない",
+  "rule": {
+   "number": 7,
+   "title": "aboveは「上方」",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 6008,
+  "b": "tokkou",
+  "ch": 51,
+  "ch_title": "その他の前置詞",
+  "th_title": "throughは「貫通」",
+  "seq": 8,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nNow that we are ( ) with all the tests, we can relax and enjoy watching TV.",
+  "c": [
+   "along",
+   "away",
+   "out",
+   "through"
+  ],
+  "a": 3,
+  "exp": "▶ throughは「貫通」\nthroughの核心イメージは「貫通（～を通って）」です。\nbe through with ～「～を終える」という熟語です。throughは「貫通」から「終了」という意味になります。「入試を通り抜ける」＝「終える」ですよね。ちなみにwithは「相手（～に対して）」→「関連（～について）」という意味になりました。\n\n和訳: やっとテストが全部終わったので、リラックスしてテレビを楽しめる",
+  "rule": {
+   "number": 8,
+   "title": "throughは「貫通」",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 6009,
+  "b": "tokkou",
+  "ch": 51,
+  "ch_title": "その他の前置詞",
+  "th_title": "afterは「追従」",
+  "seq": 9,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nAngela takes ( ) her mother in everything. They are like twins.",
+  "c": [
+   "after",
+   "in",
+   "over",
+   "up"
+  ],
+  "a": 0,
+  "exp": "▶ afterは「追従」\nafterの核心イメージは「追従（～の後を追って）」です。\ntake after ～「～に似ている」という熟語です。afterの「追従（後を追う）」→「模倣（似ている）」という意味が生まれました。\ntake after ～ は「似たような（after），性質をとる（take）」→「～に似ている」となりました。\n【補足】「後を追いかけてマネする」というafterは、name A after ～「～にちなんでAと名前をつける」で有名です。\n参考: 辞書には「血縁関係・主語より年上に使う」と冷たく書いてありますが、take after ～ は直訳「～に似た性質をとる」ですから、遺伝子をとる相手は「血縁で年上」に決まってますよね。ちなみにresembleは誰に似ていても使えます。\n\n和訳: アンジェラは何から何まで母親に似ている。2人は双子みたいだ",
+  "rule": {
+   "number": 9,
+   "title": "afterは「追従」",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 6010,
+  "b": "tokkou",
+  "ch": 51,
+  "ch_title": "その他の前置詞",
+  "th_title": "againstは「反対」",
+  "seq": 10,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nAt the end of the hall I could see Molly leaning ( ) the door.",
+  "c": [
+   "against",
+   "beyond",
+   "down",
+   "with"
+  ],
+  "a": 0,
+  "exp": "▶ againstは「反対」\nagainstは「反対（～に反対して）」です。ちなみに「賛成」はforでしたね（→テーマ50）。\nlean against the door「ドアに寄りかかる」という意味です。against「反対」→「強い接触」の意味が生まれました。「反作用をもらうくらい（体重をかけて）もたれかかっている」ということです。\n【補足】地味な表現ですが、最近はいくつかの大学で出ています。\n\n和訳: ホールのはしっこでモリーがドアに寄りかかっているのが見えた",
+  "rule": {
+   "number": 10,
+   "title": "againstは「反対」",
+   "category": "前置詞"
+  }
+ }
+]

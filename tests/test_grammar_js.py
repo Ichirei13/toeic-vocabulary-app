@@ -16,7 +16,14 @@ BASE_IDS = {
     "polaris2": set(range(2001, 2335)),
     "toplevel": set(range(3001, 3349)),
 }
-ID_RANGE = {"sekai": (1, 999), "kin": (1001, 1999), "polaris2": (2001, 2999), "toplevel": (3001, 3999)}
+ID_RANGE = {
+    "sekai": (1, 999),
+    "kin": (1001, 1999),
+    "polaris2": (2001, 2999),
+    "toplevel": (3001, 3999),
+    "polaris3": (4001, 4292),
+    "tokkou": (5001, 6640),
+}
 
 
 def test_grammar_js_structure():
@@ -30,7 +37,7 @@ def test_grammar_js_structure():
     assert len(data) >= 983, f"問題数が減っています: {len(data)}"
 
     ids = set()
-    by_book = {"sekai": set(), "kin": set(), "polaris2": set(), "toplevel": set()}
+    by_book = {"sekai": set(), "kin": set(), "polaris2": set(), "toplevel": set(), "polaris3": set(), "tokkou": set()}
     for item in data:
         assert item["id"] not in ids, f"Duplicate ID found: {item['id']}"
         ids.add(item["id"])
@@ -59,7 +66,7 @@ def test_grammar_js_structure():
         if "不適当" in item["q"] or "不適切" in item["q"]:
             assert item["q"].startswith("【不適当なものを選択】"), f"Negative prompt missing header tag: {item['q']}"
 
-    assert {item["b"] for item in data} == {"sekai", "kin", "polaris2", "toplevel"}
+    assert {item["b"] for item in data} == {"sekai", "kin", "polaris2", "toplevel", "polaris3", "tokkou"}
 
     # Ensure malformed toplevel items were discarded
     toplevel_questions = [item["q"] for item in toplevel]
@@ -120,3 +127,20 @@ def test_toplevel_all_lectures_repaired():
     assert len(toplevel) == 530
     assert sum(1 for q in toplevel if "dup" in q) == 13
     assert max(q["id"] for q in toplevel) == 3530
+
+
+def test_polaris3_and_tokkou_complete():
+    """ポラリス3（全 36 Unit・292 問）と世界一 特別講座（全 82 テーマ・493 問）が揃い、seq が 1 から欠けずに並ぶ。"""
+    content = (ROOT / "data" / "grammar.js").read_text(encoding="utf-8")
+    data = json.loads(re.search(r"const RAW_GRAMMAR = (\[.*?\]);\s*\n\s*const KIN_PHASES", content, re.DOTALL).group(1))
+    p3 = [q for q in data if q["b"] == "polaris3"]
+    assert len(p3) == 292
+    assert sorted(q.get("seq", 0) for q in p3) == list(range(1, 293))
+    assert {q["ch"] for q in p3} == set(range(1, 37))
+
+    tk = [q for q in data if q["b"] == "tokkou"]
+    assert len(tk) == 493
+    assert {q["ch"] for q in tk} == set(range(1, 83))
+    for ch in range(1, 83):
+        seqs = sorted(q.get("seq", 0) for q in tk if q["ch"] == ch)
+        assert seqs == list(range(1, len(seqs) + 1)), f"テーマ {ch} の seq が欠けている"

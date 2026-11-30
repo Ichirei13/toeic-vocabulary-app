@@ -1,0 +1,170 @@
+[
+ {
+  "id": 5661,
+  "b": "tokkou",
+  "ch": 34,
+  "ch_title": "関係代名詞 what",
+  "th_title": "関係代名詞 what",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nLet's finish ( ) we should do first.",
+  "c": [
+   "that",
+   "when",
+   "what",
+   "which"
+  ],
+  "a": 2,
+  "exp": "空所直前finish「終える」は「他動詞」です。ですから空所には「名詞節を作るもの」が入ります。次に、we should do firstは、doの目的語が欠けてます（doは「他動詞」、firstは副詞）。空所には「名詞節で不完全」を作るものが入るので、Ⓒwhatが正解です。\n\n和訳: 「最初にすべきことから終わらせよう」",
+  "rule": {
+   "number": 1,
+   "title": "関係代名詞 what",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5662,
+  "b": "tokkou",
+  "ch": 34,
+  "ch_title": "関係代名詞 what",
+  "th_title": "関係代名詞 what",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThat is not exactly ( ) I have been looking for.",
+  "c": [
+   "what",
+   "whoever",
+   "which",
+   "where"
+  ],
+  "a": 0,
+  "exp": "空所には、「名詞節（今回はCになる）」を作り、かつ後ろが「不完全」になるものが入りますから、Ⓐwhatが正解です。\n\n和訳: それは、ちょうど私がずっと探していたものではありません",
+  "rule": {
+   "number": 2,
+   "title": "関係代名詞 what",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5663,
+  "b": "tokkou",
+  "ch": 34,
+  "ch_title": "関係代名詞 what",
+  "th_title": "関係代名詞 what",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nMany people criticized me, but I did what ( ).",
+  "c": [
+   "I thought I was right",
+   "I thought it was right",
+   "I thought was right",
+   "I was thought right"
+  ],
+  "a": 2,
+  "exp": "今までとは逆パターンの問題です。空所直前whatを見た瞬間に「名詞節・後ろは不完全」を予想します。つまり選択肢から「不完全（SかOが欠けている）」なものを選ぶわけです。ⒶI thought I was rightとⒷI thought it was rightは「完全（何も欠けてない）」なのでアウト。ⒸI thought was rightは「wasの主語がない」ので、これが正解です。\n【補足】もともとはI thought it was rightで、「it→whatに変わった」わけです。\n\n和訳: 私を批判した人は多いけれど、自分が正しいと思ったことを実行した",
+  "rule": {
+   "number": 3,
+   "title": "関係代名詞 what",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5664,
+  "b": "tokkou",
+  "ch": 34,
+  "ch_title": "関係代名詞 what",
+  "th_title": "関係代名詞 what",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nFrom ( ) you say, you don't seem to understand the meaning of this passage.",
+  "c": [
+   "that",
+   "what",
+   "where",
+   "which"
+  ],
+  "a": 1,
+  "exp": "文頭Fromの後ろには「名詞のカタマリ」がくるはずです。空所には「名詞節」で「不完全（sayの目的語が欠けてます）」なwhatが入ります。\n【補足】From what you say全体は「副詞のカタマリ」です。\n\n和訳: 君の言うことからすると、この文章の意味を理解していないようだね",
+  "rule": {
+   "number": 4,
+   "title": "関係代名詞 what",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5665,
+  "b": "tokkou",
+  "ch": 34,
+  "ch_title": "関係代名詞 what",
+  "th_title": "関係代名詞 what",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nA large proportion of ( ) English-speaking people watch on TV is of American origin.",
+  "c": [
+   "that",
+   "what",
+   "where",
+   "which"
+  ],
+  "a": 1,
+  "exp": "まず一番ミスが多いⒹ whichから説明します。（関係詞節の中で）English-speaking peopleが主語, watchが動詞です。他動詞watchの目的語がありません（つまり「不完全」）。ですからⒹ whichはアウトなんです。後ろに「不完全」がくるのは、Ⓑ whatです。\n【補足】Ⓐ that（前置詞＋that）, Ⓒ where（前置詞＋関係副詞）については、そもそも、そんな形は存在しませんね。\n\n和訳: 英語圏の人がテレビで見る番組の大半は、アメリカで生まれたものです",
+  "rule": {
+   "number": 5,
+   "title": "関係代名詞 what",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5666,
+  "b": "tokkou",
+  "ch": 34,
+  "ch_title": "関係代名詞 what",
+  "th_title": "関係代名詞 what",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "日本文に合うように、( )に適するものを選びなさい。\n彼は２年前の彼とは別人である\nHe is very different from ( ) he was two years ago.",
+  "c": [
+   "what",
+   "when",
+   "that",
+   "where"
+  ],
+  "a": 0,
+  "exp": "日本文「2年前の彼」はwhat he was two years agoです。",
+  "rule": {
+   "number": 6,
+   "title": "関係代名詞 what",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5667,
+  "b": "tokkou",
+  "ch": 34,
+  "ch_title": "関係代名詞 what",
+  "th_title": "関係代名詞 what",
+  "seq": 7,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nIt was cold, and ( ) was worse, the heater broke down.",
+  "c": [
+   "what",
+   "but",
+   "whatever",
+   "that"
+  ],
+  "a": 0,
+  "exp": "what was worse「さらに悪いことに」です。\n\n和訳: 寒かった。さらに悪いことに、ヒーターが壊れた",
+  "rule": {
+   "number": 7,
+   "title": "関係代名詞 what",
+   "category": "関係詞"
+  }
+ }
+]

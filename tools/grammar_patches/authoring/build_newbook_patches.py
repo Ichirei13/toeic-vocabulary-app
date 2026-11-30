@@ -9,7 +9,7 @@
 書き起こしの形は reads/EXTRACT_GUIDE.md。ここで形式の変換・ID と seq の割り当て・形式ごとの検査を行い、
 問題があれば（要確認の印・答えの範囲外・整序の語の不一致など）一覧を出して、そのファイルのパッチは書かない。
 
-ID: ポラリス3 = 4000 + 本の問題番号（4001〜4292）。特別講座 = 5000 + (テーマ番号-1)*10 + テーマ内の位置（5001〜）。
+ID: ポラリス3 = 4000 + 本の問題番号（4001〜4292）。特別講座 = 5000 + (テーマ番号-1)*20 + テーマ内の位置（5001〜6640）。
     どちらも書き起こしの順序に依らないので、作り直しても同じ ID になる（ID は学習記録のキー）。
 """
 import json
@@ -94,9 +94,9 @@ def convert_one(book, r, idx, meta):
         b = "polaris3"
         number = no
     else:
-        if idx > 9:
-            return None, [f"テーマ内の問題が 10 問を超えた（{idx}）: ID の割り当てを決めてから対応"]
-        qid, seq = 5000 + (meta["ch"] - 1) * 10 + idx, idx
+        if idx > 19:
+            return None, [f"テーマ内の問題が 19 問を超えた（{idx}）: ID の割り当てを決めてから対応"]
+        qid, seq = 5000 + (meta["ch"] - 1) * 20 + idx, idx
         ch, ch_title, category = meta["ch"], meta["theme_title"], meta["section_title"]
         b = "tokkou"
         number = idx
@@ -104,6 +104,8 @@ def convert_one(book, r, idx, meta):
     item = {
         "id": qid, "b": b, "ch": ch, "ch_title": ch_title, "th_title": heading, "seq": seq, "v": [],
     }
+    if _s(r.get("badge")):
+        item["badge"] = _s(r["badge"])
     if r.get("needs_review"):
         probs.append(f"要確認: {_s(r.get('review_note')) or '(理由なし)'}")
 

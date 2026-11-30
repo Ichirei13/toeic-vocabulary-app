@@ -1,0 +1,119 @@
+[
+ {
+  "id": 5521,
+  "b": "tokkou",
+  "ch": 27,
+  "ch_title": "分詞の形容詞的用法",
+  "th_title": "分詞の形容詞的用法",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nSunken ships ( ) on the sea floor actually provide a rich habitat for an abundance of creatures including hundreds of species of fish.",
+  "c": [
+   "lie",
+   "lies",
+   "lied",
+   "lying"
+  ],
+  "a": 3,
+  "exp": "この文のSVを確認してみましょう。\n直前のshipsを修飾する「分詞」が入るので、Ⓓ lying（lie「ある」の-ing形）が正解です。lying on the sea floorというカタマリが後ろから修飾しているわけです（-ingの形容詞的用法）。\n\n和訳: 海底に沈没した船は、実のところ、何百種もの魚を含む大量の生物に貴重な棲み処を提供している",
+  "rule": {
+   "number": 1,
+   "title": "分詞の形容詞的用法",
+   "category": "分詞"
+  }
+ },
+ {
+  "id": 5522,
+  "b": "tokkou",
+  "ch": 27,
+  "ch_title": "分詞の形容詞的用法",
+  "th_title": "分詞の形容詞的用法",
+  "seq": 2,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内を並べ替えなさい。\nすべての国が直面している最も重大な問題の一つは，地球温暖化の脅威である",
+  "tokens": [
+   "facing",
+   "important",
+   "the",
+   "issues",
+   "countries",
+   "all",
+   "most"
+  ],
+  "ans": [
+   "the",
+   "most",
+   "important",
+   "issues",
+   "facing",
+   "all",
+   "countries"
+  ],
+  "exp": "日本文は以下のような修飾関係です。\n［すべての国が直面している］最も重大な問題の一つは～\nしたがって，issuesの直後にfacing all countriesがきます。\n\n正解: the most important issues facing all countries",
+  "rule": {
+   "number": 2,
+   "title": "分詞の形容詞的用法",
+   "category": "分詞"
+  }
+ },
+ {
+  "id": 5523,
+  "b": "tokkou",
+  "ch": 27,
+  "ch_title": "分詞の形容詞的用法",
+  "th_title": "分詞の形容詞的用法",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nPlease complete and return the form ( ) in the envelope at your earliest convenience.",
+  "c": [
+   "enclose",
+   "enclosed",
+   "encloses",
+   "enclosing",
+   "to enclose"
+  ],
+  "a": 1,
+  "exp": "直前のthe formを修飾できるのは、Ⓑ enclosed「同封された」、Ⓓ enclosing「同封している」、Ⓔ to enclose「（これから）同封する」です。「formがencloseされる」関係ですから、Ⓑ enclosedが正解です。\n【補足】ちなみにat your earliest convenienceは「都合がつき次第」という意味です。\n\n和訳: ご都合つき次第、同封された申込用紙をすべてご記入の上、ご返信ください",
+  "rule": {
+   "number": 3,
+   "title": "分詞の形容詞的用法",
+   "category": "分詞"
+  }
+ },
+ {
+  "id": 5524,
+  "b": "tokkou",
+  "ch": 27,
+  "ch_title": "分詞の形容詞的用法",
+  "th_title": "分詞の形容詞的用法",
+  "seq": 4,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内を並べ替えなさい。",
+  "tokens": [
+   "to",
+   "by",
+   "a",
+   "quoting",
+   "conclude",
+   "like"
+  ],
+  "ans": [
+   "like",
+   "to",
+   "conclude",
+   "by",
+   "quoting",
+   "a"
+  ],
+  "exp": "最後はひっかけ問題です。分詞の問題ばかり続いたので、(×) a quoting passageとミスしてしまいがちですが、「passageがquoteする」は変ですね（a quoted passageなら意味が通ります）。ということで、quotingは分詞ではなさそうです。by quoting a passage「一節を引用することによって」という「動名詞」でした。ちなみにconclude by -ing「-ingすることによって終える」→「～で締めくくる」という意味です。\n【補足】これもビジネスでよく使われる表現で、今後入試でも増えると思います。\n\n和訳: ギルロイさんの手紙から一節を引用して、締めくくりたいと思います\n\n正解: like to conclude by quoting a",
+  "rule": {
+   "number": 4,
+   "title": "分詞の形容詞的用法",
+   "category": "分詞"
+  }
+ }
+]

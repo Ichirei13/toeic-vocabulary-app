@@ -1,0 +1,155 @@
+[
+ {
+  "id": 6441,
+  "b": "tokkou",
+  "ch": 73,
+  "ch_title": "SV[人]to〜 / helpの語法",
+  "th_title": "SV[人]to〜 / helpの語法",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nSometimes our teacher did not ( ) an English dictionary.",
+  "c": [
+   "allow us to use",
+   "allow us using",
+   "allow us to using",
+   "allow us use"
+  ],
+  "a": 0,
+  "exp": "allow 人 to ～ の形は、Ⓐ allow us to use だけですね。\n\n和訳: 「先生はときどき、英語の辞書を使うことを許可してくれなかった」",
+  "rule": {
+   "number": 1,
+   "title": "SV[人]to〜 / helpの語法",
+   "category": "SVOCの語法"
+  }
+ },
+ {
+  "id": 6442,
+  "b": "tokkou",
+  "ch": 73,
+  "ch_title": "SV[人]to〜 / helpの語法",
+  "th_title": "SV[人]to〜 / helpの語法",
+  "seq": 2,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n「この本を読めば、日本社会の仕組みをある程度理解できますよ」",
+  "tokens": [
+   "an",
+   "enable",
+   "gain",
+   "of",
+   "to",
+   "understanding",
+   "you"
+  ],
+  "ans": [
+   "enable",
+   "you",
+   "to",
+   "gain",
+   "an",
+   "understanding",
+   "of"
+  ],
+  "exp": "語群enableに注目です。enable 人 to ～ の形にすれば、enable you to gainができあがります。gain「得る」は他動詞なので、後ろには名詞an understandingがきます。\n▶ 今回の日本文のように、“無生物S V to 人 ～”は「S によって、人 は～する」と訳すと自然になります。これを知っていれば、今回の日本文「この本を読めば～理解できますよ」を見た瞬間「この本のおかげで～理解できる」と考え、SV 人 to ～ を使う、と気づくことができるようになります。\n\n正解: enable you to gain an understanding of",
+  "rule": {
+   "number": 2,
+   "title": "SV[人]to〜 / helpの語法",
+   "category": "SVOCの語法"
+  }
+ },
+ {
+  "id": 6443,
+  "b": "tokkou",
+  "ch": 73,
+  "ch_title": "SV[人]to〜 / helpの語法",
+  "th_title": "SV[人]to〜 / helpの語法",
+  "seq": 3,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n「彼は私に自分の機会を最大限に活用すべきだと忠告した」",
+  "tokens": [
+   "of",
+   "me",
+   "the",
+   "to",
+   "best",
+   "opportunity",
+   "my",
+   "make"
+  ],
+  "ans": [
+   "me",
+   "to",
+   "make",
+   "the",
+   "best",
+   "of",
+   "my",
+   "opportunity"
+  ],
+  "exp": "advisedに注目です。advised 人 to ～ の形で、advised me to makeにします。makeは一瞬「使役」に思えますが、日本文「最大限に活用」から、make the best of ～「～を最大限に利用する」という熟語を考えてください。\n\n正解: me to make the best of my opportunity",
+  "rule": {
+   "number": 3,
+   "title": "SV[人]to〜 / helpの語法",
+   "category": "SVOCの語法"
+  }
+ },
+ {
+  "id": 6444,
+  "b": "tokkou",
+  "ch": 73,
+  "ch_title": "SV[人]to〜 / helpの語法",
+  "th_title": "SV[人]to〜 / helpの語法",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI sometimes help my brother ( ).",
+  "c": [
+   "do his homework",
+   "for doing his homework",
+   "doing his homework",
+   "his homework"
+  ],
+  "a": 0,
+  "exp": "helpに注目です。help 人 原形 の形にすればOKですね。\n\n和訳: 「私はときどき、弟が宿題をするのを手伝う」",
+  "rule": {
+   "number": 4,
+   "title": "SV[人]to〜 / helpの語法",
+   "category": "SVOCの語法"
+  }
+ },
+ {
+  "id": 6445,
+  "b": "tokkou",
+  "ch": 73,
+  "ch_title": "SV[人]to〜 / helpの語法",
+  "th_title": "SV[人]to〜 / helpの語法",
+  "seq": 5,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内を並べ替えなさい。",
+  "tokens": [
+   "help",
+   "more",
+   "specific",
+   "will",
+   "write",
+   "you"
+  ],
+  "ans": [
+   "more",
+   "specific",
+   "will",
+   "help",
+   "you",
+   "write"
+  ],
+  "exp": "helpに注目です。help 人 原形 の形を考えると、help you writeができますね。残ったmore specificは先頭にもっていき、being more specific「もっと具体的にすること」が主語になります。\n▶ （×）being specific will help you write more a better essay. というミスがありますが、moreとbetterで比較級がカブってますし、aの位置も変ですね。\n\n和訳: 「A：どうすればレポートはよくなると思う？／B：そうだね、もっと具体的にすれば、もっと良いレポートが書けるようになるよ」\n\n正解: more specific will help you write",
+  "rule": {
+   "number": 5,
+   "title": "SV[人]to〜 / helpの語法",
+   "category": "SVOCの語法"
+  }
+ }
+]

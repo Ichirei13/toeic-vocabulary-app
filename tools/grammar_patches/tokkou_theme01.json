@@ -1,0 +1,145 @@
+[
+ {
+  "id": 5001,
+  "b": "tokkou",
+  "ch": 1,
+  "ch_title": "「現在形」と「進行形」の本当の使い方",
+  "th_title": "「現在形」と「進行形」の本当の使い方",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nFire fighters always ( ) quickly whenever they are called.",
+  "c": [
+   "arrive",
+   "are arriving",
+   "arrives",
+   "have arrived"
+  ],
+  "a": 0,
+  "exp": "always があって「消防士はいつも」という文脈から、「いつも（昨日も今日も明日も）迅速に到着する」と考えます。\n▶ 主語は複数（Fire fighters）なので、Ⓒarrives はアウトですね。\n\n和訳: 消防士は呼ばれればいつも迅速に到着するものだ",
+  "rule": {
+   "number": 1,
+   "title": "「現在形」と「進行形」の本当の使い方",
+   "category": "時制"
+  }
+ },
+ {
+  "id": 5002,
+  "b": "tokkou",
+  "ch": 1,
+  "ch_title": "「現在形」と「進行形」の本当の使い方",
+  "th_title": "「現在形」と「進行形」の本当の使い方",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nA: ( )\nB: I work for Union Bank.",
+  "c": [
+   "Where are you going?",
+   "What do you do?",
+   "How's it going?",
+   "What's up?"
+  ],
+  "a": 1,
+  "exp": "B のセリフで、work for ～「～に勤める」を使って「仕事」を答えているので、Ⓑ What do you do?「お仕事は？」が正解です。\n\n和訳: A：お仕事は何をされているんですか？／B：ユニオン銀行に勤めています",
+  "rule": {
+   "number": 2,
+   "title": "「現在形」と「進行形」の本当の使い方",
+   "category": "時制"
+  }
+ },
+ {
+  "id": 5003,
+  "b": "tokkou",
+  "ch": 1,
+  "ch_title": "「現在形」と「進行形」の本当の使い方",
+  "th_title": "「現在形」と「進行形」の本当の使い方",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThis ancient pine tree ( ) because of pollution.",
+  "c": [
+   "has death",
+   "is dying",
+   "is died",
+   "has dying"
+  ],
+  "a": 1,
+  "exp": "Ⓑを選んで「木が死に向かう途中」とします。他の選択肢はどれも不自然な形です。「死んだ」には be dead・has died（現在完了形）・died（過去形）を使います。自動詞 die「死ぬ」（die-died-died-dying）、形容詞 dead「死んでいる」、名詞 death「死」をしっかり区別しておきましょう。\n\n和訳: 公害のせいで、この昔からある松の木が枯れかけている",
+  "rule": {
+   "number": 3,
+   "title": "「現在形」と「進行形」の本当の使い方",
+   "category": "時制"
+  }
+ },
+ {
+  "id": 5004,
+  "b": "tokkou",
+  "ch": 1,
+  "ch_title": "「現在形」と「進行形」の本当の使い方",
+  "th_title": "「現在形」と「進行形」の本当の使い方",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "次の英文の下線部を修正せずに日本語の意味を表すことができるなら〇を、そうでなければ×を書きなさい。\n私は今日の午後に出発します。電車の切符もあります\nI'm leaving this afternoon. I've got my train ticket.",
+  "c": [
+   "○",
+   "×"
+  ],
+  "a": 0,
+  "exp": "進行形が「予定」を表していますので、このままで OK です。\n▶ 後半 I've got my train ticket. で、すでに「出発に向かって進行」しているわけです。ちゃんと進行形を理解している人にだけわかるヒントですね。\n【補足】下線部は I'm leaving（問題文の下線）",
+  "rule": {
+   "number": 4,
+   "title": "「現在形」と「進行形」の本当の使い方",
+   "category": "時制"
+  }
+ },
+ {
+  "id": 5005,
+  "b": "tokkou",
+  "ch": 1,
+  "ch_title": "「現在形」と「進行形」の本当の使い方",
+  "th_title": "「現在形」と「進行形」の本当の使い方",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\n( ) of a nucleus and at least one electron.",
+  "c": [
+   "Atoms are consisting",
+   "Atoms consist",
+   "Atoms consisting",
+   "Atoms' consisting",
+   "Atoms which consist"
+  ],
+  "a": 1,
+  "exp": "選択肢の consist of ～「～で構成されている」は進行形にできない動詞です。たとえば「水は水素と酸素から構成されている途中だ」は意味不明ですよね。ですから、Ⓐ Atoms are consisting はダメです。\n\n和訳: 原子は、1つの核と最低1つの電子から構成されている",
+  "rule": {
+   "number": 5,
+   "title": "「現在形」と「進行形」の本当の使い方",
+   "category": "時制"
+  }
+ },
+ {
+  "id": 5006,
+  "b": "tokkou",
+  "ch": 1,
+  "ch_title": "「現在形」と「進行形」の本当の使い方",
+  "th_title": "「現在形」と「進行形」の本当の使い方",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nWe ( ) to a famous museum in Boston next year.",
+  "c": [
+   "are thinking to go",
+   "think of going",
+   "think to go",
+   "are thinking of going"
+  ],
+  "a": 3,
+  "exp": "普通 think は進行形にできません。「UFO が存在すると思う途中だ」は意味不明ですね。でも問題文は「行こうかと考えている」＝「検討している」という意味の think です。「検討している途中だ」と言えますよね。たとえば「行こうか検討している途中だ。でもチケットが高いのならやめる」って言えますね。だからⒹ are thinking of going は OK なんです。\n\n和訳: 我々は、来年ボストンの有名な博物館に行こうかと考えている",
+  "rule": {
+   "number": 6,
+   "title": "「現在形」と「進行形」の本当の使い方",
+   "category": "時制"
+  }
+ }
+]

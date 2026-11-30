@@ -1,0 +1,168 @@
+[
+ {
+  "id": 5301,
+  "b": "tokkou",
+  "ch": 16,
+  "ch_title": "特殊な受動態",
+  "th_title": "特殊な受動態",
+  "seq": 1,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\nその先生はどの生徒からも尊敬されている",
+  "tokens": [
+   "by",
+   "every",
+   "is",
+   "to",
+   "up",
+   "looked",
+   "student"
+  ],
+  "ans": [
+   "is",
+   "looked",
+   "up",
+   "to",
+   "by",
+   "every",
+   "student"
+  ],
+  "exp": "日本文「尊敬されている」に注目です。「～を尊敬する」はlook up to ～ ですから、それを受動態be looked up toにします。その後ろにby every studentをくっつけます。\n【補足】文頭 The teacher は紙面で [ ] の外に固定。答えは The teacher is looked up to by every student.\n\n正解: is looked up to by every student",
+  "rule": {
+   "number": 1,
+   "title": "特殊な受動態",
+   "category": "受動態"
+  }
+ },
+ {
+  "id": 5302,
+  "b": "tokkou",
+  "ch": 16,
+  "ch_title": "特殊な受動態",
+  "th_title": "特殊な受動態",
+  "seq": 2,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n私は今日駅でブラジル人に話しかけられた",
+  "tokens": [
+   "a",
+   "Brazilian",
+   "by",
+   "spoken",
+   "to",
+   "was"
+  ],
+  "ans": [
+   "was",
+   "spoken",
+   "to",
+   "by",
+   "a",
+   "Brazilian"
+  ],
+  "exp": "日本文「話しかけられた」から、speak to ～ の受動態be spoken toにします。さらにby a Brazilianをくっつければ完成です。\n【補足】I と at the station today. は紙面で [ ] の外に固定。答えは I was spoken to by a Brazilian at the station today.\n\n正解: was spoken to by a Brazilian",
+  "rule": {
+   "number": 2,
+   "title": "特殊な受動態",
+   "category": "受動態"
+  }
+ },
+ {
+  "id": 5303,
+  "b": "tokkou",
+  "ch": 16,
+  "ch_title": "特殊な受動態",
+  "th_title": "特殊な受動態",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe thief was seen ( ) away from the building.",
+  "c": [
+   "run",
+   "to run",
+   "ran",
+   "to running"
+  ],
+  "a": 1,
+  "exp": "空所直前was seenに注目です。知覚動詞seeが受動態になっているので、直後にはⒷ to runがきます。間違ってもⒶ runじゃありませんよ。\n\n和訳: 「泥棒はそのビルから走って逃げるのを目撃された」",
+  "rule": {
+   "number": 3,
+   "title": "特殊な受動態",
+   "category": "受動態"
+  }
+ },
+ {
+  "id": 5304,
+  "b": "tokkou",
+  "ch": 16,
+  "ch_title": "特殊な受動態",
+  "th_title": "特殊な受動態",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び、適する形にしなさい。\nⒶ<u>Even though</u> the place was empty, we were made Ⓑ<u>wait</u> several minutes Ⓒ<u>for</u> a table since no one came Ⓓ<u>to seat</u> us.",
+  "c": [
+   "Even though",
+   "wait",
+   "for",
+   "to seat"
+  ],
+  "a": 1,
+  "exp": "Ⓑの直前のwere madeに注目です。使役動詞makeの受動態ですから、waitという原形はNGです。waitをto waitにします。\n▶ Ⓓseatは「座らせる・案内する」という他動詞なのでOKです（sit「座る」は自動詞）。\n\n和訳: 「席は空いていたけれども、誰も案内に来なかったので、数分待たされた」",
+  "fix": "to wait",
+  "rule": {
+   "number": 4,
+   "title": "特殊な受動態",
+   "category": "受動態"
+  }
+ },
+ {
+  "id": 5305,
+  "b": "tokkou",
+  "ch": 16,
+  "ch_title": "特殊な受動態",
+  "th_title": "特殊な受動態",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe lady was seen ( ) shoes.",
+  "c": [
+   "be bought",
+   "bought",
+   "buy",
+   "buying",
+   "to be bought"
+  ],
+  "a": 3,
+  "exp": "空所直前was seenに注目です。toを選ばせる問題かと思いきや、選択肢にtoがありません（さすがにⒺ to be bought「買われる」はおかしいです。to buyなら正解ですが）。そこで「-ingがそのまま」のパターンと考え、Ⓓ buyingを選びます。もとの文はThey saw the lady buying shoes. です。\n\n和訳: 「その女性は靴を買っているところを目撃された」",
+  "rule": {
+   "number": 5,
+   "title": "特殊な受動態",
+   "category": "受動態"
+  }
+ },
+ {
+  "id": 5306,
+  "b": "tokkou",
+  "ch": 16,
+  "ch_title": "特殊な受動態",
+  "th_title": "特殊な受動態",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "( )に共通して入るものを選びなさい。\nThe sign here ( ), “Danger.”\nShe ( ) three books a week.",
+  "c": [
+   "says",
+   "reads",
+   "shelves",
+   "finishes"
+  ],
+  "a": 1,
+  "exp": "S read ～ の形で「Sは～と読める」という意味になります。\nThe sign here reads, “Danger.”は、直訳「その標識は“Danger”と読める」→「標識には“Danger”と書いてある」になります。\n\n和訳: 「標識には『危険』と書いてある。／彼女は週に3冊の本を読む」",
+  "rule": {
+   "number": 6,
+   "title": "特殊な受動態",
+   "category": "受動態"
+  }
+ }
+]

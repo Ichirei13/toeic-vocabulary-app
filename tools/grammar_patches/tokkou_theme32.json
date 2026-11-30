@@ -1,0 +1,146 @@
+[
+ {
+  "id": 5621,
+  "b": "tokkou",
+  "ch": 32,
+  "ch_title": "前置詞＋関係代名詞",
+  "th_title": "前置詞＋関係代名詞",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThat is the house ( ) they lived 10 years ago.",
+  "c": [
+   "which",
+   "in which",
+   "that",
+   "what"
+  ],
+  "a": 1,
+  "exp": "空所直後 they lived 10 years ago は「完全」ですね（liveは自動詞）。\n\n和訳: あれは、彼らが10年前に住んでいた家だ",
+  "rule": {
+   "number": 1,
+   "title": "前置詞＋関係代名詞",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5622,
+  "b": "tokkou",
+  "ch": 32,
+  "ch_title": "前置詞＋関係代名詞",
+  "th_title": "前置詞＋関係代名詞",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe science of medicine, ( ) progress has been very rapid lately, is perhaps the most important of all sciences.",
+  "c": [
+   "for as",
+   "in which",
+   "since",
+   "so"
+  ],
+  "a": 1,
+  "exp": "空所直後 progress has been very rapid lately は「完全（SVC）」です。\n\n和訳: 医学は最近進歩が目覚ましいが、おそらくすべての科学の中で最も重要だ",
+  "rule": {
+   "number": 2,
+   "title": "前置詞＋関係代名詞",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5623,
+  "b": "tokkou",
+  "ch": 32,
+  "ch_title": "前置詞＋関係代名詞",
+  "th_title": "前置詞＋関係代名詞",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThese are the tools ( ) he built his own house.",
+  "c": [
+   "that",
+   "with that",
+   "with which",
+   "which"
+  ],
+  "a": 2,
+  "exp": "空所直後 he built his own house は「完全（SVO）」です。\n\n和訳: これらは、彼が自分の家を建てるときに使った道具だ",
+  "rule": {
+   "number": 3,
+   "title": "前置詞＋関係代名詞",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5624,
+  "b": "tokkou",
+  "ch": 32,
+  "ch_title": "前置詞＋関係代名詞",
+  "th_title": "前置詞＋関係代名詞",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nJapan has one of the best education systems in the world, a system which is supported by a society ( ) learning has traditionally been valued highly.",
+  "c": [
+   "in which",
+   "that is",
+   "when",
+   "which"
+  ],
+  "a": 0,
+  "exp": "空所直後 learning has traditionally been valued highly は「完全（be + p.p.）」です。先行詞が society「社会」なので、Ⓒ when はアウトです。where ならOKです。\n\n和訳: 日本には世界で最も優れた教育システムの1つがある。そのシステムは、学問が昔から高く評価されてきた社会によって支えられているものである",
+  "rule": {
+   "number": 4,
+   "title": "前置詞＋関係代名詞",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5625,
+  "b": "tokkou",
+  "ch": 32,
+  "ch_title": "前置詞＋関係代名詞",
+  "th_title": "前置詞＋関係代名詞",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe interview was very difficult. They asked me a lot of questions, most of ( ) I couldn't answer.",
+  "c": [
+   "that",
+   "them",
+   "which",
+   "whom"
+  ],
+  "a": 2,
+  "exp": "もとの文から考えてみましょう。もともとは2つの文に分かれてました。\nThey asked me a lot of questions. ＋ I couldn't answer most of them.（themをwhichに変える）\nThey asked me ～. I couldn't answer most of which. （most of whichをまとめて前へ）\nThey asked me a lot of questions, most of which I couldn't answer.\n「whichだけ前に出す」「of whichまとめて前に出す」どちらもアリですが、やはりもともとmost of themで1つのカタマリなので、「most of whichごと前へ出す」のが一番自然なんです。訳すときは、（もともと2つの文だったので）2つに分けたほうがラクです。\n【補足】▶ このmost of whichのような「名詞＋前置詞＋関係代名詞」（僕の授業では「名・前・関のパターン」と言ってます）をマスターすると、読解のレベルが確実にワンランクアップしますよ。\n\n和訳: 面接はすごく難しかった。たくさん質問を受けて、そのほとんどに答えられなかった",
+  "rule": {
+   "number": 5,
+   "title": "前置詞＋関係代名詞",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5626,
+  "b": "tokkou",
+  "ch": 32,
+  "ch_title": "前置詞＋関係代名詞",
+  "th_title": "前置詞＋関係代名詞",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nMt. Everest, the name of ( ) comes from a British surveyor, was first climbed in 1953.",
+  "c": [
+   "what",
+   "which",
+   "that",
+   "whose"
+  ],
+  "a": 1,
+  "exp": "これももとの2つの文から考えれば楽勝です。\nMt. Everest was first climbed in 1953. ＋ The name of it comes from a British surveyor. （itをwhichに変える）\nMt. Everest was ～. ＋ The name of which comes from a British ～. （The name of whichごと前へ）\nMt. Everest, the name of which comes from a British surveyor, was first climbed in 1953.\nこれも「whichだけ前へ」「of whichまとめて前へ」もアリですが、「The name of whichをまとめて前に出す」のが自然です。先行詞はMt. Everestなので、その後ろにくっつけます。\n\n和訳: エベレストの名前はイギリスの測量士に由来するのだが、1953年に初めて人が登頂した",
+  "rule": {
+   "number": 6,
+   "title": "前置詞＋関係代名詞",
+   "category": "関係詞"
+  }
+ }
+]

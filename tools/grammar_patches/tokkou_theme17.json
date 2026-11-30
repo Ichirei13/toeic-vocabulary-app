@@ -1,0 +1,159 @@
+[
+ {
+  "id": 5321,
+  "b": "tokkou",
+  "ch": 17,
+  "ch_title": "to不定詞の特徴",
+  "th_title": "to不定詞の特徴",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI am planning ( ) my grandfather's house in Hokkaido.",
+  "c": [
+   "as I will visit",
+   "for visiting",
+   "that I visit",
+   "to visit"
+  ],
+  "a": 3,
+  "exp": "空所直前planningに注目です。planは「これから～することを計画する」ですから, plan to ～ の形になります。\n\n和訳: 北海道の祖父の家に行こうかと計画中だ",
+  "rule": {
+   "number": 1,
+   "title": "to不定詞の特徴",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5322,
+  "b": "tokkou",
+  "ch": 17,
+  "ch_title": "to不定詞の特徴",
+  "th_title": "to不定詞の特徴",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "日本文に合うように, [ ]に適するものを選びなさい。\n「彼はなんとか火事から逃げ出すことができた」\nHe could ( ) to escape from the fire.",
+  "c": [
+   "deal",
+   "make",
+   "manage",
+   "enable"
+  ],
+  "a": 2,
+  "exp": "日本文「なんとか～できた」と, 空所直後toに注目して, manage to ～「なんとか～する」の形にします。manageは「できる」という意味で「積極的イメージ」なのでtoをとります。\n【補足】toの「前向きな」イメージから「積極的」につながりました。また, Ⓓ enableは“SV人to～”の形が大切です(→テーマ73)。",
+  "rule": {
+   "number": 2,
+   "title": "to不定詞の特徴",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5323,
+  "b": "tokkou",
+  "ch": 17,
+  "ch_title": "to不定詞の特徴",
+  "th_title": "to不定詞の特徴",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI can't ( ) to purchase the house.",
+  "c": [
+   "determine",
+   "afford",
+   "stand",
+   "force"
+  ],
+  "a": 1,
+  "exp": "空所直後toに注目です。afford to ～「～する余裕がある」の形です。ちなみに辞書には「(時間的・金銭的) 余裕がある」とありますが, 入試では今回のように「金銭的余裕」かつ「否定文(can't afford to ～)」で出ることが多いです。\n【補足】ⒶdetermineとⒹforceはともに“SV人to～”の形が大切(→テーマ73)。\n\n和訳: 私は家を購入する余裕がない。",
+  "rule": {
+   "number": 3,
+   "title": "to不定詞の特徴",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5324,
+  "b": "tokkou",
+  "ch": 17,
+  "ch_title": "to不定詞の特徴",
+  "th_title": "to不定詞の特徴",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nAll their attempts have ( ) to be a failure.",
+  "c": [
+   "came",
+   "get",
+   "proved",
+   "turned"
+  ],
+  "a": 2,
+  "exp": "空所直後toに注目です。Ⓒ provedを選んで, prove to ～「～であるとわかる」の形にします。Ⓓ turnedは, turned outだったら正解になります。\n\n和訳: 彼らの試みはすべて失敗に終わった",
+  "rule": {
+   "number": 4,
+   "title": "to不定詞の特徴",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5325,
+  "b": "tokkou",
+  "ch": 17,
+  "ch_title": "to不定詞の特徴",
+  "th_title": "to不定詞の特徴",
+  "seq": 5,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内を正しく並べ替えなさい。",
+  "tokens": [
+   "I",
+   "can",
+   "to",
+   "call",
+   "me",
+   "be",
+   "hesitate",
+   "if"
+  ],
+  "ans": [
+   "hesitate",
+   "to",
+   "call",
+   "me",
+   "if",
+   "I",
+   "can",
+   "be"
+  ],
+  "exp": "hesitateに注目です。hesitate to call meになります。あとは, 接続詞ifの後ろにI can beをつなげばOKです。Do not hesitate to ～「遠慮せずに～しなさい」です。直訳は「～するのをためらわないで」です。\n\n和訳: もっとお役に立てるのなら, 遠慮なく声をかけてください\n\n正解: hesitate to call me if I can be",
+  "rule": {
+   "number": 5,
+   "title": "to不定詞の特徴",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5326,
+  "b": "tokkou",
+  "ch": 17,
+  "ch_title": "to不定詞の特徴",
+  "th_title": "to不定詞の特徴",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThis story never ( ) to impress the audience.",
+  "c": [
+   "sees",
+   "fails",
+   "makes",
+   "becomes"
+  ],
+  "a": 1,
+  "exp": "空所直後toに注目です。fail to ～「～しない」の形です。never fail to ～ は「必ず～する」です。直訳は「～しない(fail to)ことは, 絶対ない(never)」です。\n【補足】failtoを「失敗する」と訳しちゃいけません。「～に失敗する」はfail in ～ です。\n\n和訳: この物語は必ず観客を感動させる",
+  "rule": {
+   "number": 6,
+   "title": "to不定詞の特徴",
+   "category": "不定詞"
+  }
+ }
+]

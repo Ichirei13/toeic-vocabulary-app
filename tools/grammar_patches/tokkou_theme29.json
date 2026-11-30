@@ -1,0 +1,246 @@
+[
+ {
+  "id": 5561,
+  "b": "tokkou",
+  "ch": 29,
+  "ch_title": "分詞構文",
+  "th_title": "分詞構文",
+  "seq": 1,
+  "v": [],
+  "type": "input",
+  "q": "次の各文がほぼ同じ意味になるように、( )に適する1語を入れなさい。\n(a) As he is a milkman, he has to get up early every morning.\n(b) ( ) a milkman, he has to get up early every morning.",
+  "ans": "Being",
+  "exp": "「分詞構文への書き換え」を、実際の入試問題で確認してみましょう。\nⒶ接続詞Asを消す。Ⓑ主語heを消す。Ⓒisをbeingにする。（As he is a milkman, ... → Being a milkman, ...）\n分詞構文Being a milkmanは「副詞のカタマリ」になるわけです。\nちなみに分詞構文は、原則「適当に」文をつなげるように訳します。ただし分詞構文が後ろにきた形（SV, -ing ～.）では、「そして／しながら」と訳します。\n\n和訳: 「彼は牛乳を配達するのが仕事なので、毎朝早く起きないといけない」\n\n正解: Being",
+  "rule": {
+   "number": 1,
+   "title": "分詞構文",
+   "category": "分詞"
+  }
+ },
+ {
+  "id": 5562,
+  "b": "tokkou",
+  "ch": 29,
+  "ch_title": "分詞構文",
+  "th_title": "分詞構文",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\n( ) from a distance, the hill looks like a man's face.",
+  "c": [
+   "See",
+   "Seeing",
+   "Seen",
+   "Having seen"
+  ],
+  "a": 2,
+  "exp": "主語はthe hillですから、それを空所の前に引きずり出します。\nthe hill ( ) from a distance, the hill looks like a man's face.\n次に「the hillはseeされる」わけですから、Ⓒ Seenを選べばOKです。\n▶ 日本語は「遠くから見ると」と意訳されるので、日本語につられて「見る」だから能動（Seeing）と選ばないように注意してください。この問題は分詞構文の典型的な問題で、ホントによくねらわれます。\n\n和訳: 「遠くから見ると、その丘は人の顔みたいに見える」",
+  "rule": {
+   "number": 2,
+   "title": "分詞構文",
+   "category": "分詞"
+  }
+ },
+ {
+  "id": 5563,
+  "b": "tokkou",
+  "ch": 29,
+  "ch_title": "分詞構文",
+  "th_title": "分詞構文",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe Bank of New York, ( ) in 1784, is one of the oldest companies in the United States.",
+  "c": [
+   "to be found",
+   "it was founded",
+   "founding",
+   "founded"
+  ],
+  "a": 3,
+  "exp": "問題文の構文を見てみましょう。\nThe Bank of New York [S], ( ) in 1784 [余分なカタマリ], is [V] one of the ～\nSとVに挟まれた「余分なカタマリ」→「分詞構文では!?」と考えてください。主語The Bank of New Yorkを、空所の前に復元します。「The Bank of New Yorkはfoundされる」ので、Ⓓ foundedが正解。原形foundは「建てる」という意味です（findの過去形・過去分詞形と同じ形）。\n\n和訳: 「ニューヨーク銀行は、1784年に設立され、アメリカで最も古い会社の1つになっている」",
+  "rule": {
+   "number": 3,
+   "title": "分詞構文",
+   "category": "分詞"
+  }
+ },
+ {
+  "id": 5564,
+  "b": "tokkou",
+  "ch": 29,
+  "ch_title": "分詞構文",
+  "th_title": "分詞構文",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nSeveral accidents happened, ( ) a lot of delays for the tourists who had come for the holidays.",
+  "c": [
+   "have caused",
+   "causing",
+   "caused",
+   "causes"
+  ],
+  "a": 1,
+  "exp": "happenは自動詞なので、Several accidents happenedの時点で「文は完成」、つまり空所以降は「余分なカタマリ」になります（分詞構文が後ろにきたパターン）。主語Several accidentsを空所の前で復元します。\nSeveral accidents happened, several accidents ( ) a lot of ～\n「several accidentsは（a lot of delaysを）causeする」わけですから、Ⓑ causingが正解です。\n\n和訳: 「事故が数件起きた。そのせいで、休日に来ていた旅行者の出発が大幅に遅れた」",
+  "rule": {
+   "number": 4,
+   "title": "分詞構文",
+   "category": "分詞"
+  }
+ },
+ {
+  "id": 5565,
+  "b": "tokkou",
+  "ch": 29,
+  "ch_title": "分詞構文",
+  "th_title": "分詞構文",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe audience came out of the lecture hall ( ).",
+  "c": [
+   "looked inspired",
+   "looking inspired",
+   "looked inspiring",
+   "looking inspiring"
+  ],
+  "a": 1,
+  "exp": "問題文の構造を見てみましょう。\nThe audience came out of the lecture hall, ( ).（ここで文が完成している → 余分なカタマリ）\n便宜的にthe lecture hallの後ろにコンマをつけるとわかりやすくなります。空所には「分詞構文」がくるので、主語The audienceを空所の前に復元します。「audienceはlookする」なのでlookingがくるはずです。\n▶ 「lookされる」と考えて、Ⓐ looked inspiredというミスがものすごく多いんです。lookは「見る」じゃなくて「見える」です。たとえば、He looks happy. という文は、どう見ても「能動（見える）」ですね（受動態にはなっていません）。もしくは、lookは「オーラを発する」（つまり能動）と考えてください。「幸せオーラを発する」がlook happyです。\n次にinspire「鼓舞する（テンション上げる）」です。「観客はテンション上げられた（ように見える）」なので、こちらはinspiredです。\n\n和訳: 「聴衆たちは、感動した面持ちで講堂から出てきた」",
+  "rule": {
+   "number": 5,
+   "title": "分詞構文",
+   "category": "分詞"
+  }
+ },
+ {
+  "id": 5566,
+  "b": "tokkou",
+  "ch": 29,
+  "ch_title": "分詞構文",
+  "th_title": "分詞構文",
+  "seq": 6,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n「とても長い間、娘と会っていなかったので、娘だとわからなかった」",
+  "tokens": [
+   "not",
+   "my daughter",
+   "for",
+   "seen",
+   "such",
+   "having"
+  ],
+  "ans": [
+   "Not",
+   "having",
+   "seen",
+   "my daughter",
+   "for",
+   "such"
+  ],
+  "exp": "Notは分詞構文の前（Not -ing）、having p.p. は「分詞構文の完了形」です（主節（I could not recognize her）より「1つ前の時制」を表します）。\n【補足】解答: Not having seen my daughter for such a long time, I could not recognize her.\n\n正解: Not having seen my daughter for such",
+  "rule": {
+   "number": 6,
+   "title": "分詞構文",
+   "category": "分詞"
+  }
+ },
+ {
+  "id": 5567,
+  "b": "tokkou",
+  "ch": 29,
+  "ch_title": "分詞構文",
+  "th_title": "分詞構文",
+  "seq": 7,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\n( ) that night, we could not observe the moon.",
+  "c": [
+   "Having rained",
+   "It having rained",
+   "It was raining",
+   "Raining"
+  ],
+  "a": 1,
+  "exp": "It having rainedのItは、分詞構文の「意味上の主語」です。もとの文から考えてみましょう。\nBecause it had rained that night, we could not observe the moon. → it having rained that night, we could not observe the moon.\n分詞構文の主語（It）と主節の主語（we）は違います。同じ場合は省略しますが、違うのでそのまま残します。これを「分詞構文の意味上の主語」というだけです。\n▶ ちなみに、Ⓒ It was rainingだと、（×）SV, SVという形になってしまい、文をつなぐ「接続詞」がないのでアウトです（コンマで文はつなげません）。\n\n和訳: 「その夜は雨が降ったので、私たちは月を観察することができなかった」",
+  "rule": {
+   "number": 7,
+   "title": "分詞構文",
+   "category": "分詞"
+  }
+ },
+ {
+  "id": 5568,
+  "b": "tokkou",
+  "ch": 29,
+  "ch_title": "分詞構文",
+  "th_title": "分詞構文",
+  "seq": 8,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nSocial science, ( ) in 1998, is no longer taught at this college.",
+  "c": [
+   "studying the subject",
+   "having studied",
+   "the subject I studied",
+   "I have studied"
+  ],
+  "a": 2,
+  "exp": "分詞構文の問題が続いたので、ついⒶ studying the subject, Ⓑ having studiedを選んでしまうかもしれません。主節の主語はSocial scienceです。「社会科学が勉強する」は変ですよね（having been studiedだったら正解）。Ⓓ I have studiedは「コンマで文はつなげない」のでアウト。消去法でⒸ the subject I studiedが正解。これは、「主語の同格」になります。\n\n和訳: 「社会科学は、1998年に私が勉強した学問なのだが、もはやこの大学では教えられていない」",
+  "rule": {
+   "number": 8,
+   "title": "分詞構文",
+   "category": "分詞"
+  }
+ },
+ {
+  "id": 5569,
+  "b": "tokkou",
+  "ch": 29,
+  "ch_title": "分詞構文",
+  "th_title": "分詞構文",
+  "seq": 9,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び、適する形にしなさい。\nAll things Ⓐ<u>to consider</u>, he was lucky enough Ⓑ<u>to</u> get it Ⓒ<u>at</u> such Ⓓ<u>a</u> low price.",
+  "c": [
+   "to consider",
+   "to",
+   "at",
+   "a"
+  ],
+  "a": 0,
+  "exp": "all things consideredに直します。all thingsが意味上の主語で、直訳「すべてのことが考慮されると」→「すべてを考慮すると」になります。\n\n和訳: 「すべてを考慮すると、彼がそんなに安くそれを手に入れたのはラッキーだった」",
+  "fix": "considered",
+  "rule": {
+   "number": 9,
+   "title": "分詞構文",
+   "category": "分詞"
+  }
+ },
+ {
+  "id": 5570,
+  "b": "tokkou",
+  "ch": 29,
+  "ch_title": "分詞構文",
+  "th_title": "分詞構文",
+  "seq": 10,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\n( ) the fact that I was tired, I managed to play the piano pretty well.",
+  "c": [
+   "Considered",
+   "Given",
+   "Providing",
+   "Thinking"
+  ],
+  "a": 1,
+  "exp": "given ～ は、直訳「～を（考える材料として）与えられると」→「～を考慮すると」になります。この問題のようにGiven the fact that ～「～という事実を考慮すると」の形でもよく使われます。\n\n和訳: 「疲れていたことを考えれば、まあまあ上手にピアノを弾くことができた」",
+  "rule": {
+   "number": 10,
+   "title": "分詞構文",
+   "category": "分詞"
+  }
+ }
+]

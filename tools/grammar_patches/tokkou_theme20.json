@@ -1,0 +1,127 @@
+[
+ {
+  "id": 5381,
+  "b": "tokkou",
+  "ch": 20,
+  "ch_title": "to不定詞のバリエーション",
+  "th_title": "to不定詞のバリエーション",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nIs there anything for ( ) on?",
+  "c": [
+   "I to sit",
+   "me sitting",
+   "me to sit",
+   "my sitting"
+  ],
+  "a": 2,
+  "exp": "anything to sit onだったら「（上に）座るもの」という意味です。もともとはsit on anythingという形容詞的用法「VOの関係」です（→テーマ19）。to sit onの前にfor人を置いたのが今回の問題です。anything for me to sit on「私が座るもの（腰かけるもの）」という意味です。\n【補足】「私にとって座るもの」では意味不明ですよね。\n\n和訳: 私が腰かけるものは何かありますか？",
+  "rule": {
+   "number": 1,
+   "title": "to不定詞のバリエーション",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5382,
+  "b": "tokkou",
+  "ch": 20,
+  "ch_title": "to不定詞のバリエーション",
+  "th_title": "to不定詞のバリエーション",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe boy turned on his father's computer, though he had been told ( ).",
+  "c": [
+   "not do it",
+   "not to",
+   "to do not",
+   "to not"
+  ],
+  "a": 1,
+  "exp": "空所直前toldに注目です。tell 人 to ～ で、notをtoの直前に置きます。\n【補足】ちなみに、「toで文が終わっている理由」ですが、toで終わることで「直後に動詞の省略」が暗示されます。この場合はhe had been told not to {turn on his father's computer}です。このtoを「代不定詞」といいます。\n\n和訳: その少年は父親のパソコンに電源を入れた。そうしてはいけないと言われていたのに",
+  "rule": {
+   "number": 2,
+   "title": "to不定詞のバリエーション",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5383,
+  "b": "tokkou",
+  "ch": 20,
+  "ch_title": "to不定詞のバリエーション",
+  "th_title": "to不定詞のバリエーション",
+  "seq": 3,
+  "v": [],
+  "type": "input",
+  "q": "日本文に合うように、( )に適する語（1語）を入れなさい。\n彼は若い頃、テニスが上手だったらしい\nHe seems to ( ) ( ) a good player of tennis when he was young.",
+  "ans": "have been",
+  "exp": "日本文「上手だったらしい」から、「過去のこと（上手だった）」を「今予想（らしい）」しています。完了不定詞seems to have beenを使います。\n\n正解: have been",
+  "rule": {
+   "number": 3,
+   "title": "to不定詞のバリエーション",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5384,
+  "b": "tokkou",
+  "ch": 20,
+  "ch_title": "to不定詞のバリエーション",
+  "th_title": "to不定詞のバリエーション",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nA: What was the cause of the car accident? B: ( )",
+  "c": [
+   "The driver seems to drink.",
+   "The driver seems to have been drunk.",
+   "The driver seemed to drink.",
+   "The driver seems to be drinking."
+  ],
+  "a": 1,
+  "exp": "What was the cause ～? で「過去の原因」を聞いています。The driver seems to have been drunk. は、予想は「今」、「酔っていた」のは「過去」です。\n\n和訳: A：その自動車事故の原因は何だったのですか？／B：運転手が酔っていたみたいです",
+  "rule": {
+   "number": 4,
+   "title": "to不定詞のバリエーション",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5385,
+  "b": "tokkou",
+  "ch": 20,
+  "ch_title": "to不定詞のバリエーション",
+  "th_title": "to不定詞のバリエーション",
+  "seq": 5,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n彼らの間には何か誤解があったようだ",
+  "tokens": [
+   "been",
+   "between",
+   "have",
+   "misunderstanding",
+   "seems",
+   "some",
+   "to"
+  ],
+  "ans": [
+   "seems",
+   "to",
+   "have",
+   "been",
+   "some",
+   "misunderstanding",
+   "between"
+  ],
+  "exp": "日本文「誤解があったようだ」で、選択肢seemsがあるので、予想は「今」、「誤解があった」のは「過去」です。seems to have beenにします。英文の先頭Thereから、「誤解があった」はThere is構文だとわかります。There is some misunderstanding. という文にseem toが入り、さらに完了不定詞になっているわけです。\n【補足】[ ] の前後に紙面の固定の語句 There、them. がある。解答は There seems to have been some misunderstanding between them.\n\n正解: seems to have been some misunderstanding between",
+  "rule": {
+   "number": 5,
+   "title": "to不定詞のバリエーション",
+   "category": "不定詞"
+  }
+ }
+]

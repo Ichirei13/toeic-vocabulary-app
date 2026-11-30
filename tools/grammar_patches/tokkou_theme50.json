@@ -1,0 +1,431 @@
+[
+ {
+  "id": 5981,
+  "b": "tokkou",
+  "ch": 50,
+  "ch_title": "主要な前置詞",
+  "th_title": "atは「一点」",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nLet's go shopping ( ) Mitsubishi Department Store.",
+  "c": [
+   "at",
+   "to",
+   "down to",
+   "with"
+  ],
+  "a": 0,
+  "exp": "▶ atは「一点」\natの核心イメージは「一点」です。たとえば、at Tokyo「東京（という一点）で」、look at ～「～（という一点）を見る」です。\n「go -ing( )場所」は下線（-ingと場所）の関係で考えてください。\n▶ 日本語訳から「デパートへ買い物に行く」と考えちゃうと、Ⓑtoにひっかかります。このミスはかなり多いです。\ngo shopping ( ) Mitsubishi Department Storeは「デパート（という場所の一点）で買い物をする」ので、「場所のat」になります。\n\n和訳: ミツビシデパートに買い物に行こうよ",
+  "rule": {
+   "number": 1,
+   "title": "atは「一点」",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 5982,
+  "b": "tokkou",
+  "ch": 50,
+  "ch_title": "主要な前置詞",
+  "th_title": "byは「近接」",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nHow lonely Susan must have felt left all ( )!",
+  "c": [
+   "over the world",
+   "the more",
+   "by herself",
+   "for herself"
+  ],
+  "a": 2,
+  "exp": "▶ byは「近接」\n中学校でbyは「～によって」と植えつけられますが、byの核心イメージは「近くに」です。逆に言えば、「なんでbyなの？」ってときは「近くに」から直訳すれば解決することが多いんです。たとえば、stand by「傍観する／味方する／待機する」という熟語は、直訳「そばに立つ」→「傍観する」、「（精神的に）そばに立つ」→「味方する」、「（舞台の）そばに立つ」→「待機する」になるわけです。\nby oneself「ひとりで」という熟語です。直訳「自分のそばに（自分しかいない）」→「ひとりで」になりました。\n\n和訳: まったくひとりぼっちにされて、スーザンはさぞ寂しかったことでしょう",
+  "rule": {
+   "number": 2,
+   "title": "byは「近接」",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 5983,
+  "b": "tokkou",
+  "ch": 50,
+  "ch_title": "主要な前置詞",
+  "th_title": "forは「方向性」",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nAre you ( ) or against the plan?",
+  "c": [
+   "at",
+   "by",
+   "for",
+   "in"
+  ],
+  "a": 2,
+  "exp": "▶ forは「方向性」\nforの核心イメージは「方向性（～に向かって）」です。「～のために」が有名ですが、「気持ちが～に向かって」→「～のために」になったんです。leave Tokyo for Osaka「東京を離れ、大阪に向かう」という意味ですね。\nforには「賛成」の意味があります。「気持ちが向かう」→「賛成」になりました。for or against ～「～に賛成それとも反対」はよく使われます。\n\n和訳: その計画に賛成ですか、反対ですか",
+  "rule": {
+   "number": 3,
+   "title": "forは「方向性」",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 5984,
+  "b": "tokkou",
+  "ch": 50,
+  "ch_title": "主要な前置詞",
+  "th_title": "fromは「起点」",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nMr. Jones got very sick ( ) too hard.",
+  "c": [
+   "on working",
+   "by work",
+   "to work",
+   "from working"
+  ],
+  "a": 3,
+  "exp": "▶ fromは「起点」\nfromの核心イメージは「起点（～から）」です。たとえば、come from ～「～出身」です。\nfrom「起点」から、「行為の起点」→「原因」の意味が生まれます。「働きすぎから（過労が原因で）」という意味です。\n\n和訳: ジョーンズさんは働きすぎで病気になった",
+  "rule": {
+   "number": 4,
+   "title": "fromは「起点」",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 5985,
+  "b": "tokkou",
+  "ch": 50,
+  "ch_title": "主要な前置詞",
+  "th_title": "inは「包囲」",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nYou look so charming ( ) your blue dress.",
+  "c": [
+   "at",
+   "by",
+   "in",
+   "on"
+  ],
+  "a": 2,
+  "exp": "▶ inは「包囲」\ninの核心イメージは「包囲（中に包まれて）」です。これは簡単ですね。\nin your blue dressで「青い服に包まれて」→「着て」という意味になります。体が服の中に「包まれて」いるわけです。\n\n和訳: 青いドレスを着たあなたはとても魅力的よ",
+  "rule": {
+   "number": 5,
+   "title": "inは「包囲」",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 5986,
+  "b": "tokkou",
+  "ch": 50,
+  "ch_title": "主要な前置詞",
+  "th_title": "ofは「分離」→「所有」へ",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び、適する形にしなさい。\nTom has been working Ⓐ<u>at</u> the local plant Ⓑ<u>for</u> half a year now, but he is not Ⓒ<u>yet</u> financially independent Ⓓ<u>on</u> his parents.",
+  "c": [
+   "at",
+   "for",
+   "yet",
+   "on"
+  ],
+  "a": 3,
+  "exp": "▶ ofは「分離」→「所有」へ\n現代英語でofのイメージは「所有」ですが、もともとはまったく逆の「分離」だったんです。ですから、ofの核心イメージは「分離（～から離れて）」と「所有（～を所有して）」の2つの相反するイメージを押さえてください。\n▶「分離」の意味は熟語に残っています。逆に言えば、熟語で「なんでofなの？」と思ったら、まずは「分離」から考えてください。\ndepend on ～ / be dependent on ～「～に依存している」は「依存のon」ですが、反意語はbe independent of ～「～から自立している」で「分離」のofです。「自立」とは「（親から）離れている」ことですよね。\n\n和訳: 現在、トムは地元の工場に勤めて半年になるが、まだ両親からお金の面で自立していない",
+  "fix": "of",
+  "rule": {
+   "number": 6,
+   "title": "ofは「分離」→「所有」へ",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 5987,
+  "b": "tokkou",
+  "ch": 50,
+  "ch_title": "主要な前置詞",
+  "th_title": "onは「接触」",
+  "seq": 7,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nI won't have any cake, thank you. I'm ( ) a diet.",
+  "c": [
+   "in",
+   "at",
+   "on",
+   "for"
+  ],
+  "a": 2,
+  "exp": "▶ onは「接触」\nonの核心イメージは「接触」です。「上」とは限りません（重力の関係で、接触は「上」が多いだけです）。a picture on the wall「壁の絵」もa spider on the ceiling「天井のクモ」も「くっついて」いるのでonになります。\nonには「行為に接触」→「～中」という意味が生まれました。CMのnow on sale「発売中」がわかりやすい例です。今回はdietに注目です。on a diet「ダイエット中」になります。\n\n和訳: ケーキはいらないわ。ダイエット中なの",
+  "rule": {
+   "number": 7,
+   "title": "onは「接触」",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 5988,
+  "b": "tokkou",
+  "ch": 50,
+  "ch_title": "主要な前置詞",
+  "th_title": "toは「方向・到達」",
+  "seq": 8,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nX: It is a quarter ( ) eleven.\nY: You mean, it's already 10:45? I have to go home now.",
+  "c": [
+   "in",
+   "to",
+   "past",
+   "at"
+  ],
+  "a": 1,
+  "exp": "▶ toは「方向・到達」\ntoの核心イメージは「方向（～へ向かう）／到達（～に着く）」です。I go to school. とは「学校に向かう（最後は到達）」という意味です。\nat（一点めがけて）、for（方向性）との違いは、toは「きっちり最後まで到達する」ことが暗示されるところです。\nYのセリフ“10：45”に注目してください。“a quarter（　）eleven”＝10：45にすればいいわけです（a quarterは「1時間の4分の1＝15分」）。「11時に向かって（あと）15分」と考えます。選択肢で「～に向かって」はtoかatですが、「最後まで行き着く（15分後は必ず11時になる）」ことを暗示するのはtoです。a quarter to eleven「11時に向かって、あと15分」→「11時15分前」です。ちなみにa quarter past elevenは「11時15分」です。\n\n和訳: X：11時15分前だよ。／Y：もう10時45分ってこと？　もう帰らなきゃ",
+  "rule": {
+   "number": 8,
+   "title": "toは「方向・到達」",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 5989,
+  "b": "tokkou",
+  "ch": 50,
+  "ch_title": "主要な前置詞",
+  "th_title": "withは「付帯」，でも大昔は「相手」",
+  "seq": 9,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nDon't talk ( ).",
+  "c": [
+   "of your mouth fill",
+   "to full your mouth",
+   "with filling your mouth",
+   "with your mouth full"
+  ],
+  "a": 3,
+  "exp": "▶ withは「付帯」，でも大昔は「相手」\nwithの核心イメージは「付帯（～を持って／一緒に）」です。でも実はwithは、本来「～を相手に」という“vs.”の意味だったんです。“A vs. B”がいつの間にか「AとBはワンセット」→「一緒に」になったんです。\n▶「相手」のwithはSTEP 2でやります。\nwithで一番よく出る「付帯状況のwith」です。with OC「OがCの状態と一緒に」→「OがCの状態で」になりました。with your mouth full「口がいっぱいの状態で」→「物を食べながら」です。\n\n和訳: 物を食べながらしゃべるな",
+  "rule": {
+   "number": 9,
+   "title": "withは「付帯」，でも大昔は「相手」",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 5990,
+  "b": "tokkou",
+  "ch": 50,
+  "ch_title": "主要な前置詞",
+  "th_title": "atは「一点」",
+  "seq": 10,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nI used to live in Sydney, but ( ) present I live in Tokyo.",
+  "c": [
+   "for",
+   "on",
+   "at",
+   "in"
+  ],
+  "a": 2,
+  "exp": "▶ atは「一点」\nat present「今現在」という熟語です。「今」という「一点」です。\n\n和訳: かつてはシドニーに住んでいたが、今は東京に住んでいる",
+  "rule": {
+   "number": 10,
+   "title": "atは「一点」",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 5991,
+  "b": "tokkou",
+  "ch": 50,
+  "ch_title": "主要な前置詞",
+  "th_title": "byは「期限（～までには）」",
+  "seq": 11,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び、適する形にしなさい。\nEverybody Ⓐ<u>in</u> this class Ⓑ<u>has</u> to Ⓒ<u>hand in</u> an essay Ⓓ<u>until</u> the end of this week.",
+  "c": [
+   "in",
+   "has",
+   "hand in",
+   "until"
+  ],
+  "a": 3,
+  "exp": "▶ byは「期限（～までには）」\nby「近くに」→「期限（～までには）」という意味が生まれました。\n▶「どんなに近づいてもOK（でもそれを過ぎちゃダメ）」→「（遅くても）～までには」と派生しました。この「期限」のbyは異常に出ます。\nbyは「期限（～までには）」と覚えてください。till / untilは「継続（～までずっと）」ですから、しっかり区別してくださいね。問題文hand in an essay until the end of this week「週末までずっと提出する」は変ですよね。「週末までには提出する」で、untilをbyに直します。\n\n和訳: クラスの全員が、今週末までにレポートを提出しないといけない",
+  "fix": "by",
+  "rule": {
+   "number": 11,
+   "title": "byは「期限（～までには）」",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 5992,
+  "b": "tokkou",
+  "ch": 50,
+  "ch_title": "主要な前置詞",
+  "th_title": "forは「交換」",
+  "seq": 12,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nI got a ticket for the baseball game for ( ).",
+  "c": [
+   "nothing",
+   "good",
+   "all things",
+   "all methods"
+  ],
+  "a": 0,
+  "exp": "▶ forは「交換」\nforでは「方向」→「目的（～を求めて）」→「交換」の意味が生まれます。\n▶ たとえば、I paid 300 yen for the pen. を直訳すると「ペンを求めて300円払った」ですが、これは「ペンと交換に300円払った」というわけです。\nこの「交換」で熟語の暗記が激減します。for nothing「タダで」という熟語は、直訳「0円（nothing）と交換に」→「タダで」です。ちなみにfor freeも同じ意味です。\n\n和訳: 野球のチケットをただで手に入れた",
+  "rule": {
+   "number": 12,
+   "title": "forは「交換」",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 5993,
+  "b": "tokkou",
+  "ch": 50,
+  "ch_title": "主要な前置詞",
+  "th_title": "fromは「区別」",
+  "seq": 13,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nIt is almost impossible to tell Mary ( ) her twin sister.",
+  "c": [
+   "at",
+   "above",
+   "from",
+   "in"
+  ],
+  "a": 2,
+  "exp": "▶ fromは「区別」\nfromでは「起点」→「分離」→「区別（頭の中で分離）」という意味が生まれました。tell A from B「AとBを区別する」という熟語は「区別のfrom」なんです。直訳は「AとBを区別して（from）伝える（tell）」です。distinguish A from B / know A from Bも同じ意味です。\n\n和訳: メアリーと双子の妹を見分けるのはほとんど不可能です",
+  "rule": {
+   "number": 13,
+   "title": "fromは「区別」",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 5994,
+  "b": "tokkou",
+  "ch": 50,
+  "ch_title": "主要な前置詞",
+  "th_title": "inは「分野」",
+  "seq": 14,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nMr. Kimura specialized ( ) commerce when he was in university.",
+  "c": [
+   "at",
+   "in",
+   "for",
+   "on",
+   "with"
+  ],
+  "a": 1,
+  "exp": "▶ inは「分野」\ninでは「包囲」→「分野（～という範囲内で）」の意味が生まれます。specialize in ～「～を専攻する」という熟語は、「範囲のin」です。「～の分野をスペシャルに勉強する」→「～を専攻する」です。ほかにmajor in ～も同じ意味です（直訳は「～の分野をメジャーに勉強する」）。\n\n和訳: 木村さんは大学時代、商業を専攻していた",
+  "rule": {
+   "number": 14,
+   "title": "inは「分野」",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 5995,
+  "b": "tokkou",
+  "ch": 50,
+  "ch_title": "主要な前置詞",
+  "th_title": "of＋抽象名詞＝形容詞",
+  "seq": 15,
+  "v": [],
+  "type": "input",
+  "q": "日本文に合うように、（　）に適する語を入れなさい。\nその問題はこのうえなく重要なものだ\nThe issue is ( ) utmost importance.",
+  "ans": "of",
+  "exp": "▶ of＋抽象名詞＝形容詞\nofは本来「分離」でしたが、現代英語では「所有」の意味で使われます。\n“of＋抽象名詞＝形容詞”という公式で、of importance＝importantです。これは「抽象名詞の性質を所有している」というofです。\n▶ この問題は、utmost「最大の」という難しい単語で受験生を混乱させようとしているだけです。\n\n正解: of",
+  "rule": {
+   "number": 15,
+   "title": "of＋抽象名詞＝形容詞",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 5996,
+  "b": "tokkou",
+  "ch": 50,
+  "ch_title": "主要な前置詞",
+  "th_title": "onでは「依存」",
+  "seq": 16,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nHe's a reliable boss, so you can always count ( ) him.",
+  "c": [
+   "by",
+   "on",
+   "out",
+   "to"
+  ],
+  "a": 1,
+  "exp": "▶ onでは「依存」\nonでは「接触」→「（身も心もくっついて）依存」の意味が生まれます。「依存のon（～を頼りにして）」は、depend on ～などで使われます。\ndepend on ～＝count on ～＝rely on ～はよく出ます。今回はcount on ～でした。\n\n和訳: 彼は信頼できる上司だ。だからいつでも頼りにできるよ",
+  "rule": {
+   "number": 16,
+   "title": "onでは「依存」",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 5997,
+  "b": "tokkou",
+  "ch": 50,
+  "ch_title": "主要な前置詞",
+  "th_title": "主要な前置詞を使った「発展問題」",
+  "seq": 17,
+  "v": [],
+  "type": "choice",
+  "q": "各文がほぼ同じ意味になるように、（　）に適するものを選びなさい。\n(a) She was very surprised at her uncle's failure in the business.\n(b) ( ) her great surprise, her uncle failed in the business.",
+  "c": [
+   "At",
+   "To",
+   "For",
+   "From"
+  ],
+  "a": 1,
+  "exp": "▶ 主要な前置詞を使った「発展問題」\n従来の問題集では“to one's 感情名詞”「（人が）～したことに」と暗記させられますが、これだとなぜtoなのかわからず、結局忘れちゃいます。\ntoは「方向・到達」→「結果」の意味になります。\nHer uncle failed in the business, to her great surprise. →「仕事で失敗」→「彼女が驚く」\nここからto her great surpriseが文頭に移動したのが問題文です。\n感情表現が「感きわまって先に出た」んです。日本語でも「マジ、ビビったんだけどさぁ」って始めることがありますよね。英語も同じです。\n\n和訳: 彼女は伯父が仕事で失敗したことにとても驚いた。／彼女がとても驚いたことだが、伯父は仕事で失敗した",
+  "rule": {
+   "number": 17,
+   "title": "主要な前置詞を使った「発展問題」",
+   "category": "前置詞"
+  }
+ },
+ {
+  "id": 5998,
+  "b": "tokkou",
+  "ch": 50,
+  "ch_title": "主要な前置詞",
+  "th_title": "主要な前置詞",
+  "seq": 18,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nMy father was angry ( ) me for staying out late.",
+  "c": [
+   "toward",
+   "with",
+   "for",
+   "to"
+  ],
+  "a": 1,
+  "exp": "withは本来の「～を相手に」という意味です。be angry with ～「～を相手に怒っている」という意味で、「怒りの矛先」を表します。\n▶「私と一緒に怒っている」では意味不明ですね。この「相手のwith」は、長文でも活躍するので必ずマスターしてくださいね。\n\n和訳: 私が遅くまで外にいたことで、父は私に怒っていた",
+  "rule": {
+   "number": 18,
+   "title": "主要な前置詞",
+   "category": "前置詞"
+  }
+ }
+]

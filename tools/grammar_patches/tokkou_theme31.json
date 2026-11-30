@@ -1,0 +1,146 @@
+[
+ {
+  "id": 5601,
+  "b": "tokkou",
+  "ch": 31,
+  "ch_title": "関係代名詞と関係副詞の判別",
+  "th_title": "関係代名詞と関係副詞の判別",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nThat was the reason ( ) Cathy gave for what she did.",
+  "c": [
+   "how",
+   "why",
+   "what",
+   "which"
+  ],
+  "a": 3,
+  "exp": "gaveに注目です。give「与える」は、「何を?」と聞き返せるので「他動詞」です。でも目的語がありません。「目的語がない→目的格の関係代名詞」ですね。Ⓓ whichが正解です。\n\n和訳: それが、キャシーが自分がしたことに対して与えた理由です",
+  "rule": {
+   "number": 1,
+   "title": "関係代名詞と関係副詞の判別",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5602,
+  "b": "tokkou",
+  "ch": 31,
+  "ch_title": "関係代名詞と関係副詞の判別",
+  "th_title": "関係代名詞と関係副詞の判別",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nThe garage ( ) I keep my car in is just around the corner.",
+  "c": [
+   "where",
+   "which",
+   "of which",
+   "when"
+  ],
+  "a": 1,
+  "exp": "前置詞inの後ろに名詞がありません。「不完全」なので「関係代名詞」が入るはずです。Ⓑ whichが正解です（Ⓒ of whichのような「前置詞＋関係代名詞」は次回のテーマでやります）。\n\n和訳: 僕が車を置いている車庫は、すぐそこだよ",
+  "rule": {
+   "number": 2,
+   "title": "関係代名詞と関係副詞の判別",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5603,
+  "b": "tokkou",
+  "ch": 31,
+  "ch_title": "関係代名詞と関係副詞の判別",
+  "th_title": "関係代名詞と関係副詞の判別",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nThis is an area ( ) you need to work harder.",
+  "c": [
+   "in that",
+   "that which",
+   "where",
+   "which"
+  ],
+  "a": 2,
+  "exp": "workに注目です。work「働く」は自動詞です（「何を?」とは聞きませんね）。「完全」なので、「関係副詞」のⒸ whereが正解です。\n【補足】もちろん「areaは場所→where」なんて解き方はしないでください。\n\n和訳: ここではもっと一生懸命に働かないといけない",
+  "rule": {
+   "number": 3,
+   "title": "関係代名詞と関係副詞の判別",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5604,
+  "b": "tokkou",
+  "ch": 31,
+  "ch_title": "関係代名詞と関係副詞の判別",
+  "th_title": "関係代名詞と関係副詞の判別",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nI can remember the time ( ) phones were still rare.",
+  "c": [
+   "as",
+   "since",
+   "until",
+   "when"
+  ],
+  "a": 3,
+  "exp": "空所の後ろはphones were still rareで「完全（SVC）」です。\n\n和訳: 電話がまだ珍しかった時代を私は思い出すことができる",
+  "rule": {
+   "number": 4,
+   "title": "関係代名詞と関係副詞の判別",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5605,
+  "b": "tokkou",
+  "ch": 31,
+  "ch_title": "関係代名詞と関係副詞の判別",
+  "th_title": "関係代名詞と関係副詞の判別",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nThe 18th century was the period ( ) Britain had the Industrial Revolution.",
+  "c": [
+   "what",
+   "which",
+   "when",
+   "why"
+  ],
+  "a": 2,
+  "exp": "空所の後ろはBritain had the Industrial Revolutionという「完全（SVO）」です。「関係副詞」が入ります。先行詞はperiod「時代」なのでⒸ whenが正解です。Ⓓ whyは先行詞がreason「理由」のときです。\n\n和訳: 18世紀はイギリスで産業革命が起こった時代だ",
+  "rule": {
+   "number": 5,
+   "title": "関係代名詞と関係副詞の判別",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5606,
+  "b": "tokkou",
+  "ch": 31,
+  "ch_title": "関係代名詞と関係副詞の判別",
+  "th_title": "関係代名詞と関係副詞の判別",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nHe made a lot of money in big cities and went back to the small town ( ) he was born.",
+  "c": [
+   "what",
+   "which",
+   "where",
+   "when"
+  ],
+  "a": 2,
+  "exp": "空所の後ろは、he was bornという「完全（was born「生まれる」は受動態）」です。be＋p.p. の後ろに名詞はこないので「完全」ですね。\n\n和訳: 彼は大都市で大金を稼ぎ、自分が生まれた小さな町に帰った",
+  "rule": {
+   "number": 6,
+   "title": "関係代名詞と関係副詞の判別",
+   "category": "関係詞"
+  }
+ }
+]

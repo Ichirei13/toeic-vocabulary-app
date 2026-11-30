@@ -1,0 +1,122 @@
+[
+ {
+  "id": 5061,
+  "b": "tokkou",
+  "ch": 4,
+  "ch_title": "仮定法の公式",
+  "th_title": "仮定法の公式",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "次の文とほぼ同じ意味を表す英文を選びなさい。\nIf I'd known you were in Tokyo, I'd have invited you out to dinner.",
+  "c": [
+   "I'll invite you out to dinner when you come to Tokyo.",
+   "I didn't know you were in Tokyo, so I didn't invite you to dinner.",
+   "I invited you out to dinner before you arrived in Tokyo.",
+   "If I had known you then, I wouldn't have invited you to dinner."
+  ],
+  "a": 1,
+  "exp": "「仮定法」はあくまで「妄想」なので、常に英文の意味を「裏返して」理解する必要があります。問題文は If I'd known you were in Tokyo, I'd have invited you out to dinner. で「仮定法過去完了」の公式どおりです。字面は「東京にいるのを知ってたら、夕食に誘った」ですが、これを現実に裏返すと「東京にいるのを知らなかった。だから誘わなかった」です。\n【補足】▶「普段から仮定法を見たら裏返して理解しましょう」という上智大のメッセージともいえる問題です。\n\n和訳: （問題文）「あなたが東京にいたのを知ってたなら、夕食に誘ったのに」\nⒷ「あなたが東京にいたと知らなかったので、夕食に誘わなかった」",
+  "rule": {
+   "number": 1,
+   "title": "仮定法の公式",
+   "category": "仮定法"
+  }
+ },
+ {
+  "id": 5062,
+  "b": "tokkou",
+  "ch": 4,
+  "ch_title": "仮定法の公式",
+  "th_title": "仮定法の公式",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "This computer would be perfect if it ( ) a little lighter.",
+  "c": [
+   "is",
+   "has",
+   "were",
+   "has been"
+  ],
+  "a": 2,
+  "exp": "This computer would be perfect に注目します。仮定法過去の公式“If s 過去形, S would 原形”を考えて、be動詞の過去形 Ⓒ were を選べばOKです（仮定法過去では、主語がIでもitでも、wasではなくwereを使うのが原則）。今回はif節が後ろにきた形です。\n\n和訳: 「もう少し軽ければこのコンピューターは完璧なんだけどなぁ」",
+  "rule": {
+   "number": 2,
+   "title": "仮定法の公式",
+   "category": "仮定法"
+  }
+ },
+ {
+  "id": 5063,
+  "b": "tokkou",
+  "ch": 4,
+  "ch_title": "仮定法の公式",
+  "th_title": "仮定法の公式",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nIf I ( ) the seminar last year, I would be able to speak English more fluently now.",
+  "c": [
+   "had attended",
+   "have attended",
+   "should have attended",
+   "were attending"
+  ],
+  "a": 0,
+  "exp": "I would be able to speak ～ は仮定法過去ですが、if節には last year があります。今回はif節が仮定法過去完了になる混合文だと考え、Ⓐ had attended を選べばOKです。\n\n和訳: 「去年そのセミナーに参加していたら、今頃もっとペラペラ英語が話せただろうになあ」",
+  "rule": {
+   "number": 3,
+   "title": "仮定法の公式",
+   "category": "仮定法"
+  }
+ },
+ {
+  "id": 5064,
+  "b": "tokkou",
+  "ch": 4,
+  "ch_title": "仮定法の公式",
+  "th_title": "仮定法の公式",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nIf you ( ) need any help, just let me know.",
+  "c": [
+   "could",
+   "had",
+   "should",
+   "would"
+  ],
+  "a": 2,
+  "exp": "未来の仮定法の公式どおりです。主節に命令文（just let me know）がきている典型パターンです。\n\n和訳: 「万一助けが必要であれば、すぐに知らせてね」",
+  "rule": {
+   "number": 4,
+   "title": "仮定法の公式",
+   "category": "仮定法"
+  }
+ },
+ {
+  "id": 5065,
+  "b": "tokkou",
+  "ch": 4,
+  "ch_title": "仮定法の公式",
+  "th_title": "仮定法の公式",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nIf war ( ) break out, what would you do?",
+  "c": [
+   "would be",
+   "were to",
+   "will",
+   "will be"
+  ],
+  "a": 1,
+  "exp": "what would you do? に注目して仮定法を考えます。Ⓑ were to を選んで、“If s were to 原形, S would 原形”にすればOKです（今回は主節が疑問文になっています）。これは「戦争が起こる可能性が何％か」を想定しているわけではなく、「あくまで仮の話で、もし戦争が起こったら」という含みがあります。\n\n和訳: 「もし戦争が起こったらどうする？」",
+  "rule": {
+   "number": 5,
+   "title": "仮定法の公式",
+   "category": "仮定法"
+  }
+ }
+]

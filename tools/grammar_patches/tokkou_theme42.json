@@ -1,0 +1,98 @@
+[
+ {
+  "id": 5821,
+  "b": "tokkou",
+  "ch": 42,
+  "ch_title": "代名詞③",
+  "th_title": "代名詞③",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nJim made two attempts to enter medical school, but unfortunately ( ) was successful.",
+  "c": [
+   "any",
+   "either",
+   "neither",
+   "none"
+  ],
+  "a": 2,
+  "exp": "空所前のmade two attempts to ～ に注目です。「2回」トライしたが、「どちらも成功しなかった」という意味のⒸ neitherが正解です。Ⓓ noneは「3回以上」の場合に使います。Ⓑ eitherも「2つ」に使えますが、空所直前のunfortunately「残念ながら」と意味が合いませんね。\n\n和訳: ジムは医学部へ2回進学しようとしたが、残念ながらどちらも成功しなかった",
+  "rule": {
+   "number": 1,
+   "title": "代名詞③",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5822,
+  "b": "tokkou",
+  "ch": 42,
+  "ch_title": "代名詞③",
+  "th_title": "代名詞③",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nMr. Roberts did not choose any of the three jackets because he found ( ) satisfactory.",
+  "c": [
+   "both of them",
+   "either of them",
+   "neither of them",
+   "none of them"
+  ],
+  "a": 3,
+  "exp": "any of the three jacketsに注目です。選択肢で「3つ以上」に使えるのは、Ⓓ none of themだけです。Ⓐ both of them、Ⓑ either of them、Ⓒ neither of themはすべて「2つ」に使いますね。\n【補足】問題文に、思いっきりthreeと書いちゃってるのが簡単すぎて悲しいですが、仮にany of the jacketsでも、anyに注目すれば解けますよ。\n\n和訳: 気に入るものが1つもなかったので、ロバートは3着のジャケットのうちどれも選ばなかった",
+  "rule": {
+   "number": 2,
+   "title": "代名詞③",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5823,
+  "b": "tokkou",
+  "ch": 42,
+  "ch_title": "代名詞③",
+  "th_title": "代名詞③",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nA: Did you answer any of the five questions?\nB: Yes I did. I found ( ) of them difficult.",
+  "c": [
+   "neither",
+   "every",
+   "either",
+   "none"
+  ],
+  "a": 3,
+  "exp": "any of the five questionsに注目。「2つ」のⒶ neither、Ⓒ eitherが消えて、Ⓑ everyが残ります。このeveryを消すには、「everyに代名詞はない」という知識が必要です。代名詞になれないから、(×)every of ～ という形は存在しません。というわけで、残ったⒹ noneが正解です。\n\n和訳: A：5つの質問のどれかに答えたの？／B：うん、1つも難しくなかったよ",
+  "rule": {
+   "number": 3,
+   "title": "代名詞③",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5824,
+  "b": "tokkou",
+  "ch": 42,
+  "ch_title": "代名詞③",
+  "th_title": "代名詞③",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "次の日本文の意味を最もよく表している英文を選びなさい。\nこの2つのケーキを食べてはいけません。これも、あれも、どちらもだめです",
+  "c": [
+   "You can't eat both of these two cakes —— not this, either that one.",
+   "You can't eat all of these two cakes —— not this, or that one.",
+   "You can't eat either of these two cakes —— not this, nor that one.",
+   "You can't eat any of these two cakes —— not this, either that one."
+  ],
+  "a": 2,
+  "exp": "問題文「2つのケーキ」「どちらもだめ」に注目してください。\nⒶ, Ⓑは「部分否定（どちらもだめというわけじゃない）」なのでアウト。\nⒷ, Ⓓは「2つのケーキ」にallやanyを使ってるのでアウトです。\n【補足】“not＋全部”は「部分否定」になります（→テーマ57）。",
+  "rule": {
+   "number": 4,
+   "title": "代名詞③",
+   "category": "冠詞・名詞・代名詞"
+  }
+ }
+]

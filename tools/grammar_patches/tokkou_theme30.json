@@ -1,0 +1,122 @@
+[
+ {
+  "id": 5581,
+  "b": "tokkou",
+  "ch": 30,
+  "ch_title": "主格の関係代名詞",
+  "th_title": "主格の関係代名詞",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nThat was the man ( ) did it.",
+  "c": [
+   "as",
+   "who",
+   "whom",
+   "whose"
+  ],
+  "a": 1,
+  "exp": "“( ) did it”というカタマリが、直前のthe manを修飾しています。did it にはSがありません。「主語がない」→「主格の関係代名詞」です。\n\n和訳: あそこにいるのが、それをした人だ",
+  "rule": {
+   "number": 1,
+   "title": "主格の関係代名詞",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5582,
+  "b": "tokkou",
+  "ch": 30,
+  "ch_title": "主格の関係代名詞",
+  "th_title": "主格の関係代名詞",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nThe man ( ) I believed was an Australian was in fact an American.",
+  "c": [
+   "who",
+   "whom",
+   "in whom",
+   "for who"
+  ],
+  "a": 0,
+  "exp": "中学で「後ろに動詞がきたら主格、SVがきたら目的格」と習ったと思いますが、その解き方は忘れてください。この問題、「空所の後ろがSVだからwhom」とやるとミスします。\n英文法の核心!!　（×）後ろに動詞なら主格、SVがきたら目的格　（◎）「主語が不足」→「主格」、「目的語が不足」→「目的格」\nI believed was an Australian には「wasのSがない」ので「主格の関係代名詞」で、Ⓐ who が入ります。この“( ) sv V”のパターンは頻出ですから、しっかりチェックしておいてください。\n【補足】ここで1つ注意点があります。設問(2)の問題で、「I believedが挿入だから、指で隠しちゃえば、wasがあるから……」という解き方をする受験生が後を絶ちません。こっちのほうがすんなり解けそうですし、教えるのもラクなので、この教え方が横行していますが、絶対にダメです。その理由は「なんでI believedを指で隠すの?」ってことです。これは挿入ではありません。挿入は必ず前後にコンマがあります（The man ( ), I believed, was ～ ならOK）。「（挿入でもないのに）SVを消す」なんて絶対に許されません。みなさんは“( ) sv V”のパターンは「主語がないから主格」と考えてください。\n\n和訳: オーストラリア人だと私が思っていたその男性は、実際にはアメリカ人だった",
+  "rule": {
+   "number": 2,
+   "title": "主格の関係代名詞",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5583,
+  "b": "tokkou",
+  "ch": 30,
+  "ch_title": "主格の関係代名詞",
+  "th_title": "主格の関係代名詞",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nThe old man who they decided ( ) in the river proved to be alive.",
+  "c": [
+   "drowning",
+   "have drowned",
+   "was drowned",
+   "were drowned"
+  ],
+  "a": 2,
+  "exp": "これは設問(2)の逆パターンです。whoを見た瞬間、考えなきゃいけないことは「主格のwho」→「後ろは主語が欠ける（動詞だけがポツンとある）」はずですよね。whoの後ろにSV（they decided）があるので、“who sv V”のパターンと考えればOKなわけです。\n空所にはVが入るはずです。しかも先行詞はThe old man（単数形）なのでⒸ was drownedが正解です。\n【補足】これを「ひっかけ問題」なんて言わないでください。大学側は「普段からwhoを見た瞬間、後ろに主語が足りない形を予想して英文を読んでる？」という「英文を読む正しい姿勢」を求めているんです。\n\n和訳: 彼らが川で溺死したと判断した老人は、生きていると判明した",
+  "rule": {
+   "number": 3,
+   "title": "主格の関係代名詞",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5584,
+  "b": "tokkou",
+  "ch": 30,
+  "ch_title": "主格の関係代名詞",
+  "th_title": "常に「完全・不完全」を考える",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nBill came home yesterday, ( ) was a pleasant surprise.",
+  "c": [
+   "what",
+   "where",
+   "which",
+   "who"
+  ],
+  "a": 2,
+  "exp": "▶ 常に「完全・不完全」を考える\n関係代名詞は「文を先行詞にできる」んです。前の文（もしくはその一部）を受けて「そのこと」と訳せばOKです。\n空所直後 was a pleasant surprise には「Sがない」ので、主格のⒸ which が正解です。先行詞は前の文（Bill came home yesterday）です。「ビルが帰宅したこと＝サプライズ」だったという意味です。\n【補足】文を先行詞にするときは必ず「非制限用法（コンマを使う）」です。\n\n和訳: ビルが昨日帰ってきたが、それはうれしいサプライズだった",
+  "rule": {
+   "number": 4,
+   "title": "常に「完全・不完全」を考える",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5585,
+  "b": "tokkou",
+  "ch": 30,
+  "ch_title": "主格の関係代名詞",
+  "th_title": "主格の関係代名詞",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "（　）に適するものを選びなさい。\nI think he is a very intelligent person, ( ) many people don't agree with me.",
+  "c": [
+   "but",
+   "for",
+   "which",
+   "who"
+  ],
+  "a": 0,
+  "exp": "この問題、何気にⒸ whichを選んじゃいます。たしかに意味は通りそうですが、空所直後 many people don't agree with me が「完全」なんです（agree with 人「人の意見に賛成する」）。「完全な文」ですから関係代名詞はアウトなんです。結局、答えは普通にⒶ butです。\n【補足】なんていやらしいひっかけ問題でしょう。\n\n和訳: 彼はとても賢い人だと私は思うが、多くの人が私に同意してくれない",
+  "rule": {
+   "number": 5,
+   "title": "主格の関係代名詞",
+   "category": "関係詞"
+  }
+ }
+]

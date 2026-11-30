@@ -1,0 +1,164 @@
+[
+ {
+  "id": 5681,
+  "b": "tokkou",
+  "ch": 35,
+  "ch_title": "複合関係詞",
+  "th_title": "-everがついたら「形容詞節だけは作らない」",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\n( ) asked Michael about the matter, he wouldn't say a word.",
+  "c": [
+   "Anyone",
+   "Even if",
+   "However",
+   "Whoever"
+  ],
+  "a": 3,
+  "exp": "▶ -everがついたら「形容詞節だけは作らない」\nwhoever / whatever など関係代名詞にeverがくっついた（複合した）ものを「複合関係代名詞」、関係副詞にeverがつけば「複合関係副詞」といいます。大事なのは、-everがついたら「形容詞節だけは作らない」ってことです。残りは「名詞節・副詞節」しかありません。\nWhoever asked Michael about ～（何節かわからんけどカタマリ）、he wouldn't say a word. 後ろにSVがあるので、このWhoever～のカタマリは「副詞節」です。ⒶAnyoneだと、\"SV, SV\"という形になってしまいます。SVをつなぐ、接続詞や関係詞などが必要です。\n\n和訳: そのことについて誰がマイケルに聞いても、彼は何も言おうとしなかった",
+  "rule": {
+   "number": 1,
+   "title": "-everがついたら「形容詞節だけは作らない」",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5682,
+  "b": "tokkou",
+  "ch": 35,
+  "ch_title": "複合関係詞",
+  "th_title": "複合関係詞は「譲歩（たとえ～でも）」",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\n( ) has to deal with young people learns that too much sympathy is a mistake.",
+  "c": [
+   "Whatever",
+   "Whichever",
+   "Whoever",
+   "However"
+  ],
+  "a": 2,
+  "exp": "▶ 複合関係詞は「譲歩（たとえ～でも）」\nWhoever has to deal with young people（何節かわからんけどカタマリ）learns that ～。今度はVしかありません。Whoever～のカタマリは、主語になるので「名詞節」です。このように「-everがついたら形容詞節だけは作らない」と覚えておけば、あとはその場で「副詞節か名詞節になる」と判断できるんです。\n複合関係詞は「譲歩（たとえ～でも）」と覚えてください。\"～\"の部分に、whoの「誰」やwhatの「何」などを入れればOKです。名詞節の場合「たとえ～でも、その人は」と名詞化すればキレイに訳せます。\n【補足】ⒶWhatever、ⒷWhichever については、形はOKですが、意味が変です。\n\n和訳: 若者を相手にしなければならない人は誰でも、過度の同情は禁物だと気づくものです",
+  "rule": {
+   "number": 2,
+   "title": "複合関係詞は「譲歩（たとえ～でも）」",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5683,
+  "b": "tokkou",
+  "ch": 35,
+  "ch_title": "複合関係詞",
+  "th_title": "複合関係詞の補足事項",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\n( ) matter what you say, I will do it.",
+  "c": [
+   "To",
+   "No",
+   "With",
+   "For"
+  ],
+  "a": 1,
+  "exp": "▶ 複合関係詞の補足事項\nNo matter what you say ＝ Whatever you say「君がたとえ何と言おうとも」です。\n【補足】-everが副詞節になる場合、「no matter 疑問詞」に分解できます。例: whoever = no matter who ～、however = no matter how ～。\n\n和訳: 君がなんと言おうと、私はそれをやるつもりだ",
+  "rule": {
+   "number": 3,
+   "title": "複合関係詞の補足事項",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5684,
+  "b": "tokkou",
+  "ch": 35,
+  "ch_title": "複合関係詞",
+  "th_title": "複合関係詞の補足事項",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThey always give the available seats to ( ) comes first.",
+  "c": [
+   "whoever",
+   "whom",
+   "which",
+   "whomever"
+  ],
+  "a": 0,
+  "exp": "▶ 複合関係詞の補足事項\n前置詞toの後ろに空所があるのでⒹ whomeverにひっかかっちゃいます。whomeverを分解すればミスに気づきます。(×) whomever comes first ＝ anyone whom comes first になっちゃうわけです（目的格whomの後ろに動詞は変ですね）。正解はⒶ whoeverですが、これも分解してみましょう。whoever comes first ＝ anyone who comes first ですね。\nまた、名詞節のwhoeverを見たら必ずanyone whoに分解、whomeverを見たらanyone whomに分解してください。条件反射で分解してください。分解しないと問題は解けません。分解すれば必ず解けます。\n【補足】なぜⒹ whomeverを選んじゃうかというと、to whomみたいな「前置詞＋（関係代名詞の）目的格」をよく目にするからです。でもこれは「純粋関係詞グループ」の世界の話であって、今やっているのは「複合関係詞」の世界で、派閥が違うのでルールも違うんです。\n\n和訳: 最初に来た人には必ず、座席が与えられる",
+  "rule": {
+   "number": 4,
+   "title": "複合関係詞の補足事項",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5685,
+  "b": "tokkou",
+  "ch": 35,
+  "ch_title": "複合関係詞",
+  "th_title": "複合関係副詞も「２つのポイント」で攻略",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\n( ) you contact us, we can give you a variety of information.",
+  "c": [
+   "Whenever",
+   "Whoever",
+   "Whatever",
+   "Whichever"
+  ],
+  "a": 0,
+  "exp": "▶ 複合関係副詞も「２つのポイント」で攻略\n今回は複合関係副詞ですが、STEP 1「複合関係代名詞の2つのポイント（形容詞節は作らない・譲歩で訳す）」はまったく同じです。違う点は「複合関係代名詞の後ろは不完全」「複合関係副詞の後ろは完全」です。\n空所の後ろyou contact usが「完全文」なので、複合関係副詞のⒶWheneverが正解です。直訳は「連絡をくれるときはたとえいつでも」になります。\n\n和訳: 我々に連絡をいただければいつでも、さまざまな情報を提供いたします",
+  "rule": {
+   "number": 5,
+   "title": "複合関係副詞も「２つのポイント」で攻略",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5686,
+  "b": "tokkou",
+  "ch": 35,
+  "ch_title": "複合関係詞",
+  "th_title": "異常に出るhowever",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\n( ) careful you may be, accidents will happen.",
+  "c": [
+   "Whatever",
+   "Whichever",
+   "Whoever",
+   "However"
+  ],
+  "a": 3,
+  "exp": "▶ 異常に出るhowever\nhoweverは\"However 形容詞・副詞 s v, SV.\"の形になります。howeverの後ろに「形容詞か副詞」が引っ張り出されます。複合関係副詞では、howeverの出題率が異常に高いです。\n形容詞carefulに注目です。\"However 形容詞・副詞 s v, SV.\"の形です。\n\n和訳: たとえどんなに注意しても、事故は起こるものだ",
+  "rule": {
+   "number": 6,
+   "title": "異常に出るhowever",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5687,
+  "b": "tokkou",
+  "ch": 35,
+  "ch_title": "複合関係詞",
+  "th_title": "異常に出るhowever",
+  "seq": 7,
+  "v": [],
+  "type": "input",
+  "q": "各文がほぼ同じ意味になるように、( )に適する語を書きなさい。ただし、省略形を使わないこと。\n(a) However hard it may be, it is worth trying.\n(b) ( ) ( ) ( ) hard it may be, it is worth trying.",
+  "ans": "No matter how",
+  "exp": "▶ 異常に出るhowever\nHowever ～ ＝ No matter how ～ですね。\n\n和訳: たとえどれだけ難しいとしても、それを試してみる価値はある\n\n正解: No matter how",
+  "rule": {
+   "number": 7,
+   "title": "異常に出るhowever",
+   "category": "関係詞"
+  }
+ }
+]

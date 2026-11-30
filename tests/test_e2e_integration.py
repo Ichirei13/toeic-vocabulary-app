@@ -50,11 +50,14 @@ def test_book_filtering_and_counts():
     kin = [q for q in data if q["b"] == "kin"]
     polaris2 = [q for q in data if q["b"] == "polaris2"]
     toplevel = [q for q in data if q["b"] == "toplevel"]
+    polaris3 = [q for q in data if q["b"] == "polaris3"]
+    tokkou = [q for q in data if q["b"] == "tokkou"]
 
     # 既存の ID（学習記録のキー）は残り、教材ごとの範囲を超えない。件数は増えてよい
     assert len(sekai) == 141 and len(kin) == 160
     assert len(polaris2) >= 334 and len(toplevel) >= 348
-    assert len(sekai) + len(kin) + len(polaris2) + len(toplevel) == len(data)
+    assert len(polaris3) == 292 and len(tokkou) == 493
+    assert len(sekai) + len(kin) + len(polaris2) + len(toplevel) + len(polaris3) + len(tokkou) == len(data)
 
     assert [q["id"] for q in sekai] == list(range(1, 142))
     assert [q["id"] for q in kin] == list(range(1001, 1161))
@@ -62,6 +65,8 @@ def test_book_filtering_and_counts():
     assert set(range(3001, 3349)) <= {q["id"] for q in toplevel}
     assert all(2001 <= q["id"] <= 2999 for q in polaris2)
     assert all(3001 <= q["id"] <= 3999 for q in toplevel)
+    assert [q["id"] for q in polaris3] == list(range(4001, 4293))
+    assert all(5001 <= q["id"] <= 6640 for q in tokkou)
 
 
 def test_all_questions_valid_fields_and_choices():
@@ -78,7 +83,7 @@ def test_all_questions_valid_fields_and_choices():
 
         # Book
         b = item["b"]
-        assert b in {"sekai", "kin", "polaris2", "toplevel"}
+        assert b in {"sekai", "kin", "polaris2", "toplevel", "polaris3", "tokkou"}
 
         # Chapter and theme
         assert isinstance(item["ch"], int) and item["ch"] > 0

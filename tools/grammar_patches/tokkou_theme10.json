@@ -1,0 +1,147 @@
+[
+ {
+  "id": 5181,
+  "b": "tokkou",
+  "ch": 10,
+  "ch_title": "no 比較級 than ...",
+  "th_title": "「矢印2つ」という必殺技！",
+  "seq": 1,
+  "v": [],
+  "type": "input",
+  "q": "対話の意味が通じるように、( )に適する語を入れなさい。\nA: A shark is no ( ) a mammal than a salmon is.\nB: Of course. Everybody knows that.",
+  "ans": "more",
+  "exp": "▶ 「矢印2つ」という必殺技！\nⒶ「サメはまったく哺乳類なんかじゃない」，Ⓑ「サケと同じくらい」という意味です。\n【補足】（71ページ・テーマ全体の解説）“no 比較級 than …”は，世間では「クジラの構文」なんて言われ，和訳を丸暗記させられます。実はこの構文，「矢印2つ」という考え方でカンタンに理解できます。no 比較級 than … を見たら「noから，Ⓐ比較級，Ⓑthan …に2つの矢印」を向けてください。Ⓐno 比較級 は「まったく～ではない（むしろその逆だ）」という強い否定。Ⓑno～ than … は「…と同じくらい」って意味になります。than …「…より」は，「差」を表します。noで「その差を否定」→「差がない」→「…と同じ」になるわけです。英文法の核心!!：（×）「クジラの構文」は訳し方を覚える／（◎）「矢印2つ」向けるだけ！この「2つの矢印」だけで「クジラの構文」は解決できます。A whale is no more a fish than a horse is. Ⓐno more a fish は「まったく魚じゃない（むしろ魚の対極）」，Ⓑno～ than a horse is は「馬と同じくらい」です。つまり「クジラは決して魚なんかじゃない。その魚じゃない度合は馬と同じくらい（それぐらいクジラと魚はかけ離れている）」って意味なんです。\n\n和訳: 「A：サメは，サケと同様に哺乳類では決してない。／B：そりゃそうだ。そんなこと，誰でも知ってるよ」\n\n正解: more",
+  "rule": {
+   "number": 1,
+   "title": "「矢印2つ」という必殺技！",
+   "category": "比較"
+  }
+ },
+ {
+  "id": 5182,
+  "b": "tokkou",
+  "ch": 10,
+  "ch_title": "no 比較級 than ...",
+  "th_title": "no lessは「超」と考える！",
+  "seq": 2,
+  "v": [],
+  "type": "input",
+  "q": "各文がほぼ同じ意味になるように、( )に適する語を入れなさい。\n(a) In the summer, it is no less hot in Japan than in tropical countries.\n(b) In the summer, it is ( ) hot in Japan as in tropical countries.",
+  "ans": "as",
+  "exp": "▶ no lessは「超」と考える！\nno less hotは，less hot「暑くない」をnoで否定します。no less hot「暑くない（less hot）ことはまったくない（no）」→「超暑い」になります。\nただ実際に英文を読むときは“no less”で二重否定なので「no lessは『超』って意味」と考えたほうがラクです。Ⓑno～ than in tropical countriesは「熱帯の国々と同じくらい」です。全体は「夏は，日本は熱帯の国々と同じくらい暑い」になります。この問題では，no～ than …＝as～ as … という知識が問われています。\n【補足】最初の文に no less hot in Japan than in tropical countries がありますので，やっぱり「矢印2つ」で攻めてみましょう。\n\n和訳: 「日本の夏は，熱帯の国々と同じくらい暑い」\n\n正解: as",
+  "rule": {
+   "number": 2,
+   "title": "no lessは「超」と考える！",
+   "category": "比較"
+  }
+ },
+ {
+  "id": 5183,
+  "b": "tokkou",
+  "ch": 10,
+  "ch_title": "no 比較級 than ...",
+  "th_title": "熟語も「矢印2つ」で解決！",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "各文がほぼ同じ意味になるように、( )に適する語を選びなさい。\n(a) Jane has already read as many as one hundred novels.\n(b) Jane has already read no ( ) than one hundred novels.",
+  "c": [
+   "more",
+   "sooner",
+   "longer",
+   "less"
+  ],
+  "a": 3,
+  "exp": "▶ 熟語も「矢印2つ」で解決！\nas many as one hundred novels「100冊もの小説」は，「強調のas～ as」でas many asが直後の数字を強調する用法です。Ⓓlessを選んで，no less than one hundred novelsにすればOKです。lessは「少ない」なので，no less「少ないなんて決してない」→「超多い」，no～ than one hundred novels「イコール100冊の小説」です。\n▶ ここから，no less than … 「…も（多くの）」という熟語ができあがるわけです。\n【補足】（73ページの熟語の整理）no more than … 「…しか」＝only …／no less than … 「…も（多くの）」＝as many as … ＝as much as …。I have no more than 1000 yen. の no more は「まったく多くない」→「すごく少ない」，no～ than 1000 yen は「1000円と同じ」で，「超少ない額しか持ってない。イコール1000円」→「1000円しか持ってない」になります。\n\n和訳: 「ジェーンはすでに100冊もの小説を読んでいる」",
+  "rule": {
+   "number": 3,
+   "title": "熟語も「矢印2つ」で解決！",
+   "category": "比較"
+  }
+ },
+ {
+  "id": 5184,
+  "b": "tokkou",
+  "ch": 10,
+  "ch_title": "no 比較級 than ...",
+  "th_title": "no 比較級 than ... のひっかけ問題",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "日本文に合うように、( )に適するものを選びなさい。\n現代のマイクロチップは爪の大きさもない\nA modern microchip is ( ) than a fingernail.",
+  "c": [
+   "less bigger",
+   "much smaller",
+   "no bigger",
+   "a little bigger"
+  ],
+  "a": 2,
+  "exp": "▶ no 比較級 than ... のひっかけ問題\n問題文の意味に一番近いのはⒸ no bigger しかありません。\nno bigger than a fingernailの直訳は「超小さい。爪と同じくらい」です。\n【補足】▶ Ⓐ less biggerにひっかかる人が多いんですが，比較級が2つ続くのは変ですね。もし less bigだったら「爪より大きくはない」という意味で（no bigger than とは少し意味が違いますが），これはこれで正解になります。",
+  "rule": {
+   "number": 4,
+   "title": "no 比較級 than ... のひっかけ問題",
+   "category": "比較"
+  }
+ },
+ {
+  "id": 5185,
+  "b": "tokkou",
+  "ch": 10,
+  "ch_title": "no 比較級 than ...",
+  "th_title": "no 比較級 than ...",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nA bat is not a bird ( ) than a fish is.",
+  "c": [
+   "nothing more",
+   "no less",
+   "any more",
+   "much more"
+  ],
+  "a": 2,
+  "exp": "no more～ than ... にしたいところですが，notに注目です。\nno＝not～ anyですね。だから，no more～ than ...＝not～ any more than ... になるんです。\n\n和訳: 「コウモリは鳥類ではないが，それは魚が鳥類でないのと同じだ」",
+  "rule": {
+   "number": 5,
+   "title": "no 比較級 than ...",
+   "category": "比較"
+  }
+ },
+ {
+  "id": 5186,
+  "b": "tokkou",
+  "ch": 10,
+  "ch_title": "no 比較級 than ...",
+  "th_title": "no 比較級 than ...",
+  "seq": 6,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n宿題は3月31日までにあなたの先生に提出しなさい",
+  "tokens": [
+   "assignment",
+   "later",
+   "March",
+   "no",
+   "teacher",
+   "than",
+   "to",
+   "your"
+  ],
+  "ans": [
+   "assignment",
+   "to",
+   "your",
+   "teacher",
+   "no",
+   "later",
+   "than",
+   "March"
+  ],
+  "exp": "文頭のHand in theに注目して，“hand in 物 {to 人}”「(人に)物を提出する」の形を考え，Hand in the assignment to your teacherとします。「3月31日までに」は，no later than ～「～までに」という表現を使って，no later than March 31とすればOKです。\nちなみにこれは「クジラ構文の例外」で，no later than March 31 は本来，no later「まったく遅くない」→「すごく早い」，no ～ than March 31は「3月31日と同じ」で，「すごく早い。イコール3月31日」となるはずです。しかし実際には「3月31日までには・遅くとも3月31日までに」という期限を表します。ビジネスやTOEICテストで超頻出で，最近は大学入試でもよく出題されています。\n【補足】▶ ちなみに，no later than ～「遅くとも～までに」という意味になる理由は，not later than ～ との混同だと考えられます。「～より遅い（not later）時間は除外（not）」→「遅くとも～までに」ということで，no later than ～ もこれと同じ意味で使われるようになったわけです（辞書によってはno[not] later than ～ と載せています）。\n\n正解: assignment to your teacher no later than March",
+  "rule": {
+   "number": 6,
+   "title": "no 比較級 than ...",
+   "category": "比較"
+  }
+ }
+]

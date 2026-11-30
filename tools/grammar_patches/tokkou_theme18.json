@@ -1,0 +1,110 @@
+[
+ {
+  "id": 5341,
+  "b": "tokkou",
+  "ch": 18,
+  "ch_title": "\"be to構文\"の考え方",
+  "th_title": "\"be to構文\"の考え方",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe president of the company announced today that a new store is ( ) next year.",
+  "c": [
+   "building",
+   "built",
+   "to be building",
+   "to be built"
+  ],
+  "a": 3,
+  "exp": "that節の中では, a new storeが主語です。「受動態(店はbuildされる)」になるので, 能動態のⒶ buildingとⒸ to be buildingは消えます。Ⓑ builtだと, is built(現在形)で, 文末のnext yearと合いません。ですからⒹ to be builtが正解です。a new store is to be built「新しい店が建設されることになっている」という意味です。\n\n和訳: 来年新しい店を建設する予定だと, 社長は今日発表した",
+  "rule": {
+   "number": 1,
+   "title": "\"be to構文\"の考え方",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5342,
+  "b": "tokkou",
+  "ch": 18,
+  "ch_title": "\"be to構文\"の考え方",
+  "th_title": "\"be to構文\"の考え方",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nNot a star ( ) seen in the sky.",
+  "c": [
+   "was to be",
+   "being",
+   "has",
+   "had"
+  ],
+  "a": 0,
+  "exp": "主語はNot a starなので,「星は見られる」という関係になる形は, Ⓐ was to beしかありません。やはりbe to構文なので「星1つ見られることになっていなかった」→「星1つ見えなかった」と意訳すればOKです。\n\n和訳: 空には星1つ見えなかった",
+  "rule": {
+   "number": 2,
+   "title": "\"be to構文\"の考え方",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5343,
+  "b": "tokkou",
+  "ch": 18,
+  "ch_title": "\"be to構文\"の考え方",
+  "th_title": "\"be to構文\"の考え方",
+  "seq": 3,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように, [ ]内を並べ替えなさい。\n「飛行機がまもなく飛ぶのはうれしいです」",
+  "tokens": [
+   "the",
+   "plane",
+   "glad",
+   "is",
+   "am",
+   "take",
+   "I",
+   "off",
+   "to"
+  ],
+  "ans": [
+   "I",
+   "am",
+   "glad",
+   "the",
+   "plane",
+   "is",
+   "to",
+   "take",
+   "off"
+  ],
+  "exp": "正解はI am glad {that} the plane is to take off soon. です。is to take offの直訳は「これから離陸することになっている」です。\n【補足】be glad to ～ という形が有名なので, 思わずI am glad to take offとやってしまいそうですが, これでは「私がtake offする」になっちゃいます。be glad to ～ は不定詞の「副詞的用法」です(→テーマ19)。{that} は省略可。\n\n正解: I am glad the plane is to take off",
+  "rule": {
+   "number": 3,
+   "title": "\"be to構文\"の考え方",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5344,
+  "b": "tokkou",
+  "ch": 18,
+  "ch_title": "\"be to構文\"の考え方",
+  "th_title": "\"be to構文\"の考え方",
+  "seq": 4,
+  "v": [],
+  "type": "input",
+  "q": "与えられた語句を用いて, 日本文に合う8語の英文を書きなさい。\n「誰かが空港に私たちを迎えにきてくれることになっていた」\nwas / meet / airport",
+  "ans": [
+   "Someone was to meet us at the airport.",
+   "Somebody was to meet us at the airport."
+  ],
+  "exp": "日本文「～ことになっていた」に注目です。be to ～ は「～することになっている」でしたね。早稲田の出題意図は「～することになっている」という日本文を見て「be to ～ が浮かぶ?」なんです(語群のwasもヒント)。本当にbe to構文がわかっている人はすぐに解ける, 早稲田の味のある問題です。\n【補足】ちなみに,「迎える」のは「空港という場所の一点において」なので,「一点」を表すatを使います(→テーマ50)。\n\n正解: Someone was to meet us at the airport. / Somebody was to meet us at the airport.",
+  "rule": {
+   "number": 4,
+   "title": "\"be to構文\"の考え方",
+   "category": "不定詞"
+  }
+ }
+]

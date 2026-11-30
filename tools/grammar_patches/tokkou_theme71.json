@@ -1,0 +1,171 @@
+[
+ {
+  "id": 6401,
+  "b": "tokkou",
+  "ch": 71,
+  "ch_title": "使役・知覚動詞の語法",
+  "th_title": "使役・知覚動詞の語法",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nMy English is not very good, but I was able to ( ) when I was in America.",
+  "c": [
+   "make it understand",
+   "make me understand",
+   "make me understood",
+   "make myself understood"
+  ],
+  "a": 3,
+  "exp": "make oneself understood「話が通じる」という熟語です。これはmake O Cの形で「自分自身が（まわりの人から）理解される」→「自分の言ってることが通じる」になります。Cにunderstood（p.p.）がきていますので「理解される」と受動関係で訳します。\n\n和訳: 私はあまり英語が上手ではないが、アメリカにいるときに話は通じた",
+  "rule": {
+   "number": 1,
+   "title": "使役・知覚動詞の語法",
+   "category": "SVOCの語法"
+  }
+ },
+ {
+  "id": 6402,
+  "b": "tokkou",
+  "ch": 71,
+  "ch_title": "使役・知覚動詞の語法",
+  "th_title": "使役・知覚動詞の語法",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nSince all the staff were busy, the shop owner had his youngest daughter ( ) the pizza.",
+  "c": [
+   "deliver",
+   "delivers",
+   "delivered",
+   "to deliver"
+  ],
+  "a": 0,
+  "exp": "hadに注目です。SVOCを予想（【手順1】）、his youngest daughterがs'、( )がv'と考えます（【手順2】）。次に「娘はピザをdeliverする／deliverされる」を考えます（【手順3】）。自然なのは「deliverする」ですから、原形のⒶ deliverが正解です。\n▶ ちなみにhave OCは、従来は「させる」「してもらう」「される」っていろんな訳し方を習いますが、訳にこだわるのではなく、haveはすべて「利害」と考えてください。「配達させる」「配達してもらう」は、どちらにせよ利益が生じていますね。\n\n和訳: 従業員がみんな忙しかったので、店長は自分の一番下の娘にピザを届けさせた",
+  "rule": {
+   "number": 2,
+   "title": "使役・知覚動詞の語法",
+   "category": "SVOCの語法"
+  }
+ },
+ {
+  "id": 6403,
+  "b": "tokkou",
+  "ch": 71,
+  "ch_title": "使役・知覚動詞の語法",
+  "th_title": "使役・知覚動詞の語法",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nShe had her legs ( ) in the accident.",
+  "c": [
+   "break",
+   "to break",
+   "broke",
+   "broken"
+  ],
+  "a": 3,
+  "exp": "hadに注目です。SVOCを予想、her legsがs'、( )がv'です。「足がbreakする／される」を考えれば、当然「足はbreakされる」ですね。\n▶ ちなみに、今回のhaveは「利害」の「害」ですね。\n\n和訳: 彼女は事故で足を骨折した",
+  "rule": {
+   "number": 3,
+   "title": "使役・知覚動詞の語法",
+   "category": "SVOCの語法"
+  }
+ },
+ {
+  "id": 6404,
+  "b": "tokkou",
+  "ch": 71,
+  "ch_title": "使役・知覚動詞の語法",
+  "th_title": "使役・知覚動詞の語法",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nShe had better let things ( ) their own course.",
+  "c": [
+   "take",
+   "to take",
+   "taken",
+   "taking"
+  ],
+  "a": 0,
+  "exp": "letに注目です。thingsがs'、( )がv'です。「物事は自分のコースをtakeする／される」を考えれば、「する」が自然なので、能動のⒶ takeが正解です。ちなみに、letは超純粋な使役動詞で、何があっても「原形」しかとりませんので、それを知ってれば一発で答えは出ます。\n\n和訳: 彼女の場合、物事は成り行きに任せるべきだ",
+  "rule": {
+   "number": 4,
+   "title": "使役・知覚動詞の語法",
+   "category": "SVOCの語法"
+  }
+ },
+ {
+  "id": 6405,
+  "b": "tokkou",
+  "ch": 71,
+  "ch_title": "使役・知覚動詞の語法",
+  "th_title": "使役・知覚動詞の語法",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に「不適切」なものを選びなさい。\nI have never seen him ( ).",
+  "c": [
+   "laugh",
+   "laughing",
+   "not laughing",
+   "to laugh",
+   "without laughing"
+  ],
+  "a": 3,
+  "exp": "seenは知覚動詞なので、himがs'、( )にv'を予想します。セレブな知覚動詞がto不定詞をとるわけありませんよね。「不適切」を選ぶ設問でした。\n▶ ちなみに、Ⓔ without laughingになると、never ～ without -ing という二重否定の構文になります（→ テーマ57）。これはSVOCではないですよ。\n\n和訳: 私は彼がⒶ 笑う［Ⓑ 笑っている、Ⓒ 笑っていない］のを見たことがない。／Ⓔ 私は彼を見ると、必ず笑ってしまう",
+  "rule": {
+   "number": 5,
+   "title": "使役・知覚動詞の語法",
+   "category": "SVOCの語法"
+  }
+ },
+ {
+  "id": 6406,
+  "b": "tokkou",
+  "ch": 71,
+  "ch_title": "使役・知覚動詞の語法",
+  "th_title": "使役・知覚動詞の語法",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI heard my name ( ) in the waiting room.",
+  "c": [
+   "call",
+   "called",
+   "calling",
+   "to call"
+  ],
+  "a": 1,
+  "exp": "heardに注目です。SVOCを予想して、my nameがs'、( )がv'です。「名前はcallする／される」を考えれば、当然「callされる」ですね。\n\n和訳: 待合室で名前が呼ばれるのが聞こえた",
+  "rule": {
+   "number": 6,
+   "title": "使役・知覚動詞の語法",
+   "category": "SVOCの語法"
+  }
+ },
+ {
+  "id": 6407,
+  "b": "tokkou",
+  "ch": 71,
+  "ch_title": "使役・知覚動詞の語法",
+  "th_title": "使役・知覚動詞の語法",
+  "seq": 7,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe thief was caught ( ) a television from the hotel.",
+  "c": [
+   "stealing",
+   "to steal",
+   "stolen",
+   "stole"
+  ],
+  "a": 0,
+  "exp": "catch 人 -ingが受動態（人 was caught -ing）になっているだけです。\n▶ catch 人 -ingの用法を知らないと、The thief was caughtだけ見て「泥棒が捕まった」と勘違いしちゃう問題です。このcatchは「目撃する」と考えないと、後ろのtelevisionの意味が通りませんよね。\n\n和訳: 泥棒は、ホテルからテレビを盗んでいるところを目撃された",
+  "rule": {
+   "number": 7,
+   "title": "使役・知覚動詞の語法",
+   "category": "SVOCの語法"
+  }
+ }
+]

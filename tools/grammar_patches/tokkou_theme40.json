@@ -1,0 +1,253 @@
+[
+ {
+  "id": 5781,
+  "b": "tokkou",
+  "ch": 40,
+  "ch_title": "代名詞①",
+  "th_title": "代名詞①",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "日本文に合うように、( )に適するものを選びなさい。\nテーブルにはバラが２本あり，一方は赤で他方は黄色だった\nThere were two roses on the table; one was red and ( ) yellow.",
+  "c": [
+   "another",
+   "the other",
+   "others",
+   "the others"
+  ],
+  "a": 1,
+  "exp": "ですから、Ⓑ the otherが正解です。「ラス1」はthe otherですね。",
+  "rule": {
+   "number": 1,
+   "title": "代名詞①",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5782,
+  "b": "tokkou",
+  "ch": 40,
+  "ch_title": "代名詞①",
+  "th_title": "代名詞①",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nHe closed one of his eyes but not ( ).",
+  "c": [
+   "another",
+   "one another",
+   "other",
+   "the other"
+  ],
+  "a": 3,
+  "exp": "eyesは2つあって、1つはone,「もう一方」はⒹ the otherですね。\n【補足】問題文のどこにもtwoとは書いてません。最近増えてきた出題パターンです。\n\n和訳: 彼は片方の目を閉じたが，もう片方は閉じなかった",
+  "rule": {
+   "number": 2,
+   "title": "代名詞①",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5783,
+  "b": "tokkou",
+  "ch": 40,
+  "ch_title": "代名詞①",
+  "th_title": "代名詞①",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nMay I have ( ) cup of tea?",
+  "c": [
+   "another",
+   "other",
+   "one another",
+   "others"
+  ],
+  "a": 0,
+  "exp": "問題文はあくまで，何度もおかわりできるうちの「もう1杯」ですから，Ⓐ anotherが正解です。\n\n和訳: もう1杯紅茶をいただけますか",
+  "rule": {
+   "number": 3,
+   "title": "代名詞①",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5784,
+  "b": "tokkou",
+  "ch": 40,
+  "ch_title": "代名詞①",
+  "th_title": "代名詞①",
+  "seq": 4,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n知っていることと教えることは別のことだ",
+  "tokens": [
+   "and",
+   "one",
+   "another",
+   "to",
+   "thing",
+   "teach",
+   "is"
+  ],
+  "ans": [
+   "one",
+   "thing",
+   "and",
+   "to",
+   "teach",
+   "is",
+   "another"
+  ],
+  "exp": "直訳「知っていることは1つのこと（one thing）で，教えることはもう1つのこと（another thing）」→「それぞれ別のこと」になります。anotherは，another thingのthingが省略された形です。\n【補足】解答: To know is one thing and to teach is another.（文頭 To know is は紙面の文）\n\n正解: one thing and to teach is another",
+  "rule": {
+   "number": 4,
+   "title": "代名詞①",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5785,
+  "b": "tokkou",
+  "ch": 40,
+  "ch_title": "代名詞①",
+  "th_title": "代名詞①",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び，適する形にしなさい。\nWe should come up Ⓐ<u>with another measures</u> to Ⓑ<u>improve the atmosphere</u> Ⓒ<u>at our welcome parties</u>.",
+  "c": [
+   "with another measures",
+   "improve the atmosphere",
+   "at our welcome parties"
+  ],
+  "a": 0,
+  "exp": "Ⓐのanother measuresが変ですよね。another measureもしくはother measuresに変えます。\n【補足】解答の別形: with other measures。普段から“an other”と意識していれば、こういう問題は楽勝ですよ。\n\n和訳: 歓迎会の雰囲気をよくするために、別の方法を考えるべきだ",
+  "fix": "with another measure",
+  "rule": {
+   "number": 5,
+   "title": "代名詞①",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5786,
+  "b": "tokkou",
+  "ch": 40,
+  "ch_title": "代名詞①",
+  "th_title": "代名詞①",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "各文の( )に共通に入るものを選びなさい。（(a)）\nMrs. Jones is expecting ( ) child.",
+  "c": [
+   "another",
+   "one",
+   "other",
+   "it"
+  ],
+  "a": 0,
+  "exp": "(a)の文は「もう1人子どもが生まれる予定」という意味です。\nis expectingは，本来は「赤ん坊がやってくるのを期待している」という意味です。is pregnant「妊娠している」ではなく，遠回しにis expectingがよく使われるんです。\n【補足】(a)\n\n和訳: (a)ジョーンズさんはもう1人赤ちゃんが生まれる予定だ。",
+  "rule": {
+   "number": 6,
+   "title": "代名詞①",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5787,
+  "b": "tokkou",
+  "ch": 40,
+  "ch_title": "代名詞①",
+  "th_title": "代名詞①",
+  "seq": 7,
+  "v": [],
+  "type": "choice",
+  "q": "各文の( )に共通に入るものを選びなさい。（(b)）\nIf you want a twin room that will cost ( ) 20 dollars.",
+  "c": [
+   "another",
+   "one",
+   "other",
+   "it"
+  ],
+  "a": 0,
+  "exp": "(b)の文はanotherの例外パターンです。another 20 dollars「あと20ドル」という意味です。\n【補足】(b)。another の後ろに数量がくる例外。\n\n和訳: (b)ツインルームをご希望でしたら、さらに20ドル必要です",
+  "rule": {
+   "number": 7,
+   "title": "代名詞①",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5788,
+  "b": "tokkou",
+  "ch": 40,
+  "ch_title": "代名詞①",
+  "th_title": "代名詞①",
+  "seq": 8,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI have five boxes here. One is full of books and ( ) are all empty.",
+  "c": [
+   "other",
+   "the ones",
+   "the other",
+   "the others"
+  ],
+  "a": 3,
+  "exp": "下線部に注目です。空所直後areとallもヒントです。「残り全部」という意味のthe othersが入ります。\n\n和訳: ここに箱が5つあります。1つは本でいっぱいだけど，残りは全部空です",
+  "rule": {
+   "number": 8,
+   "title": "代名詞①",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5789,
+  "b": "tokkou",
+  "ch": 40,
+  "ch_title": "代名詞①",
+  "th_title": "代名詞①",
+  "seq": 9,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nSome students prefer learning a language by reading books, while ( ) prefer to talk with people.",
+  "c": [
+   "some other",
+   "another",
+   "the others",
+   "others"
+  ],
+  "a": 3,
+  "exp": "文頭Some studentsに注目です。「～な生徒もいるし，また…な生徒もいる」という文ですから，Ⓓ othersが正解です。\n【補足】「ほかの方法が好きな生徒」もいれば「全部嫌いって生徒」もいるので，間違っても「残り全部」のthe othersにしないようにしてください。\n\n和訳: 本を読んで言語を習得したいという生徒もいれば，会話をしたいという生徒もいる",
+  "rule": {
+   "number": 9,
+   "title": "代名詞①",
+   "category": "冠詞・名詞・代名詞"
+  }
+ },
+ {
+  "id": 5790,
+  "b": "tokkou",
+  "ch": 40,
+  "ch_title": "代名詞①",
+  "th_title": "代名詞①",
+  "seq": 10,
+  "v": [],
+  "type": "choice",
+  "q": "日本文に合うように、( )に適するものを選びなさい。\n米国出身の先生方もいれば，英国出身の先生方もいる\nSome teachers are from America and ( ) teachers are from Britain.",
+  "c": [
+   "another",
+   "other",
+   "others",
+   "the others"
+  ],
+  "a": 1,
+  "exp": "ひっかけ問題です。空所直後にteachersという名詞があるんです。もしⒸ others，Ⓓ the othersだと，名詞が2つ続いちゃいます。形容詞otherしか入らないんです。\n【補足】other teachers = othersなので，others are～なら正解です。",
+  "rule": {
+   "number": 10,
+   "title": "代名詞①",
+   "category": "冠詞・名詞・代名詞"
+  }
+ }
+]

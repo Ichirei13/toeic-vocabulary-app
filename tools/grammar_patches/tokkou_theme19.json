@@ -1,0 +1,246 @@
+[
+ {
+  "id": 5361,
+  "b": "tokkou",
+  "ch": 19,
+  "ch_title": "不定詞の3用法",
+  "th_title": "不定詞の3用法",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\n( ) not wise to pay little attention to your own and your family's health.",
+  "c": [
+   "There is",
+   "There are",
+   "It were",
+   "It is"
+  ],
+  "a": 3,
+  "exp": "to payに注目です。It is not wise to pay ～ で、It（仮S）、to pay ～（真S）の構文です。to payは主語になります（名詞的用法）。\n\n和訳: 自分と家族の健康にほとんど注意を払わないなんて賢明とはいえない",
+  "rule": {
+   "number": 1,
+   "title": "不定詞の3用法",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5362,
+  "b": "tokkou",
+  "ch": 19,
+  "ch_title": "不定詞の3用法",
+  "th_title": "不定詞の3用法",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nA Dutch scientist, Martinus Willem Beijerinck (1851-1931), is considered to have been the first man ( ) viruses.",
+  "c": [
+   "is studying",
+   "to be studied",
+   "to study",
+   "to studying"
+  ],
+  "a": 2,
+  "exp": "the first manとto studyが「SVの関係」になっています。\n\n和訳: オランダの科学者マルティヌス・ウィレム・ベイエリンク（1851-1931）はウイルスを研究した最初の人とされている",
+  "rule": {
+   "number": 2,
+   "title": "不定詞の3用法",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5363,
+  "b": "tokkou",
+  "ch": 19,
+  "ch_title": "不定詞の3用法",
+  "th_title": "不定詞の3用法",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI needed something to ( ), so I bought a pen.",
+  "c": [
+   "write on",
+   "write to",
+   "write by",
+   "write with"
+  ],
+  "a": 3,
+  "exp": "正解はⒹ write withです。something to write withで「VOの関係」です。もともとはwrite with something「何かを使って書く」です。withは「道具（～を使って）」です。Ⓒ write byはダメです。by～が「手段」を表すのは、おもに「交通手段（たとえばby car）」のときです。また、Ⓐ write onを選ぶとsomething to write onで、これは「何か（その上に）書くもの」で、「紙」などを指します。後ろのI bought a penと合いませんね。\n\n和訳: 何か書くものが必要だったので、ペンを買った",
+  "rule": {
+   "number": 3,
+   "title": "不定詞の3用法",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5364,
+  "b": "tokkou",
+  "ch": 19,
+  "ch_title": "不定詞の3用法",
+  "th_title": "不定詞の3用法",
+  "seq": 4,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内を並べ替えなさい。",
+  "tokens": [
+   "bottle",
+   "to",
+   "corkscrew",
+   "with",
+   "the",
+   "open"
+  ],
+  "ans": [
+   "corkscrew",
+   "to",
+   "open",
+   "the",
+   "bottle",
+   "with"
+  ],
+  "exp": "もともとはopen the bottle with a corkscrewの形でした。withの目的語がa corkscrewなわけです。\n【補足】文の並べ替えは She is looking for a [ bottle / to / corkscrew / with / the / open ]. の [ ] 内の語句。これも「道具のwith」です。\n\n和訳: 彼女はそのビンを開けるための栓抜きを探しています\n\n正解: corkscrew to open the bottle with",
+  "rule": {
+   "number": 4,
+   "title": "不定詞の3用法",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5365,
+  "b": "tokkou",
+  "ch": 19,
+  "ch_title": "不定詞の3用法",
+  "th_title": "不定詞の3用法",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nIn America age and experience are also factors in determining one's salary, but the worker's ability ( ) his job well is the major factor.",
+  "c": [
+   "about performing",
+   "performing",
+   "to have performed",
+   "to perform"
+  ],
+  "a": 3,
+  "exp": "空所直前abilityに注目です。ability to perform「～を行う能力」です。abilityとto performが「同格」なんですが、これはもともとbe able to ～ が ability to ～ になったと考えたほうがイメージがわくかと思います。\n\n和訳: アメリカでは、年齢や経験も給料を決定する要因になるが、働き手が仕事をきちんとこなすことができるかどうかがもっと重要な要因になるのです",
+  "rule": {
+   "number": 5,
+   "title": "不定詞の3用法",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5366,
+  "b": "tokkou",
+  "ch": 19,
+  "ch_title": "不定詞の3用法",
+  "th_title": "不定詞の3用法",
+  "seq": 6,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\nこれらの変化を起こすためには新しい法律が必要です",
+  "tokens": [
+   "needed",
+   "to",
+   "new",
+   "make",
+   "laws",
+   "are"
+  ],
+  "ans": [
+   "new",
+   "laws",
+   "are",
+   "needed",
+   "to",
+   "make"
+  ],
+  "exp": "日本文「起こすためには」→「起こす目的で」ですね。\n【補足】[ ] の後ろに紙面の固定の語句 these changes happen. がある。解答は New laws are needed to make these changes happen.\n\n正解: new laws are needed to make",
+  "rule": {
+   "number": 6,
+   "title": "不定詞の3用法",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5367,
+  "b": "tokkou",
+  "ch": 19,
+  "ch_title": "不定詞の3用法",
+  "th_title": "不定詞の3用法",
+  "seq": 7,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nWe hurried to the station ( ) miss the train.",
+  "c": [
+   "only to",
+   "barely to",
+   "but to",
+   "and we nearly"
+  ],
+  "a": 0,
+  "exp": "副詞的用法の「結果」です。We hurried to the station only to miss the train. の直訳は「ただ電車を逃すためだけに（only to）、駅へ急いだようなもの」で、これを前から「駅へ急いだが、結局逃した」と訳します。\n【補足】従来は“SV, only to ～”のようにコンマがある文で説明されますが、入試では、今回のように「コンマなし」もよく出ます。We hurried to the stationで文が1度切れるので、only以降は「余分な要素」→「副詞的用法」と判断できるわけです。\n\n和訳: 駅まで急いだが、電車を逃してしまった",
+  "rule": {
+   "number": 7,
+   "title": "不定詞の3用法",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5368,
+  "b": "tokkou",
+  "ch": 19,
+  "ch_title": "不定詞の3用法",
+  "th_title": "不定詞の3用法",
+  "seq": 8,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI was very surprised ( ) William going out to dinner with a TV star.",
+  "c": [
+   "see",
+   "have seen",
+   "to see",
+   "seen",
+   "being seen"
+  ],
+  "a": 2,
+  "exp": "I was very surprised to see ～ で、副詞的用法「（感情の）原因」です。「～を見たことが原因で驚いた」となります。\n\n和訳: ウィリアムがテレビに出るような人と食事に行くところを見て、すごくビックリした",
+  "rule": {
+   "number": 8,
+   "title": "不定詞の3用法",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5369,
+  "b": "tokkou",
+  "ch": 19,
+  "ch_title": "不定詞の3用法",
+  "th_title": "不定詞の3用法",
+  "seq": 9,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n企業は過剰投資のせいで利潤を生み出せないことがある",
+  "tokens": [
+   "investment",
+   "to",
+   "make",
+   "heavy",
+   "generate",
+   "too"
+  ],
+  "ans": [
+   "make",
+   "too",
+   "heavy",
+   "investment",
+   "to",
+   "generate"
+  ],
+  "exp": "日本文「過剰投資のせいで～生み出せない」→「あまりに投資しすぎて～できない」と考え、too ～ to ... にします。make investment「投資する」から、make too heavy investment「過剰に投資しすぎる」を作ります。\n【補足】[ ] の前後に紙面の固定の語句 It is possible for firms to ... profit. がある。解答は It is possible for firms to make too heavy investment to generate profit.\n\n正解: make too heavy investment to generate",
+  "rule": {
+   "number": 9,
+   "title": "不定詞の3用法",
+   "category": "不定詞"
+  }
+ }
+]

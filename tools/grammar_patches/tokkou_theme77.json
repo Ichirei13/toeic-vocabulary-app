@@ -1,0 +1,98 @@
+[
+ {
+  "id": 6521,
+  "b": "tokkou",
+  "ch": 77,
+  "ch_title": "「貸す」「借りる」の識別",
+  "th_title": "「貸す」「借りる」の識別",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nMy friend ( ) me some money, which I paid back later on.",
+  "c": [
+   "lost",
+   "borrowed",
+   "lent",
+   "presented"
+  ],
+  "a": 2,
+  "exp": "空所直後がme some moneyです。選択肢でSVOOをとるのはlendだけです。\n\n和訳: 友達がいくらか貸してくれて、私はそのお金を後で返した",
+  "rule": {
+   "number": 1,
+   "title": "「貸す」「借りる」の識別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6522,
+  "b": "tokkou",
+  "ch": 77,
+  "ch_title": "「貸す」「借りる」の識別",
+  "th_title": "「貸す」「借りる」の識別",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI ( ) him more money than I'll ever be able to repay.",
+  "c": [
+   "owe",
+   "borrow",
+   "lend",
+   "own"
+  ],
+  "a": 0,
+  "exp": "空所直後がhim more moneyで、Ⓐ oweとⒸ lendに絞ります。文末にrepay「払い戻す」があるので、Ⓐ owe「借りている」ですね。\n\n和訳: 私は返せないほどのお金を彼に借りている",
+  "rule": {
+   "number": 2,
+   "title": "「貸す」「借りる」の識別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6523,
+  "b": "tokkou",
+  "ch": 77,
+  "ch_title": "「貸す」「借りる」の識別",
+  "th_title": "「貸す」「借りる」の識別",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nMy pen is out of ink. Can I ( ) yours?",
+  "c": [
+   "rent",
+   "hire",
+   "lend",
+   "borrow"
+  ],
+  "a": 3,
+  "exp": "ペンは「無料で借りる」のでborrowを使います。\n\n和訳: 私のペンはインクが切れている。あなたのを借りてもいいですか？",
+  "rule": {
+   "number": 3,
+   "title": "「貸す」「借りる」の識別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6524,
+  "b": "tokkou",
+  "ch": 77,
+  "ch_title": "「貸す」「借りる」の識別",
+  "th_title": "「貸す」「借りる」の識別",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI ( ) an apartment when I lived in Tokyo, but it was very expensive.",
+  "c": [
+   "borrowed",
+   "lent",
+   "rented",
+   "asked"
+  ],
+  "a": 2,
+  "exp": "空所直後an apartmentに注目です。「有料で借りる」はrentです。\n▶ 今回のような「家・部屋を借りる」ときにrentを使う問題は超頻出です。\n\n和訳: 東京に住んでいたときにアパートを借りていたのだが、とても高かった",
+  "rule": {
+   "number": 4,
+   "title": "「貸す」「借りる」の識別",
+   "category": "いろいろな語法"
+  }
+ }
+]

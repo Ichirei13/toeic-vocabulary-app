@@ -1,0 +1,113 @@
+[
+ {
+  "id": 6341,
+  "b": "tokkou",
+  "ch": 68,
+  "ch_title": "think型",
+  "th_title": "think型",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び，適する形にしなさい。\nI Ⓐ<u>have been dreaming</u> Ⓑ<u>to climb</u> the mountain to watch the sun Ⓒ<u>rise</u> above Ⓓ<u>the horizon</u>.",
+  "c": [
+   "have been dreaming",
+   "to climb",
+   "rise",
+   "the horizon"
+  ],
+  "a": 1,
+  "exp": "下線部Ⓐのdreamingに注目です。dreamはthink型で，後ろにはofかthatがくるはずです。to不定詞はきません。\n\n和訳: 日の出を見るために，その山に登ることを，私はずっと思い描いている",
+  "fix": "of climbing",
+  "rule": {
+   "number": 1,
+   "title": "think型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6342,
+  "b": "tokkou",
+  "ch": 68,
+  "ch_title": "think型",
+  "th_title": "think型",
+  "seq": 2,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように，[ ]内を並べ替えなさい。\n騒々しい街中にこんな静かな場所があるとは，私は夢にも思わなかった",
+  "tokens": [
+   "there",
+   "in",
+   "a",
+   "quiet",
+   "of",
+   "place",
+   "such",
+   "being"
+  ],
+  "ans": [
+   "of",
+   "there",
+   "being",
+   "such",
+   "a",
+   "quiet",
+   "place",
+   "in"
+  ],
+  "exp": "dreamedに注目です。選択肢にofがあるので，dream of ～にします。ついof beingとやっちゃうんですが，日本文には「場所がある」とは，私は夢にも思わなかった」とあるので，there beingにします。thereは「動名詞（being）の意味上の主語」です。\n【補足】there beingが生まれるイメージ: I never dreamed that there was such a quiet place in～. → 前置詞の後ろなので動名詞（being）に → I never dreamed of there being such a quiet place in～.\n\n正解: of there being such a quiet place in",
+  "rule": {
+   "number": 2,
+   "title": "think型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6343,
+  "b": "tokkou",
+  "ch": 68,
+  "ch_title": "think型",
+  "th_title": "think型",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI've never met George, but I do know ( ) him. He sounds like a very nice person.",
+  "c": [
+   "to",
+   "from",
+   "out of",
+   "with",
+   "of"
+  ],
+  "a": 4,
+  "exp": "超難問です。普通knowはknow himのように使いますが，今回はknowの直後に前置詞を入れなきゃいけないのでknowは「思う／言う系」つまりthink型を予想してください。know of ～「～について（間接的に）知っている」という熟語です。know himなら「彼を直接知っている」，know of himは「彼を間接的に（うわさなどで）知っている」になります。\n\n和訳: ジョージには一度も会ったことはないけど，彼のことは知っている。聞くところによると，とても良い人のようだ",
+  "rule": {
+   "number": 3,
+   "title": "think型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6344,
+  "b": "tokkou",
+  "ch": 68,
+  "ch_title": "think型",
+  "th_title": "think型",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nMy parents approve ( ) my work and support me fully.",
+  "c": [
+   "by",
+   "between",
+   "of",
+   "into"
+  ],
+  "a": 2,
+  "exp": "approve of～「～に賛成する」という熟語です。これも「賛成」は「思う／言う系」なので，ofは「～について」という意味になります。\n\n和訳: 両親は私の仕事に賛成してくれていて，全面的に支えてくれる",
+  "rule": {
+   "number": 4,
+   "title": "think型",
+   "category": "「型」でマスターできる語法"
+  }
+ }
+]

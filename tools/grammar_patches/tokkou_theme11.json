@@ -1,0 +1,141 @@
+[
+ {
+  "id": 5201,
+  "b": "tokkou",
+  "ch": 11,
+  "ch_title": "最上級",
+  "th_title": "最上級は単純な問題ばかり！",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThis watch is the ( ) expensive of all.",
+  "c": [
+   "best",
+   "highest",
+   "last",
+   "least"
+  ],
+  "a": 3,
+  "exp": "▶ 最上級は単純な問題ばかり！\nthe least expensive「一番高くない」です。leastは「最も～でない」という否定語です（little-less-leastという変化）。\n\n和訳: 「この時計がすべての中で一番安い」",
+  "rule": {
+   "number": 1,
+   "title": "最上級は単純な問題ばかり！",
+   "category": "比較"
+  }
+ },
+ {
+  "id": 5202,
+  "b": "tokkou",
+  "ch": 11,
+  "ch_title": "最上級",
+  "th_title": "最上級",
+  "seq": 2,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n私は春が2番目に好きです",
+  "tokens": [
+   "best",
+   "second",
+   "spring",
+   "the"
+  ],
+  "ans": [
+   "spring",
+   "the",
+   "second",
+   "best"
+  ],
+  "exp": "「一番～だ」はthe -estですが，「○番目」は“the 序数＋-est”の形です。\nI like spring the best. は「一番好き」，I like spring the second best. は「2番目に好き」になります。\n\n正解: spring the second best",
+  "rule": {
+   "number": 2,
+   "title": "最上級",
+   "category": "比較"
+  }
+ },
+ {
+  "id": 5203,
+  "b": "tokkou",
+  "ch": 11,
+  "ch_title": "最上級",
+  "th_title": "最上級を使わないで「一番」と言う",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nSome animals rely more on their sense of smell than on ( ) other sense.",
+  "c": [
+   "any",
+   "no",
+   "none",
+   "those"
+  ],
+  "a": 0,
+  "exp": "▶ 最上級を使わないで「一番」と言う\n“比較級 than any other 単数形”「ほかのどの単数形より～だ」という熟語があります。例文はいつも He is taller than any other boy in his class.「彼はクラスのどの少年よりも背が高い」みたいな文ばかりですが，ここでは少し文が複雑になっています。\n“比較級 than any other 単数形”の形にしてあげればOKです。\n【補足】（78ページ）He is taller than any other boy in his class. の「単数形」のところがねらわれることもあります。この文では，He と any other boy を「1対1」で比べていますね。もし「彼の身長」vs.「複数の身長の合計」の比較だったら，彼は絶対負けます。「1人ずつ比べる」→「other boyは単数形」なわけです。“one of the 最上級 複数形”は「複数あるうちの1つ」ですね。\n\n和訳: 「ほかのどの感覚よりも嗅覚に頼る動物もいる」",
+  "rule": {
+   "number": 3,
+   "title": "最上級を使わないで「一番」と言う",
+   "category": "比較"
+  }
+ },
+ {
+  "id": 5204,
+  "b": "tokkou",
+  "ch": 11,
+  "ch_title": "最上級",
+  "th_title": "最上級",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び，適する形にしなさい。\nTokyo, Ⓐ<u>which is</u> one of the biggest Ⓑ<u>city</u> in the world, is Ⓒ<u>larger</u> than any other Ⓓ<u>city</u> in Japan.",
+  "c": [
+   "which is",
+   "city",
+   "larger",
+   "city"
+  ],
+  "a": 1,
+  "exp": "one of the biggestに注目です。city → citiesと直せばOKです。\n【補足】▶ この問題が粋なのは，後半に larger than any other city という“比較級 than any other 単数形”もあるところです。\n\n和訳: 「東京は，世界の大都市の1つで，日本のどの都市よりも大きい」",
+  "fix": "cities",
+  "rule": {
+   "number": 4,
+   "title": "最上級",
+   "category": "比較"
+  }
+ },
+ {
+  "id": 5205,
+  "b": "tokkou",
+  "ch": 11,
+  "ch_title": "最上級",
+  "th_title": "最上級",
+  "seq": 5,
+  "v": [],
+  "type": "order",
+  "q": "[ ]から( )内に指示された数の語を用いて、日本文に合う英文を完成しなさい。\nガイは愛がいちばん尊いと言う（7語）",
+  "tokens": [
+   "is",
+   "love",
+   "more",
+   "most",
+   "nothing",
+   "precious",
+   "says",
+   "than",
+   "the"
+  ],
+  "ans": [
+   "says",
+   "nothing",
+   "is",
+   "more",
+   "precious",
+   "than",
+   "love"
+  ],
+  "exp": "問題文「ガイは～と言う」から，Guy says ～ が決まります。次に「愛がいちばん尊い」です。まずlove is the most preciousと考えます。これは英文としては合ってるのですが，指定の語数に足りません。語群にnothingがあるので，「愛がいちばん尊い」→「愛より尊いものはない」と考えればOKです。\n\n正解: says nothing is more precious than love",
+  "rule": {
+   "number": 5,
+   "title": "最上級",
+   "category": "比較"
+  }
+ }
+]

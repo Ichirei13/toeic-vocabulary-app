@@ -1,0 +1,101 @@
+[
+ {
+  "id": 6321,
+  "b": "tokkou",
+  "ch": 67,
+  "ch_title": "provide型",
+  "th_title": "provide型",
+  "seq": 1,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように，[ ]内を並べ替えなさい。\n今や我々の必要とするすべての証拠が与えられた",
+  "tokens": [
+   "all the evidence",
+   "provided",
+   "need",
+   "been",
+   "with",
+   "we"
+  ],
+  "ans": [
+   "been",
+   "provided",
+   "with",
+   "all the evidence",
+   "we",
+   "need"
+  ],
+  "exp": "providedに注目です。provide 人 with 物にしたいところですが，beenがあるので受動態（人 is provided with 物）にすればOKです。また，「我々の必要とするすべての証拠」はall the evidence{that} we needで，関係代名詞thatが省略されてます。\n\n正解: been provided with all the evidence we need",
+  "rule": {
+   "number": 1,
+   "title": "provide型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6322,
+  "b": "tokkou",
+  "ch": 67,
+  "ch_title": "provide型",
+  "th_title": "provide型",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe room was filled ( ) smoke.",
+  "c": [
+   "out",
+   "of",
+   "on",
+   "with"
+  ],
+  "a": 3,
+  "exp": "空所直前was filledに注目です。be filled with ～「～でいっぱい」ですね。\nちなみにbe filled with ～= be full of ～ です。\n\n和訳: その部屋には煙が充満していた",
+  "rule": {
+   "number": 2,
+   "title": "provide型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6323,
+  "b": "tokkou",
+  "ch": 67,
+  "ch_title": "provide型",
+  "th_title": "provide型",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe girl who saved the child from drowning has been ( ) with an award for courage.",
+  "c": [
+   "given",
+   "offered",
+   "presented",
+   "promised"
+  ],
+  "a": 2,
+  "exp": "空所直後withに注目です。present 人 with 物「人に物を与える」が受動態になった形です。\n【補足】Ⓒ presented以外，すべて，withがなければ形はOK（SVOOをとる）です。ちなみに，前半who saved the child from drowningのsaveはprevent型です（→テーマ66）。\n\n和訳: 溺れている子どもを助けた少女は勇気を称えられ，表彰された",
+  "rule": {
+   "number": 3,
+   "title": "provide型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6324,
+  "b": "tokkou",
+  "ch": 67,
+  "ch_title": "provide型",
+  "th_title": "provide型",
+  "seq": 4,
+  "v": [],
+  "type": "input",
+  "q": "次の文に1語を補い，正しい文にしなさい。\nMidori, who was endowed special musical talent, kept on playing the violin even after two strings broke in the middle of her performance.",
+  "ans": "Midori, who was endowed with special musical talent, kept on playing the violin even after two strings broke in the middle of her performance.",
+  "exp": "was endowedに注目です。be endowed with「～を授かっている」の形にします。もともとはendow 人 with 才能「人に才能を与える」というprovide型が受動態になったものです。\n\n和訳: ミドリは特別な音楽の才能に恵まれていて，演奏の真っ最中に2本の弦が切れてもバイオリンを弾き続けた\n\n正解: Midori, who was endowed with special musical talent, kept on playing the violin even after two strings broke in the middle of her performance.",
+  "rule": {
+   "number": 4,
+   "title": "provide型",
+   "category": "「型」でマスターできる語法"
+  }
+ }
+]

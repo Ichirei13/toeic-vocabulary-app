@@ -1,0 +1,271 @@
+[
+ {
+  "id": 5461,
+  "b": "tokkou",
+  "ch": 24,
+  "ch_title": "動名詞をとる動詞の特徴",
+  "th_title": "be used to -ing「～することに慣れている」",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nHe is not yet used ( ) in a cold room.",
+  "c": [
+   "living",
+   "to living",
+   "to live",
+   "lived"
+  ],
+  "a": 1,
+  "exp": "▶ be used to -ing「～することに慣れている」\nbe used to -ing「～することに慣れている」の形です。「慣れている」→「反復」というイメージです。\n【補足】「toの後ろに-ingがくるから気をつけろ」なんて丸暗記は不要なんです。\n\n和訳: 彼は寒い部屋で生活するのにまだ慣れていません",
+  "rule": {
+   "number": 1,
+   "title": "be used to -ing「～することに慣れている」",
+   "category": "動名詞"
+  }
+ },
+ {
+  "id": 5462,
+  "b": "tokkou",
+  "ch": 24,
+  "ch_title": "動名詞をとる動詞の特徴",
+  "th_title": "mind -ing",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nWould you mind ( ) this document from page five?",
+  "c": [
+   "copy",
+   "to copy",
+   "copying",
+   "copy for"
+  ],
+  "a": 2,
+  "exp": "▶ mind -ing\n空所直前mindに注目です。mindやconsiderは「頭の中で反復」→「頭の中でグルグルまわる」イメージです。イヤなことがいつまでもグルグルめぐればmind -ing、またconsiderは「あれやこれやグルグル考える」です。\n\n和訳: この書類を5ページからコピーしてもらえませんか？",
+  "rule": {
+   "number": 2,
+   "title": "mind -ing",
+   "category": "動名詞"
+  }
+ },
+ {
+  "id": 5463,
+  "b": "tokkou",
+  "ch": 24,
+  "ch_title": "動名詞をとる動詞の特徴",
+  "th_title": "imagine -ing",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI can't imagine her ( ) in New York.",
+  "c": [
+   "to work",
+   "to be working",
+   "working",
+   "work"
+  ],
+  "a": 2,
+  "exp": "▶ imagine -ing\nimagineに注目です。「頭の中でグルグル想像する」で-ingをとります。imagine her working「彼女が働くことを想像する」になります。herは「動名詞の意味上の主語」です。\n【補足】imagineは難しいと思われ、なかなか問題集でも見かけませんが、青山学院大はとっくに出題してるんです。\n\n和訳: 彼女がニューヨークで働いているところなんか想像できないよ",
+  "rule": {
+   "number": 3,
+   "title": "imagine -ing",
+   "category": "動名詞"
+  }
+ },
+ {
+  "id": 5464,
+  "b": "tokkou",
+  "ch": 24,
+  "ch_title": "動名詞をとる動詞の特徴",
+  "th_title": "look forward to -ing「～を楽しみに待つ」",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的な誤りがあるものを1つ選び、適する形にしなさい。\nJames said Ⓐ<u>that</u> he Ⓑ<u>was</u> Ⓒ<u>looking</u> forward to Ⓓ<u>meet</u> the President.",
+  "c": [
+   "that",
+   "was",
+   "looking",
+   "meet"
+  ],
+  "a": 3,
+  "exp": "▶ look forward to -ing「～を楽しみに待つ」\nlook forward to -ing「～を楽しみに待つ」の形にします。設問(3)のimagineと同じように、「楽しいことを想像する」って意味なんです。\n【補足】大学入試でも異常なほど出るので暗記させられたと思いますが、「頭の中でグルグル想像」と理解してくださいね。\n\n和訳: ジェームズは大統領に会うのを楽しみにしていると言っていた",
+  "fix": "meeting",
+  "rule": {
+   "number": 4,
+   "title": "look forward to -ing「～を楽しみに待つ」",
+   "category": "動名詞"
+  }
+ },
+ {
+  "id": 5465,
+  "b": "tokkou",
+  "ch": 24,
+  "ch_title": "動名詞をとる動詞の特徴",
+  "th_title": "give up -ing",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的な誤りがあるものを1つ選び、適する形にしなさい。\nIn many cases the schools Ⓐ<u>themselves</u> Ⓑ<u>have given</u> up Ⓒ<u>to cook</u> meals in kitchens on the Ⓓ<u>premises</u>.",
+  "c": [
+   "themselves",
+   "have given",
+   "to cook",
+   "premises"
+  ],
+  "a": 2,
+  "exp": "▶ give up -ing\nhave given upに注目です。give up -ingの形にすればOKですね。\n\n和訳: 多くの場合、学校は校内のキッチンで給食を作ることをやめてしまった",
+  "fix": "cooking",
+  "rule": {
+   "number": 5,
+   "title": "give up -ing",
+   "category": "動名詞"
+  }
+ },
+ {
+  "id": 5466,
+  "b": "tokkou",
+  "ch": 24,
+  "ch_title": "動名詞をとる動詞の特徴",
+  "th_title": "miss -ing",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的な誤りがあるものを1つ選び、適する形にしなさい。\nI miss Ⓐ<u>to work</u> in the Ⓑ<u>advertising</u> industry. Maybe I Ⓒ<u>can</u> get my old job Ⓓ<u>back</u>.",
+  "c": [
+   "to work",
+   "advertising",
+   "can",
+   "back"
+  ],
+  "a": 0,
+  "exp": "▶ miss -ing\nmiss「逃す」は「逃避」で、miss -ingの形になります。\n【補足】この英文のmissは、「逃す」→「～がいない［～ができない］のを寂しく思う」という意味です。I miss you.「君がいなくて寂しい」と同じmissです。\n\n和訳: 広告業で働けないのを寂しく思う。また昔の仕事に戻るかも",
+  "fix": "working",
+  "rule": {
+   "number": 6,
+   "title": "miss -ing",
+   "category": "動名詞"
+  }
+ },
+ {
+  "id": 5467,
+  "b": "tokkou",
+  "ch": 24,
+  "ch_title": "動名詞をとる動詞の特徴",
+  "th_title": "avoid -ing",
+  "seq": 7,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的な誤りがあるものを1つ選び、適する形にしなさい。\nⒶ<u>In order</u> to avoid Ⓑ<u>to make</u> mistakes in your e-mail, it is Ⓒ<u>advisable</u> to check your message before you send Ⓓ<u>it</u>.",
+  "c": [
+   "In order",
+   "to make",
+   "advisable",
+   "it"
+  ],
+  "a": 1,
+  "exp": "▶ avoid -ing\navoid「避ける」は、やはり「逃避」です。avoid -ingの形にします。\n\n和訳: eメールで間違いを避けるために、送信前にチェックすることをすすめます",
+  "fix": "making",
+  "rule": {
+   "number": 7,
+   "title": "avoid -ing",
+   "category": "動名詞"
+  }
+ },
+ {
+  "id": 5468,
+  "b": "tokkou",
+  "ch": 24,
+  "ch_title": "動名詞をとる動詞の特徴",
+  "th_title": "cannot help -ing「～せざるをえない」",
+  "seq": 8,
+  "v": [],
+  "type": "choice",
+  "q": "日本文に合うように、( )内に適するものを選びなさい。\n彼はコンサートの途中でつい眠ってしまった\nHe could not help ( ) during the concert.",
+  "c": [
+   "falling asleep",
+   "fall sleeping",
+   "fell asleep",
+   "to fall asleep"
+  ],
+  "a": 0,
+  "exp": "▶ cannot help -ing「～せざるをえない」\ncannot help -ing「～せざるをえない」という熟語です。実はhelpにも「避ける」という意味があるんです。cannot help -ingは直訳「～することを避けることができない」→「～せざるをえない」になりました。\n【補足】ちなみに、会話表現I can't help it.「しょうがないじゃん」も、「それを避けることができない」から考えればカンタンですね。\n\n和訳: 彼はコンサートの途中でつい眠ってしまった",
+  "rule": {
+   "number": 8,
+   "title": "cannot help -ing「～せざるをえない」",
+   "category": "動名詞"
+  }
+ },
+ {
+  "id": 5469,
+  "b": "tokkou",
+  "ch": 24,
+  "ch_title": "動名詞をとる動詞の特徴",
+  "th_title": "put off",
+  "seq": 9,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nDon't ( ) going to the doctor, or your cold will get worse.",
+  "c": [
+   "take off",
+   "pay off",
+   "put off",
+   "come off"
+  ],
+  "a": 2,
+  "exp": "▶ put off\n空所直後goingに注目です。後ろに-ingをとるのは、Ⓒ put off「延期する」だけです。ほかの選択肢は、Ⓐ take off「服を脱ぐ／離陸する」、Ⓑ pay off「清算する」、Ⓓ come off「離れる」です。\n\n和訳: 医者に行くのを延ばしちゃダメだよ。じゃないと風邪が悪化するよ",
+  "rule": {
+   "number": 9,
+   "title": "put off",
+   "category": "動名詞"
+  }
+ },
+ {
+  "id": 5470,
+  "b": "tokkou",
+  "ch": 24,
+  "ch_title": "動名詞をとる動詞の特徴",
+  "th_title": "object to -ing / be opposed to -ing「反対する」",
+  "seq": 10,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nNo wonder your parents objected ( ) in such extravagance.",
+  "c": [
+   "you indulge",
+   "to your indulging",
+   "to you to indulge",
+   "you indulged",
+   "that you to indulge"
+  ],
+  "a": 1,
+  "exp": "▶ object to -ing / be opposed to -ing「反対する」\nobject to -ing / be opposed to -ing「反対する」は、「逃避」→「反対」というイメージにつながります。yourは「意味上の主語」です。\n\n和訳: そんなに浪費している君に、ご両親が反対するのは無理もない",
+  "rule": {
+   "number": 10,
+   "title": "object to -ing / be opposed to -ing「反対する」",
+   "category": "動名詞"
+  }
+ },
+ {
+  "id": 5471,
+  "b": "tokkou",
+  "ch": 24,
+  "ch_title": "動名詞をとる動詞の特徴",
+  "th_title": "objection to -ing",
+  "seq": 11,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI have a strong objection ( ) treated like this.",
+  "c": [
+   "to be",
+   "to being",
+   "whether I am",
+   "whether I should be"
+  ],
+  "a": 1,
+  "exp": "▶ objection to -ing\n発展問題です。objectionに注目してください。objectが名詞objectionになっても、後ろのto -ingは変わりません。object to -ing → objection to -ingというイメージです。\n\n和訳: このように扱われることに対し、ひどく不満があります",
+  "rule": {
+   "number": 11,
+   "title": "objection to -ing",
+   "category": "動名詞"
+  }
+ }
+]

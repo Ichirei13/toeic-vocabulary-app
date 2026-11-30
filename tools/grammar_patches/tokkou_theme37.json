@@ -1,0 +1,100 @@
+[
+ {
+  "id": 5721,
+  "b": "tokkou",
+  "ch": 37,
+  "ch_title": "関係詞の発展問題",
+  "th_title": "「関係代名詞」のas",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nAs is often the case ( ) children, Fred had recovered by the time the doctor arrived.",
+  "c": [
+   "over",
+   "off",
+   "to",
+   "with",
+   "on"
+  ],
+  "a": 3,
+  "exp": "▶ 「関係代名詞」のas\nAs is often the case with children「子どもにはよくあることなのだが」です。このように、asではなくwithが空所になることもよくあります。\n\n和訳: 子どもにはよくあることなのだが、フレッドは医者が着く前に治ってしまった",
+  "rule": {
+   "number": 1,
+   "title": "「関係代名詞」のas",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5722,
+  "b": "tokkou",
+  "ch": 37,
+  "ch_title": "関係詞の発展問題",
+  "th_title": "「関係代名詞」のas",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nGrandpa, ( ) was usual with him, took the dog out for a walk.",
+  "c": [
+   "it",
+   "as",
+   "what",
+   "who",
+   "although"
+  ],
+  "a": 1,
+  "exp": "▶ 「関係代名詞」のas\nas was usual with ～＝as was often the case with ～ になります。\n\n和訳: おじいちゃんは、よくあることだが、犬の散歩にでかけた",
+  "rule": {
+   "number": 2,
+   "title": "「関係代名詞」のas",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5723,
+  "b": "tokkou",
+  "ch": 37,
+  "ch_title": "関係詞の発展問題",
+  "th_title": "関係詞の「補格」!?",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nHe is the perfect accountant, ( ) his predecessor was not.",
+  "c": [
+   "that",
+   "which",
+   "who",
+   "whom"
+  ],
+  "a": 1,
+  "exp": "▶ 関係詞の「補格」!?\n難問です。空所の後ろ his predecessor was notで欠けてるのは、wasの「補語（SVCのC）」です。主語が欠ければ「主格」、目的語が欠ければ「目的格」でした。ですから「補語がない」のは「補格」ということになります。悲しいことに「補格」という言葉は存在しませんが、英語をマスターするうえで「補格はwhich」と覚えるとラクです。ですから、Ⓑ whichが正解です。「補格のwhich」と考えてください。\n▶ オールマイティーのthatも「補格」で使えるんですが、この問題では直前にコンマがあるのでアウトです。“～, that”はダメでしたね（→ p.198）。ちなみに、もともと補語は「人そのもの」ではなく「人の性質・状態」を表すので、「補格」には、whoではなくwhich / thatを使うんです。マニアックな内容ですから、面倒なら「補格はwhich / that」と考えれば十分です。\n\n和訳: 彼は完璧な会計士である。彼の前任者はそうではなかったが",
+  "rule": {
+   "number": 3,
+   "title": "関係詞の「補格」!?",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5724,
+  "b": "tokkou",
+  "ch": 37,
+  "ch_title": "関係詞の発展問題",
+  "th_title": "関係詞の「補格」!?",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThis is one case ( ) you have to be especially cautious.",
+  "c": [
+   "which",
+   "where",
+   "what",
+   "how"
+  ],
+  "a": 1,
+  "exp": "▶ 関係詞の「補格」!?\n空所の後ろ you have to be especially cautiousは「完全（SVC）」です。関係副詞はⒷwhereとⒹhowで、caseを先行詞にするのはⒷwhereです。\n▶ case / situationなどは「～する場面・状況」という意味なのでwhereと相性がいいのです。もしくはこの際、caseは「箱（＝物をしまう場所）」と考えてwhereってのもアリでしょう。\n\n和訳: これが特に注意しなければならない場合の1つです",
+  "rule": {
+   "number": 4,
+   "title": "関係詞の「補格」!?",
+   "category": "関係詞"
+  }
+ }
+]

@@ -1,0 +1,109 @@
+[
+ {
+  "id": 5861,
+  "b": "tokkou",
+  "ch": 44,
+  "ch_title": "「用法」がねらわれる形容詞",
+  "th_title": "「用法」がねらわれる形容詞",
+  "seq": 1,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように，[ ]内を並べ替えなさい。\n出席者は食事に満足していたと思います",
+  "tokens": [
+   "food",
+   "pleased",
+   "present",
+   "the",
+   "those",
+   "were",
+   "with"
+  ],
+  "ans": [
+   "those",
+   "present",
+   "were",
+   "pleased",
+   "with",
+   "the",
+   "food"
+  ],
+  "exp": "日本文「出席者」に注目です。those presentで「出席者」という意味です。もともとはthose {who are} presentです（who areが慣用的に省略）。このpresentは「出席している（叙述用法）」なんです（areの補語になっていますね）。ちなみにthoseは「人々」です。「〜に満足している」はbe pleased with 〜ですね。\n\n正解: those present were pleased with the food",
+  "rule": {
+   "number": 1,
+   "title": "「用法」がねらわれる形容詞",
+   "category": "形容詞・副詞"
+  }
+ },
+ {
+  "id": 5862,
+  "b": "tokkou",
+  "ch": 44,
+  "ch_title": "「用法」がねらわれる形容詞",
+  "th_title": "「用法」がねらわれる形容詞",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThese ( ) flowers were all that remained in the garden after the storm.",
+  "c": [
+   "three yellow little",
+   "little three yellow",
+   "yellow three little",
+   "three little yellow"
+  ],
+  "a": 3,
+  "exp": "正しい「形容詞の語順」を選ぶ問題です。「3つ・小さい・黄色」の花を探す場合，最初は「黄色」の花から探すはずです。黄色の花の前で「大小」を判断し，最後にその花を「3つ」とるはずですね。認識上ではthree ← little ← yellowですので，Ⓓ three little yellowが正解です。\n\n和訳: 「この3つの小さな黄色い花だけが，嵐の後に庭に残った」（直訳「この3つの小さな黄色い花が嵐の後で庭に残ったすべてです」）",
+  "rule": {
+   "number": 2,
+   "title": "「用法」がねらわれる形容詞",
+   "category": "形容詞・副詞"
+  }
+ },
+ {
+  "id": 5863,
+  "b": "tokkou",
+  "ch": 44,
+  "ch_title": "「用法」がねらわれる形容詞",
+  "th_title": "「用法」がねらわれる形容詞",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nWe could meet downtown. ( ) ?",
+  "c": [
+   "Are you convenient",
+   "Is it convenient of you",
+   "Will that be convenient for you",
+   "Will you be convenient"
+  ],
+  "a": 2,
+  "exp": "convenientについては，「You are convenient. はダメ，It is convenient. が正しい」という説明ばかりされますが，入試ではその一歩先の問題が出ます。英文法の核心：（×）「人」を主語にしない（You are convenient. → It is convenient.）／（◎）It is convenient for you. で覚える（主語はit以外もOK）。It is convenient for you. という基本形で覚えてください。ただし，主語はitでもthatでも（人じゃなければ）何でもOKです。そして大事なのは，convenientの後ろにくるfor youです。「人をSにしない」ということは，前置詞のforをとるはずですよね。▶逆に「人を主語にするときはof」のはずです（例 It is kind of you to 〜）。今回の問題，なまじIt is convenient.という文ばかり教わるので，Ⓑ Is it convenient of youにひっかかるかもしれませんが，ofがアウトですね。\n\n和訳: 「都心で会いたいんだけど。あなたは都合いいですか」",
+  "rule": {
+   "number": 3,
+   "title": "「用法」がねらわれる形容詞",
+   "category": "形容詞・副詞"
+  }
+ },
+ {
+  "id": 5864,
+  "b": "tokkou",
+  "ch": 44,
+  "ch_title": "「用法」がねらわれる形容詞",
+  "th_title": "「用法」がねらわれる形容詞",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nA: Who is this in the picture? B: It's my ( ) son.",
+  "c": [
+   "three years old",
+   "three-years-old",
+   "three-years old",
+   "three-year-old"
+  ],
+  "a": 3,
+  "exp": "Ⓓ three-year-old「3歳の」は直後のsonを修飾してます。ハイフンで結ばれて形容詞化（直後の単語を修飾）してるんです。形容詞には「単数・複数の概念」はありませんよね（形容詞に「数えられる・数えられない」なんてないですよね）。だからthree-years-oldではなく，three-year-oldになるんです。正解以外の選択肢はすべてyearsですね。▶まとめると，「❶ハイフンで形容詞化，❷形容詞が複数になるわけない」です。\n\n和訳: 「A：写真のこの子は誰？／B：3歳になるウチの息子よ」",
+  "rule": {
+   "number": 4,
+   "title": "「用法」がねらわれる形容詞",
+   "category": "形容詞・副詞"
+  }
+ }
+]

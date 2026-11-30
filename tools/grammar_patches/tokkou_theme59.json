@@ -1,0 +1,163 @@
+[
+ {
+  "id": 6161,
+  "b": "tokkou",
+  "ch": 59,
+  "ch_title": "倒置",
+  "th_title": "会話問題でも頻出の「Sもそうだ」",
+  "seq": 1,
+  "v": [],
+  "type": "input",
+  "q": "対話の意味が通じるように、( )に適する語を入れなさい。\nA: I went to the Christmas party last night.\nB: So ( ) I.",
+  "ans": [
+   "did"
+  ],
+  "exp": "▶ 会話問題でも頻出の「Sもそうだ」\n肯定文に対する発言なので、So VS.「私もそうだ」の形にします。I went to ～ は一般動詞の過去形なので、倒置（疑問文の語順）では did を使って So did I. とすればOKです。\n【補足】So VS. / Neither VS. / Nor VS. は「Sも」という新しい情報を付け足す。Sは新情報で大切なので基本的に後ろに持ってくる。新情報のSを出し惜しみして後ろまわしにする結果、So VS. のように倒置が起こる。\n【Sもそうだ】（肯定文の後ろで）So VS.「Sもそうだ」／（否定文の後ろで）Neither VS. / Nor VS.「Sもそうだ（＝そうじゃない）」。\n【ミスするパターン】ⒶVのミス：必ず前文のVに合わせる。Ⓑ「倒置」のミス：倒置とは「疑問文の形」にすること（×）Cared he～ ではなく、（○）Did he care～ が正しい倒置。Ⓒ否定のミス：（×）I don’t, neither. ／（○）I don’t, either. ⒹSo SV.「そのとおり」との混同：So SV. とはハッキリ区別すること。\n\n和訳: A：昨夜、クリスマスパーティに行ったんだ。／B：私もだよ。\n\n正解: did",
+  "rule": {
+   "number": 1,
+   "title": "会話問題でも頻出の「Sもそうだ」",
+   "category": "否定・疑問・倒置"
+  }
+ },
+ {
+  "id": 6162,
+  "b": "tokkou",
+  "ch": 59,
+  "ch_title": "倒置",
+  "th_title": "倒置",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\n“I don’t want to go there with him.” “( ).”",
+  "c": [
+   "Neither I don’t",
+   "Neither do I",
+   "I don’t, neither",
+   "Neither I do"
+  ],
+  "a": 1,
+  "exp": "1文目が「否定文」なので、Neither VS.「Sもそうだ」の形を選べばOKです。Ⓑ Neither do I「私もそうだ（彼と一緒にそこに行きたくない）」となります。ちなみに、（×）Ⓒ I don’t, neither は、否定を表す not と neither が重複するのでアウトです（I don’t, either. ならOK）。\n\n和訳: 私は彼と一緒にそこに行きたくない。／私もそうだよ。",
+  "rule": {
+   "number": 2,
+   "title": "倒置",
+   "category": "否定・疑問・倒置"
+  }
+ },
+ {
+  "id": 6163,
+  "b": "tokkou",
+  "ch": 59,
+  "ch_title": "倒置",
+  "th_title": "倒置",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nHe never invented the Internet, ( ) claim to.",
+  "c": [
+   "did he not",
+   "never he did",
+   "nevertheless did he",
+   "nor did he",
+   "nor was he"
+  ],
+  "a": 3,
+  "exp": "空所前が「否定文」で、今回は Nor VS.「Sもそうだ」の形になる。Ⓓ nor did he が正解です。nor did he claim to {invent the Internet}「彼はそうだ（インターネットを発明した）と主張もしなかった」ということです。\n\n和訳: 彼はインターネットを発明しなかったし、またそうだと主張もしなかった。",
+  "rule": {
+   "number": 3,
+   "title": "倒置",
+   "category": "否定・疑問・倒置"
+  }
+ },
+ {
+  "id": 6164,
+  "b": "tokkou",
+  "ch": 59,
+  "ch_title": "倒置",
+  "th_title": "文頭の否定語 → 倒置",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nHardly ( ) started when it began to rain.",
+  "c": [
+   "have the picnic",
+   "had the picnic",
+   "the picnic have",
+   "the picnic had"
+  ],
+  "a": 1,
+  "exp": "▶ 文頭の否定語 → 倒置\n文頭の Hardly という準否定語に注目します。後ろは倒置を考え、Ⓑ had the picnic を選べばOKです（後ろに過去形 began があるので「過去の一点まで」のことを表す過去完了形。そもそも Ⓐ have the picnic なら has になるはずです）。Hardly VS ～ when sv. で、直訳「svしたときはほとんどSVしていなかった」→「SVするとすぐにsvだ」となります。\n【補足】「文頭に否定語がきたら倒置が起きる」というルール。強制倒置の形は「文頭の否定語＋倒置」で、倒置は疑問文と同じ語順（do・does・didを利用することもある）。倒置になっても「形が変わる」だけで、「意味」は変わらない。普通の語順のつもりで訳せばOK。\n強制倒置でよく使われる否定語：Ⓐ完全否定 Not / Never / Little（倒置で使う Little は「完全否定」の意味）。Ⓑ準否定語 Hardly / Scarcely「ほとんど～ない」、Rarely / Seldom「めったに～ない」（頻度を表す）。Ⓒ要注意の否定語 Only「～しかない」、Nowhere「どこでも～ない」。notやneverだけでなく、いろいろな否定語に注意（特に only は「～しかない」という否定語）。\n\n和訳: ピクニックが始まるとすぐに雨が降り出した。",
+  "rule": {
+   "number": 4,
+   "title": "文頭の否定語 → 倒置",
+   "category": "否定・疑問・倒置"
+  }
+ },
+ {
+  "id": 6165,
+  "b": "tokkou",
+  "ch": 59,
+  "ch_title": "倒置",
+  "th_title": "強制倒置の頻出パターン（副詞の割り込み）",
+  "seq": 5,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内を並べ替えなさい。",
+  "tokens": [
+   "a",
+   "after",
+   "becoming",
+   "only",
+   "parent",
+   "yourself"
+  ],
+  "ans": [
+   "Only",
+   "after",
+   "becoming",
+   "a",
+   "parent",
+   "yourself"
+  ],
+  "exp": "▶ 強制倒置の頻出パターン（副詞の割り込み）\n語群の only とコンマ後の will you realize ～ に注目して、“Only ～ VS.” という強制倒置を考えます。after を前置詞として使い、Only after becoming a parent yourself, will you realize ～ とすればOKです（再帰代名詞 yourself は「あなた自身が」と強調する用法）。文頭の否定語 Only の後に、副詞のカタマリ（after ～）が割り込んで、その後に倒置（will you）が起きる頻出パターンになります。\n【補足】Only after ～ VS.「～した後だけSVする」→「～して初めてSVする」はよく使われる形。\n強制倒置は「否定語の直後に倒置がくる」のが基本だが、実際の入試では「否定語の後ろに副詞が割り込む」パターンが多く、“否定語（副詞）VS.” の形になる。副詞の後になってから倒置が起きるのがポイント。\n\n和訳: 親のありがたみは、自分自身が親となってからこそよくわかるものです。\n\n正解: Only after becoming a parent yourself",
+  "rule": {
+   "number": 5,
+   "title": "強制倒置の頻出パターン（副詞の割り込み）",
+   "category": "否定・疑問・倒置"
+  }
+ },
+ {
+  "id": 6166,
+  "b": "tokkou",
+  "ch": 59,
+  "ch_title": "倒置",
+  "th_title": "強制倒置の応用パターン（前置詞のカタマリが否定語になる）",
+  "seq": 6,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\nいかなる事情においても、社有車の私的な利用は認められていない。",
+  "tokens": [
+   "employees",
+   "to",
+   "are",
+   "circumstances",
+   "permitted",
+   "use",
+   "no"
+  ],
+  "ans": [
+   "no",
+   "circumstances",
+   "are",
+   "employees",
+   "permitted",
+   "to",
+   "use"
+  ],
+  "exp": "▶ 強制倒置の応用パターン（前置詞のカタマリが否定語になる）\n日本文「いかなる事情においても～ない」と、文頭の Under、語群の circumstances と no に注目して、Under no circumstances VS の形を考えます。後ろは語群 permit に注目して、permit 人 to ～「人が～するのを許可する」の倒置で、are employees permitted to ～ とすればOKです。\n【補足】Under no circumstances「どんな状況であれ～ない」や At no time「決して～ない」など、「前置詞の目的語に否定語」→「前置詞句全体で1つの否定語扱い」というパターン。さすがに前置詞の前に no が飛び出すことはありえないので、Under no circumstances などを1つの否定語として扱う。\nちなみに、Under no circumstances VS は今回のように「注意」するときによく使われる形。\n\n和訳: いかなる事情においても、社有車の私的な利用は認められていない。\n\n正解: no circumstances are employees permitted to use",
+  "rule": {
+   "number": 6,
+   "title": "強制倒置の応用パターン（前置詞のカタマリが否定語になる）",
+   "category": "否定・疑問・倒置"
+  }
+ }
+]

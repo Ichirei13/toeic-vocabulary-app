@@ -1,0 +1,108 @@
+[
+ {
+  "id": 6281,
+  "b": "tokkou",
+  "ch": 65,
+  "ch_title": "persuade型",
+  "th_title": "persuade型",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThere's no way you can talk me ( ) going.",
+  "c": [
+   "in",
+   "to",
+   "off",
+   "into"
+  ],
+  "a": 3,
+  "exp": "空所直前 talk meに注目です。talkは「他動詞」でpersuade型ですね。\n\n和訳: 君が僕を説得して行かせようとすることなんてできないよ",
+  "rule": {
+   "number": 1,
+   "title": "persuade型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6282,
+  "b": "tokkou",
+  "ch": 65,
+  "ch_title": "persuade型",
+  "th_title": "persuade型",
+  "seq": 2,
+  "v": [],
+  "type": "input",
+  "q": "各文がほぼ同じ意味になるように、( )に適する語を入れなさい。\n(a) Jody's mother persuaded her not to quit school.\n(b) Jody's mother ( ) her out of quitting school.",
+  "ans": [
+   "talked",
+   "persuaded"
+  ],
+  "exp": "(a)はpersuade 人 to ～ の形（tell型）ですね。「説得して退学をやめさせる」という意味です。下の文はout ofがあるので、talk 人 out of -ingの形にすればOKです（過去形talkedにするのを忘れないように）。\n【補足】この問題、persuadedと書いても正解になるはずです（確かにpersuadeのほうが頻度は低いのですが、英英辞典にも載っているので入試問題としてはアリでしょう）。作成者はtalkしか頭になかったのでしょうが、思わぬ別解が……。\n\n和訳: ジョディーのお母さんは彼女を説得して、学校をやめさせなかった\n\n正解: talked / persuaded",
+  "rule": {
+   "number": 2,
+   "title": "persuade型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6283,
+  "b": "tokkou",
+  "ch": 65,
+  "ch_title": "persuade型",
+  "th_title": "persuade型",
+  "seq": 3,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ] 内を並べ替えなさい。\n「私たちは彼を説得して、とうとうダンス・パーティーに行かせた」",
+  "tokens": [
+   "going",
+   "talked",
+   "to",
+   "him",
+   "dance",
+   "into",
+   "we",
+   "a"
+  ],
+  "ans": [
+   "We",
+   "talked",
+   "him",
+   "into",
+   "going",
+   "to",
+   "a",
+   "dance"
+  ],
+  "exp": "talk 人 into -ingの形にすればOKです。\n\n正解: We talked him into going to a dance",
+  "rule": {
+   "number": 3,
+   "title": "persuade型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6284,
+  "b": "tokkou",
+  "ch": 65,
+  "ch_title": "persuade型",
+  "th_title": "persuade型",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI was talked ( ) buying a big car by my sister.",
+  "c": [
+   "about",
+   "away from",
+   "out of",
+   "to"
+  ],
+  "a": 2,
+  "exp": "空所直前I was talkedに注目です。この受動態は、もともとtalk meという「他動詞」だったわけです。つまりpersuade型なので、intoかout ofを探します。選択肢にはⒸ out ofしかないので、これが正解です。\n\n和訳: 姉に説得されて、大きい車を買うのはやめました",
+  "rule": {
+   "number": 4,
+   "title": "persuade型",
+   "category": "「型」でマスターできる語法"
+  }
+ }
+]

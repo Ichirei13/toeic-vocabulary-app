@@ -1,0 +1,118 @@
+[
+ {
+  "id": 5701,
+  "b": "tokkou",
+  "ch": 36,
+  "ch_title": "関係形容詞・複合関係形容詞",
+  "th_title": "関係形容詞は「whatが膨れただけ」",
+  "seq": 1,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n彼はなけなしのお金をはたいて新車を買った",
+  "tokens": [
+   "he",
+   "what",
+   "little",
+   "had",
+   "money"
+  ],
+  "ans": [
+   "what",
+   "little",
+   "money",
+   "he",
+   "had"
+  ],
+  "exp": "▶ 関係形容詞は「whatが膨れただけ」\nwhat he had → whatの後ろにmoneyをくっつけて「膨らませる」→ what money he had → moneyの前にlittleを置く → what little money he had。\n文法的には、whatは関係代名詞、what moneyは関係形容詞です。つまり関係形容詞は「whatが膨れただけ」なんです。\n【補足】解答: He took what little money he had and ～.\n\n正解: what little money he had",
+  "rule": {
+   "number": 1,
+   "title": "関係形容詞は「whatが膨れただけ」",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5702,
+  "b": "tokkou",
+  "ch": 36,
+  "ch_title": "関係形容詞・複合関係形容詞",
+  "th_title": "関係形容詞は「whatが膨れただけ」",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI gave him ( ) help I could give.",
+  "c": [
+   "how",
+   "whoever",
+   "which",
+   "what"
+  ],
+  "a": 3,
+  "exp": "▶ 関係形容詞は「whatが膨れただけ」\nwhat I could give「私があげることができたもの」→ what help I could give「私があげられたもの、つまり助け」\n\n和訳: 私は彼にできる限りの援助をした",
+  "rule": {
+   "number": 2,
+   "title": "関係形容詞は「whatが膨れただけ」",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5703,
+  "b": "tokkou",
+  "ch": 36,
+  "ch_title": "関係形容詞・複合関係形容詞",
+  "th_title": "「複合関係形容詞」でも基本は同じ",
+  "seq": 3,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n私はあなたがしてくださる援助すべてに感謝しております",
+  "tokens": [
+   "thankful",
+   "help",
+   "can",
+   "for",
+   "me",
+   "you",
+   "whatever",
+   "offer"
+  ],
+  "ans": [
+   "thankful",
+   "for",
+   "whatever",
+   "help",
+   "you",
+   "can",
+   "offer",
+   "me"
+  ],
+  "exp": "▶ 「複合関係形容詞」でも基本は同じ\n「関係形容詞」に-everがくっついたのが「複合関係形容詞」です。whateverが膨れたのがwhatever moneyです。\n「～に感謝しております」はbe thankful for ～です。次に「あなたがしてくださる援助すべて」ですが、典型的なミスは、(×) whatever you can offer me help です。what / whateverの後ろには「不完全」がくるはずですよね。\"offer 人 物\"は「完全」です。ここを「不完全」にする必要があるんです。そこで「whatを膨らませる（whatの後ろに名詞をくっつける）」発想で、whateverをwhatever helpにします。後ろは you can offer me で offerの「物」が不足で不完全になりますね。\nあくまでeverがついただけで、文法構造は何も変わってません。もちろん訳すときは、everがあるので「譲歩」です。\n\n正解: thankful for whatever help you can offer me",
+  "rule": {
+   "number": 3,
+   "title": "「複合関係形容詞」でも基本は同じ",
+   "category": "関係詞"
+  }
+ },
+ {
+  "id": 5704,
+  "b": "tokkou",
+  "ch": 36,
+  "ch_title": "関係形容詞・複合関係形容詞",
+  "th_title": "複合関係詞は「no matter 疑問詞」で分解",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\n( ) what problems come up in meetings, Patti is always able to deal with them.",
+  "c": [
+   "Somehow",
+   "Other than",
+   "No matter",
+   "However"
+  ],
+  "a": 2,
+  "exp": "▶ 複合関係詞は「no matter 疑問詞」で分解\nNo matter what problems come up in meetings ＝ Whatever problems come up in meetings です。複合関係詞は「副詞節のときは\"no matter 疑問詞\"で分解可能」でしたよね（→ p.216）。\n\n和訳: 会議でどんな問題が上がろうとも、パティはいつも対処してしまう",
+  "rule": {
+   "number": 4,
+   "title": "複合関係詞は「no matter 疑問詞」で分解",
+   "category": "関係詞"
+  }
+ }
+]

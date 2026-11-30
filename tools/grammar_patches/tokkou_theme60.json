@@ -1,0 +1,157 @@
+[
+ {
+  "id": 6181,
+  "b": "tokkou",
+  "ch": 60,
+  "ch_title": "tell型",
+  "th_title": "tell型",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nPlease tell him ( ) me back.",
+  "c": [
+   "call",
+   "calling",
+   "called",
+   "to call"
+  ],
+  "a": 3,
+  "exp": "tell 人 to～「人に～するように言う」の形ですね。\n\n和訳: 「彼に折り返し電話するように伝えてください」",
+  "rule": {
+   "number": 1,
+   "title": "tell型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6182,
+  "b": "tokkou",
+  "ch": 60,
+  "ch_title": "tell型",
+  "th_title": "tell型",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nPlease ( ) me to ring up the client after lunch.",
+  "c": [
+   "remember",
+   "remind",
+   "regain",
+   "recognize",
+   "refer"
+  ],
+  "a": 1,
+  "exp": "remind 人 to～「人が～するように思い出させる」の形です。\n\n和訳: 「昼食後にお客様に電話することを教えてね」",
+  "rule": {
+   "number": 2,
+   "title": "tell型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6183,
+  "b": "tokkou",
+  "ch": 60,
+  "ch_title": "tell型",
+  "th_title": "tell型",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThey convinced us ( ) their innocence.",
+  "c": [
+   "against",
+   "in",
+   "of",
+   "off",
+   "on"
+  ],
+  "a": 2,
+  "exp": "convinced を見た瞬間に of / that / to を予想します。convince 人 of～「人に～を納得させる／確信させる」の形にします。\n\n和訳: 「彼らは自分たちが無実であるということを私たちに納得させた」",
+  "rule": {
+   "number": 3,
+   "title": "tell型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6184,
+  "b": "tokkou",
+  "ch": 60,
+  "ch_title": "tell型",
+  "th_title": "tell型",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部と最も近い内容を表すものを選びなさい。\nThe lawyer convinced the jury of her innocence.",
+  "c": [
+   "persuaded",
+   "convicted",
+   "persisted",
+   "concluded"
+  ],
+  "a": 0,
+  "exp": "余裕で convince 人 of～ = persuade 人 of～ だとわかりますね。この本の読者のためにあるような入試問題ですね。\n【補足】下線部は convinced\n\n和訳: 「その弁護士は、彼女が無実だと陪審員を納得させた」",
+  "rule": {
+   "number": 4,
+   "title": "tell型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6185,
+  "b": "tokkou",
+  "ch": 60,
+  "ch_title": "tell型",
+  "th_title": "tell型",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nMy friends were warned ( ) the mountain in such bad weather.",
+  "c": [
+   "in climbing",
+   "not to climb",
+   "of no climbing",
+   "to climb"
+  ],
+  "a": 1,
+  "exp": "空所直前 were warned に注目です。warn も tell 型です。今回は受動態で be warned of～ / be warned that～ / be warned to～ の3つが予想できます。Ⓑ not to climb「登らないように」とⒹ to climb「登るように」のうち文脈にあうのは、Ⓑ not to climb ですね。また、Ⓒ of no climbing の of はOKですが、no がダメです。動名詞の否定は not ですね（→テーマ23）。\n\n和訳: 「私の友達は、こんな悪天候で山に登らないように警告を受けた」",
+  "rule": {
+   "number": 5,
+   "title": "tell型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6186,
+  "b": "tokkou",
+  "ch": 60,
+  "ch_title": "tell型",
+  "th_title": "tell型",
+  "seq": 6,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n「上司は来週休暇に出かけると、私に知らせてきた」",
+  "tokens": [
+   "going",
+   "he",
+   "informed",
+   "me",
+   "that",
+   "was"
+  ],
+  "ans": [
+   "informed",
+   "me",
+   "that",
+   "he",
+   "was",
+   "going"
+  ],
+  "exp": "選択肢の informed に注目です。that があるので、inform 人 that～ にすればOKですね。\n【補足】解答: My boss informed me that he was going on vacation next week.\n\n正解: informed me that he was going",
+  "rule": {
+   "number": 6,
+   "title": "tell型",
+   "category": "「型」でマスターできる語法"
+  }
+ }
+]

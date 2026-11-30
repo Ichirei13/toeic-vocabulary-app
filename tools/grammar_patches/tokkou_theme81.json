@@ -1,0 +1,120 @@
+[
+ {
+  "id": 6601,
+  "b": "tokkou",
+  "ch": 81,
+  "ch_title": "「疑う」の識別／「感謝する」の識別",
+  "th_title": "「疑う」の識別／「感謝する」の識別",
+  "seq": 1,
+  "v": [],
+  "type": "input",
+  "q": "各文がほぼ同じ意味になるように，( )に適する語を入れなさい。\n(a) I think he will not win the election.\n(b) I ( ) he will win the election.",
+  "ans": "doubt",
+  "exp": "(a)はI think he will not winで，(b)はI ( ) he will winなので，doubt「思わない」が入ります。\n\n和訳: 私は，彼は選挙で勝てないと思う\n\n正解: doubt",
+  "rule": {
+   "number": 1,
+   "title": "「疑う」の識別／「感謝する」の識別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6602,
+  "b": "tokkou",
+  "ch": 81,
+  "ch_title": "「疑う」の識別／「感謝する」の識別",
+  "th_title": "「疑う」の識別／「感謝する」の識別",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "日本文に合うように，( )に適する語を入れなさい。\n私は，彼はそのことについて事実を言わなかったのではないかと思う\nI ( ) that he didn't tell us the truth about the matter.",
+  "c": [
+   "doubt",
+   "suspect",
+   "mistrust",
+   "deny"
+  ],
+  "a": 1,
+  "exp": "問題文「言わなかったのではないかと思う」で，英文にはthat he didn't tellと，すでにnotがあるので，「思う」という意味のsuspectが正解です（もしnotがなければdoubtが入ります）。",
+  "rule": {
+   "number": 2,
+   "title": "「疑う」の識別／「感謝する」の識別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6603,
+  "b": "tokkou",
+  "ch": 81,
+  "ch_title": "「疑う」の識別／「感謝する」の識別",
+  "th_title": "「疑う」の識別／「感謝する」の識別",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nBecause of the heavy snow I ( ) if she will be able to come in time.",
+  "c": [
+   "doubt",
+   "suppose",
+   "suspect",
+   "am afraid"
+  ],
+  "a": 0,
+  "exp": "応用問題です。doubtは，doubt if[whether] ～「～か疑問に思う」という語法もたまに出ます。doubtは「疑う」で，ifは名詞節「～かどうか」です。問題文の空所直後ifに注目です。ifをとるのは，doubtだけです。\nⒷ suppose，Ⓒ suspectともにthatをとり，Ⓓ am afraidも「～を怖いと思う」というthink型でthatをとります（→テーマ68）。\n\n和訳: 大雪なので，彼女が間に合うかどうか疑わしい",
+  "rule": {
+   "number": 3,
+   "title": "「疑う」の識別／「感謝する」の識別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6604,
+  "b": "tokkou",
+  "ch": 81,
+  "ch_title": "「疑う」の識別／「感謝する」の識別",
+  "th_title": "「疑う」の識別／「感謝する」の識別",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nWithout your help, I would not have succeeded.\nI really ( ) your kindness.",
+  "c": [
+   "please",
+   "deny",
+   "thank",
+   "postpone",
+   "appreciate"
+  ],
+  "a": 4,
+  "exp": "空所直後your kindnessに注目です。appreciate your kindness「あなたの親切に感謝する」になります。\n\n和訳: 君の助けがなかったら，成功してなかったよ。君の優しい行為に本当に感謝します",
+  "rule": {
+   "number": 4,
+   "title": "「疑う」の識別／「感謝する」の識別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6605,
+  "b": "tokkou",
+  "ch": 81,
+  "ch_title": "「疑う」の識別／「感謝する」の識別",
+  "th_title": "「疑う」の識別／「感謝する」の識別",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び，適する形にしなさい。\nⒶ<u>I would</u> Ⓑ<u>appreciate very much</u> if you could Ⓒ<u>show me</u> Ⓓ<u>how to</u> Ⓔ<u>put</u> the machine Ⓕ<u>back together</u>.",
+  "c": [
+   "I would",
+   "appreciate very much",
+   "show me",
+   "how to",
+   "put",
+   "back together"
+  ],
+  "a": 1,
+  "exp": "Ⓑappreciate very muchに注目です。appreciateの後ろに「物」がこなきゃいけないのに，目的語自体がありません。I would appreciate it if ～ は決まり文句で，直訳「もし～したら，そのこと（it）に感謝します」（itはif節の内容を受ける）→「もし～していただけたらありがたいのですが」という意味です。\n▶ 参考 put ～ back togetherは「（壊れた）～を元に戻す」という熟語です（特に重要ではありません）。\n\n和訳: その機械を元に戻す方法を教えていただけたらありがたいのですが",
+  "fix": "appreciate it very much",
+  "rule": {
+   "number": 5,
+   "title": "「疑う」の識別／「感謝する」の識別",
+   "category": "いろいろな語法"
+  }
+ }
+]

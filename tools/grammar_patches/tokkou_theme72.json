@@ -1,0 +1,147 @@
+[
+ {
+  "id": 6421,
+  "b": "tokkou",
+  "ch": 72,
+  "ch_title": "「使役もどき」の語法",
+  "th_title": "「使役もどき」の語法",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nYou shouldn't leave your car engine ( ) when you are parked.",
+  "c": [
+   "run",
+   "running",
+   "to have run",
+   "to run"
+  ],
+  "a": 1,
+  "exp": "leave your car engineに注目です。「エンジンかけっぱなし」のパターンで、leave your car engine runningにすればOKです。問題文のyou are parkedは、your car is parkedのことです。\n\n和訳: 駐車中はエンジンをかけっぱなしにしてはいけません",
+  "rule": {
+   "number": 1,
+   "title": "「使役もどき」の語法",
+   "category": "SVOCの語法"
+  }
+ },
+ {
+  "id": 6422,
+  "b": "tokkou",
+  "ch": 72,
+  "ch_title": "「使役もどき」の語法",
+  "th_title": "「使役もどき」の語法",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI am very sorry I have kept you ( ) so long.",
+  "c": [
+   "wait",
+   "waited",
+   "waiting",
+   "to wait"
+  ],
+  "a": 2,
+  "exp": "keptに注目です。「待たせっぱなし」でkeep you waitingにします。\n▶ Ⓑ waitedというミスが多いのですが、「youがwaitされる」という受動関係は変ですよね。「あなたが待つ」という能動関係になるはずです。\n\n和訳: 長い間お待たせしてしまって申し訳ございません",
+  "rule": {
+   "number": 2,
+   "title": "「使役もどき」の語法",
+   "category": "SVOCの語法"
+  }
+ },
+ {
+  "id": 6423,
+  "b": "tokkou",
+  "ch": 72,
+  "ch_title": "「使役もどき」の語法",
+  "th_title": "「使役もどき」の語法",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe police said it was careless of the hotel guest to leave his room ( ) when he went out.",
+  "c": [
+   "unlocking",
+   "being unlocked",
+   "unlocked",
+   "be unlocked"
+  ],
+  "a": 2,
+  "exp": "leave his room unlocked「部屋が施錠されていない状態にほっとく」です。\n\n和訳: 外出するときに部屋に鍵をしないままでいたなんて、その客が不注意だったと警察は言った",
+  "rule": {
+   "number": 3,
+   "title": "「使役もどき」の語法",
+   "category": "SVOCの語法"
+  }
+ },
+ {
+  "id": 6424,
+  "b": "tokkou",
+  "ch": 72,
+  "ch_title": "「使役もどき」の語法",
+  "th_title": "「使役もどき」の語法",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nLook! There's a dog in the hall. Someone must have left the door ( ).",
+  "c": [
+   "be opened",
+   "open",
+   "opening",
+   "to open"
+  ],
+  "a": 1,
+  "exp": "leftに注目です。「開けっぱなし」はleft the door openにします。このopenは形容詞で「ドアが開いている（状態）」です。仮に選択肢にopenedがあっても正解にはなりません。\n▶ 参考 ちなみに、openの対義語closeにこの区別はありません。be closedは「閉められる（動作）」と「閉められている（状態）」という2つの意味があって、文脈で判断します。カフェのドアにあるopenのプレートの裏側はclosedになってますね。このopenは形容詞「開いている（状態）」、closedも「閉められている（状態）」を表します。\n\n和訳: 見て。ホールに犬がいるよ。誰かがドアを開けっぱなしにしたに違いない",
+  "rule": {
+   "number": 4,
+   "title": "「使役もどき」の語法",
+   "category": "SVOCの語法"
+  }
+ },
+ {
+  "id": 6425,
+  "b": "tokkou",
+  "ch": 72,
+  "ch_title": "「使役もどき」の語法",
+  "th_title": "「使役もどき」の語法",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び、適する形にしなさい。\nIt Ⓐ<u>costs</u> a bit extra, but Ⓑ<u>in order to</u> save time I'll get someone Ⓒ<u>type</u> my assignments Ⓓ<u>for me</u>.",
+  "c": [
+   "costs",
+   "in order to",
+   "type",
+   "for me"
+  ],
+  "a": 2,
+  "exp": "get someone type my assignmentsのところが、(×)get 人 原形になってるので、get 人 to ～の形に直します。\n\n和訳: 少し余分にお金がかかるが、時間を節約するために、誰かに私の課題をタイプしてもらおう",
+  "fix": "to type",
+  "rule": {
+   "number": 5,
+   "title": "「使役もどき」の語法",
+   "category": "SVOCの語法"
+  }
+ },
+ {
+  "id": 6426,
+  "b": "tokkou",
+  "ch": 72,
+  "ch_title": "「使役もどき」の語法",
+  "th_title": "「使役もどき」の語法",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nCould you give me a ride to the station tomorrow morning? I must get my car ( ) at the garage.",
+  "c": [
+   "repair",
+   "repairing",
+   "repaired",
+   "to repair"
+  ],
+  "a": 2,
+  "exp": "getに注目です。my carがs'、( )がv'です。「車はrepairされる」という受動関係なので、get 人 p.p.の形にすればOKですね。\n▶ 人のところは、物でもかまいません。便宜的に人を使っているだけです。\n\n和訳: 明日の朝、駅まで車で送ってもらえますか？ 工場で車を修理してもらわないといけないので",
+  "rule": {
+   "number": 6,
+   "title": "「使役もどき」の語法",
+   "category": "SVOCの語法"
+  }
+ }
+]

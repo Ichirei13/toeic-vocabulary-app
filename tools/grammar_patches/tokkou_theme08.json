@@ -1,0 +1,217 @@
+[
+ {
+  "id": 5141,
+  "b": "tokkou",
+  "ch": 8,
+  "ch_title": "原級 as〜as ...",
+  "th_title": "原級 as〜as ...",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nOsaka is not ( ) as Tokyo.",
+  "c": [
+   "big",
+   "small",
+   "as big",
+   "smaller"
+  ],
+  "a": 2,
+  "exp": "空所直後のasに注目です。not as big as Tokyoで「東京ほど大きくない」という意味ですね。Osaka＜Tokyoという関係です。\n\n和訳: 大阪は東京ほど大きくない",
+  "rule": {
+   "number": 1,
+   "title": "原級 as〜as ...",
+   "category": "比較"
+  }
+ },
+ {
+  "id": 5142,
+  "b": "tokkou",
+  "ch": 8,
+  "ch_title": "原級 as〜as ...",
+  "th_title": "原級 as〜as ...",
+  "seq": 2,
+  "v": [],
+  "type": "order",
+  "q": "本文に合うように、[ ]内を並べ替えなさい。\nホワイト氏は俳優というよりは監督です",
+  "tokens": [
+   "so",
+   "a director",
+   "is",
+   "an actor",
+   "as",
+   "not",
+   "much"
+  ],
+  "ans": [
+   "is",
+   "not",
+   "so",
+   "much",
+   "an actor",
+   "as",
+   "a director"
+  ],
+  "exp": "日本文「俳優というよりは監督」から、「俳優＜監督」にすればいいわけです。「not so much 俳優 as 監督」と考えればOKですね。\n\n正解: is not so much an actor as a director",
+  "rule": {
+   "number": 2,
+   "title": "原級 as〜as ...",
+   "category": "比較"
+  }
+ },
+ {
+  "id": 5143,
+  "b": "tokkou",
+  "ch": 8,
+  "ch_title": "原級 as〜as ...",
+  "th_title": "原級 as〜as ...",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nShe speaks English ( ) fluently as any student in her class.",
+  "c": [
+   "more",
+   "much",
+   "as",
+   "so"
+  ],
+  "a": 2,
+  "exp": "as ～ as any ...「どの…にも負けず劣らず～」という熟語です。as ～ as ... は「…と同じかそれ以上」、anyは「どんな…でも」ですから、直訳は「どんな生徒と比べても、同じかそれ以上に流暢に英語を話す」→「誰にも負けず劣らず流暢」という意味になるんです。\n\n和訳: 彼女はクラスのどんな生徒にも負けず劣らず英語を流暢に話す",
+  "rule": {
+   "number": 3,
+   "title": "原級 as〜as ...",
+   "category": "比較"
+  }
+ },
+ {
+  "id": 5144,
+  "b": "tokkou",
+  "ch": 8,
+  "ch_title": "原級 as〜as ...",
+  "th_title": "原級 as〜as ...",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe yen is ( ) it was ten years ago.",
+  "c": [
+   "as strong twice as",
+   "as twice as strong",
+   "as twice strong as",
+   "twice as strong as"
+  ],
+  "a": 3,
+  "exp": "twice as strong asという基本形ですね。\n\n和訳: 現在の円は、10年前の2倍の価値があります",
+  "rule": {
+   "number": 4,
+   "title": "原級 as〜as ...",
+   "category": "比較"
+  }
+ },
+ {
+  "id": 5145,
+  "b": "tokkou",
+  "ch": 8,
+  "ch_title": "原級 as〜as ...",
+  "th_title": "原級 as〜as ...",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nAlthough she doesn't know her job, she earns ( ) I do.",
+  "c": [
+   "as nearly much as",
+   "more nearly than",
+   "nearly as much as",
+   "nearly more than"
+  ],
+  "a": 2,
+  "exp": "nearlyなどを使った「だいたい同じ」のパターンは意外と入試に出ます。「だいたい」→「約1倍」なので、nearly as～asの形になります。\n\n和訳: 彼女は自分の仕事をわかっていないけれども、私と同じくらい稼いでいる",
+  "rule": {
+   "number": 5,
+   "title": "原級 as〜as ...",
+   "category": "比較"
+  }
+ },
+ {
+  "id": 5146,
+  "b": "tokkou",
+  "ch": 8,
+  "ch_title": "原級 as〜as ...",
+  "th_title": "原級 as〜as ...",
+  "seq": 6,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n彼は、私がかつて持っていたよりも3倍の本を持っている",
+  "tokens": [
+   "as",
+   "as I",
+   "books",
+   "many",
+   "three times",
+   "used"
+  ],
+  "ans": [
+   "three times",
+   "as",
+   "many",
+   "books",
+   "as I",
+   "used"
+  ],
+  "exp": "ポイントは「まとめて挟む」です。「many＋名詞」「much＋名詞」の場合、名詞まで「まとめて挟む」ので、as many books asと一気に書いてください。その前にthree timesをくっつければOKです。as many asというミスが多いので注意してください。\n\n正解: three times as many books as I used",
+  "rule": {
+   "number": 6,
+   "title": "原級 as〜as ...",
+   "category": "比較"
+  }
+ },
+ {
+  "id": 5147,
+  "b": "tokkou",
+  "ch": 8,
+  "ch_title": "原級 as〜as ...",
+  "th_title": "原級 as〜as ...",
+  "seq": 7,
+  "v": [],
+  "type": "input",
+  "q": "各文がほぼ同じ意味になるように、( )内に適する語(1語)を入れなさい。\nThis house is three times the ( ) of that one.",
+  "ans": "size",
+  "exp": "空所には「largeの名詞形」が入ります。意外と書けないものですが、「大きさ」って考えればカンタンです。sizeが入るわけです。\n【補足】(a) This house is three times as large as that one. 従来の問題集ではlong→lengthの問題がメインでしたが、ここ数年急増しているのがlarge→sizeです。\n\n和訳: この家はあの家の3倍の大きさです\n\n正解: size",
+  "rule": {
+   "number": 7,
+   "title": "原級 as〜as ...",
+   "category": "比較"
+  }
+ },
+ {
+  "id": 5148,
+  "b": "tokkou",
+  "ch": 8,
+  "ch_title": "原級 as〜as ...",
+  "th_title": "原級 as〜as ...",
+  "seq": 8,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n彼女の話は私の3倍長かった",
+  "tokens": [
+   "mine",
+   "of",
+   "three",
+   "times",
+   "the",
+   "length"
+  ],
+  "ans": [
+   "three",
+   "times",
+   "the",
+   "length",
+   "of",
+   "mine"
+  ],
+  "exp": "並べ替えでは「theの位置」もポイントになります。「X times the 名詞」です。\n\n正解: three times the length of mine",
+  "rule": {
+   "number": 8,
+   "title": "原級 as〜as ...",
+   "category": "比較"
+  }
+ }
+]

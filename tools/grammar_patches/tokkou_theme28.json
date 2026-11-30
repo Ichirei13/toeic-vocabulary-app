@@ -1,0 +1,147 @@
+[
+ {
+  "id": 5541,
+  "b": "tokkou",
+  "ch": 28,
+  "ch_title": "「感情」を表す動詞",
+  "th_title": "「感情」を表す動詞",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nEvery child ( ) at the story about two German magicians who had helped some white lions survive.",
+  "c": [
+   "amuses",
+   "was amusing",
+   "amused",
+   "has amused",
+   "was amused"
+  ],
+  "a": 4,
+  "exp": "主語はEvery childです。子どもは物語によって「楽しまされる」なので、Ⓔ was amusedが正解です。\n\n和訳: ホワイトライオンが2人のドイツ人マジシャンのおかげで生き延びた物語を、子どもたちはみんな楽しんだ",
+  "rule": {
+   "number": 1,
+   "title": "「感情」を表す動詞",
+   "category": "分詞"
+  }
+ },
+ {
+  "id": 5542,
+  "b": "tokkou",
+  "ch": 28,
+  "ch_title": "「感情」を表す動詞",
+  "th_title": "「感情」を表す動詞",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe book was not nearly as good as I had expected. In fact, it was quite ( ).",
+  "c": [
+   "disappoint",
+   "disappointed",
+   "disappointing",
+   "disappointment"
+  ],
+  "a": 2,
+  "exp": "it（＝the book）が主語です。本は「人をがっかりさせる」わけですから、Ⓒ disappointingが正解です。\n\n和訳: その本は期待していたのには程遠かった。それどころか、実際はがっかりだった",
+  "rule": {
+   "number": 2,
+   "title": "「感情」を表す動詞",
+   "category": "分詞"
+  }
+ },
+ {
+  "id": 5543,
+  "b": "tokkou",
+  "ch": 28,
+  "ch_title": "「感情」を表す動詞",
+  "th_title": "「感情」を表す動詞",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部と最も近い内容を表す語を選びなさい。\nShe was very touched by what they said to her.",
+  "c": [
+   "moved",
+   "insulted",
+   "shocked",
+   "upset"
+  ],
+  "a": 0,
+  "exp": "touchには「感動させる」という意味があります。「（心に）触れる」→「感動させる」です。日本語でも「琴線に触れる」なんて言いますね。moveにも「（心を）動かす」→「感動させる」という意味があるんです。\n【補足】下線部は touched。\n\n和訳: 彼女は、彼らが自分に言ってくれたことにとても感動した",
+  "rule": {
+   "number": 3,
+   "title": "「感情」を表す動詞",
+   "category": "分詞"
+  }
+ },
+ {
+  "id": 5544,
+  "b": "tokkou",
+  "ch": 28,
+  "ch_title": "「感情」を表す動詞",
+  "th_title": "「感情」を表す動詞",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI usually feel ( ) at the end of the vacation.",
+  "c": [
+   "depressing",
+   "depressed",
+   "depress",
+   "depresses"
+  ],
+  "a": 1,
+  "exp": "私は休暇の終わりに「落胆させられる」で、Ⓑ depressedが正解。ちなみにdepressは、de（マイナス）＋press「押す」→「心をマイナス方向に押す」→「落胆させる」です。\n【補足】空所直前feelはSVCを作ります。SVCの代表格はbeですから、feel≒beのつもりで考えればOKです。\n\n和訳: 休みの終わりにはたいてい憂うつになる",
+  "rule": {
+   "number": 4,
+   "title": "「感情」を表す動詞",
+   "category": "分詞"
+  }
+ },
+ {
+  "id": 5545,
+  "b": "tokkou",
+  "ch": 28,
+  "ch_title": "「感情」を表す動詞",
+  "th_title": "「感情」を表す動詞",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI found your offer ( ).",
+  "c": [
+   "being excited",
+   "being exciting",
+   "excited",
+   "exciting"
+  ],
+  "a": 3,
+  "exp": "まずはfoundに注目です。find OC「OがCだとわかる」という形です（your offerがO，空所がC）。つまりここでは「your offerがexciteさせる」という関係から考えます。\n【補足】Ⓒ excitedというミスがすごく多いのですが、ミスした人は文の主語Iを見ちゃってるんです。あくまで空所に対する主語はyour offerです。\n\n和訳: あなたの提案は非常におもしろいと思った",
+  "rule": {
+   "number": 5,
+   "title": "「感情」を表す動詞",
+   "category": "分詞"
+  }
+ },
+ {
+  "id": 5546,
+  "b": "tokkou",
+  "ch": 28,
+  "ch_title": "「感情」を表す動詞",
+  "th_title": "「感情」を表す動詞",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nOur school excursion was not very ( ).",
+  "c": [
+   "satisfied",
+   "satisfaction",
+   "satisfy",
+   "satisfactory"
+  ],
+  "a": 3,
+  "exp": "主語はOur school excursionで、遠足は「（私たちを）満足させる」と考えsatisfyingを予想しますが、選択肢にありません。実はsatisfyingの代わりともいえる形容詞Ⓓ satisfactoryが正解です。\n【補足】satisfactoryが「形容詞」ってことだけはしっかりチェックしてくださいね。\n\n和訳: 遠足はあまり満足のいくものではなかった",
+  "rule": {
+   "number": 6,
+   "title": "「感情」を表す動詞",
+   "category": "分詞"
+  }
+ }
+]

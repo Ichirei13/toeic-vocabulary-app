@@ -1,0 +1,148 @@
+[
+ {
+  "id": 6501,
+  "b": "tokkou",
+  "ch": 76,
+  "ch_title": "「言う」の識別",
+  "th_title": "「言う」の識別",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nHe ( ) his friends a story about his travel in China.",
+  "c": [
+   "said",
+   "spoke",
+   "talked",
+   "told"
+  ],
+  "a": 3,
+  "exp": "空所直後his friends a storyに注目です。V［人］［物］の形になるのは，tellだけです。\n\n和訳: 彼は友達に中国旅行の話をした",
+  "rule": {
+   "number": 1,
+   "title": "「言う」の識別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6502,
+  "b": "tokkou",
+  "ch": 76,
+  "ch_title": "「言う」の識別",
+  "th_title": "「言う」の識別",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe nurse ( ) enter the room because the patient was in a critical condition.",
+  "c": [
+   "said us not to",
+   "talked us not to",
+   "told to us not to",
+   "told us not to"
+  ],
+  "a": 3,
+  "exp": "Ⓐのsaid usはsay to［人］になるはず。Ⓑ talked us not toですが，talkは自動詞です（persuade型ならtalk［人］もアリですが，そもそもto不定詞がダメです）。Ⓒ told to usもtoが余分で，正しい形はⒹ told us not toだけです。\n\n和訳: 患者が危険な状態のため，看護師は我々に部屋に入らないように言った",
+  "rule": {
+   "number": 2,
+   "title": "「言う」の識別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6503,
+  "b": "tokkou",
+  "ch": 76,
+  "ch_title": "「言う」の識別",
+  "th_title": "「言う」の識別",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び，適する形にしなさい。\nWe are not going to make Ⓐ<u>any statements</u> about Ⓑ<u>what we talked</u>. The only thing we can say Ⓒ<u>for now</u> is that the discussion really Ⓓ<u>covered a lot</u> of ground.",
+  "c": [
+   "any statements",
+   "what we talked",
+   "for now",
+   "covered a lot"
+  ],
+  "a": 1,
+  "exp": "Ⓑwhat we talkedに注目です。whatの後ろは「不完全」がくるはずです（➡ テーマ34）。talkは「自動詞」なので，このままでは「完全」になっちゃいます。前置詞aboutをくっつけて，「不完全」にします。\n\n和訳: 私たちは話し合ったことについて何も言うつもりはありません。今のところ言えることは，議論は本当に多岐にわたっていたということだけです",
+  "fix": "what we talked about",
+  "rule": {
+   "number": 3,
+   "title": "「言う」の識別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6504,
+  "b": "tokkou",
+  "ch": 76,
+  "ch_title": "「言う」の識別",
+  "th_title": "「言う」の識別",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び，適する形にしなさい。\nThe young man spoke Ⓐ<u>at length</u> Ⓑ<u>for</u> his future Ⓒ<u>plans</u> to get an MBA and Ⓓ<u>set up</u> his own consulting firm.",
+  "c": [
+   "at length",
+   "for",
+   "plans",
+   "set up"
+  ],
+  "a": 1,
+  "exp": "難問です。spokeに注目して，直後のat length「長々と／詳しく」をカッコでくくってみてください。speak (at length) for his futureが変です。「将来の計画について話した」にしたいので，forをof / aboutに直します。\n\n和訳: その若者は，MBAを取得してコンサルティング会社を設立するという自分の将来の計画を長々と話した",
+  "fix": "ofもしくはabout",
+  "rule": {
+   "number": 4,
+   "title": "「言う」の識別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6505,
+  "b": "tokkou",
+  "ch": 76,
+  "ch_title": "「言う」の識別",
+  "th_title": "「言う」の識別",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe catalog ( ) that this year's model is slightly cheaper than last year's.",
+  "c": [
+   "says",
+   "speaks",
+   "talks",
+   "tells"
+  ],
+  "a": 0,
+  "exp": "空所直後にthat節がきています。選択肢の中でthatをとるのはsayだけなんです。意外に思うかもしれませんが，（×）speak that ～ / talk that ～とは言わないんです（speakもtalkも「自動詞」ですよね）。tellは，tell［人］that ～の形です。\n▶ tellが「言う」ではなく「わかる」という意味のときはtell that ～「～であるとわかる」という形もありますが，「カタログがわかる」は変ですね。\n\n和訳: そのカタログには，今年のモデルは去年のより少しだけ安いと書いてある",
+  "rule": {
+   "number": 5,
+   "title": "「言う」の識別",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6506,
+  "b": "tokkou",
+  "ch": 76,
+  "ch_title": "「言う」の識別",
+  "th_title": "「言う」の識別",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nCan you ( ) the difference between beans and peas?",
+  "c": [
+   "make",
+   "speak",
+   "tell",
+   "divide"
+  ],
+  "a": 2,
+  "exp": "空所直後the differenceに注目です。tell the difference「区別する」です。「違いを言える」➡「違いがわかる」ということで，tellには「区別する／わかる」という意味が生まれました。\n\n和訳: 豆とエンドウ豆の違いがわかる？",
+  "rule": {
+   "number": 6,
+   "title": "「言う」の識別",
+   "category": "いろいろな語法"
+  }
+ }
+]

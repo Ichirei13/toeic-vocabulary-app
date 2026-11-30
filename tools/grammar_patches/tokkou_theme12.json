@@ -1,0 +1,146 @@
+[
+ {
+  "id": 5221,
+  "b": "tokkou",
+  "ch": 12,
+  "ch_title": "「助動詞」の本当の意味",
+  "th_title": "wouldも「100%」",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nYesterday, Mary was so furious that she ( ) not talk to anyone until after the meeting ended.",
+  "c": [
+   "might",
+   "ought",
+   "should",
+   "would"
+  ],
+  "a": 3,
+  "exp": "▶ wouldも「100%」\nwouldも、willと同じ考え方です。wouldは「100%必ず〜した」という意味です。実際「365日必ず行く」人はいないので、wouldの直後にoften / sometimesをくっつけて、少し妥協します。つまりwould often / would sometimesで「よく〜した」という意味になるんです。またwould notは「100%〜しなかった」の意味になります。\nshe would not talk「絶対に口をきこうとしなかった」です。\n【補足】参考書では「拒絶の用法」と書かれています。\n\n和訳: 昨日メアリーはとても怒っていて、ミーティングが終わるまで誰とも口をきこうとしなかった",
+  "rule": {
+   "number": 1,
+   "title": "wouldも「100%」",
+   "category": "助動詞"
+  }
+ },
+ {
+  "id": 5222,
+  "b": "tokkou",
+  "ch": 12,
+  "ch_title": "「助動詞」の本当の意味",
+  "th_title": "助動詞は「予想」の意味に注意",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nMiki and her family ( ) out of town. I have called several times, but there is no answer.",
+  "c": [
+   "could go",
+   "must be",
+   "should go",
+   "would be"
+  ],
+  "a": 1,
+  "exp": "▶ 助動詞は「予想」の意味に注意\nmust be out of town「町の外にいるに違いない」という意味です。\n【補足】助動詞の後ろに状態動詞（進行形にできない動詞）がきたら、大半の場合は「予想」の意味になります。may be「かもしれない」、must be「違いない」、can't be「ありえない」。\n\n和訳: ミキと彼女の家族は町の外にいるに違いない。何度も電話したのだが、返事がないんだ",
+  "rule": {
+   "number": 2,
+   "title": "助動詞は「予想」の意味に注意",
+   "category": "助動詞"
+  }
+ },
+ {
+  "id": 5223,
+  "b": "tokkou",
+  "ch": 12,
+  "ch_title": "「助動詞」の本当の意味",
+  "th_title": "助動詞は「予想」の意味に注意",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nA: There's an airplane hovering over our house. B: Then it ( ) be an airplane. It must be a helicopter.",
+  "c": [
+   "can",
+   "can't",
+   "must",
+   "mustn't"
+  ],
+  "a": 1,
+  "exp": "▶ 助動詞は「予想」の意味に注意\nit can't be an airplane「飛行機のはずがない」, It must be a helicopter「ヘリコプターに違いない」です。\n【補足】推量 must「〜に違いない」の反対が、can't「〜のはずがない」です。これは入試で、やたらねらわれます。must not は「〜してはいけない」です。\n\n和訳: A：飛行機が家の上空でとどまってるよ。／B：だとしたら、飛行機じゃないよ、ヘリコプターだ",
+  "rule": {
+   "number": 3,
+   "title": "助動詞は「予想」の意味に注意",
+   "category": "助動詞"
+  }
+ },
+ {
+  "id": 5224,
+  "b": "tokkou",
+  "ch": 12,
+  "ch_title": "「助動詞」の本当の意味",
+  "th_title": "助動詞 vs. 助動詞もどき",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nMy father ( ) play golf twice a week, but now seldom plays at all.",
+  "c": [
+   "might",
+   "used to",
+   "was used to",
+   "would"
+  ],
+  "a": 1,
+  "exp": "▶ 助動詞 vs. 助動詞もどき\nwould は「主観的」な習慣（不規則）です。気分でやったりやらなかったり。used to は「客観的」でキチッとした習慣に使います。さらに客観的な used to は「（客観的に）過去と現在を対比」できます。「昔はよくした。でも今はしない」という文には used to しか使えないんです。今回の問題は、後半に but now seldom plays at all があるので、Ⓑ used to が正解で、Ⓓ would は使えません。\nⒸ was used to は「〜に慣れていた」という意味です（→ p.150）。\n【補足】would vs. used to の表：would は過去の「習慣」（不規則）のみ、used to は過去の「習慣」（規則的）・「状態」・「過去と現在の対比」に使えます。\n\n和訳: 昔、父は週に2回ゴルフをしていたが、今はめったにしなくなった",
+  "rule": {
+   "number": 4,
+   "title": "助動詞 vs. 助動詞もどき",
+   "category": "助動詞"
+  }
+ },
+ {
+  "id": 5225,
+  "b": "tokkou",
+  "ch": 12,
+  "ch_title": "「助動詞」の本当の意味",
+  "th_title": "「助動詞」の本当の意味",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "次の英文の下線部について、修正せずに日本語の意味を表すことができる場合は○を、修正が必要な場合は正しい修正案を1つ選びなさい。\n子どもの頃はお菓子が好きでした\nWhen I was a child, I would like sweets.",
+  "c": [
+   "○（修正不要）",
+   "× → used to",
+   "× → could",
+   "× → should"
+  ],
+  "a": 1,
+  "exp": "would には「過去の状態（昔は〜だった）」という意味はありません。本来 would は「100%必ず」という強さがあるので、強さが感じられない「過去の状態（単に昔は〜だった）」とは相性がよくないんです。問題文は would like になっています。would の後ろに状態動詞（進行形にできない動詞）like がきているので、would は「状態」を表す、と言いたいところですが、そもそも would に「過去の状態」の用法はないので、この文は間違いです。選択肢から Ⓐ used to を選びましょう。\n【補足】(a)。修正候補（解答）: Ⓐ used to ／ 候補: Ⓐ used to Ⓑ could Ⓒ should。",
+  "rule": {
+   "number": 5,
+   "title": "「助動詞」の本当の意味",
+   "category": "助動詞"
+  }
+ },
+ {
+  "id": 5226,
+  "b": "tokkou",
+  "ch": 12,
+  "ch_title": "「助動詞」の本当の意味",
+  "th_title": "willとbe going toの違いも「主観・客観」で解決",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "次の英文の下線部について、修正せずに日本語の意味を表すことができる場合は○を、修正が必要な場合は正しい修正案を1つ選びなさい。\n（予期せず電話の呼び出し音が鳴ったとき、同室の人に向かって）私が出ましょう\nI'm going to answer it.",
+  "c": [
+   "○（修正不要）",
+   "× → I'll",
+   "× → I used to",
+   "× → I need"
+  ],
+  "a": 1,
+  "exp": "▶ willとbe going toの違いも「主観・客観」で解決\nwill は「主観」なので、発言するときに「パッと思ったこと」を表します（前から予定していたことには使いません）。電話に出るのは「その時点で思ったこと」ですよね。ですから、be going to は使えません。\nI'm going to answer it. だと、事前に電話がくるのがわかっていて「電話が鳴っても出ないでよ。私が出るんだから」という特殊な状況で使います。山梨大の教授はそこまで見越して、問題文に「予期せず電話の呼び出し音が鳴ったとき」と書いているんです。深いですね。\n【補足】(b)。修正候補（解答）: Ⓐ I'll ／ 候補: Ⓐ I'll Ⓑ I used to Ⓒ I need。",
+  "rule": {
+   "number": 6,
+   "title": "willとbe going toの違いも「主観・客観」で解決",
+   "category": "助動詞"
+  }
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "id": 5041,
+  "b": "tokkou",
+  "ch": 3,
+  "ch_title": "現在形の特殊用法",
+  "th_title": "現在形の特殊用法",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nIf it ( ) tomorrow, the tennis match will be postponed.",
+  "c": [
+   "rain",
+   "rains",
+   "rained",
+   "will rain"
+  ],
+  "a": 1,
+  "exp": "文頭Ifから副詞節を作ります。この副詞節の中は「現在形」ですね。\n【補足】（If it( )tomorrow), the tennis match will be ～.　↑未来のことでも現在形　↑ここは未来の形でOK\n\n和訳: もし明日雨が降れば、テニスの試合は延期されます",
+  "rule": {
+   "number": 1,
+   "title": "現在形の特殊用法",
+   "category": "時制"
+  }
+ },
+ {
+  "id": 5042,
+  "b": "tokkou",
+  "ch": 3,
+  "ch_title": "現在形の特殊用法",
+  "th_title": "現在形の特殊用法",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nBy the time we ( ) there, the performance will be over.",
+  "c": [
+   "get",
+   "will get",
+   "got",
+   "are getting"
+  ],
+  "a": 0,
+  "exp": "文頭のBy the timeから副詞節を作ります。現在形getが正解です。\nBy the timeのように、when / if以外の従属接続詞も重要です。\n\n和訳: 私たちがそこに着く頃には、演技は終わっているだろう",
+  "rule": {
+   "number": 2,
+   "title": "現在形の特殊用法",
+   "category": "時制"
+  }
+ },
+ {
+  "id": 5043,
+  "b": "tokkou",
+  "ch": 3,
+  "ch_title": "現在形の特殊用法",
+  "th_title": "現在形の特殊用法",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nOnce the train ( ) the city, we won't be able to use the mobile phone.",
+  "c": [
+   "will leave",
+   "leaves from",
+   "leaves",
+   "left from"
+  ],
+  "a": 2,
+  "exp": "文頭のOnceから副詞節を作ります。副詞節の中は現在形ですよね。\n【補足】▶「副詞のonce(一度／かつて)」は有名ですが、「接続詞のonce(いったん～すれば)」も必ずチェックしておきましょう。\n\n和訳: いったん電車が街を出ると、携帯電話は使えなくなります",
+  "rule": {
+   "number": 3,
+   "title": "現在形の特殊用法",
+   "category": "時制"
+  }
+ },
+ {
+  "id": 5044,
+  "b": "tokkou",
+  "ch": 3,
+  "ch_title": "現在形の特殊用法",
+  "th_title": "あくまで「副詞節の中だけ」が現在形",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nIf you press the button, the door ( ).",
+  "c": [
+   "opened",
+   "is opened",
+   "will open",
+   "has opened"
+  ],
+  "a": 2,
+  "exp": "▶ あくまで「副詞節の中だけ」が現在形\n文頭のIfから、If sv, SV.の形を予想します。ここで「未来のことでも現在形」が頭をよぎりますが、今回if節の中ではなく、主節が空所になっています。あくまで「時・条件の副詞節の中では現在形」なので、「副詞節の中以外（＝主節）」は「未来のことは未来のまま」でOKです。\n\n和訳: ボタンを押せばドアが開きます",
+  "rule": {
+   "number": 4,
+   "title": "あくまで「副詞節の中だけ」が現在形",
+   "category": "時制"
+  }
+ },
+ {
+  "id": 5045,
+  "b": "tokkou",
+  "ch": 3,
+  "ch_title": "現在形の特殊用法",
+  "th_title": "「未来完了」の代わりに「現在完了」を使う",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "日本文に合う英文になるように、( )に適するものを選びなさい。\nその仕事を終えたらすぐに帰宅してもよい\nYou may go home as soon as you ( ) the work.",
+  "c": [
+   "finished",
+   "have finished",
+   "will finish",
+   "will have finished"
+  ],
+  "a": 1,
+  "exp": "▶ 「未来完了」の代わりに「現在完了」を使う\nas soon asは従属接続詞です。「現在形」を選びたいところですが、選択肢にfinishがありません。今回は「未来完了（will have finished）の代わりに現在完了（have finished）」が正解です。\n【補足】▶「終えてしまった」という完了のニュアンスがあるときは完了形を使います（主にfinish / eat / read）。",
+  "rule": {
+   "number": 5,
+   "title": "「未来完了」の代わりに「現在完了」を使う",
+   "category": "時制"
+  }
+ },
+ {
+  "id": 5046,
+  "b": "tokkou",
+  "ch": 3,
+  "ch_title": "現在形の特殊用法",
+  "th_title": "現在形の特殊用法",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nMr. Tanaka is out now, and I don't know when he ( ) in the office.",
+  "c": [
+   "be back",
+   "is back",
+   "is being back",
+   "will be back"
+  ],
+  "a": 3,
+  "exp": "「whenは副詞節」だと勘違いすると、Ⓑ is backを選んじゃいます。まず、knowが「他動詞」です（「何を?」って聞きます）。他動詞の後ろには「名詞」がくるので、when he ( ) in the officeというカタマリは、「副詞節」ではなく「名詞節」になるんです。「時・条件を表す副詞節の中では～」ですから、「名詞節」のときは「未来のことは普通に未来の形」でいいわけです。\n【補足】ちなみに、副詞節を作るwhenは「～のとき（接続詞）」で、名詞節を作るwhenは「いつ（疑問詞）」です（中学で習った「間接疑問」ってやつです）。\n\n和訳: 田中さんは今外出中で、いつ職場に戻るのかわかりません",
+  "rule": {
+   "number": 6,
+   "title": "現在形の特殊用法",
+   "category": "時制"
+  }
+ }
+]

@@ -1,0 +1,99 @@
+[
+ {
+  "id": 6041,
+  "b": "tokkou",
+  "ch": 53,
+  "ch_title": "従属接続詞（前置詞・副詞との識別）",
+  "th_title": "従属接続詞（前置詞・副詞との識別）",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI went shopping ( ) my child was sleeping.",
+  "c": [
+   "twice",
+   "during",
+   "in time",
+   "while"
+  ],
+  "a": 3,
+  "exp": "空所直後に my child was sleeping という sv があるので，「接続詞」が入ります。Ⓐ twice は「副詞」，Ⓑ during は「前置詞」，Ⓒ in time「間に合って」は「副詞句」，Ⓓ while だけが「接続詞」ですね。\n\n和訳: 子どもが寝ている間に買い物に行った",
+  "rule": {
+   "number": 1,
+   "title": "従属接続詞（前置詞・副詞との識別）",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 6042,
+  "b": "tokkou",
+  "ch": 53,
+  "ch_title": "従属接続詞（前置詞・副詞との識別）",
+  "th_title": "従属接続詞（前置詞・副詞との識別）",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nIt looks like this project's going to succeed ( ) its present difficulties.",
+  "c": [
+   "despite",
+   "because",
+   "even though",
+   "yet"
+  ],
+  "a": 0,
+  "exp": "空所直後に「名詞（its present difficulties）」があるので，「前置詞」が入ります。Ⓐ despite だけが「前置詞」で，Ⓑ because，Ⓒ even though は「接続詞」，Ⓓ yet は「副詞」です。\n\n和訳: 現在ある困難にもかかわらず，この計画はうまくいきそうだ",
+  "rule": {
+   "number": 2,
+   "title": "従属接続詞（前置詞・副詞との識別）",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 6043,
+  "b": "tokkou",
+  "ch": 53,
+  "ch_title": "従属接続詞（前置詞・副詞との識別）",
+  "th_title": "従属接続詞（前置詞・副詞との識別）",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nAir quality should improve this year ( ) new federal standards went into effect last week.",
+  "c": [
+   "as",
+   "because of",
+   "owing to",
+   "with"
+  ],
+  "a": 0,
+  "exp": "空所直後に new federal standards went という sv があるので，「接続詞」が入ります。選択肢の中で，接続詞はⒶ as だけです。\n【補足】▶ 超カンタンな問題ですが，実際に授業でやったら正解率は50%くらいでした。単語が難しいのに，「形」ではなく「意味」から攻めるとミスします。as だけが「前置詞」のほかに「接続詞」もあります。\n\n和訳: 先週，新しい連邦基準が発効されたので，今年は大気環境が改善されるはずだ",
+  "rule": {
+   "number": 3,
+   "title": "従属接続詞（前置詞・副詞との識別）",
+   "category": "接続詞"
+  }
+ },
+ {
+  "id": 6044,
+  "b": "tokkou",
+  "ch": 53,
+  "ch_title": "従属接続詞（前置詞・副詞との識別）",
+  "th_title": "従属接続詞（前置詞・副詞との識別）",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び，適する形にしなさい。\nⒶ<u>However</u> Ken had Ⓑ<u>a sore throat</u> and a fever early in the morning, he Ⓒ<u>left for</u> school after he Ⓓ<u>had breakfast</u>.",
+  "c": [
+   "However",
+   "a sore throat",
+   "left for",
+   "had breakfast"
+  ],
+  "a": 0,
+  "exp": "文頭Howeverに注目してください。howeverは「副詞」です。このままでは，(×) However sv, SV. という形になっちゃうので，Howeverを従属接続詞に直します。文脈からAlthoughかThoughが適切ですね。\n【補足】▶ \"However 形容詞・副詞 sv, SV.\" という形ならOKです。このhoweverは「複合関係副詞」です（→テーマ35）。\n\n和訳: 早朝，ケンはのどの痛みと熱があったが，朝食を食べて学校に行った",
+  "fix": "Although もしくは Though",
+  "rule": {
+   "number": 4,
+   "title": "従属接続詞（前置詞・副詞との識別）",
+   "category": "接続詞"
+  }
+ }
+]

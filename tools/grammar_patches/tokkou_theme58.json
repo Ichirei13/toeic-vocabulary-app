@@ -1,0 +1,236 @@
+[
+ {
+  "id": 6141,
+  "b": "tokkou",
+  "ch": 58,
+  "ch_title": "疑問",
+  "th_title": "疑問",
+  "seq": 1,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n「1日でどれくらい遠くまでいけると思いますか」",
+  "tokens": [
+   "you",
+   "can",
+   "go",
+   "we",
+   "think",
+   "far",
+   "do",
+   "how"
+  ],
+  "ans": [
+   "how",
+   "far",
+   "do",
+   "you",
+   "think",
+   "we",
+   "can",
+   "go"
+  ],
+  "exp": "問題文「どれくらい遠くまでいけると思いますか」は、Yes / Noで答えませんね。だから疑問詞（How far）が先頭にきます。\nまた、最後をcan we goにするミスもありますが、1つの文の中で「倒置は1回だけ」です。\n【補足】[ ]の外の文末 in a day? は紙面のまま（問題文は How far do you think we can go in a day? の形）\n\n正解: how far do you think we can go",
+  "rule": {
+   "number": 1,
+   "title": "疑問",
+   "category": "否定・疑問・倒置"
+  }
+ },
+ {
+  "id": 6142,
+  "b": "tokkou",
+  "ch": 58,
+  "ch_title": "疑問",
+  "th_title": "疑問",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nWhat ( ) trying to do?",
+  "c": [
+   "do you think he is",
+   "is he you think",
+   "do you think is he",
+   "you think is he"
+  ],
+  "a": 0,
+  "exp": "1つの文の中で「倒置は1回」なので、Ⓒ do you think is he はアウトです。\n\n和訳: 彼は何をしようとしているんだと思う？",
+  "rule": {
+   "number": 2,
+   "title": "疑問",
+   "category": "否定・疑問・倒置"
+  }
+ },
+ {
+  "id": 6143,
+  "b": "tokkou",
+  "ch": 58,
+  "ch_title": "疑問",
+  "th_title": "疑問",
+  "seq": 3,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内を並べ替えなさい。",
+  "tokens": [
+   "old",
+   "am",
+   "I",
+   "how"
+  ],
+  "ans": [
+   "how",
+   "old",
+   "I",
+   "am"
+  ],
+  "exp": "「間接疑問（文の途中に疑問文が埋め込まれた文）」の問題です。「間接疑問では倒置は起きない」ので、Guess how old I am. であって、(×) Guess how old am I. にしないように注意です。\n【補足】[ ]の外の文頭 Guess は紙面のまま\n\n和訳: 私が何歳か当ててごらん\n\n正解: how old I am",
+  "rule": {
+   "number": 3,
+   "title": "疑問",
+   "category": "否定・疑問・倒置"
+  }
+ },
+ {
+  "id": 6144,
+  "b": "tokkou",
+  "ch": 58,
+  "ch_title": "疑問",
+  "th_title": "疑問",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "日本文に合う正しいやりとりを選びなさい。\n「昨日，映画を観に行かなかったの？」「いや，行ったよ。」",
+  "c": [
+   "“Didn’t you go to the movies yesterday?” “No, I did.”",
+   "“Didn’t you go to the movies yesterday?” “Yes, I did.”",
+   "“Haven’t you been to the movies yesterday?” “No, I have.”",
+   "“Haven’t you been to the movies yesterday?” “Yes, I have.”"
+  ],
+  "a": 1,
+  "exp": "まず、yesterdayという過去の一点を表す語句があるので、「過去～現在まで」を表す現在完了形は使えません。よって、過去形のⒶかⒷに絞ります。否定疑問文は「notを無視」して、Did you go to ～ yesterday? に対する返答だと考えます。「行った」はYesですから、正しい返答はYes, I did. になります。日本語の「いや」につられてNoを選ばないように注意してください。",
+  "rule": {
+   "number": 4,
+   "title": "疑問",
+   "category": "否定・疑問・倒置"
+  }
+ },
+ {
+  "id": 6145,
+  "b": "tokkou",
+  "ch": 58,
+  "ch_title": "疑問",
+  "th_title": "疑問",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nShe often wondered ( ) Australia was like.",
+  "c": [
+   "how",
+   "if",
+   "what",
+   "whether"
+  ],
+  "a": 2,
+  "exp": "What is Australia like?「オーストラリアってどんなところ？」が、間接疑問になっているだけです。\n\n和訳: 彼女はオーストラリアがどんなところかなと思うことがよくあった",
+  "rule": {
+   "number": 5,
+   "title": "疑問",
+   "category": "否定・疑問・倒置"
+  }
+ },
+ {
+  "id": 6146,
+  "b": "tokkou",
+  "ch": 58,
+  "ch_title": "疑問",
+  "th_title": "疑問",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\n( ) to become a famous singer overnight?",
+  "c": [
+   "According to you, how is it like",
+   "By your thinking, how is it like",
+   "Do you think what it is like",
+   "What do you think it is like"
+  ],
+  "a": 3,
+  "exp": "「どんな」という日本語につられて、howを使わないように。また、Ⓒ Do you think what it is like は位置がおかしいですね。\n\n和訳: 一夜にして有名な歌手になるのはどんな感じだと思う？",
+  "rule": {
+   "number": 6,
+   "title": "疑問",
+   "category": "否定・疑問・倒置"
+  }
+ },
+ {
+  "id": 6147,
+  "b": "tokkou",
+  "ch": 58,
+  "ch_title": "疑問",
+  "th_title": "疑問",
+  "seq": 7,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nA: How come you went to Osaka? B: ( )",
+  "c": [
+   "By plane.",
+   "For several weeks.",
+   "My brother lives there.",
+   "I drove all the way to and from Osaka."
+  ],
+  "a": 2,
+  "exp": "How come ～?「なぜ」に対して、「大阪に行った理由」を選びます。\n【補足】▶ How come SV? は本来 How did it come that SV?「どのようにthat以下のことがやってきたの？」という形と考えられるので、did it comeで「倒置」が起きてます。ですからその後ろはSVのままなんです（倒置は1回だけ）。\n\n和訳: A：なんで大阪に行ったの？／B：兄が住んでるんだ",
+  "rule": {
+   "number": 7,
+   "title": "疑問",
+   "category": "否定・疑問・倒置"
+  }
+ },
+ {
+  "id": 6148,
+  "b": "tokkou",
+  "ch": 58,
+  "ch_title": "疑問",
+  "th_title": "疑問",
+  "seq": 8,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nA: How ( ) does this train leave? B: It'll leave in two minutes.",
+  "c": [
+   "early",
+   "late",
+   "soon",
+   "rapidly"
+  ],
+  "a": 2,
+  "exp": "How soon ～?「あとどれくらい？」はよく出ます。答え方にも注意です。in two minutes「2分後に」は「経過のin」で、これまたよく出ます。\n\n和訳: A：この電車はあとどれくらいで出発しますか？／B：あと2分で出ます",
+  "rule": {
+   "number": 8,
+   "title": "疑問",
+   "category": "否定・疑問・倒置"
+  }
+ },
+ {
+  "id": 6149,
+  "b": "tokkou",
+  "ch": 58,
+  "ch_title": "疑問",
+  "th_title": "疑問",
+  "seq": 9,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nI didn't know ( ) go.",
+  "c": [
+   "whether to",
+   "whether if I should",
+   "if to",
+   "that I"
+  ],
+  "a": 0,
+  "exp": "what to do「何をすべきか」などの「疑問詞 to ～」は簡単ですが、whether to ～「～すべきかどうか」という形もあるんです。\n【補足】▶ この場合、ifと交換はできません（if to ～ なんて形はありません）。\n\n和訳: 行くべきかどうかわからなかった",
+  "rule": {
+   "number": 9,
+   "title": "疑問",
+   "category": "否定・疑問・倒置"
+  }
+ }
+]

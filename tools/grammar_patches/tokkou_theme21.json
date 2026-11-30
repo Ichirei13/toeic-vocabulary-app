@@ -1,0 +1,211 @@
+[
+ {
+  "id": 5401,
+  "b": "tokkou",
+  "ch": 21,
+  "ch_title": "to不定詞を使った「慣用表現」",
+  "th_title": "to不定詞を使った「慣用表現」",
+  "seq": 1,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内を並べ替えなさい((2)～(4)は日本文に合うように)。",
+  "tokens": [
+   "to",
+   "so",
+   "as",
+   "help",
+   "kind",
+   "me"
+  ],
+  "ans": [
+   "so",
+   "kind",
+   "as",
+   "to",
+   "help",
+   "me"
+  ],
+  "exp": "選択肢にわざとらしく to / so / as と並んでいますが、so as to help「助けるために」とすると、そこで行き詰まります。今回は so ～ as to … で、so kind as to help me「とても親切なので、助けてくれた」になります。\n\n和訳: 彼はとても親切だったので、私が困難から抜け出る手助けをしてくれた\n\n正解: so kind as to help me",
+  "rule": {
+   "number": 1,
+   "title": "to不定詞を使った「慣用表現」",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5402,
+  "b": "tokkou",
+  "ch": 21,
+  "ch_title": "to不定詞を使った「慣用表現」",
+  "th_title": "to不定詞を使った「慣用表現」",
+  "seq": 2,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内を並べ替えなさい((2)～(4)は日本文に合うように)。\n政治家の言うことをすべて真に受けるほど、うぶであってはいけない",
+  "tokens": [
+   "to",
+   "naive",
+   "everything",
+   "believe",
+   "as"
+  ],
+  "ans": [
+   "naive",
+   "as",
+   "to",
+   "believe",
+   "everything"
+  ],
+  "exp": "日本文「真に受けるほど」は「程度」です。「結果・程度」は so ～ as to … です。so naive as to believe everything にします。「程度」は後ろ（as to）から訳します。「信じるくらい naive（世間知らずの）」が直訳です。\n\n正解: naive as to believe everything",
+  "rule": {
+   "number": 2,
+   "title": "to不定詞を使った「慣用表現」",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5403,
+  "b": "tokkou",
+  "ch": 21,
+  "ch_title": "to不定詞を使った「慣用表現」",
+  "th_title": "to不定詞を使った「慣用表現」",
+  "seq": 3,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内を並べ替えなさい((2)～(4)は日本文に合うように)。\n彼女は良い席がとれるように、劇場に早く到着した",
+  "tokens": [
+   "as",
+   "be",
+   "getting",
+   "of",
+   "so",
+   "sure",
+   "to"
+  ],
+  "ans": [
+   "so",
+   "as",
+   "to",
+   "be",
+   "sure",
+   "of",
+   "getting"
+  ],
+  "exp": "問題文「とれるように」→「とるために」で、「目的」なので so as to～ の形にします。後ろは be sure of -ing です（この熟語はテーマ68）。\n\n正解: so as to be sure of getting",
+  "rule": {
+   "number": 3,
+   "title": "to不定詞を使った「慣用表現」",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5404,
+  "b": "tokkou",
+  "ch": 21,
+  "ch_title": "to不定詞を使った「慣用表現」",
+  "th_title": "to不定詞を使った「慣用表現」",
+  "seq": 4,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内を並べ替えなさい((2)～(4)は日本文に合うように)。\n一言も聞き漏らさないように、スミス教授の説明を注意深く聞きました",
+  "tokens": [
+   "as",
+   "miss",
+   "so",
+   "to",
+   "not"
+  ],
+  "ans": [
+   "so",
+   "as",
+   "not",
+   "to",
+   "miss"
+  ],
+  "exp": "「聞き漏らさないように」は、「目的」so as to ～ に not を加えます。not は to の直前なので、so as not to miss の形になります。\n\n正解: so as not to miss",
+  "rule": {
+   "number": 4,
+   "title": "to不定詞を使った「慣用表現」",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5405,
+  "b": "tokkou",
+  "ch": 21,
+  "ch_title": "to不定詞を使った「慣用表現」",
+  "th_title": "to不定詞を使った「慣用表現」",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "英文がなりたつように、( )に適するものを選びなさい。\nMany people praise his work, yet I think it ( ) much to be desired.",
+  "c": [
+   "leaves",
+   "makes",
+   "stays",
+   "goes"
+  ],
+  "a": 0,
+  "exp": "leave much to be desired「遺憾な点が多い」です。to be desired は形容詞的用法で、直前の much を修飾、leave は「残す」です。直訳「望まれるべきことをたくさん残している」→「遺憾な点が多い」です。たとえば、テストの結果を見て、教師が「ここは正解してほしい。ここも正解して」のように、「望むものがたくさんある」のは「残念な結果」ってことですよね。\n【補足】熟語: All S have to do is {to} 原形（Sは～しさえすればよい）ほか、不定詞の慣用表現Ⓐ（解説 p.135）\n\n和訳: 多くの人が彼の仕事を賞賛するが、まだまだ改善すべきことがたくさんあると私は思う",
+  "rule": {
+   "number": 5,
+   "title": "to不定詞を使った「慣用表現」",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5406,
+  "b": "tokkou",
+  "ch": 21,
+  "ch_title": "to不定詞を使った「慣用表現」",
+  "th_title": "to不定詞を使った「慣用表現」",
+  "seq": 6,
+  "v": [],
+  "type": "order",
+  "q": "[ ]から3つを選んで正しく並べ替えなさい。",
+  "tokens": [
+   "get",
+   "make",
+   "matters",
+   "much",
+   "worse"
+  ],
+  "ans": [
+   "make",
+   "matters",
+   "worse"
+  ],
+  "exp": "to make matters worse「さらに悪いことには」という熟語です。直訳「物事をさらに悪化させることに」。V = make、O = matters、C = worse の構造です。\n\n和訳: 彼女は遅刻して、さらに悪いことに、携帯電話を家に忘れてきた\n\n正解: make matters worse",
+  "rule": {
+   "number": 6,
+   "title": "to不定詞を使った「慣用表現」",
+   "category": "不定詞"
+  }
+ },
+ {
+  "id": 5407,
+  "b": "tokkou",
+  "ch": 21,
+  "ch_title": "to不定詞を使った「慣用表現」",
+  "th_title": "to不定詞を使った「慣用表現」",
+  "seq": 7,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nEmily was ( ) to go out when the telephone rang.",
+  "c": [
+   "about",
+   "close",
+   "for",
+   "round",
+   "so",
+   "used"
+  ],
+  "a": 0,
+  "exp": "be about to ～「まさに～するところ」です。about は本来「まわりに」という意味で、to は「これから～する」なので、直訳「これから～する行為のまわりにいる」→「まさに今～するところ」になります。\n\n和訳: エミリーが出かけようとしていたときに電話が鳴った",
+  "rule": {
+   "number": 7,
+   "title": "to不定詞を使った「慣用表現」",
+   "category": "不定詞"
+  }
+ }
+]

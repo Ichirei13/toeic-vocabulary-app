@@ -1,0 +1,258 @@
+[
+ {
+  "id": 5121,
+  "b": "tokkou",
+  "ch": 7,
+  "ch_title": "仮定法の慣用表現",
+  "th_title": "仮定法の慣用表現",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "（ ）に適するものを選びなさい。\nI wish I ( ) her address.",
+  "c": [
+   "know",
+   "knew",
+   "known",
+   "have known"
+  ],
+  "a": 1,
+  "exp": "I wishに注目です。I wish s 過去形「今～ならなあ」のパターンです。\n\n和訳: 彼女の住所を知っていればなあ",
+  "rule": {
+   "number": 1,
+   "title": "仮定法の慣用表現",
+   "category": "仮定法"
+  }
+ },
+ {
+  "id": 5122,
+  "b": "tokkou",
+  "ch": 7,
+  "ch_title": "仮定法の慣用表現",
+  "th_title": "仮定法の慣用表現",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "（ ）に適するものを選びなさい。\nKenji told me his trip to London was wonderful. I wish I ( ) in that program.",
+  "c": [
+   "had participated",
+   "have participated",
+   "participate",
+   "will participate"
+  ],
+  "a": 0,
+  "exp": "I wish s had p.p.「あのとき～だったらなあ」のパターンですね。\n\n和訳: ケンジがロンドン旅行はすごくよかったと言っていた。僕もあのプログラムに参加していたらなあ",
+  "rule": {
+   "number": 2,
+   "title": "仮定法の慣用表現",
+   "category": "仮定法"
+  }
+ },
+ {
+  "id": 5123,
+  "b": "tokkou",
+  "ch": 7,
+  "ch_title": "仮定法の慣用表現",
+  "th_title": "仮定法の慣用表現",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "（ ）に適するものを選びなさい。\n“He’s a good skier, isn’t he?”\n“Yes, he really is. I wish I ( ) like him.”",
+  "c": [
+   "can ski",
+   "could ski",
+   "ski",
+   "will ski"
+  ],
+  "a": 1,
+  "exp": "I wish s could 原形のパターンです。「今できればなあ」という妄想です。\n\n和訳: 彼はスキーが上手だね。／うん、本当に上手だよね。彼のようにスキーができればなあ",
+  "rule": {
+   "number": 3,
+   "title": "仮定法の慣用表現",
+   "category": "仮定法"
+  }
+ },
+ {
+  "id": 5124,
+  "b": "tokkou",
+  "ch": 7,
+  "ch_title": "仮定法の慣用表現",
+  "th_title": "仮定法の慣用表現",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "（ ）に適するものを選びなさい。\nThe beach was beautiful! I wish I ( ) longer.",
+  "c": [
+   "have stayed",
+   "could have stayed",
+   "can stay",
+   "will stay"
+  ],
+  "a": 1,
+  "exp": "I wish s could have p.p. のパターンです。「（あのとき）できていたらなあ」という妄想です。\n\n和訳: ビーチはきれいだった。もっと長く滞在できていたらなあ",
+  "rule": {
+   "number": 4,
+   "title": "仮定法の慣用表現",
+   "category": "仮定法"
+  }
+ },
+ {
+  "id": 5125,
+  "b": "tokkou",
+  "ch": 7,
+  "ch_title": "仮定法の慣用表現",
+  "th_title": "仮定法の慣用表現",
+  "seq": 5,
+  "v": [],
+  "type": "choice",
+  "q": "（ ）に適するものを選びなさい。\n“Did your brother really lose the new pen you gave him?”\n“Yes, he did. I wish ( ) to take better care of his things.”",
+  "c": [
+   "he’d learn",
+   "he’ll have learned",
+   "he’s learned",
+   "he’s learning"
+  ],
+  "a": 0,
+  "exp": "I wish s would 原形のパターンです。he’d learn＝he would learnです。未来を示すwillが、仮定法でwouldになりました。\n\n和訳: あなたがあげた新しいペンを本当にお兄ちゃんはなくしちゃったの？／そうなんだよ。兄はもっと物を大事にするようになってくればいいのになあ",
+  "rule": {
+   "number": 5,
+   "title": "仮定法の慣用表現",
+   "category": "仮定法"
+  }
+ },
+ {
+  "id": 5126,
+  "b": "tokkou",
+  "ch": 7,
+  "ch_title": "仮定法の慣用表現",
+  "th_title": "仮定法の慣用表現",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "次の文とほぼ同じ意味を表す英文を選びなさい。\nIf only I had listened to my parents!",
+  "c": [
+   "I listened only to my parents.",
+   "A couple of my aunts listened to me.",
+   "I wish I had listened to my parents.",
+   "If only my parents were good listeners!"
+  ],
+  "a": 2,
+  "exp": "この問題のように、“I wish＝If only”という知識も大事です。\n【補足】選択肢の和訳: Ⓐ 親の言うことだけは聞いた。／Ⓑ 叔母が数人、僕の話を聞いてくれた。／Ⓓ 親がちゃんと話を聞いてくれればなあ\n\n和訳: 親の言うことは聞いておくべきだったなあ。",
+  "rule": {
+   "number": 6,
+   "title": "仮定法の慣用表現",
+   "category": "仮定法"
+  }
+ },
+ {
+  "id": 5127,
+  "b": "tokkou",
+  "ch": 7,
+  "ch_title": "仮定法の慣用表現",
+  "th_title": "仮定法の慣用表現",
+  "seq": 7,
+  "v": [],
+  "type": "choice",
+  "q": "（ ）に適するものを選びなさい。\nこういった邪魔さえ入らなければ、会議はもっと早く終わったのに\nBut ( ) these interruptions, the meeting would have finished earlier.",
+  "c": [
+   "for",
+   "at",
+   "of",
+   "on"
+  ],
+  "a": 0,
+  "exp": "主節のwouldで仮定法を予想、文頭Butに注目して、But forにします。\n\n和訳: こういった邪魔さえ入らなければ、会議はもっと早く終わったのに",
+  "rule": {
+   "number": 7,
+   "title": "仮定法の慣用表現",
+   "category": "仮定法"
+  }
+ },
+ {
+  "id": 5128,
+  "b": "tokkou",
+  "ch": 7,
+  "ch_title": "仮定法の慣用表現",
+  "th_title": "仮定法の慣用表現",
+  "seq": 8,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[　]内を並べ替えなさい。\n車の事故がなければ、彼は会議に遅刻しなかっただろう",
+  "tokens": [
+   "been",
+   "for",
+   "had",
+   "it",
+   "not"
+  ],
+  "ans": [
+   "had",
+   "it",
+   "not",
+   "been",
+   "for"
+  ],
+  "exp": "日本文「車の事故がなければ」に注目です。if it had not been for ～ の倒置（had it not been for ～）です。「倒置して後置」のパターンですね（→ p.43）。\n\n正解: had it not been for",
+  "rule": {
+   "number": 8,
+   "title": "仮定法の慣用表現",
+   "category": "仮定法"
+  }
+ },
+ {
+  "id": 5129,
+  "b": "tokkou",
+  "ch": 7,
+  "ch_title": "仮定法の慣用表現",
+  "th_title": "仮定法の慣用表現",
+  "seq": 9,
+  "v": [],
+  "type": "choice",
+  "q": "日本文の意味を表す英文を選びなさい。\n急ぎなさい。出発していなければならない時間ですよ",
+  "c": [
+   "Hurry up! It’s time we have left.",
+   "Hurry up! It’s time we would leave.",
+   "Hurry up! It’s time to have left.",
+   "Hurry up! It’s time we left."
+  ],
+  "a": 3,
+  "exp": "It is time s 過去形 のパターンで、過去形 left に注目すれば一発ですね。",
+  "rule": {
+   "number": 9,
+   "title": "仮定法の慣用表現",
+   "category": "仮定法"
+  }
+ },
+ {
+  "id": 5130,
+  "b": "tokkou",
+  "ch": 7,
+  "ch_title": "仮定法の慣用表現",
+  "th_title": "仮定法の慣用表現",
+  "seq": 10,
+  "v": [],
+  "type": "order",
+  "q": "日本文に合うように、[　]内を並べ替えなさい。\n彼女は、アメリカ人のように英語を話せればよいのにと思っている",
+  "tokens": [
+   "as",
+   "could",
+   "English",
+   "if",
+   "she",
+   "speak"
+  ],
+  "ans": [
+   "could",
+   "speak",
+   "English",
+   "as",
+   "if",
+   "she"
+  ],
+  "exp": "文頭She wishesに注目です。wishの後ろは「仮定法」なので、She wishes she could speak Englishにします。次に「アメリカ人のように」はas if she were Americanです（仮定法ではwasの代わりにwereを使います）。\n\n正解: could speak English as if she",
+  "rule": {
+   "number": 10,
+   "title": "仮定法の慣用表現",
+   "category": "仮定法"
+  }
+ }
+]

@@ -117,6 +117,12 @@ def build_map(raw, vault_ids, tl_idmap):
         elif b == "polaris2":
             vid = f"polaris2_{q['rule']['number']:03d}"
             new = vid not in vault_ids
+        elif b == "polaris3":
+            vid = f"polaris3_{q['rule']['number']:03d}"
+            new = vid not in vault_ids
+        elif b == "tokkou":
+            vid = f"tokkou_ch{q['ch']:02d}_{q['seq']:02d}"
+            new = vid not in vault_ids
         else:
             continue
         entries[i] = {"vault_id": vid, "book": b, **({"new_note": True} if new else {})}

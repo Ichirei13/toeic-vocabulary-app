@@ -1,0 +1,107 @@
+[
+ {
+  "id": 6621,
+  "b": "tokkou",
+  "ch": 82,
+  "ch_title": "その他の重要語法",
+  "th_title": "その他の重要語法",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nIt is not a good idea to spend all of your free time ( ) video games.",
+  "c": [
+   "to play",
+   "to playing",
+   "playing",
+   "of playing"
+  ],
+  "a": 2,
+  "exp": "spendの後のall of your free timeは「時間」なので、空所に-ingが入ります。\n\n和訳: 余暇をすべてテレビゲームに使うのはよくない",
+  "rule": {
+   "number": 1,
+   "title": "その他の重要語法",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6622,
+  "b": "tokkou",
+  "ch": 82,
+  "ch_title": "その他の重要語法",
+  "th_title": "その他の重要語法",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nHe spent one hundred dollars ( ) clothes and CDs.",
+  "c": [
+   "on",
+   "of",
+   "with",
+   "over"
+  ],
+  "a": 0,
+  "exp": "spentに注目です。one hundred dollarsが「お金」なので、Ⓐ onが正解です。onは「意識の接触（～について／～に執着して）」という意味です。\n\n和訳: 彼は服とCDに100ドル使った",
+  "rule": {
+   "number": 2,
+   "title": "その他の重要語法",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6623,
+  "b": "tokkou",
+  "ch": 82,
+  "ch_title": "その他の重要語法",
+  "th_title": "その他の重要語法",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe broken benches on campus were ( ) with new ones yesterday.",
+  "c": [
+   "replaced",
+   "repaired",
+   "removed",
+   "reformed"
+  ],
+  "a": 0,
+  "exp": "空所前後がwere ( ) withになっていますので、もともと V A with Bの形をとるものが正解になります。S replace A with B「Sは、AをやめてBにする」の受動態 A is replaced with Bで「The broken benchesがなくなって、new onesがある」と考えればOKです。\n\n和訳: キャンパス内の壊れていたベンチは、昨日新しいものと取り替えられた",
+  "rule": {
+   "number": 3,
+   "title": "その他の重要語法",
+   "category": "いろいろな語法"
+  }
+ },
+ {
+  "id": 6624,
+  "b": "tokkou",
+  "ch": 82,
+  "ch_title": "その他の重要語法",
+  "th_title": "その他の重要語法",
+  "seq": 4,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内を並べ替えなさい。",
+  "tokens": [
+   "any",
+   "as",
+   "didn't",
+   "have",
+   "if",
+   "you"
+  ],
+  "ans": [
+   "as",
+   "if",
+   "you",
+   "didn't",
+   "have",
+   "any"
+  ],
+  "exp": "空所直前lookに注目です。選択肢にas ifがあるので、間髪入れずas ifをくっつけます。look as if sv「まるでsvのように見える」の形ですね。\n\n和訳: 友達のスーザンが一生懸命、宿題に取り組んでいます。今朝、彼女はすっかり疲れ切った顔をしています。そこであなたは、『君はまるで昨夜は一睡もしていないように見えるよ』と言います\n\n正解: as if you didn't have any",
+  "rule": {
+   "number": 4,
+   "title": "その他の重要語法",
+   "category": "いろいろな語法"
+  }
+ }
+]

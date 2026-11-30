@@ -1,0 +1,100 @@
+[
+ {
+  "id": 6201,
+  "b": "tokkou",
+  "ch": 61,
+  "ch_title": "say型",
+  "th_title": "say型",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nJohn ( ) that he was interested in drama.",
+  "c": [
+   "said me",
+   "said to me",
+   "told",
+   "told to me"
+  ],
+  "a": 1,
+  "exp": "say to 人 that～ と tell 人 that～ を区別できれば楽勝ですね。\n\n和訳: 「ジョンは演劇に興味があると私に言った」",
+  "rule": {
+   "number": 1,
+   "title": "say型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6202,
+  "b": "tokkou",
+  "ch": 61,
+  "ch_title": "say型",
+  "th_title": "say型",
+  "seq": 2,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nHe explained ( ) me how the accident had happened.",
+  "c": [
+   "for",
+   "about",
+   "to",
+   "at"
+  ],
+  "a": 2,
+  "exp": "explain は “explain to 人” の形がねらわれます。“explain 物 to 人” という形になるときもありますが、問われるのは結局、to 人 の部分です。\n\n和訳: 「彼は私にどのようにその事故が起きたのかを説明した」",
+  "rule": {
+   "number": 2,
+   "title": "say型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6203,
+  "b": "tokkou",
+  "ch": 61,
+  "ch_title": "say型",
+  "th_title": "say型",
+  "seq": 3,
+  "v": [],
+  "type": "choice",
+  "q": "次の文の下線部で文法的に間違っているものを1つ選び、適する形にしなさい。\nMy Ⓐ<u>brother-in-law</u> Ⓑ<u>suggested me</u> that Ⓒ<u>I select</u> French Ⓓ<u>for</u> Ⓔ<u>my</u> foreign language.",
+  "c": [
+   "brother-in-law",
+   "suggested me",
+   "I select",
+   "for",
+   "my"
+  ],
+  "a": 1,
+  "exp": "suggest me がアウトですね。suggest to 人 that～ の形にします。\n\n和訳: 「義理の兄は外国語ならフランス語を選択するように私に勧めた」",
+  "fix": "suggested to me",
+  "rule": {
+   "number": 3,
+   "title": "say型",
+   "category": "「型」でマスターできる語法"
+  }
+ },
+ {
+  "id": 6204,
+  "b": "tokkou",
+  "ch": 61,
+  "ch_title": "say型",
+  "th_title": "say型",
+  "seq": 4,
+  "v": [],
+  "type": "choice",
+  "q": "( )に適するものを選びなさい。\nThe United States has apologized ( ) that cost nine British lives.",
+  "c": [
+   "Britain in the accident",
+   "if the accident happened in Britain",
+   "that Britain had the accident",
+   "to Britain for the accident"
+  ],
+  "a": 3,
+  "exp": "apologize 人 for～「人に～を理由に謝る」の形です。Britain「英国」が「人」扱いになっています。\n\n和訳: 「アメリカは、9人のイギリス人が亡くなってしまったその事故のことでイギリスに謝罪した」",
+  "rule": {
+   "number": 4,
+   "title": "say型",
+   "category": "「型」でマスターできる語法"
+  }
+ }
+]
