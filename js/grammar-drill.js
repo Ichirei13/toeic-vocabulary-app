@@ -153,7 +153,23 @@ function renderGrammarChapterFilters() {
   });
 }
 
+// フィルタードロワーの本別ボタンの問題数を RAW_GRAMMAR から動的に反映する
+function updateGrammarBookSegmentCounts() {
+  const gbs = document.getElementById('grammar-book-segments');
+  if (!gbs) return;
+  gbs.querySelectorAll('.segment').forEach(btn => {
+    const span = btn.querySelector('.gbook-count, span');
+    if (!span) return;
+    const bookId = btn.dataset.gbook;
+    const count = bookId === 'all'
+      ? RAW_GRAMMAR.length
+      : RAW_GRAMMAR.filter(g => bookOf(g) === bookId).length;
+    span.textContent = `(${count})`;
+  });
+}
+
 function initGrammarFilters() {
+  updateGrammarBookSegmentCounts();
   // Book segments
   const gbs = document.getElementById('grammar-book-segments');
   if (gbs) {

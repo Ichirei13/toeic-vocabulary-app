@@ -236,6 +236,39 @@ test('label_list_order_sorts_by_book_and_item_number', () => withPage({}, async 
   assert.deepStrictEqual(keys, ['g:1001', 'g:1', 'g:2010', 'g:2335', 'g:2011', 'g:3001']);
 }));
 
+test('grammar_book_segment_counts_reflect_raw_grammar', () => withPage({}, async page => {
+  await openGrammar(page);
+  const check = await page.evaluate(() => {
+    const read = () => {
+      const counts = {};
+      document.querySelectorAll('#grammar-book-segments .segment').forEach(el => {
+        counts[el.dataset.gbook] = el.textContent.trim();
+      });
+      return counts;
+    };
+    const initial = read();
+    // 初期HTMLの直書きではなく動的に更新されていることも確かめるため、要素を書き換えてから再初期化する
+    document.querySelectorAll('#grammar-book-segments .segment span').forEach(s => { s.textContent = '(0)'; });
+    RAW_GRAMMAR.push({ id: 99999, b: 'toplevel', ch: 1, ch_title: 't', th_title: 't', q: 'dummy question', c: ['a', 'b'], a: 0, exp: 'e', v: [] });
+    initGrammarFilters();
+    const afterPush = read();
+    RAW_GRAMMAR.pop();
+    initGrammarFilters();
+    return {
+      initial,
+      afterPush,
+      total: RAW_GRAMMAR.length,
+      polaris2: RAW_GRAMMAR.filter(g => bookOf(g) === 'polaris2').length,
+      toplevel: RAW_GRAMMAR.filter(g => bookOf(g) === 'toplevel').length,
+    };
+  });
+  assert.ok(check.initial.all.includes(`(${check.total})`), check.initial.all);
+  assert.ok(check.initial.polaris2.includes(`(${check.polaris2})`), check.initial.polaris2);
+  assert.ok(check.initial.toplevel.includes(`(${check.toplevel})`), check.initial.toplevel);
+  assert.ok(check.afterPush.all.includes(`(${check.total + 1})`), check.afterPush.all);
+  assert.ok(check.afterPush.toplevel.includes(`(${check.toplevel + 1})`), check.afterPush.toplevel);
+}));
+
 // ==================== 実行 ====================
 
 (async () => {
