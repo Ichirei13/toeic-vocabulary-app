@@ -1,0 +1,576 @@
+[
+ {
+  "id": 3486,
+  "b": "toplevel",
+  "ch": 20,
+  "ch_title": "副詞・語法⑴",
+  "th_title": "abroad は副詞 → 前置詞 to は不要",
+  "seq": 1,
+  "v": [],
+  "type": "choice",
+  "q": "次の英文の下線部のうち，文法的に誤っているものを選びなさい。\nMr. Johnson is Ⓐ<u>going</u> Ⓑ<u>to abroad</u> Ⓒ<u>to sign</u> an Ⓓ<u>important</u> document.",
+  "c": [
+   "going",
+   "to abroad",
+   "to sign",
+   "important"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【1】abroad は副詞 → 前置詞 to は不要\nabroad（海外へ）は名詞ではなく副詞なので、前に前置詞を置けません。go abroad（海外に行く）が正しく、go to abroad は誤りです。よって (B) to abroad を abroad に直します。同じように home・downtown・upstairs なども副詞なので go home のように前置詞なしで使います。(A) going（予定を表す進行形）、(C) to sign（目的を表す不定詞）、(D) important は正しい形です。\n\n和訳: ジョンソンさんは重要な書類にサインするために海外に行く予定だ。",
+  "badge": "誤り箇所選択",
+  "fix": "abroad",
+  "rule": {
+   "number": 1,
+   "title": "副詞・語法⑴ ポイント【1】",
+   "category": "副詞・語法⑴"
+  }
+ },
+ {
+  "id": 3487,
+  "b": "toplevel",
+  "ch": 20,
+  "ch_title": "副詞・語法⑴",
+  "th_title": "頻度の副詞 always は一般動詞の前",
+  "seq": 2,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内の語句を並べかえて正しい英文を完成させなさい。\nThe university welcomes [ ------- ].",
+  "tokens": [
+   "always",
+   "improve",
+   "students",
+   "themselves",
+   "to",
+   "those",
+   "want",
+   "who"
+  ],
+  "ans": [
+   "those",
+   "students",
+   "who",
+   "always",
+   "want",
+   "to",
+   "improve",
+   "themselves"
+  ],
+  "exp": "▶ ポイント【1】頻度の副詞 always は一般動詞の前\nwelcomes の目的語として those students（those は「（後ろの説明に当てはまる）その」）を置き、関係代名詞 who で説明を続けます。頻度を表す副詞 always は一般動詞 want の前に置き、who always want to improve themselves「常に自分を向上させたいと思っている」とします。improve oneself は「自分を向上させる」。\n\n和訳: その大学は常に自己の向上を望む学生を歓迎する。\n\n正解: those students who always want to improve themselves",
+  "rule": {
+   "number": 1,
+   "title": "副詞・語法⑴ ポイント【1】",
+   "category": "副詞・語法⑴"
+  }
+ },
+ {
+  "id": 3297,
+  "seq": 3,
+  "th_title": "わがまま副詞 how は直後に形容詞を引き寄せる（how pleased S V）",
+  "rule": {
+   "number": 1,
+   "title": "副詞・語法⑴ ポイント【1】",
+   "category": "副詞・語法⑴"
+  },
+  "type": "choice",
+  "q": "I can't tell you ------- pleased I am that you came.",
+  "c": [
+   "that",
+   "too",
+   "what",
+   "how"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【1】わがまま副詞 how は直後に形容詞を引き寄せる（how pleased S V）\nhow は「どれほど」の意味のとき、修飾する形容詞・副詞を直後に引き寄せて <how 形容詞 S V> の語順になります（how pleased I am「私がどれほどうれしいか」）。tell you の 2 つ目の目的語になる名詞節で、(D) how が正解です。(A) that・(C) what は形容詞を直後に引き寄せられず、(B) too は文をつなげません。\n\n和訳: あなたが来てくれて，私がどんなにうれしいか伝えきれないです。"
+ },
+ {
+  "id": 3298,
+  "seq": 4,
+  "th_title": "わがまま副詞 as は <as 形容詞 a 名詞> の語順",
+  "rule": {
+   "number": 1,
+   "title": "副詞・語法⑴ ポイント【1】",
+   "category": "副詞・語法⑴"
+  },
+  "type": "choice",
+  "q": "A: Have you ever heard Robert sing?\nB: Yes. He is not ------- he thinks he is.",
+  "c": [
+   "too great a singer",
+   "as great a singer as",
+   "so a great singer as",
+   "as great as a singer"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【1】わがまま副詞 as は <as 形容詞 a 名詞> の語順\nas・so・too・how などの「わがまま副詞」は、形容詞を引き寄せて <as 形容詞 a 名詞> の語順になります。not as great a singer as he thinks he is「自分で思っているほどすごい歌手ではない」となる (B) が正解です。(A) too great a singer は後ろの he thinks he is とつながらず、(C) so a great singer は形容詞の位置が誤り、(D) as great as a singer は a singer の位置が誤りです。\n\n和訳: A：ロバートが歌うのを聞いたことがある？\nB：あるよ，彼が自分で思っているほどうまくはないよね。"
+ },
+ {
+  "id": 3488,
+  "b": "toplevel",
+  "ch": 20,
+  "ch_title": "副詞・語法⑴",
+  "th_title": "<have no idea how 形容詞 S V>「どれほど〜かまったくわからない」",
+  "seq": 5,
+  "v": [],
+  "type": "order",
+  "q": "[ ]内の語句を並べかえて正しい英文を完成させなさい。\nYou can [ ------- ].",
+  "tokens": [
+   "have",
+   "we",
+   "idea",
+   "anxious",
+   "no",
+   "have been",
+   "how"
+  ],
+  "ans": [
+   "have",
+   "no",
+   "idea",
+   "how",
+   "anxious",
+   "we",
+   "have been"
+  ],
+  "exp": "▶ ポイント【1】<have no idea how 形容詞 S V>「どれほど〜かまったくわからない」\nhave no idea 〜（〜がまったくわからない）の後に、わがまま副詞 how が形容詞 anxious を引き寄せた how anxious we have been「私たちがどれほど心配していたか」を続けます。You can have no idea 〜 で「あなたには〜がまったくわからないだろう」となります。\n\n和訳: 私たちがどんなに心配していたか，あなたにはまったくわからないでしょうね。\n\n正解: have no idea how anxious we have been",
+  "rule": {
+   "number": 1,
+   "title": "副詞・語法⑴ ポイント【1】",
+   "category": "副詞・語法⑴"
+  }
+ },
+ {
+  "id": 3489,
+  "b": "toplevel",
+  "ch": 20,
+  "ch_title": "副詞・語法⑴",
+  "th_title": "<such a 形容詞 名詞 that 〜>「とても…なので〜」",
+  "seq": 6,
+  "v": [],
+  "type": "choice",
+  "q": "It was ------- a bad snowstorm that they shut the airport down.",
+  "c": [
+   "very",
+   "so",
+   "such",
+   "not",
+   "too"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【1】<such a 形容詞 名詞 that 〜>「とても…なので〜」\n空所の後に a bad snowstorm（a ＋ 形容詞 ＋ 名詞）が続き、that 以下で結果を述べているので、<such a 形容詞 名詞 that 〜> にする (C) such が正解です。(B) so はわがまま副詞なので so bad a snowstorm の語順でないと使えず、(A) very・(E) too は that と組み合わせて結果を表せず、(D) not では意味が通りません。\n\n和訳: 吹雪がひどかったので，空港は閉鎖された。",
+  "rule": {
+   "number": 1,
+   "title": "副詞・語法⑴ ポイント【1】",
+   "category": "副詞・語法⑴"
+  }
+ },
+ {
+  "id": 3490,
+  "b": "toplevel",
+  "ch": 20,
+  "ch_title": "副詞・語法⑴",
+  "th_title": "副詞の enough は形容詞の後ろ（efficient enough）",
+  "seq": 7,
+  "v": [],
+  "type": "choice",
+  "q": "次の英文の下線部のうち，文法的に誤っているものを選びなさい。\nOur new secretary is Ⓐ<u>enough efficient</u> Ⓑ<u>for</u> Ⓒ<u>any manager</u> to Ⓓ<u>rely on</u>.",
+  "c": [
+   "enough efficient",
+   "for",
+   "any manager",
+   "rely on"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【1】副詞の enough は形容詞の後ろ（efficient enough）\n副詞の enough は、修飾する形容詞・副詞の後ろに置く「後ろから修飾する副詞」です。<形容詞 enough for 人 to do>（人が〜するのに十分…）の形になるので、(A) enough efficient を efficient enough に直します。(B) for any manager は不定詞の意味上の主語、(D) rely on（〜に頼る）の on は目的語（secretary）が欠けた形で、いずれも正しい形です。\n\n和訳: どの部長も頼るほど，新しい秘書は有能です。",
+  "badge": "誤り箇所選択",
+  "fix": "efficient enough",
+  "rule": {
+   "number": 1,
+   "title": "副詞・語法⑴ ポイント【1】",
+   "category": "副詞・語法⑴"
+  }
+ },
+ {
+  "id": 3491,
+  "b": "toplevel",
+  "ch": 20,
+  "ch_title": "副詞・語法⑴",
+  "th_title": "hardly は否定語 — not や nothing と重ねない（hardly anything）",
+  "seq": 8,
+  "v": [],
+  "type": "choice",
+  "q": "------- on the stage, Maki asked that her seat be changed or her money refunded.",
+  "c": [
+   "Complaining that she could see scarcely nothing",
+   "Complaining that she could hardly see anything",
+   "Complaining that she couldn't see hardly anything",
+   "Since she couldn't see hardly anything",
+   "Maki complained that she could see hardly anything"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】hardly は否定語 — not や nothing と重ねない（hardly anything）\nhardly（ほとんど〜ない）・scarcely はそれ自体が否定語なので、not や nothing と一緒に使うと否定が重なってしまいます。「ほとんど何も見えない」は could hardly see anything とし、文頭は分詞構文 Complaining that 〜（〜と不満を言って）で主節につなげる (B) が正解です。(A) scarcely nothing・(C)(D) couldn't 〜 hardly は否定が重なり、(E) は主語と動詞のそろった文なので、コンマだけで後ろの文とつなげられません。\n\n和訳: 舞台でほとんど何も見えないと不満を言って，席を変えるか，払い戻しをするようマキは要求した。",
+  "rule": {
+   "number": 2,
+   "title": "副詞・語法⑴ ポイント【2】",
+   "category": "副詞・語法⑴"
+  }
+ },
+ {
+  "id": 3492,
+  "b": "toplevel",
+  "ch": 20,
+  "ch_title": "副詞・語法⑴",
+  "th_title": "late「遅れて」と lately「最近」の区別",
+  "seq": 9,
+  "v": [],
+  "type": "choice",
+  "q": "次の英文の下線部のうち，文法的に誤っているものを選びなさい。\nThe bus arrived Ⓐ<u>lately</u> Ⓑ<u>on account of</u> rain, so we Ⓒ<u>missed</u> the train we were supposed Ⓓ<u>to take</u>.",
+  "c": [
+   "lately",
+   "on account of",
+   "missed",
+   "to take"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【2】late「遅れて」と lately「最近」の区別\nlate は副詞でも「遅れて」という意味で、arrive late で「遅れて到着する」です。lately は「最近」という別の意味の副詞なので、(A) lately を late に直します。(B) on account of 〜（〜のために）、(C) missed（乗り遅れた）、(D) be supposed to take（乗ることになっていた）はいずれも正しい形です。\n\n和訳: 雨のためバスの到着が遅れたので，私たちは乗る予定だった電車に乗り遅れた。",
+  "badge": "誤り箇所選択",
+  "fix": "late",
+  "rule": {
+   "number": 2,
+   "title": "副詞・語法⑴ ポイント【2】",
+   "category": "副詞・語法⑴"
+  }
+ },
+ {
+  "id": 3493,
+  "b": "toplevel",
+  "ch": 20,
+  "ch_title": "副詞・語法⑴",
+  "th_title": "almost[nearly] ＋ 過去形「もう少しで〜するところだった」",
+  "seq": 10,
+  "v": [],
+  "type": "input",
+  "q": "与えられた語句を用いて，8語の英文にしなさい。\n「電車に傘を忘れるところだった。」\n[ I / left / my / in the train ]",
+  "ans": [
+   "I almost left my umbrella in the train.",
+   "I nearly left my umbrella in the train."
+  ],
+  "exp": "▶ ポイント【2】almost[nearly] ＋ 過去形「もう少しで〜するところだった」\nalmost・nearly は動詞の前に置いて過去形と使うと「もう少しで〜するところだった（実際にはしなかった）」を表します。I almost left my umbrella in the train. で 8 語になります。almost は「ほとんど」という程度を表す副詞で、名詞を直接修飾できない点も確認しておきましょう。\n\n和訳: 電車に傘を忘れるところだった。\n\n正解: I almost left my umbrella in the train. / I nearly left my umbrella in the train.",
+  "prompt": "8語の英文を入力",
+  "rule": {
+   "number": 2,
+   "title": "副詞・語法⑴ ポイント【2】",
+   "category": "副詞・語法⑴"
+  }
+ },
+ {
+  "id": 3299,
+  "seq": 11,
+  "th_title": "lately「最近」は現在完了と使う",
+  "rule": {
+   "number": 2,
+   "title": "副詞・語法⑴ ポイント【2】",
+   "category": "副詞・語法⑴"
+  },
+  "type": "choice",
+  "q": "Have you seen Jim -------?",
+  "c": [
+   "yesterday",
+   "late",
+   "recent",
+   "lately"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【2】lately「最近」は現在完了と使う\nlately（最近）は「少し前から今まで」を表すので、現在完了形とよく一緒に使われます。Have you seen Jim lately? で「最近ジムに会った？」となる (D) が正解です。(A) yesterday は過去の一時点なので現在完了と使えず、(B) late は「遅れて」、(C) recent は形容詞なので動詞を修飾できません。\n\n和訳: 最近ジムに会った？"
+ },
+ {
+  "id": 3300,
+  "seq": 12,
+  "th_title": "these days「最近（は）」は現在形と使う",
+  "rule": {
+   "number": 2,
+   "title": "副詞・語法⑴ ポイント【2】",
+   "category": "副詞・語法⑴"
+  },
+  "type": "choice",
+  "q": "I usually ------- straight home after work these days.",
+  "c": [
+   "have gone",
+   "went",
+   "had gone",
+   "go"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【2】these days「最近（は）」は現在形と使う\nthese days は「（昔と比べて）最近は」という意味で、現在の習慣を表す現在形と使います（lately・recently は主に現在完了・過去形と使う）。usually（たいてい）とも合う現在形の (D) go が正解です。(A) have gone・(C) had gone は完了形、(B) went は過去形で、these days の現在の習慣と合いません。\n\n和訳: 最近，仕事が終わったらまっすぐに家に帰っています。"
+ },
+ {
+  "id": 3301,
+  "seq": 13,
+  "th_title": "on the contrary「（とんでもない）それどころか」（前の否定を受けて強める）",
+  "rule": {
+   "number": 2,
+   "title": "副詞・語法⑴ ポイント【2】",
+   "category": "副詞・語法⑴"
+  },
+  "type": "choice",
+  "q": "That picture doesn't seem ugly to me; -------, I think it's rather beautiful.",
+  "c": [
+   "however",
+   "in opposition",
+   "on the contrary",
+   "on the other hand"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【2】on the contrary「（とんでもない）それどころか」（前の否定を受けて強める）\n前半は「醜いとは思わない」、後半は「むしろかなり美しいと思う」で、前の否定を受けて「それどころか（もっと言えば）」と強めるつなぎが必要です。この働きをするのは (C) on the contrary です。(D) on the other hand は「一方で」と 2 つのことを対比するときに使い、(A) however は逆接で意味が合わず、(B) in opposition は in opposition to 〜「〜に反対して」の形で使います。\n\n和訳: その絵は私にはひどいものには思えないよ。それどころかむしろ，すごく美しいと思う。"
+ },
+ {
+  "id": 3494,
+  "b": "toplevel",
+  "ch": 20,
+  "ch_title": "副詞・語法⑴",
+  "th_title": "対比の「一方で」は on the other hand（on the contrary ではない）",
+  "seq": 14,
+  "v": [],
+  "type": "choice",
+  "q": "次の英文の下線部のうち，文法的に誤っているものを選びなさい。\nMy present job Ⓐ<u>isn't very interesting</u>, but Ⓑ<u>on the contrary</u> it is Ⓒ<u>well paid</u>, so I have to Ⓓ<u>stick with</u> it.",
+  "c": [
+   "isn't very interesting",
+   "on the contrary",
+   "well paid",
+   "stick with"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【2】対比の「一方で」は on the other hand（on the contrary ではない）\n前半「仕事は面白くない」と後半「給料は良い」は、同じ仕事の 2 つの面を対比しています。対比を表すのは on the other hand（一方で）なので、(B) on the contrary を on the other hand に直します。on the contrary は前の否定を受けて「それどころか」と強めるときに使います。(A) isn't very interesting、(C) well paid（給料が良い）、(D) stick with（〜を続ける）は正しい形です。\n\n和訳: 今の私の仕事はあまり面白くないものの，給料は良い。だからがんばらなきゃいけない。",
+  "badge": "誤り箇所選択",
+  "fix": "on the other hand",
+  "rule": {
+   "number": 2,
+   "title": "副詞・語法⑴ ポイント【2】",
+   "category": "副詞・語法⑴"
+  }
+ },
+ {
+  "id": 3302,
+  "seq": 15,
+  "th_title": "say 型の動詞は <say to 人 that 〜>（人を直接目的語にしない）",
+  "rule": {
+   "number": 3,
+   "title": "副詞・語法⑴ ポイント【3】",
+   "category": "副詞・語法⑴"
+  },
+  "type": "choice",
+  "q": "She ------- that the game would start soon.",
+  "c": [
+   "told",
+   "told to me",
+   "said me",
+   "said to me"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【3】say 型の動詞は <say to 人 that 〜>（人を直接目的語にしない）\nsay は「人」を直接目的語にとれず、<say to 人 that 〜>（人に〜と言う）の形にします。よって (D) said to me が正解です。(A) told は <tell 人 that 〜> の形で人が必要、(B) told to me は tell の後に to が不要、(C) said me は say の後に直接人を置いているので誤りです。\n\n和訳: 試合はもうすぐ始まると彼女は私に言った。"
+ },
+ {
+  "id": 3303,
+  "seq": 16,
+  "th_title": "explain は say 型 → <explain to 人 物>",
+  "rule": {
+   "number": 3,
+   "title": "副詞・語法⑴ ポイント【3】",
+   "category": "副詞・語法⑴"
+  },
+  "type": "choice",
+  "q": "Grandfather explained ------- how to make a kite.",
+  "c": [
+   "me",
+   "about me",
+   "to me",
+   "for me"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【3】explain は say 型 → <explain to 人 物>\nexplain（説明する）は say 型の動詞で、人を直接目的語にとれず <explain (to 人) 物> の形にします。to me how to make a kite で「私に凧の作り方を説明する」となる (C) が正解です。(A) me は explain の直後に人を置いているので誤り、(B) about me・(D) for me は意味が合いません。\n\n和訳: 祖父が私に凧の作り方を教えてくれた。"
+ },
+ {
+  "id": 3304,
+  "seq": 17,
+  "th_title": "<advise 人 to do>（say 型・suggest 型は人 to do をとらない）",
+  "rule": {
+   "number": 3,
+   "title": "副詞・語法⑴ ポイント【3】",
+   "category": "副詞・語法⑴"
+  },
+  "type": "choice",
+  "q": "His mother ------- to be more careful in his choice of words.",
+  "c": [
+   "advised him",
+   "said him",
+   "suggested him",
+   "warned to him"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【3】<advise 人 to do>（say 型・suggest 型は人 to do をとらない）\n後ろに to be more careful が続くので、<V 人 to do> の形をとる動詞が必要です。<advise 人 to do>（人に〜するよう助言する）の (A) advised him が正解です。(B) said him は say が人を直接目的語にとれず、(C) suggested him は suggest が <suggest 人 to do> の形をとれず、(D) warned to him は warn が <warn 人 to do> の形なので to が不要です。\n\n和訳: 彼の母は，彼にもっと注意して言葉を選ぶように助言した。"
+ },
+ {
+  "id": 3305,
+  "seq": 18,
+  "th_title": "<apologize to 人 for 〜>「人に〜のことで謝る」",
+  "rule": {
+   "number": 3,
+   "title": "副詞・語法⑴ ポイント【3】",
+   "category": "副詞・語法⑴"
+  },
+  "type": "choice",
+  "q": "The Foreign Minister apologized ------- in the handling of the incident.",
+  "c": [
+   "for the Japanese public to various improper actions",
+   "for the Japanese public by various improper actions",
+   "to the Japanese public for various improper actions",
+   "to the Japanese public with various improper actions"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【3】<apologize to 人 for 〜>「人に〜のことで謝る」\napologize は say 型の動詞で人を直接目的語にとれず、<apologize to 人 for 〜>（人に〜のことで謝る）の形になります。よって (C) to the Japanese public for various improper actions が正解です。(A)(B) は for と to / by の役割が逆、(D) with は謝る理由を表せません。\n【補足】the Japanese public は「日本国民」。\n\n和訳: 外務大臣はその問題を扱う際に不適切な行動をたくさん取ったことを日本国民に謝罪した。"
+ },
+ {
+  "id": 3306,
+  "seq": 19,
+  "th_title": "<request that S (should) 原形>（提案・要求の that 節）",
+  "rule": {
+   "number": 4,
+   "title": "副詞・語法⑴ ポイント【4】",
+   "category": "副詞・語法⑴"
+  },
+  "type": "choice",
+  "q": "John requested that his daughter ------- go to see her teacher by herself.",
+  "c": [
+   "can",
+   "should",
+   "would",
+   "lay"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【4】<request that S (should) 原形>（提案・要求の that 節）\nrequest（要求する）・suggest・demand・recommend など「提案・要求」を表す動詞の後の that 節では、動詞を <(should) 原形> にします。go が原形なので、その前に置けるのは (B) should です。(A) can・(C) would はこの that 節では使わず、(D) lay は動詞なので go と並べられません。\n\n和訳: ジョンは娘に，ひとりで先生に会いに行くように言った。"
+ },
+ {
+  "id": 3307,
+  "seq": 20,
+  "th_title": "<recommend that S 原形>（三単現の -s は付けない）",
+  "rule": {
+   "number": 4,
+   "title": "副詞・語法⑴ ポイント【4】",
+   "category": "副詞・語法⑴"
+  },
+  "type": "choice",
+  "q": "I recommend that she ------- at the bank first, because the book she wants to buy is very expensive.",
+  "c": [
+   "had stopped",
+   "have stopped",
+   "is stopping",
+   "stop"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【4】<recommend that S 原形>（三単現の -s は付けない）\nrecommend（勧める）の後の that 節では、動詞を <(should) 原形> にします。should が省略されると、主語が she でも三単現の -s を付けない原形 stop になるので (D) が正解です。(A) had stopped・(B) have stopped・(C) is stopping は原形ではありません。\n\n和訳: まず彼女に銀行に立ち寄るように薦めた。というのは，彼女が買いたがっていた本はとても高かったので。"
+ },
+ {
+  "id": 3308,
+  "seq": 21,
+  "th_title": "<demand that S (should) be p.p.>（受動態の原形 be p.p.）",
+  "rule": {
+   "number": 4,
+   "title": "副詞・語法⑴ ポイント【4】",
+   "category": "副詞・語法⑴"
+  },
+  "type": "choice",
+  "q": "People demanded that the king ------- put to death at once.",
+  "c": [
+   "will",
+   "should",
+   "could",
+   "be"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【4】<demand that S (should) be p.p.>（受動態の原形 be p.p.）\ndemand（要求する）の後の that 節では <(should) 原形> になります。「国王が死刑にされる」は受動態なので be put to death とし、should が省略された形の (D) be が正解です（put to death「死刑にする」）。(B) should は後ろに be が無いので put とつながらず受動態にならず、(A) will・(C) could はこの that 節では使いません。\n\n和訳: 人々は国王をすぐに死刑にすることを求めた。"
+ },
+ {
+  "id": 3309,
+  "seq": 22,
+  "th_title": "suggest は <suggest 人 to do> の形をとらない → <suggest that S (should) 原形>",
+  "rule": {
+   "number": 4,
+   "title": "副詞・語法⑴ ポイント【4】",
+   "category": "副詞・語法⑴"
+  },
+  "type": "choice",
+  "q": "I suggested ------- start early.",
+  "c": [
+   "her to",
+   "to her to",
+   "that she",
+   "for her to"
+  ],
+  "a": 2,
+  "exp": "▶ ポイント【4】suggest は <suggest 人 to do> の形をとらない → <suggest that S (should) 原形>\nsuggest（提案する）は <V 人 to do> の形をとれず、<suggest that S (should) 原形> の形で使います。that she start early（should が省略された原形）となる (C) が正解です。(A) her to・(B) to her to・(D) for her to はいずれも suggest が使えない形です。\n\n和訳: 私は彼女に早く出発するように提案した。"
+ },
+ {
+  "id": 3310,
+  "seq": 23,
+  "th_title": "名詞 recommendation の同格の that 節でも (should) 原形",
+  "rule": {
+   "number": 4,
+   "title": "副詞・語法⑴ ポイント【4】",
+   "category": "副詞・語法⑴"
+  },
+  "type": "choice",
+  "q": "Congress accepted a recommendation that the military base -------.",
+  "c": [
+   "was closed",
+   "has been closed",
+   "had been closed",
+   "be closed"
+  ],
+  "a": 3,
+  "exp": "▶ ポイント【4】名詞 recommendation の同格の that 節でも (should) 原形\n提案・要求を表す動詞だけでなく、その名詞（recommendation・suggestion・demand など）に続く同格の that 節でも、動詞は <(should) 原形> になります。「基地が閉鎖される」は受動態なので be closed とする (D) が正解です。(A) was closed・(B) has been closed・(C) had been closed は原形ではありません。\n\n和訳: 軍事基地を閉鎖するという決議案が議会で採択された。"
+ },
+ {
+  "id": 3311,
+  "seq": 24,
+  "th_title": "命令形容詞 <It is vital that S (should) 原形>",
+  "rule": {
+   "number": 4,
+   "title": "副詞・語法⑴ ポイント【4】",
+   "category": "副詞・語法⑴"
+  },
+  "type": "choice",
+  "q": "It is vital that the document ------- neat and clearly worded.",
+  "c": [
+   "be",
+   "is",
+   "will be",
+   "has been"
+  ],
+  "a": 0,
+  "exp": "▶ ポイント【4】命令形容詞 <It is vital that S (should) 原形>\nvital・essential・necessary・important など「必要・重要」を表す形容詞（命令形容詞）の後の that 節でも、動詞は <(should) 原形> になります。should が省略された原形の (A) be が正解です。(B) is・(C) will be・(D) has been は原形ではありません。\n\n和訳: 書類がきちんと，わかりやすい言葉で記述されているのは必要不可欠なことだ。"
+ },
+ {
+  "id": 3495,
+  "b": "toplevel",
+  "ch": 20,
+  "ch_title": "副詞・語法⑴",
+  "th_title": "<It is essential that S (should) 原形> — will は使わない",
+  "seq": 25,
+  "v": [],
+  "type": "choice",
+  "q": "次の英文の下線部のうち，文法的に誤っているものを選びなさい。\nIt is essential that Ⓐ<u>we all</u> Ⓑ<u>will listen to</u> Ⓒ<u>what</u> our coach Ⓓ<u>has to say</u> about the big game.",
+  "c": [
+   "we all",
+   "will listen to",
+   "what",
+   "has to say"
+  ],
+  "a": 1,
+  "exp": "▶ ポイント【4】<It is essential that S (should) 原形> — will は使わない\nessential（不可欠な）は命令形容詞なので、後ろの that 節では動詞を <(should) 原形> にします。will listen to は誤りで、should listen to または listen to に直すので (B) が誤りです。(A) we all（私たちみんな）、(C) what（関係代名詞）、(D) has to say（言わなければならないこと）は正しい形です。\n\n和訳: コーチがその大きな試合に関して言いたいことに，私たちみんなが耳を傾けるのが大事だ。",
+  "badge": "誤り箇所選択",
+  "fix": "should listen to",
+  "rule": {
+   "number": 4,
+   "title": "副詞・語法⑴ ポイント【4】",
+   "category": "副詞・語法⑴"
+  }
+ }
+]
