@@ -1,0 +1,1155 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ポメラニアン 擬似3D vs 本物の3D 比較プレビュー</title>
+  <style>
+    :root {
+      --bg: #131f24;
+      --card: #202f36;
+      --stage: #17242a;
+      --border: #37464f;
+      --text: #ffffff;
+      --muted: #afbac0;
+      --green: #58cc02;
+      --green-dark: #46a302;
+      --gold: #ff9600;
+      --blue: #1cb0f6;
+      --shadow: #1b262c;
+    }
+    body.light {
+      --bg: #f4f6f8;
+      --card: #ffffff;
+      --stage: #eef2f5;
+      --border: #d8e0e6;
+      --text: #222b32;
+      --muted: #60707c;
+      --shadow: #cfd8df;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+      transition: background 0.2s, color 0.2s;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 20px; margin: 0; color: var(--green); }
+    .lead {
+      margin: 0 0 18px;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+      align-items: center;
+    }
+    .toolbar-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      padding: 8px 10px;
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+    }
+    .group-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-right: 4px;
+    }
+    .btn {
+      background: var(--card);
+      color: var(--text);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      padding: 7px 12px;
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+      box-shadow: 0 2px 0 var(--shadow);
+      transition: transform 0.1s, background 0.15s, border-color 0.15s;
+    }
+    .btn:active { transform: translateY(2px); box-shadow: none; }
+    .btn.primary {
+      background: var(--green);
+      border-color: var(--green-dark);
+      color: #fff;
+      box-shadow: 0 2px 0 var(--green-dark);
+    }
+    .btn.active {
+      background: var(--blue);
+      border-color: #158ec9;
+      color: #fff;
+      box-shadow: 0 2px 0 #158ec9;
+    }
+    .compare-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    @media (max-width: 700px) {
+      .compare-grid { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 20px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .card-title { font-size: 16px; font-weight: 800; margin: 0; }
+    .badge {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(88, 204, 2, 0.16);
+      color: var(--green);
+      border: 1px solid rgba(88, 204, 2, 0.35);
+    }
+    .badge.blue {
+      background: rgba(28, 176, 246, 0.16);
+      color: var(--blue);
+      border-color: rgba(28, 176, 246, 0.35);
+    }
+    .stage {
+      height: 260px;
+      background: var(--stage);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      cursor: grab;
+      user-select: none;
+      touch-action: none;
+    }
+    .stage:active { cursor: grabbing; }
+    .stage-hint {
+      position: absolute;
+      bottom: 8px;
+      right: 10px;
+      font-size: 11px;
+      color: var(--muted);
+      pointer-events: none;
+      opacity: 0.85;
+    }
+    .stage-inner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: width 0.2s, height 0.2s;
+    }
+    #svg-stage-inner svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+      overflow: visible;
+    }
+    #gl-stage-inner canvas {
+      width: 100% !important;
+      height: 100% !important;
+      display: block;
+    }
+    .gl-fallback {
+      padding: 16px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .pros {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .sliders {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 18px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px 24px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 640px) {
+      .sliders { grid-template-columns: 1fr; }
+    }
+    .slider-row {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .slider-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .slider-val {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: var(--gold);
+    }
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--green);
+      cursor: pointer;
+    }
+    .ref-row {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .ref-row img {
+      width: 64px;
+      height: 64px;
+      flex-shrink: 0;
+      background: var(--stage);
+      border-radius: 12px;
+      padding: 4px;
+    }
+    .ref-row .ref-text { font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+    .ref-row strong { color: var(--text); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--card);
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1.5px solid var(--border);
+      font-size: 12.5px;
+    }
+    th, td {
+      padding: 10px 12px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th { background: rgba(255,255,255,0.04); font-weight: 800; }
+    tr:last-child td { border-bottom: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>🐾 ポメラニアン 擬似3D（SVG） vs 本物の3D（Three.js）比較</h1>
+      <button class="btn" id="theme-toggle" type="button">☀️ ライト背景に切替</button>
+    </header>
+    <p class="lead">
+      同じアクション（「くるっと一回転」「顔を伏せる」「ジャンプ回転」）を左右同時に動かして比較できます。ステージ上を左右・上下にドラッグするか、下のスライダーを動かすと、途中の角度の見え方もじっくり確認できます。
+    </p>
+
+    <div class="toolbar">
+      <div class="toolbar-group">
+        <span class="group-label">動き</span>
+        <button class="btn primary" data-action="spin" type="button">🔄 くるっと一回転</button>
+        <button class="btn primary" data-action="bow" type="button">😔 顔を伏せる</button>
+        <button class="btn primary" data-action="celebrate" type="button">🎉 ジャンプ＋一回転</button>
+        <button class="btn" data-action="peek" type="button">👀 きょろきょろ</button>
+        <button class="btn" data-action="reset" type="button">↩️ 正面に戻す</button>
+      </div>
+      <div class="toolbar-group">
+        <span class="group-label">表示サイズ</span>
+        <button class="btn size-btn" data-size="48" type="button">48px (バナー)</button>
+        <button class="btn size-btn" data-size="96" type="button">96px (完了画面)</button>
+        <button class="btn size-btn active" data-size="210" type="button">210px (拡大)</button>
+      </div>
+    </div>
+
+    <div class="compare-grid">
+      <section class="card">
+        <div class="card-head">
+          <h2 class="card-title">案A：擬似3D（SVG 2.5Dリグ）</h2>
+          <span class="badge">軽量・絵柄そのまま</span>
+        </div>
+        <div class="stage" id="svg-stage">
+          <div class="stage-inner" id="svg-stage-inner" style="width:210px;height:210px;">
+            <svg id="pom-25d" viewBox="0 0 200 200" fill="none" aria-label="擬似3Dポメラニアン"></svg>
+          </div>
+          <span class="stage-hint">ドラッグで回転・うつむき</span>
+        </div>
+        <ul class="pros">
+          <li>現行の48ポーズと<strong>太線・白もふもふのテイストが完全に一致</strong></li>
+          <li>ライブラリ不要で超軽量（数KB）。小さい48px表示でも輪郭がくっきり</li>
+          <li>角度ごとの見え方を手作業で調整する分、表現の自由度は3Dより限定的</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2 class="card-title">案B：本物の3D（Three.js トゥーン調）</h2>
+          <span class="badge blue">立体感・自由な動き</span>
+        </div>
+        <div class="stage" id="gl-stage">
+          <div class="stage-inner" id="gl-stage-inner" style="width:210px;height:210px;"></div>
+          <span class="stage-hint">ドラッグで回転・うつむき</span>
+        </div>
+        <ul class="pros">
+          <li>どの角度から見ても<strong>自然な立体感・奥行き・陰影</strong>が出る</li>
+          <li>回転・うなだれ・ジャンプ・首かしげを1つのモデルで自由に組み合わせ可能</li>
+          <li>Three.js（約150KB gzip）とWebGLが必要。既存2D SVGとは見た目がやや変わる</li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="sliders">
+      <div class="slider-row">
+        <div class="slider-head">
+          <span>水平回転（くるっと回る）</span>
+          <span class="slider-val" id="yaw-val">0°</span>
+        </div>
+        <input id="yaw-slider" type="range" min="-180" max="180" value="0" step="1">
+      </div>
+      <div class="slider-row">
+        <div class="slider-head">
+          <span>顔の伏せ具合（うつむき）</span>
+          <span class="slider-val" id="pitch-val">0°</span>
+        </div>
+        <input id="pitch-slider" type="range" min="0" max="65" value="0" step="1">
+      </div>
+    </div>
+
+    <div class="ref-row">
+      <img src="neutral.svg" alt="現行のポメラニアン">
+      <div class="ref-text">
+        <strong>比較用：現行のポメラニアン（neutral.svg）</strong><br>
+        正面イラストのまま、しっぽ・腕・頭の上下・まばたきが動く2Dアニメーションです。
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>比較ポイント</th>
+          <th>案A：擬似3D（SVG 2.5D）</th>
+          <th>案B：本物の3D（Three.js）</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>見た目・統一感</strong></td>
+          <td>既存の48ポーズと完全になじむフラット＆太線デザイン</td>
+          <td>ぷっくり立体的なフィギュア調。トゥーン輪郭で寄せられるが少し別質感</td>
+        </tr>
+        <tr>
+          <td><strong>動きの自然さ</strong></td>
+          <td>横顔・後ろ姿・うつむきも可愛く作れるが、パーツの切り替え感が少し出る</td>
+          <td>360°どこから見ても途切れなく滑らか。物理的なジャンプや揺れも自然</td>
+        </tr>
+        <tr>
+          <td><strong>アプリへの軽さ</strong></td>
+          <td>非常に軽い（追加ライブラリなし・既存の静止版/PWA設計とも相性◎）</td>
+          <td>Three.js追加＋WebGL描画（完了画面など限定箇所なら十分実用範囲）</td>
+        </tr>
+        <tr>
+          <td><strong>向いている使いどころ</strong></td>
+          <td>ホーム・回答バナー・完了画面など、アプリ全体どこでも気軽に使える</td>
+          <td>演習完了のお祝い・ホームの主役エリアなど、大きく見せる見せ場向け</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Three.js (UMD版: file:// でも http:// でもそのまま動作) -->
+  <script src="https://unpkg.com/three@0.147.0/build/three.min.js"></script>
+  <script>
+    // =========================================================================
+    // 共通状態（左右のポメラニアンを同じ角度・同じモーションで同期）
+    // =========================================================================
+    const state = {
+      yawDeg: 0,       // -180 .. 180 (0 = 正面)
+      pitchDeg: 0,     // 0 .. 65 (正 = うつむき)
+      jumpY: 0,        // 0 .. 1 (ジャンプ高さ)
+      squash: 0,       // -0.15 .. 0.15 (伸び縮み)
+      sadness: 0,      // 0 .. 1 (しょんぼり表情)
+      happiness: 0,    // 0 .. 1 (にっこり表情)
+      armRaise: 0,     // 0 .. 1 (両手バンザイ)
+      tailPhase: 0,    // しっぽ振り
+      blink: 0,        // 0 .. 1 (まばたき)
+      anim: null       // 実行中アニメーション
+    };
+
+    const yawSlider = document.getElementById('yaw-slider');
+    const pitchSlider = document.getElementById('pitch-slider');
+    const yawVal = document.getElementById('yaw-val');
+    const pitchVal = document.getElementById('pitch-val');
+
+    function syncSliders() {
+      let normYaw = ((state.yawDeg + 180) % 360 + 360) % 360 - 180;
+      yawSlider.value = Math.round(normYaw);
+      pitchSlider.value = Math.round(state.pitchDeg);
+      yawVal.textContent = `${Math.round(normYaw)}°`;
+      pitchVal.textContent = `${Math.round(state.pitchDeg)}°`;
+    }
+
+    yawSlider.addEventListener('input', () => {
+      state.anim = null;
+      state.yawDeg = Number(yawSlider.value);
+      yawVal.textContent = `${state.yawDeg}°`;
+    });
+    pitchSlider.addEventListener('input', () => {
+      state.anim = null;
+      state.pitchDeg = Number(pitchSlider.value);
+      state.sadness = Math.min(1, state.pitchDeg / 45);
+      pitchVal.textContent = `${state.pitchDeg}°`;
+    });
+
+    // =========================================================================
+    // ドラッグ操作（どちらのステージをドラッグしても両方同期して回る）
+    // =========================================================================
+    function attachDrag(el) {
+      let dragging = false, sx = 0, sy = 0, startYaw = 0, startPitch = 0;
+      el.addEventListener('pointerdown', e => {
+        dragging = true;
+        state.anim = null;
+        sx = e.clientX; sy = e.clientY;
+        startYaw = state.yawDeg; startPitch = state.pitchDeg;
+        el.setPointerCapture(e.pointerId);
+      });
+      el.addEventListener('pointermove', e => {
+        if (!dragging) return;
+        state.yawDeg = startYaw + (e.clientX - sx) * 1.1;
+        state.pitchDeg = Math.max(0, Math.min(65, startPitch + (e.clientY - sy) * 0.45));
+        state.sadness = Math.min(1, state.pitchDeg / 45);
+        syncSliders();
+      });
+      const end = () => { dragging = false; };
+      el.addEventListener('pointerup', end);
+      el.addEventListener('pointercancel', end);
+    }
+    attachDrag(document.getElementById('svg-stage'));
+    attachDrag(document.getElementById('gl-stage'));
+
+    // =========================================================================
+    // アクションプリセット
+    // =========================================================================
+    const easeInOutCubic = t => t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+    const easeOutBack = t => {
+      const c1 = 1.70158, c3 = c1 + 1;
+      return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2);
+    };
+
+    function playAction(name) {
+      const startTime = performance.now();
+      state.sadness = 0;
+      state.happiness = 0;
+      state.armRaise = 0;
+      state.jumpY = 0;
+      state.squash = 0;
+
+      if (name === 'reset') {
+        state.anim = null;
+        state.yawDeg = 0;
+        state.pitchDeg = 0;
+        syncSliders();
+        return;
+      }
+
+      if (name === 'spin') {
+        state.anim = {
+          duration: 1350,
+          startTime,
+          update(t) {
+            const e = easeInOutCubic(t);
+            state.yawDeg = e * 360;
+            state.pitchDeg = 0;
+            state.jumpY = Math.sin(t * Math.PI) * 0.45;
+            state.squash = Math.sin(t * Math.PI * 2) * 0.06;
+            state.happiness = Math.sin(t * Math.PI);
+            state.armRaise = Math.sin(t * Math.PI) * 0.55;
+            state.sadness = 0;
+          },
+          done() {
+            state.yawDeg = 0; state.jumpY = 0; state.squash = 0; state.happiness = 0; state.armRaise = 0;
+          }
+        };
+      } else if (name === 'bow') {
+        state.anim = {
+          duration: 2600,
+          startTime,
+          update(t) {
+            state.yawDeg = 0;
+            state.jumpY = 0;
+            state.happiness = 0;
+            state.armRaise = 0;
+            // 0..0.32: うつむく / 0.32..0.72: 伏せてしょんぼり揺れる / 0.72..1: ゆっくり戻る
+            let p;
+            if (t < 0.32) {
+              p = easeInOutCubic(t / 0.32);
+            } else if (t < 0.72) {
+              p = 1 + Math.sin((t - 0.32) / 0.4 * Math.PI * 2) * 0.04;
+            } else {
+              p = 1 - easeInOutCubic((t - 0.72) / 0.28);
+            }
+            state.pitchDeg = Math.max(0, Math.min(65, p * 58));
+            state.sadness = Math.max(0, Math.min(1, p));
+            state.squash = -p * 0.08;
+          },
+          done() {
+            state.pitchDeg = 0; state.sadness = 0; state.squash = 0;
+          }
+        };
+      } else if (name === 'celebrate') {
+        state.anim = {
+          duration: 1600,
+          startTime,
+          update(t) {
+            // 0..0.15: ため / 0.15..0.85: ぴょんと跳ねて一回転 / 0.85..1: 着地
+            if (t < 0.15) {
+              const u = t / 0.15;
+              state.yawDeg = 0;
+              state.jumpY = 0;
+              state.squash = -0.14 * Math.sin(u * Math.PI * 0.5);
+              state.happiness = u;
+              state.armRaise = u * 0.3;
+            } else if (t < 0.85) {
+              const u = (t - 0.15) / 0.70;
+              state.yawDeg = easeInOutCubic(u) * 360;
+              state.jumpY = Math.sin(u * Math.PI) * 1.0;
+              state.squash = Math.sin(u * Math.PI) * 0.10;
+              state.happiness = 1;
+              state.armRaise = 0.3 + Math.sin(u * Math.PI) * 0.7;
+            } else {
+              const u = (t - 0.85) / 0.15;
+              state.yawDeg = 0;
+              state.jumpY = 0;
+              state.squash = -0.12 * Math.sin(u * Math.PI);
+              state.happiness = 1 - u * 0.5;
+              state.armRaise = (1 - u) * 0.3;
+            }
+            state.pitchDeg = 0;
+            state.sadness = 0;
+          },
+          done() {
+            state.yawDeg = 0; state.jumpY = 0; state.squash = 0; state.happiness = 0; state.armRaise = 0;
+          }
+        };
+      } else if (name === 'peek') {
+        state.anim = {
+          duration: 2100,
+          startTime,
+          update(t) {
+            state.yawDeg = Math.sin(t * Math.PI * 2) * 52;
+            state.pitchDeg = Math.max(0, Math.sin(t * Math.PI) * 12);
+            state.jumpY = Math.abs(Math.sin(t * Math.PI * 2)) * 0.12;
+            state.sadness = 0;
+            state.happiness = 0.25;
+          },
+          done() {
+            state.yawDeg = 0; state.pitchDeg = 0; state.jumpY = 0; state.happiness = 0;
+          }
+        };
+      }
+    }
+
+    document.querySelectorAll('[data-action]').forEach(btn => {
+      btn.addEventListener('click', () => playAction(btn.dataset.action));
+    });
+
+    document.querySelectorAll('.size-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const px = btn.dataset.size + 'px';
+        document.getElementById('svg-stage-inner').style.width = px;
+        document.getElementById('svg-stage-inner').style.height = px;
+        document.getElementById('gl-stage-inner').style.width = px;
+        document.getElementById('gl-stage-inner').style.height = px;
+      });
+    });
+
+    const themeToggle = document.getElementById('theme-toggle');
+    themeToggle.addEventListener('click', () => {
+      const isLight = document.body.classList.toggle('light');
+      themeToggle.textContent = isLight ? '🌙 ダーク背景に切替' : '☀️ ライト背景に切替';
+    });
+
+    // =========================================================================
+    // 案A：擬似3D（SVG 2.5Dリグ）
+    // 球面投影＋奥行きソートで、現行SVGと同じ太線イラストのまま回転＆うつむき
+    // =========================================================================
+    const svgEl = document.getElementById('pom-25d');
+    const NS = 'http://www.w3.org/2000/svg';
+
+    function renderSVG25D(s) {
+      const yaw = (s.yawDeg * Math.PI) / 180;
+      const pitch = (s.pitchDeg * Math.PI) / 180;
+      const sinY = Math.sin(yaw);
+      const cosY = Math.cos(yaw);
+      const sinP = Math.sin(pitch);
+      const cosP = Math.cos(pitch);
+
+      const jumpOffset = -s.jumpY * 26;
+      const sx = 1 - s.squash * 0.7;
+      const sy = 1 + s.squash;
+      const tailWag = Math.sin(s.tailPhase) * 9;
+
+      // 地面の影（ジャンプで小さく薄くなる）
+      const shadowRx = 42 * (1 - s.jumpY * 0.35);
+      const shadowOp = 0.22 * (1 - s.jumpY * 0.45);
+
+      // Zソート用のパーツ配列（z が小さいほど奥）
+      const layers = [];
+
+      // 1. しっぽ（体の後ろ側: 角度 PI + 0.38）
+      const tailAngle = yaw + Math.PI + 0.35;
+      const tailX = 100 + Math.sin(tailAngle) * 46;
+      const tailZ = Math.cos(tailAngle) * 46;
+      const tailScaleX = Math.max(0.42, 0.7 + 0.35 * Math.abs(Math.sin(tailAngle)));
+      const tailFlip = Math.sin(tailAngle) < 0 ? -1 : 1;
+      layers.push({
+        z: tailZ - 10,
+        html: `<g transform="translate(${tailX.toFixed(1)}, ${(124 + jumpOffset).toFixed(1)}) rotate(${(tailWag * tailFlip).toFixed(1)}) scale(${(tailFlip * tailScaleX).toFixed(2)}, 1)">
+          <path d="M-8 14 C16 10, 24 -18, 6 -30 C12 -40, 0 -48, -12 -38 C-16 -20, -14 2, -8 14 Z"
+                fill="#FFFFFF" stroke="#4B4B4B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>`
+      });
+
+      // 2. 両足（左右に配置、yawで奥行きが変わる）
+      [-1, 1].forEach(side => {
+        const legAng = yaw + side * 0.55;
+        const lx = 100 + Math.sin(legAng) * 26;
+        const lz = Math.cos(legAng) * 26;
+        const legLift = s.jumpY * (side === 1 ? -7 : -3);
+        layers.push({
+          z: lz - 6,
+          html: `<ellipse cx="${lx.toFixed(1)}" cy="${(160 + jumpOffset + legLift).toFixed(1)}" rx="14" ry="18"
+                  fill="#F2F4F7" stroke="#4B4B4B" stroke-width="6"/>`
+        });
+      });
+
+      // 3. 両腕（前足）
+      [-1, 1].forEach(side => {
+        const armAng = yaw + side * 1.25;
+        const ax = 100 + Math.sin(armAng) * 46;
+        const az = Math.cos(armAng) * 46;
+        const raise = s.armRaise * 22;
+        const rot = side * (-18 - s.armRaise * 52) + Math.sin(s.tailPhase * 0.7) * (side === 1 ? 6 : 0);
+        const ay = 122 + jumpOffset - raise * 0.55 + sinP * 8;
+        layers.push({
+          z: az - 2,
+          html: `<g transform="translate(${ax.toFixed(1)}, ${ay.toFixed(1)}) rotate(${rot.toFixed(1)})">
+            <ellipse cx="0" cy="4" rx="11" ry="19" fill="#FFFFFF" stroke="#4B4B4B" stroke-width="6"/>
+          </g>`
+        });
+      });
+
+      // 4. 胴体（もふもふの丸い体）
+      const bodyY = 132 + jumpOffset + sinP * 6;
+      const bodyRx = 48 - Math.abs(sinY) * 3;
+      layers.push({
+        z: 0,
+        html: `<ellipse cx="100" cy="${bodyY.toFixed(1)}" rx="${bodyRx.toFixed(1)}" ry="26"
+                fill="#FFFFFF" stroke="#4B4B4B" stroke-width="6"/>`
+      });
+
+      // 5. バンダナ（正面側：オレンジ＆緑のV字、背面側：オレンジの結び目リボン）
+      if (cosY > -0.25) {
+        const bx = 100 + sinY * 36;
+        const bw = Math.max(0.15, cosY);
+        const by = 115 + jumpOffset + sinP * 8;
+        layers.push({
+          z: cosY * 36 + 6,
+          html: `<g transform="translate(${bx.toFixed(1)}, ${by.toFixed(1)}) scale(${bw.toFixed(2)}, 1)">
+            <path d="M-32 0 L0 28 L32 0 Z" fill="#FF9600" stroke="#4B4B4B" stroke-width="5" stroke-linejoin="round"/>
+            <path d="M-22 2 L0 20 L22 2 Z" fill="#58CC02"/>
+          </g>`
+        });
+      }
+      if (cosY < 0.25) {
+        // 後ろ姿の首元結び目
+        const knotX = 100 - sinY * 38;
+        const knotScale = Math.max(0.15, -cosY);
+        const knotY = 118 + jumpOffset + sinP * 6;
+        layers.push({
+          z: -cosY * 38 + 4,
+          html: `<g transform="translate(${knotX.toFixed(1)}, ${knotY.toFixed(1)}) scale(${knotScale.toFixed(2)}, 1)">
+            <path d="M-4 0 L-18 -8 L-15 8 Z M4 0 L18 -8 L15 8 Z" fill="#FF9600" stroke="#4B4B4B" stroke-width="4.5" stroke-linejoin="round"/>
+            <circle cx="0" cy="0" r="6" fill="#58CC02" stroke="#4B4B4B" stroke-width="4"/>
+          </g>`
+        });
+      }
+
+      // 6. 頭グループ（耳＋頭ベース＋顔パーツ）
+      // うつむくと頭が少し下がり、頭頂部が前に傾く
+      const headCenterY = 82 + jumpOffset + sinP * 14;
+      const headRx = 56 - Math.abs(sinY) * 5;
+      const headRy = 42 + sinP * 4;
+
+      // 耳（左右の耳は頭の斜め上・やや後ろ寄り）
+      [-1, 1].forEach(side => {
+        const earAng = yaw + side * 0.82;
+        const ex = 100 + Math.sin(earAng) * 40;
+        const ez = Math.cos(earAng) * 32;
+        // うつむきで耳が垂れて前に下がる
+        const droopY = sinP * 20;
+        const droopRot = side * (10 + sinP * 44) + sinY * -10;
+        const earY = headCenterY - 28 + droopY;
+        const earFront = Math.cos(earAng) > -0.15;
+        layers.push({
+          z: ez + 8,
+          html: `<g transform="translate(${ex.toFixed(1)}, ${earY.toFixed(1)}) rotate(${droopRot.toFixed(1)})">
+            <path d="M-16 14 L-8 -22 C-5 -30, 8 -30, 12 -18 L18 14 Z"
+                  fill="#FFFFFF" stroke="#4B4B4B" stroke-width="6" stroke-linejoin="round"/>
+            ${earFront ? `<path d="M-9 8 L-4 -14 C-2 -18, 5 -18, 7 -10 L10 8 Z" fill="#D6DCE5"/>` : ''}
+          </g>`
+        });
+      });
+
+      // 頭のもふもふシルエット（横向きだとマズル側が少し前に丸く出る）
+      const cheekShift = sinY * 6;
+      layers.push({
+        z: 10,
+        html: `<g transform="translate(100, ${headCenterY.toFixed(1)})">
+          <path d="M${(-headRx + cheekShift * 0.3).toFixed(1)} 4
+                   C${(-headRx - 4).toFixed(1)} -22, ${(-headRx * 0.55).toFixed(1)} ${(-headRy).toFixed(1)}, 0 ${(-headRy).toFixed(1)}
+                   C${(headRx * 0.55).toFixed(1)} ${(-headRy).toFixed(1)}, ${(headRx + 4).toFixed(1)} -22, ${(headRx + cheekShift * 0.3).toFixed(1)} 4
+                   C${(headRx + 6).toFixed(1)} 28, ${(headRx * 0.6).toFixed(1)} ${(headRy * 0.96).toFixed(1)}, 0 ${(headRy * 0.96).toFixed(1)}
+                   C${(-headRx * 0.6).toFixed(1)} ${(headRy * 0.96).toFixed(1)}, ${(-headRx - 6).toFixed(1)} 28, ${(-headRx + cheekShift * 0.3).toFixed(1)} 4 Z"
+                fill="#FFFFFF" stroke="#4B4B4B" stroke-width="6" stroke-linejoin="round"/>
+        </g>`
+      });
+
+      // うつむいたときに頭頂部の立体感を出すうっすらハイライト/つむじ線
+      if (sinP > 0.25) {
+        const crownOp = Math.min(0.65, (sinP - 0.25) * 1.1);
+        layers.push({
+          z: 22,
+          html: `<g opacity="${crownOp.toFixed(2)}">
+            <path d="M84 ${(headCenterY - 22 + sinP * 6).toFixed(1)} Q100 ${(headCenterY - 28 + sinP * 6).toFixed(1)} 116 ${(headCenterY - 22 + sinP * 6).toFixed(1)}"
+                  stroke="#D6DCE5" stroke-width="4" stroke-linecap="round" fill="none"/>
+          </g>`
+        });
+      }
+
+      // 7. 顔パーツ（球面投影：cos > 0 のときだけ前面に描画）
+      const faceBaseY = headCenterY + 2 + sinP * 28;
+      const faceScaleY = Math.max(0.32, cosP);
+
+      // 目（左右）
+      [-1, 1].forEach(side => {
+        const eyeAng = yaw + side * 0.38;
+        const eCos = Math.cos(eyeAng);
+        if (eCos <= 0.06) return;
+        const ex = 100 + Math.sin(eyeAng) * 48;
+        const ey = faceBaseY - 4 * faceScaleY;
+        const ew = Math.max(0.22, eCos);
+        const eh = faceScaleY * (1 - s.blink * 0.9);
+
+        let eyeInner;
+        if (s.happiness > 0.45) {
+          // にっこり弧の目
+          eyeInner = `<path d="M-10 2 Q0 -10 10 2" fill="none" stroke="#3B232E" stroke-width="5.5" stroke-linecap="round"/>`;
+        } else {
+          // 通常の黒目＋白ハイライト（うつむき時は少ししょんぼり眉付き）
+          const brow = s.sadness > 0.15
+            ? `<path d="M${side === -1 ? -11 : -8} ${-15 - s.sadness * 2} Q0 -18 ${side === -1 ? 8 : 11} ${-12 + s.sadness * 3}"
+                     stroke="#9AA4B2" stroke-width="4.5" stroke-linecap="round" opacity="${Math.min(1, s.sadness * 1.3).toFixed(2)}"/>`
+            : '';
+          eyeInner = `${brow}<circle cx="0" cy="0" r="10.5" fill="#3B232E"/>
+                      <circle cx="-3.5" cy="-3.5" r="3.6" fill="#FFFFFF"/>`;
+        }
+        layers.push({
+          z: eCos * 48 + 16,
+          html: `<g transform="translate(${ex.toFixed(1)}, ${ey.toFixed(1)}) scale(${ew.toFixed(2)}, ${eh.toFixed(2)})">${eyeInner}</g>`
+        });
+      });
+
+      // 鼻＆口（マズルは顔より少し前に突き出している設定: R = 56）
+      const noseCos = Math.cos(yaw);
+      if (noseCos > -0.05) {
+        const nx = 100 + Math.sin(yaw) * 55;
+        const ny = faceBaseY + 6 * faceScaleY;
+        const nw = Math.max(0.3, Math.cos(yaw * 0.85));
+        const mouthHtml = s.sadness > 0.25
+          ? `<path d="M-8 12 Q0 6 8 12" fill="none" stroke="#3B232E" stroke-width="4.5" stroke-linecap="round"/>`
+          : `<path d="M-10 8 Q0 23 10 8" fill="#FF6B8B" stroke="#3B232E" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+             <path d="M-12 7 Q0 13 12 7" fill="none" stroke="#3B232E" stroke-width="4.5" stroke-linecap="round"/>`;
+
+        layers.push({
+          z: noseCos * 55 + 20,
+          html: `<g transform="translate(${nx.toFixed(1)}, ${ny.toFixed(1)}) scale(${nw.toFixed(2)}, ${faceScaleY.toFixed(2)})">
+            <ellipse cx="0" cy="0" rx="7" ry="5" fill="#3B232E"/>
+            ${mouthHtml}
+          </g>`
+        });
+      }
+
+      // 奥から手前へソートして組み立て
+      layers.sort((a, b) => a.z - b.z);
+      svgEl.innerHTML = `
+        <ellipse cx="100" cy="182" rx="${shadowRx.toFixed(1)}" ry="8" fill="#000000" opacity="${shadowOp.toFixed(2)}"/>
+        <g transform="translate(100, 178) scale(${sx.toFixed(3)}, ${sy.toFixed(3)}) translate(-100, -178)">
+          ${layers.map(l => l.html).join('')}
+        </g>
+      `;
+    }
+
+    // =========================================================================
+    // 案B：本物の3D（Three.js トゥーンシェーディング＋輪郭線）
+    // =========================================================================
+    let glReady = false;
+    let glUpdate = () => {};
+
+    (function initThree() {
+      const container = document.getElementById('gl-stage-inner');
+      if (typeof THREE === 'undefined') {
+        container.innerHTML = `<div class="gl-fallback">Three.js の読み込みに失敗しました。<br>ネットワーク接続を確認して再読み込みしてください。</div>`;
+        return;
+      }
+
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(34, 1, 0.1, 100);
+      camera.position.set(0, 0.35, 6.2);
+      camera.lookAt(0, 0.1, 0);
+
+      const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.setSize(420, 420, false);
+      renderer.outputEncoding = THREE.sRGBEncoding;
+      container.appendChild(renderer.domElement);
+
+      // 明るめの柔らかライト（白ポメがグレーに沈まないように）
+      scene.add(new THREE.AmbientLight(0xffffff, 0.82));
+      const keyLight = new THREE.DirectionalLight(0xffffff, 0.45);
+      keyLight.position.set(2.5, 4.5, 5);
+      scene.add(keyLight);
+      const rimLight = new THREE.DirectionalLight(0xeef6ff, 0.25);
+      rimLight.position.set(-3, 2, -4);
+      scene.add(rimLight);
+
+      // トゥーン用の2段階グラデーションテクスチャ
+      const gradData = new Uint8Array([225, 225, 225, 255, 255, 255, 255, 255]);
+      const gradTex = new THREE.DataTexture(gradData, 2, 1, THREE.RGBAFormat);
+      gradTex.minFilter = THREE.NearestFilter;
+      gradTex.magFilter = THREE.NearestFilter;
+      gradTex.needsUpdate = true;
+
+      const matWhite = new THREE.MeshToonMaterial({ color: 0xffffff, gradientMap: gradTex });
+      const matFoot = new THREE.MeshToonMaterial({ color: 0xf2f4f7, gradientMap: gradTex });
+      const matEarIn = new THREE.MeshToonMaterial({ color: 0xd6dce5, gradientMap: gradTex });
+      const matDark = new THREE.MeshBasicMaterial({ color: 0x3b232e });
+      const matPink = new THREE.MeshBasicMaterial({ color: 0xff6b8b });
+      const matOrange = new THREE.MeshToonMaterial({ color: 0xff9600, gradientMap: gradTex });
+      const matGreen = new THREE.MeshToonMaterial({ color: 0x58cc02, gradientMap: gradTex });
+      const matOutline = new THREE.MeshBasicMaterial({ color: 0x4b4b4b, side: THREE.BackSide });
+      const matBrow = new THREE.MeshBasicMaterial({ color: 0x9aa4b2 });
+
+      // 輪郭付きメッシュを作るヘルパー
+      function outlined(geom, mat, outlineScale = 1.075) {
+        const g = new THREE.Group();
+        const mesh = new THREE.Mesh(geom, mat);
+        const out = new THREE.Mesh(geom, matOutline);
+        out.scale.setScalar(outlineScale);
+        g.add(mesh, out);
+        return g;
+      }
+
+      // 地面の影
+      const shadowMesh = new THREE.Mesh(
+        new THREE.CircleGeometry(0.95, 32),
+        new THREE.MeshBasicMaterial({ color: 0x000000, transparent: true, opacity: 0.22 })
+      );
+      shadowMesh.rotation.x = -Math.PI / 2;
+      shadowMesh.position.y = -1.32;
+      scene.add(shadowMesh);
+
+      // ポメラニアン本体ルート
+      const root = new THREE.Group();
+      scene.add(root);
+
+      // 胴体（もふもふ）
+      const bodyGroup = new THREE.Group();
+      root.add(bodyGroup);
+
+      const torso = outlined(new THREE.SphereGeometry(0.76, 28, 22), matWhite, 1.07);
+      torso.scale.set(1.18, 0.85, 0.96);
+      torso.position.set(0, -0.45, 0);
+      bodyGroup.add(torso);
+
+      // 足（左右）
+      const legGeo = new THREE.SphereGeometry(0.27, 20, 16);
+      const leftLeg = outlined(legGeo, matFoot, 1.11);
+      leftLeg.scale.set(0.95, 1.25, 0.95);
+      leftLeg.position.set(-0.38, -1.0, 0.08);
+      const rightLeg = outlined(legGeo, matFoot, 1.11);
+      rightLeg.scale.set(0.95, 1.25, 0.95);
+      rightLeg.position.set(0.38, -1.0, 0.08);
+      bodyGroup.add(leftLeg, rightLeg);
+
+      // 前足（腕）
+      const armGeo = new THREE.SphereGeometry(0.22, 18, 14);
+      const leftArmPivot = new THREE.Group();
+      leftArmPivot.position.set(-0.78, -0.35, 0.16);
+      const leftArm = outlined(armGeo, matWhite, 1.13);
+      leftArm.scale.set(0.85, 1.55, 0.85);
+      leftArm.position.set(-0.08, -0.1, 0);
+      leftArmPivot.add(leftArm);
+
+      const rightArmPivot = new THREE.Group();
+      rightArmPivot.position.set(0.78, -0.35, 0.16);
+      const rightArm = outlined(armGeo, matWhite, 1.13);
+      rightArm.scale.set(0.85, 1.55, 0.85);
+      rightArm.position.set(0.08, -0.1, 0);
+      rightArmPivot.add(rightArm);
+      bodyGroup.add(leftArmPivot, rightArmPivot);
+
+      // バンダナ（首輪＋前面V字＋背面結び目）
+      const collar = outlined(new THREE.TorusGeometry(0.64, 0.085, 12, 32), matOrange, 1.14);
+      collar.rotation.x = Math.PI / 2;
+      collar.position.set(0, -0.05, 0);
+      bodyGroup.add(collar);
+
+      // 前面のV字バンダナ（オレンジ＋緑）
+      const triShape = new THREE.Shape();
+      triShape.moveTo(-0.46, 0);
+      triShape.lineTo(0.46, 0);
+      triShape.lineTo(0, -0.52);
+      triShape.closePath();
+      const bandanaOuter = outlined(
+        new THREE.ExtrudeGeometry(triShape, { depth: 0.08, bevelEnabled: false }),
+        matOrange,
+        1.09
+      );
+      bandanaOuter.position.set(0, -0.04, 0.63);
+      bandanaOuter.rotation.x = -0.22;
+      bodyGroup.add(bandanaOuter);
+
+      const triInner = new THREE.Shape();
+      triInner.moveTo(-0.30, -0.04);
+      triInner.lineTo(0.30, -0.04);
+      triInner.lineTo(0, -0.36);
+      triInner.closePath();
+      const bandanaInner = new THREE.Mesh(
+        new THREE.ExtrudeGeometry(triInner, { depth: 0.03, bevelEnabled: false }),
+        matGreen
+      );
+      bandanaInner.position.set(0, -0.04, 0.72);
+      bandanaInner.rotation.x = -0.22;
+      bodyGroup.add(bandanaInner);
+
+      // 背面の結び目リボン
+      const knotGroup = new THREE.Group();
+      knotGroup.position.set(0, -0.08, -0.68);
+      const knotCenter = outlined(new THREE.SphereGeometry(0.11, 14, 12), matGreen, 1.18);
+      const bowL = outlined(new THREE.ConeGeometry(0.11, 0.28, 12), matOrange, 1.15);
+      bowL.rotation.z = Math.PI / 2 + 0.2;
+      bowL.position.set(-0.16, 0, 0);
+      const bowR = outlined(new THREE.ConeGeometry(0.11, 0.28, 12), matOrange, 1.15);
+      bowR.rotation.z = -Math.PI / 2 - 0.2;
+      bowR.position.set(0.16, 0, 0);
+      knotGroup.add(knotCenter, bowL, bowR);
+      bodyGroup.add(knotGroup);
+
+      // ふわふわ巻きしっぽ（球体をカーブ状に並べる）
+      const tailPivot = new THREE.Group();
+      tailPivot.position.set(-0.22, -0.45, -0.68);
+      const tailCoords = [
+        [0, 0.05, -0.1, 0.28],
+        [-0.14, 0.30, -0.22, 0.30],
+        [-0.22, 0.58, -0.18, 0.27],
+        [-0.08, 0.76, -0.04, 0.22]
+      ];
+      tailCoords.forEach(([x, y, z, r]) => {
+        const puff = outlined(new THREE.SphereGeometry(r, 18, 14), matWhite, 1.11);
+        puff.position.set(x, y, z);
+        tailPivot.add(puff);
+      });
+      bodyGroup.add(tailPivot);
+
+      // 頭ピボット（首の位置を中心に上下にうなだれる！）
+      const headPivot = new THREE.Group();
+      headPivot.position.set(0, 0.02, 0);
+      root.add(headPivot);
+
+      const headGroup = new THREE.Group();
+      headGroup.position.set(0, 0.56, 0);
+      headPivot.add(headGroup);
+
+      // 頭ベース＋ほっぺたの膨らみ
+      const cranium = outlined(new THREE.SphereGeometry(0.86, 32, 24), matWhite, 1.065);
+      cranium.scale.set(1.18, 0.94, 1.0);
+      headGroup.add(cranium);
+
+      // ちょっと前に出たマズル
+      const muzzle = new THREE.Mesh(new THREE.SphereGeometry(0.32, 20, 16), matWhite);
+      muzzle.scale.set(1.15, 0.85, 0.85);
+      muzzle.position.set(0, -0.15, 0.72);
+      headGroup.add(muzzle);
+
+      // 両耳（ピボット付きでうつむいたときに垂れる）
+      function makeEar(side) {
+        const pivot = new THREE.Group();
+        pivot.position.set(side * 0.62, 0.56, 0.02);
+        const outer = outlined(new THREE.ConeGeometry(0.33, 0.68, 20), matWhite, 1.11);
+        outer.scale.set(1.0, 1.0, 0.55);
+        outer.position.set(0, 0.28, 0);
+        const inner = new THREE.Mesh(new THREE.ConeGeometry(0.21, 0.46, 16), matEarIn);
+        inner.scale.set(1.0, 1.0, 0.35);
+        inner.position.set(0, 0.24, 0.13);
+        pivot.add(outer, inner);
+        pivot.rotation.z = -side * 0.26;
+        return pivot;
+      }
+      const leftEar = makeEar(-1);
+      const rightEar = makeEar(1);
+      headGroup.add(leftEar, rightEar);
+
+      // 目（通常＋ハイライト）
+      function makeEye(side) {
+        const g = new THREE.Group();
+        g.position.set(side * 0.40, 0.04, 0.78);
+        const ball = new THREE.Mesh(new THREE.SphereGeometry(0.155, 18, 14), matDark);
+        ball.scale.set(1, 1, 0.65);
+        const hi = new THREE.Mesh(new THREE.SphereGeometry(0.052, 12, 10), new THREE.MeshBasicMaterial({ color: 0xffffff }));
+        hi.position.set(-0.045, 0.048, 0.09);
+        g.add(ball, hi);
+        return g;
+      }
+      const leftEye = makeEye(-1);
+      const rightEye = makeEye(1);
+      headGroup.add(leftEye, rightEye);
+
+      // しょんぼり眉
+      function makeBrow(side) {
+        const m = new THREE.Mesh(new THREE.CapsuleGeometry ? new THREE.CapsuleGeometry(0.035, 0.18, 6, 10) : new THREE.BoxGeometry(0.24, 0.06, 0.06), matBrow);
+        m.position.set(side * 0.42, 0.26, 0.80);
+        m.rotation.z = side === -1 ? Math.PI / 2 + 0.35 : Math.PI / 2 - 0.35;
+        m.visible = false;
+        return m;
+      }
+      const leftBrow = makeBrow(-1);
+      const rightBrow = makeBrow(1);
+      headGroup.add(leftBrow, rightBrow);
+
+      // 鼻
+      const nose = new THREE.Mesh(new THREE.SphereGeometry(0.105, 16, 12), matDark);
+      nose.scale.set(1.25, 0.85, 0.85);
+      nose.position.set(0, -0.09, 0.96);
+      headGroup.add(nose);
+
+      // ピンクの舌（通常時）
+      const tongue = new THREE.Mesh(new THREE.SphereGeometry(0.12, 14, 12), matPink);
+      tongue.scale.set(1.05, 1.0, 0.55);
+      tongue.position.set(0, -0.27, 0.89);
+      headGroup.add(tongue);
+
+      glUpdate = function(s) {
+        const yawRad = (s.yawDeg * Math.PI) / 180;
+        const pitchRad = (s.pitchDeg * Math.PI) / 180;
+
+        root.rotation.y = yawRad;
+        root.position.y = s.jumpY * 0.72 - s.pitchDeg * 0.002;
+
+        const sx = 1 - s.squash * 0.65;
+        const sy = 1 + s.squash;
+        root.scale.set(sx, sy, sx);
+
+        // 顔の伏せ（首を前に傾ける＋耳が垂れる）
+        headPivot.rotation.x = pitchRad;
+        leftEar.rotation.z = 0.26 + pitchRad * 0.65;
+        leftEar.rotation.x = pitchRad * 0.35;
+        rightEar.rotation.z = -0.26 - pitchRad * 0.65;
+        rightEar.rotation.x = pitchRad * 0.35;
+
+        // 腕・しっぽ
+        tailPivot.rotation.z = Math.sin(s.tailPhase) * 0.22;
+        leftArmPivot.rotation.z = -0.22 - s.armRaise * 1.1;
+        rightArmPivot.rotation.z = 0.22 + s.armRaise * 1.1 + Math.sin(s.tailPhase * 0.7) * 0.1;
+
+        // まばたき・表情
+        const eyeScaleY = s.happiness > 0.45 ? 0.38 : (1 - s.blink * 0.88);
+        leftEye.scale.y = eyeScaleY;
+        rightEye.scale.y = eyeScaleY;
+
+        const showSad = s.sadness > 0.2;
+        leftBrow.visible = showSad;
+        rightBrow.visible = showSad;
+        tongue.visible = !showSad;
+
+        // 地面の影
+        const sc = 1 - s.jumpY * 0.35;
+        shadowMesh.scale.set(sc, sc, 1);
+        shadowMesh.material.opacity = 0.22 * (1 - s.jumpY * 0.45);
+
+        renderer.render(scene, camera);
+      };
+      glReady = true;
+    })();
+
+    // =========================================================================
+    // メインループ（しっぽ・まばたき＋実行中アクションの更新）
+    // =========================================================================
+    let nextBlink = performance.now() + 2400;
+
+    function tick(now) {
+      state.tailPhase = now * 0.0085;
+
+      // 自然なまばたき
+      if (now >= nextBlink) {
+        const dt = now - nextBlink;
+        if (dt < 160) {
+          state.blink = Math.sin((dt / 160) * Math.PI);
+        } else {
+          state.blink = 0;
+          nextBlink = now + 2600 + Math.random() * 1800;
+        }
+      }
+
+      if (state.anim) {
+        const t = Math.min(1, (now - state.anim.startTime) / state.anim.duration);
+        state.anim.update(t);
+        syncSliders();
+        if (t >= 1) {
+          state.anim.done();
+          state.anim = null;
+          syncSliders();
+        }
+      }
+
+      renderSVG25D(state);
+      if (glReady) glUpdate(state);
+      requestAnimationFrame(tick);
+    }
+
+    requestAnimationFrame(tick);
+  </script>
+</body>
+</html>

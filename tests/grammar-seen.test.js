@@ -833,15 +833,213 @@ test('cloud_sync_refreshes_grammar_pool_for_weak_filter_before_solving', () => w
   assert.ok((await page.textContent('#filter-apply-btn')).includes('対象 1 問'));
 }));
 
-test('cloud_sync_does_not_reset_a_pool_that_is_being_solved', () => withPage({}, async page => {
+test('cloud_sync_refreshes_remaining_vocab_pool_while_keeping_current_screen', () => withPage({}, async page => {
   await dismissNudge(page);
-  await page.evaluate(() => { state.weakFilter = 'weak_unlearned'; syncFilterUI(); applyFilters(); });
+  const setup = await page.evaluate(() => {
+    const picks = [];
+    for (const w of RAW_WORDS) {
+      if (!picks.some(x => x.w === w.w)) picks.push(w);
+      if (picks.length === 5) break;
+    }
+    const entry = { streak: 0, added: 1, due: 1 };
+    state.weakByMode[state.mode] = { [picks[0].w]: { ...entry }, [picks[1].w]: { ...entry }, [picks[2].w]: { ...entry } };
+    state.weakFilter = 'weak_only';
+    syncFilterUI();
+    applyFilters();
+    return picks.map(p => p.w);
+  });
   await page.click('#choices-container .choice-btn >> nth=0');
-  const before = await page.evaluate(() => ({ pool: state.pool.map(w => w.w), answered: state.answeredCount }));
+  await page.click('#next-btn');
+
+  const before = await page.evaluate(() => ({
+    prefix: state.pool.slice(0, state.currentIndex + 1).map(w => w.w),
+    current: state.pool[state.currentIndex].w,
+    index: state.currentIndex,
+    answered: state.answeredCount,
+    score: state.score,
+    logKeys: Object.keys(state.wordLog),
+    cardText: document.querySelector('#quiz-container .word-display').textContent,
+    choices: [...document.querySelectorAll('#choices-container .choice-btn')].map(b => b.textContent),
+  }));
+  assert.strictEqual(before.index, 1);
   assert.strictEqual(before.answered, 1);
-  await mergeWeakFromCloud(page, 'vocab');
-  const after = await page.evaluate(() => ({ pool: state.pool.map(w => w.w), answered: state.answeredCount }));
-  assert.deepStrictEqual(after, before); // 解いている最中は出題順も回答数も変えない
+
+  const expectedRemaining = await page.evaluate(({ setup, prefix }) => {
+    // prefix の 2 問は残し、元の 3 問目（setup のうち prefix にないもの）を削って setup[3], setup[4] だけにする
+    const rec = getCurrentLocalRecords();
+    const entry = { streak: 0, added: 1, due: 1 };
+    const nextWeak = {};
+    prefix.forEach(w => { nextWeak[w] = { ...entry }; });
+    const extras = setup.slice(3);
+    extras.forEach(w => { nextWeak[w] = { ...entry }; });
+    rec.weakWords = { ...rec.weakWords, [state.mode]: nextWeak };
+    // 削除印も付けてマージ時に確実に外れるようにする
+    const removed = setup.slice(0, 3).filter(w => !prefix.includes(w));
+    removed.forEach(w => { rec.weakDeleted[`w:${state.mode}:${w}`] = Date.now() + 1000; });
+    applyMergedRecordsToLocal(rec);
+    return extras;
+  }, { setup, prefix: before.prefix });
+
+  const after = await page.evaluate(() => ({
+    prefix: state.pool.slice(0, state.currentIndex + 1).map(w => w.w),
+    remaining: state.pool.slice(state.currentIndex + 1).map(w => w.w),
+    index: state.currentIndex,
+    answered: state.answeredCount,
+    score: state.score,
+    logKeys: Object.keys(state.wordLog),
+    cardText: document.querySelector('#quiz-container .word-display').textContent,
+    choices: [...document.querySelectorAll('#choices-container .choice-btn')].map(b => b.textContent),
+    progressText: document.getElementById('progress-text').textContent,
+    applyBtnText: document.getElementById('filter-apply-btn').textContent,
+  }));
+
+  assert.deepStrictEqual(after.prefix, before.prefix);
+  assert.strictEqual(after.index, before.index);
+  assert.strictEqual(after.answered, before.answered);
+  assert.strictEqual(after.score, before.score);
+  assert.deepStrictEqual(after.logKeys, before.logKeys);
+  assert.strictEqual(after.cardText, before.cardText);
+  assert.deepStrictEqual(after.choices, before.choices);
+  assert.deepStrictEqual([...after.remaining].sort(), [...expectedRemaining].sort());
+  assert.strictEqual(after.progressText, '2 / 4');
+  assert.ok(after.applyBtnText.includes('対象 4 語'));
+}));
+
+test('cloud_sync_refreshes_remaining_grammar_pool_while_keeping_current_screen', () => withPage({}, async page => {
+  await openGrammar(page);
+  const setup = await page.evaluate(() => {
+    const picks = RAW_GRAMMAR.filter(g => !g.dup && (!g.type || g.type === 'choice')).slice(0, 5);
+    const entry = { streak: 0, added: 1, due: 1 };
+    state.grammarWeakData = { [picks[0].id]: { ...entry }, [picks[1].id]: { ...entry }, [picks[2].id]: { ...entry } };
+    state.grammarWeakFilter = 'weak_only';
+    syncFilterUI();
+    applyGrammarFilters();
+    return picks.map(p => p.id);
+  });
+  await page.click('#choices-container .choice-btn >> nth=0');
+  await page.click('#next-btn');
+
+  const before = await page.evaluate(() => ({
+    prefix: state.grammarPool.slice(0, state.currentGrammarIndex + 1).map(g => g.id),
+    index: state.currentGrammarIndex,
+    answered: state.grammarAnsweredCount,
+    score: state.grammarScore,
+    logKeys: Object.keys(state.grammarLog),
+    choices: [...document.querySelectorAll('#choices-container .choice-btn')].map(b => b.textContent),
+  }));
+  assert.strictEqual(before.index, 1);
+
+  const extras = await page.evaluate(({ setup, prefix }) => {
+    const rec = getCurrentLocalRecords();
+    const entry = { streak: 0, added: 1, due: 1 };
+    const nextWeak = {};
+    prefix.forEach(id => { nextWeak[id] = { ...entry }; });
+    const added = setup.slice(3);
+    added.forEach(id => { nextWeak[id] = { ...entry }; });
+    rec.weakGrammar = nextWeak;
+    const removed = setup.slice(0, 3).filter(id => !prefix.includes(id));
+    removed.forEach(id => { rec.weakDeleted[`g:${id}`] = Date.now() + 1000; });
+    applyMergedRecordsToLocal(rec);
+    return added;
+  }, { setup, prefix: before.prefix });
+
+  const after = await page.evaluate(() => ({
+    prefix: state.grammarPool.slice(0, state.currentGrammarIndex + 1).map(g => g.id),
+    remaining: state.grammarPool.slice(state.currentGrammarIndex + 1).map(g => g.id),
+    index: state.currentGrammarIndex,
+    answered: state.grammarAnsweredCount,
+    score: state.grammarScore,
+    logKeys: Object.keys(state.grammarLog),
+    choices: [...document.querySelectorAll('#choices-container .choice-btn')].map(b => b.textContent),
+    progressText: document.getElementById('progress-text').textContent,
+  }));
+
+  assert.deepStrictEqual(after.prefix, before.prefix);
+  assert.strictEqual(after.index, before.index);
+  assert.strictEqual(after.answered, before.answered);
+  assert.strictEqual(after.score, before.score);
+  assert.deepStrictEqual(after.logKeys, before.logKeys);
+  assert.deepStrictEqual(after.choices, before.choices);
+  assert.deepStrictEqual(sortedNums(after.remaining), sortedNums(extras));
+  assert.strictEqual(after.progressText, '2 / 4');
+}));
+
+test('cloud_sync_keeps_completion_screen_when_already_finished', () => withPage({}, async page => {
+  await dismissNudge(page);
+  await page.evaluate(() => {
+    state.weakByMode[state.mode] = { [RAW_WORDS[0].w]: { streak: 0, added: 1, due: 1 } };
+    state.weakFilter = 'weak_only';
+    syncFilterUI();
+    applyFilters();
+  });
+  await page.click('#choices-container .choice-btn >> nth=0');
+  await page.click('#next-btn');
+  assert.ok(await page.$('.completion-card'));
+
+  await page.evaluate(() => {
+    const rec = getCurrentLocalRecords();
+    const another = RAW_WORDS.find(w => w.w !== RAW_WORDS[0].w);
+    rec.weakWords[state.mode][another.w] = { streak: 0, added: 1, due: 1 };
+    applyMergedRecordsToLocal(rec);
+  });
+  assert.ok(await page.$('.completion-card'));
+  assert.strictEqual(await page.evaluate(() => state.pool.length), 1);
+}));
+
+test('cloud_sync_keeps_remaining_order_when_remaining_set_unchanged', () => withPage({}, async page => {
+  await dismissNudge(page);
+  await page.evaluate(() => {
+    const picks = [];
+    for (const w of RAW_WORDS) {
+      if (!picks.some(x => x.w === w.w)) picks.push(w);
+      if (picks.length === 4) break;
+    }
+    const entry = { streak: 0, added: 1, due: 1 };
+    state.weakByMode[state.mode] = Object.fromEntries(picks.map(p => [p.w, { ...entry }]));
+    state.weakFilter = 'weak_only';
+    syncFilterUI();
+    applyFilters();
+  });
+  await page.click('#choices-container .choice-btn >> nth=0');
+  await page.click('#next-btn');
+  const before = await page.evaluate(() => state.pool.map(w => w.w));
+  await page.evaluate(() => applyMergedRecordsToLocal(getCurrentLocalRecords()));
+  assert.deepStrictEqual(await page.evaluate(() => state.pool.map(w => w.w)), before);
+}));
+
+test('cloud_sync_refreshes_remaining_pool_when_filtered_by_label', () => withPage({}, async page => {
+  await dismissNudge(page);
+  const words = await page.evaluate(() => {
+    const picks = [];
+    for (const w of RAW_WORDS) {
+      if (!picks.some(x => x.w === w.w)) picks.push(w);
+      if (picks.length === 3) break;
+    }
+    const now = Date.now();
+    const id = newLabelId();
+    let store = StudyCore.createLabel(state.labels, id, '同期テスト', now);
+    store = StudyCore.setLabel(store, id, 'w:' + picks[0].w, true, now);
+    store = StudyCore.setLabel(store, id, 'w:' + picks[1].w, true, now);
+    state.labels = store;
+    saveLabels();
+    state.weakFilter = 'all';
+    state.vocabLabel = id;
+    syncFilterUI();
+    applyFilters();
+    return { labelId: id, words: picks.map(p => p.w) };
+  });
+  await page.click('#choices-container .choice-btn >> nth=0');
+  await page.click('#next-btn');
+
+  await page.evaluate(({ labelId, addedWord }) => {
+    const rec = getCurrentLocalRecords();
+    rec.labels = StudyCore.setLabel(rec.labels, labelId, 'w:' + addedWord, true, Date.now() + 1000);
+    applyMergedRecordsToLocal(rec);
+  }, { labelId: words.labelId, addedWord: words.words[2] });
+
+  const afterPool = await page.evaluate(() => state.pool.map(w => w.w));
+  assert.strictEqual(afterPool.length, 3);
+  assert.ok(afterPool.includes(words.words[2]));
 }));
 
 test('cloud_sync_keeps_the_pool_when_the_filter_is_all', () => withPage({}, async page => {

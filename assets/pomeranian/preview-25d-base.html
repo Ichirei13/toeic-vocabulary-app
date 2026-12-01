@@ -1,0 +1,938 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ポメラニアン 擬似3D（SVG 2.5Dリグ）ベースデザイン</title>
+  <style>
+    :root {
+      --bg: #131f24;
+      --card: #202f36;
+      --stage: #17242a;
+      --border: #37464f;
+      --text: #ffffff;
+      --muted: #afbac0;
+      --green: #58cc02;
+      --green-dark: #46a302;
+      --gold: #ff9600;
+      --blue: #1cb0f6;
+      --shadow: #1b262c;
+    }
+    body.light {
+      --bg: #f4f6f8;
+      --card: #ffffff;
+      --stage: #eef2f5;
+      --border: #d8e0e6;
+      --text: #222b32;
+      --muted: #60707c;
+      --shadow: #cfd8df;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 56px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+      transition: background 0.2s, color 0.2s;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    h1 { font-size: 20px; margin: 0; color: var(--green); }
+    h2 { font-size: 15px; margin: 22px 0 10px; color: var(--text); }
+    .lead {
+      margin: 0 0 18px;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .btn {
+      background: var(--card);
+      color: var(--text);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      padding: 7px 12px;
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+      box-shadow: 0 2px 0 var(--shadow);
+      transition: transform 0.1s, background 0.15s;
+    }
+    .btn:active { transform: translateY(2px); box-shadow: none; }
+    .btn.primary {
+      background: var(--green);
+      border-color: var(--green-dark);
+      color: #fff;
+      box-shadow: 0 2px 0 var(--green-dark);
+    }
+    .btn.active {
+      background: var(--blue);
+      border-color: #158ec9;
+      color: #fff;
+      box-shadow: 0 2px 0 #158ec9;
+    }
+    .main-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: 16px;
+      align-items: stretch;
+    }
+    @media (max-width: 760px) {
+      .main-grid { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 20px;
+      padding: 18px;
+    }
+    .hero-stage {
+      height: 310px;
+      background: var(--stage);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      cursor: grab;
+      user-select: none;
+      touch-action: none;
+      margin-bottom: 14px;
+    }
+    .hero-stage:active { cursor: grabbing; }
+    .hero-stage svg {
+      width: 260px;
+      height: 260px;
+      overflow: visible;
+    }
+    .stage-hint {
+      position: absolute;
+      bottom: 8px;
+      right: 12px;
+      font-size: 11px;
+      color: var(--muted);
+      pointer-events: none;
+    }
+    .action-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .panel-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .slider-row {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .slider-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+    .slider-val {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: var(--gold);
+    }
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--green);
+      cursor: pointer;
+    }
+    .size-strip {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-around;
+      gap: 12px;
+      padding: 14px 10px;
+      background: var(--stage);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+    }
+    .size-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+    .size-box span {
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 700;
+    }
+    .turnaround {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 12px;
+    }
+    @media (max-width: 760px) {
+      .turnaround { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width: 480px) {
+      .turnaround { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .pose-card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 12px 10px;
+      text-align: center;
+      cursor: pointer;
+      transition: border-color 0.15s, transform 0.15s;
+    }
+    .pose-card:hover {
+      border-color: var(--green);
+      transform: translateY(-2px);
+    }
+    .pose-card svg {
+      width: 128px;
+      height: 128px;
+      max-width: 100%;
+      display: block;
+      margin: 0 auto 6px;
+      overflow: visible;
+    }
+    .pose-label {
+      font-size: 12.5px;
+      font-weight: 800;
+    }
+    .pose-sub {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .notes {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+    .notes strong { color: var(--text); }
+    .ref-mini {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      background: var(--stage);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .ref-mini img {
+      width: 48px;
+      height: 48px;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>🐾 ポメラニアン 擬似3D（SVG 2.5D）ベースデザイン</h1>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="btn" id="fluff-toggle" type="button">☁️ もふもふ度：標準</button>
+        <button class="btn" id="theme-toggle" type="button">☀️ ライト背景</button>
+      </div>
+    </header>
+    <p class="lead">
+      耳が頭から浮かないよう<strong>頭と耳のシルエットをシームレスに結合（2パス輪郭合成）</strong>し、頭頂部の毛束・ほっぺたのもこもこ・首周りのふわふわ襟毛・ボリュームある巻き尾を加えたベースデザインです。ドラッグや下の三面図クリックで各角度を確認できます。
+    </p>
+
+    <div class="main-grid">
+      <section class="card">
+        <div class="hero-stage" id="hero-stage">
+          <svg id="hero-svg" viewBox="0 0 200 200" fill="none" aria-label="擬似3Dポメラニアン ベースデザイン"></svg>
+          <span class="stage-hint">ドラッグで自由に回転・うつむき</span>
+        </div>
+        <div class="action-row">
+          <button class="btn primary" data-action="spin" type="button">🔄 くるっと一回転</button>
+          <button class="btn primary" data-action="bow" type="button">😔 顔を伏せる</button>
+          <button class="btn primary" data-action="celebrate" type="button">🎉 ジャンプ＋一回転</button>
+          <button class="btn" data-action="peek" type="button">👀 きょろきょろ</button>
+          <button class="btn" data-action="reset" type="button">↩️ 正面</button>
+        </div>
+      </section>
+
+      <section class="card panel-stack">
+        <div class="slider-row">
+          <div class="slider-head">
+            <span>水平回転（Yaw）</span>
+            <span class="slider-val" id="yaw-val">0°</span>
+          </div>
+          <input id="yaw-slider" type="range" min="-180" max="180" value="0" step="1">
+        </div>
+        <div class="slider-row">
+          <div class="slider-head">
+            <span>顔の伏せ具合（Pitch）</span>
+            <span class="slider-val" id="pitch-val">0°</span>
+          </div>
+          <input id="pitch-slider" type="range" min="0" max="62" value="0" step="1">
+        </div>
+
+        <div>
+          <div style="font-size:12.5px;font-weight:700;margin-bottom:6px;">実寸サイズ確認（動き連動）</div>
+          <div class="size-strip">
+            <div class="size-box">
+              <svg id="mini-40" viewBox="0 0 200 200" width="40" height="40" fill="none"></svg>
+              <span>40px (バナー)</span>
+            </div>
+            <div class="size-box">
+              <svg id="mini-56" viewBox="0 0 200 200" width="56" height="56" fill="none"></svg>
+              <span>56px (ホーム)</span>
+            </div>
+            <div class="size-box">
+              <svg id="mini-96" viewBox="0 0 200 200" width="96" height="96" fill="none"></svg>
+              <span>96px (完了)</span>
+            </div>
+          </div>
+        </div>
+
+        <ul class="notes">
+          <li><strong>耳の一体化：</strong>頭・ほっぺ毛・耳を同じ輪郭パスで合成し、どの角度でも耳の付け根が浮きません</li>
+          <li><strong>もふもふ表現：</strong>頭頂部の毛束・ほっぺのふわふわ・首元の襟毛・4房の巻き尾を追加</li>
+          <li><strong>後ろ姿の可愛さ：</strong>くるっと回るとバンダナの結び目と大きな巻き尾が主役になります</li>
+        </ul>
+
+        <div class="ref-mini">
+          <img src="neutral.svg" alt="現行のポメラニアン">
+          <div><strong style="color:var(--text);">現行 neutral.svg</strong><br>色味（白・#4B4B4B輪郭・オレンジ＆緑バンダナ）はこの絵柄に合わせています。</div>
+        </div>
+      </section>
+    </div>
+
+    <h2>角度別チェック（クリックするとメイン表示に反映）</h2>
+    <div class="turnaround" id="turnaround">
+      <div class="pose-card" data-yaw="0" data-pitch="0" data-sad="0">
+        <svg id="pose-front" viewBox="0 0 200 200" fill="none"></svg>
+        <div class="pose-label">正面 (0°)</div>
+        <div class="pose-sub">基本シルエット</div>
+      </div>
+      <div class="pose-card" data-yaw="42" data-pitch="0" data-sad="0">
+        <svg id="pose-3q" viewBox="0 0 200 200" fill="none"></svg>
+        <div class="pose-label">ななめ (42°)</div>
+        <div class="pose-sub">耳と頬のつながり</div>
+      </div>
+      <div class="pose-card" data-yaw="90" data-pitch="0" data-sad="0">
+        <svg id="pose-side" viewBox="0 0 200 200" fill="none"></svg>
+        <div class="pose-label">横向き (90°)</div>
+        <div class="pose-sub">マズル＆しっぽ</div>
+      </div>
+      <div class="pose-card" data-yaw="180" data-pitch="0" data-sad="0">
+        <svg id="pose-back" viewBox="0 0 200 200" fill="none"></svg>
+        <div class="pose-label">後ろ姿 (180°)</div>
+        <div class="pose-sub">結び目＆巻き尾</div>
+      </div>
+      <div class="pose-card" data-yaw="0" data-pitch="56" data-sad="1">
+        <svg id="pose-bow" viewBox="0 0 200 200" fill="none"></svg>
+        <div class="pose-label">顔を伏せる (56°)</div>
+        <div class="pose-sub">垂れ耳＆しょんぼり</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 擬似3D（SVG 2.5D）ポメラニアン・ベースデザイン レンダラー
+    // 特徴:
+    //  1) 頭＋耳＋頬のもふもふを「輪郭パス → 白塗りパス」の2パス合成にして
+    //     耳の付け根が絶対に浮かず、頭とシームレスに一体化させる
+    //  2) 頭頂部の毛束・ほっぺたのふわふわ房・首周りのもこもこ襟毛・
+    //     ボリュームのある巻き尾でポメラニアンらしい毛並みを表現
+    // =========================================================================
+    const INK = '#4B4B4B';
+    const WHITE = '#FFFFFF';
+    const SOFT_SHADE = '#EBF0F5';
+    const FOOT_FILL = '#F2F4F7';
+    const EAR_IN = '#D6DCE5';
+    const EYE_INK = '#3B232E';
+    const TONGUE = '#FF6B8B';
+    const BANDANA_OUT = '#FF9600';
+    const BANDANA_IN = '#58CC02';
+
+    const state = {
+      yawDeg: 0,
+      pitchDeg: 0,
+      jumpY: 0,
+      squash: 0,
+      sadness: 0,
+      happiness: 0,
+      armRaise: 0,
+      tailPhase: 0,
+      blink: 0,
+      extraFluff: false,
+      anim: null
+    };
+
+    const f1 = n => n.toFixed(1);
+    const f2 = n => n.toFixed(2);
+
+    // もふもふの頭シルエット（ほっぺたの毛束＋頭頂部の毛束を含む）
+    function headBaseShapes(cx, cy, sinY, cosY, sinP, extraFluff) {
+      const fluffAmp = extraFluff ? 1.24 : 1.0;
+      const rx = (52 - Math.abs(sinY) * 4) * (extraFluff ? 1.03 : 1.0);
+      const ry = 40 + sinP * 3;
+      const muzzleBulge = sinY * 8;
+
+      // メインの丸みのある頭（少し下膨れのもふもふフォルム）
+      const mainPath = `<path d="
+        M ${f1(cx - rx)} ${f1(cy + 4)}
+        C ${f1(cx - rx - 3)} ${f1(cy - 22)}, ${f1(cx - rx * 0.56)} ${f1(cy - ry)}, ${f1(cx)} ${f1(cy - ry)}
+        C ${f1(cx + rx * 0.56)} ${f1(cy - ry)}, ${f1(cx + rx + 3)} ${f1(cy - 22)}, ${f1(cx + rx)} ${f1(cy + 4)}
+        C ${f1(cx + rx + 4)} ${f1(cy + 27)}, ${f1(cx + rx * 0.56)} ${f1(cy + ry * 0.94)}, ${f1(cx)} ${f1(cy + ry * 0.94)}
+        C ${f1(cx - rx * 0.56)} ${f1(cy + ry * 0.94)}, ${f1(cx - rx - 4)} ${f1(cy + 27)}, ${f1(cx - rx)} ${f1(cy + 4)} Z" />`;
+
+      // 左右のほっぺたのふわふわ毛束（角度に応じて左右の出っ張り感が変化）
+      const leftCheekR = (15 + Math.max(0, -sinY) * 3) * fluffAmp;
+      const rightCheekR = (15 + Math.max(0, sinY) * 3) * fluffAmp;
+      const cheekY1 = cy + 12 + sinP * 3;
+      const cheekY2 = cy + 22 + sinP * 3;
+
+      const cheekPuffs = `
+        <circle cx="${f1(cx - rx + 3)}" cy="${f1(cheekY1)}" r="${f1(leftCheekR)}" />
+        <circle cx="${f1(cx - rx + 11)}" cy="${f1(cheekY2)}" r="${f1(leftCheekR * 0.88)}" />
+        <circle cx="${f1(cx + rx - 3)}" cy="${f1(cheekY1)}" r="${f1(rightCheekR)}" />
+        <circle cx="${f1(cx + rx - 11)}" cy="${f1(cheekY2)}" r="${f1(rightCheekR * 0.88)}" />
+      `;
+
+      // 横向き時のマズル（鼻先のぷっくり感）と後頭部のふわふわ
+      const sidePuffs = Math.abs(sinY) > 0.15
+        ? `<ellipse cx="${f1(cx + muzzleBulge * 5.2)}" cy="${f1(cy + 10 + sinP * 10)}" rx="${f1(16 * Math.abs(sinY))}" ry="13" />
+           <circle cx="${f1(cx - sinY * (rx - 4))}" cy="${f1(cy - 4)}" r="${f1((14 + Math.abs(sinY) * 4) * fluffAmp)}" />`
+        : '';
+
+      // 頭頂部のふわふわ毛束（ポメのてっぺんのちょこっとした毛）
+      const topX = cx - sinY * 6;
+      const topY = cy - ry + 2 + sinP * 5;
+      const topTuft = `
+        <path d="M ${f1(topX - 13)} ${f1(topY + 6)}
+                 Q ${f1(topX - 6)} ${f1(topY - 9 * fluffAmp)}, ${f1(topX + 1)} ${f1(topY - 1)}
+                 Q ${f1(topX + 8)} ${f1(topY - 8 * fluffAmp)}, ${f1(topX + 14)} ${f1(topY + 6)} Z" />
+      `;
+
+      return mainPath + cheekPuffs + sidePuffs + topTuft;
+    }
+
+    // 耳1つ分のジオメトリ計算（頭の輪郭にしっかり根元を食い込ませる）
+    function calcEar(side, yaw, sinP, cx, cy, extraFluff) {
+      // 耳は頭のやや後ろ寄り・斜め上に配置
+      const earAng = yaw + side * 0.80;
+      const sinE = Math.sin(earAng);
+      const cosE = Math.cos(earAng);
+
+      // 頭の輪郭の内側寄り（半径35）に根元を固定 → どの角度でも頭と確実に重なり浮かない
+      // うつむくと耳が少し外側＆少し前下に開く
+      const ex = cx + sinE * (35 + sinP * 9);
+      const ey = cy - 26 + sinP * 6;
+
+      // うつむきで耳が外側にしゅんと垂れる（頭の中に潜り込まない角度に調整）
+      const baseTilt = side * 14;
+      const droopRot = side * sinP * 32;
+      const yawTilt = -sinE * 8;
+      const rot = baseTilt + droopRot + yawTilt;
+
+      // 耳の太さ（横向きでも潰れすぎないように下限を確保）
+      const sx = 0.72 + 0.28 * Math.abs(cosE);
+      const scale = extraFluff ? 1.04 : 1.0;
+
+      // 丸みのあるポメラニアンのふわふわ三角耳（根元を広くして頭と自然に繋ぐ）
+      const outerPath = `M -17 16 C -15 -4, -9 -24, 0 -26 C 9 -24, 15 -4, 17 16 Z`;
+      const innerPath = `M -9 9 C -7 -4, -4 -16, 0 -17 C 4 -16, 7 -4, 9 9 Z`;
+      // 耳の付け根にかかるふわふわ毛（内耳の下側を少し隠して毛並み感を出す）
+      const baseFur = `M -11 10 Q -4 3, 1 8 Q 6 3, 11 10 L 11 16 L -11 16 Z`;
+
+      // うつむきが深くなると耳の後ろ側が見えるため内耳をフェードアウト
+      const innerOpacity = Math.max(0, Math.min(1, 1 - sinP * 1.15));
+
+      return {
+        side,
+        z: cosE * 30,
+        front: cosE > -0.12 && innerOpacity > 0.05,
+        innerOpacity,
+        transform: `translate(${f1(ex)}, ${f1(ey)}) rotate(${f1(rot)}) scale(${f2(sx * scale)}, ${f2(scale)})`,
+        outerPath,
+        innerPath,
+        baseFur
+      };
+    }
+
+    // 首周り〜胸のもふもふ襟毛（たてがみ）シェイプ
+    function chestFluffShapes(cx, cy, sinY, extraFluff) {
+      const k = extraFluff ? 1.18 : 1.0;
+      const rx = 44 - Math.abs(sinY) * 3;
+      return `
+        <ellipse cx="${f1(cx)}" cy="${f1(cy + 4)}" rx="${f1(rx)}" ry="24" />
+        <circle cx="${f1(cx - rx + 6)}" cy="${f1(cy - 2)}" r="${f1(14 * k)}" />
+        <circle cx="${f1(cx + rx - 6)}" cy="${f1(cy - 2)}" r="${f1(14 * k)}" />
+        <circle cx="${f1(cx - rx * 0.55)}" cy="${f1(cy + 14)}" r="${f1(14 * k)}" />
+        <circle cx="${f1(cx + rx * 0.55)}" cy="${f1(cy + 14)}" r="${f1(14 * k)}" />
+        <circle cx="${f1(cx)}" cy="${f1(cy + 17)}" r="${f1(15 * k)}" />
+      `;
+    }
+
+    // ボリューム満点のふわふわ巻き尾（2パス輪郭合成で雲のように繋ぐ）
+    function tailMarkup(tx, ty, wagDeg, flip, scaleX, extraFluff) {
+      const k = extraFluff ? 1.15 : 1.0;
+      const shapes = `
+        <circle cx="2" cy="4" r="${f1(13 * k)}" />
+        <circle cx="11" cy="-9" r="${f1(15 * k)}" />
+        <circle cx="8" cy="-25" r="${f1(14 * k)}" />
+        <circle cx="-4" cy="-31" r="${f1(11 * k)}" />
+        <circle cx="1" cy="-16" r="${f1(12 * k)}" />
+      `;
+      return `<g transform="translate(${f1(tx)}, ${f1(ty)}) rotate(${f1(wagDeg)}) scale(${f2(flip * scaleX)}, 1)">
+        <g fill="${INK}" stroke="${INK}" stroke-width="11" stroke-linejoin="round" stroke-linecap="round">${shapes}</g>
+        <g fill="${WHITE}" stroke="none">${shapes}</g>
+        <path d="M 10 -18 Q 3 -15, 2 -7" stroke="${SOFT_SHADE}" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+      </g>`;
+    }
+
+    function buildPomeranianSVG(s) {
+      const yaw = (s.yawDeg * Math.PI) / 180;
+      const pitch = (s.pitchDeg * Math.PI) / 180;
+      const sinY = Math.sin(yaw);
+      const cosY = Math.cos(yaw);
+      const sinP = Math.sin(pitch);
+      const cosP = Math.cos(pitch);
+
+      const jumpOffset = -s.jumpY * 26;
+      const sx = 1 - s.squash * 0.65;
+      const sy = 1 + s.squash;
+      const tailWag = Math.sin(s.tailPhase) * 9;
+
+      const shadowRx = 44 * (1 - s.jumpY * 0.35);
+      const shadowOp = 0.22 * (1 - s.jumpY * 0.45);
+
+      const layers = [];
+
+      // Zレイヤー基準:
+      //   奥の足: -25〜-15 / 奥の腕: -12 / 胴体: 0 / バンダナ＆結び目: 8
+      //   手前の腕: 12 / 頭＋耳: 20 / 顔パーツ: 35〜45
+      //   しっぽ: 体の後ろにあるときは -30、後ろ姿でこちらに向くときは +50（最前面）
+
+      // 1. ふわふわ巻き尾（正面で左後ろからちらっと見える位置: PI + 0.55）
+      const tailAngle = yaw + Math.PI + 0.55;
+      const tailX = 100 + Math.sin(tailAngle) * 48;
+      const tailCos = Math.cos(tailAngle);
+      const tailZ = tailCos > 0.15 ? 48 + tailCos * 10 : -30 + tailCos * 10;
+      const tailScaleX = Math.max(0.58, 0.74 + 0.28 * Math.abs(Math.sin(tailAngle)));
+      const tailFlip = Math.sin(tailAngle) < 0 ? -1 : 1;
+      layers.push({
+        z: tailZ,
+        html: tailMarkup(tailX, 132 + jumpOffset, tailWag * tailFlip, tailFlip, tailScaleX, s.extraFluff)
+      });
+
+      // 2. 両足（常に胴体のもふもふの下からちょこんと出る）
+      [-1, 1].forEach(side => {
+        const legAng = yaw + side * 0.52;
+        const lx = 100 + Math.sin(legAng) * 26;
+        const lz = Math.cos(legAng);
+        const legLift = s.jumpY * (side === 1 ? -7 : -3);
+        layers.push({
+          z: -20 + lz * 4,
+          html: `<ellipse cx="${f1(lx)}" cy="${f1(163 + jumpOffset + legLift)}" rx="13.5" ry="16.5"
+                  fill="${FOOT_FILL}" stroke="${INK}" stroke-width="5.8"/>`
+        });
+      });
+
+      // 3. 両腕（前足：手前側の腕は胴体の前、奥側の腕は胴体の後ろ）
+      [-1, 1].forEach(side => {
+        const armAng = yaw + side * 1.28;
+        const ax = 100 + Math.sin(armAng) * 46;
+        const az = Math.cos(armAng);
+        const raise = s.armRaise * 22;
+        const rot = side * (-18 - s.armRaise * 54) + Math.sin(s.tailPhase * 0.7) * (side === 1 ? 5 : 0);
+        const ay = 127 + jumpOffset - raise * 0.55 + sinP * 6;
+        layers.push({
+          z: az >= 0 ? 12 + az * 4 : -12 + az * 4,
+          html: `<g transform="translate(${f1(ax)}, ${f1(ay)}) rotate(${f1(rot)})">
+            <ellipse cx="0" cy="4" rx="10" ry="17" fill="${WHITE}" stroke="${INK}" stroke-width="5.8"/>
+          </g>`
+        });
+      });
+
+      // 4. もふもふ胴体＋襟毛（2パス輪郭合成で雲のように滑らか！）
+      const bodyY = 132 + jumpOffset + sinP * 5;
+      const bodyShapes = chestFluffShapes(100, bodyY, sinY, s.extraFluff);
+      layers.push({
+        z: 0,
+        html: `<g>
+          <g fill="${INK}" stroke="${INK}" stroke-width="11.5" stroke-linejoin="round">${bodyShapes}</g>
+          <g fill="${WHITE}" stroke="none">${bodyShapes}</g>
+          <path d="M 78 ${f1(bodyY + 14)} Q 100 ${f1(bodyY + 23)} 122 ${f1(bodyY + 14)}"
+                stroke="${SOFT_SHADE}" stroke-width="4" stroke-linecap="round" fill="none"/>
+        </g>`
+      });
+
+      // 5. バンダナ（胴体より前・頭より奥: z = 8。横向きでも首元が途切れないよう首輪ライン付き）
+      const collarY = 117 + jumpOffset + sinP * 5;
+      layers.push({
+        z: 7,
+        html: `<path d="M ${f1(100 - 38)} ${f1(collarY)} Q 100 ${f1(collarY + 8)} ${f1(100 + 38)} ${f1(collarY)}"
+                     stroke="${BANDANA_OUT}" stroke-width="7" stroke-linecap="round" fill="none"/>`
+      });
+      if (cosY > 0.08) {
+        const bx = 100 + sinY * 34;
+        const bw = Math.max(0.22, cosY);
+        layers.push({
+          z: 8,
+          html: `<g transform="translate(${f1(bx)}, ${f1(collarY)}) scale(${f2(bw)}, 1)">
+            <path d="M -30 0 L 0 26 L 30 0 Z" fill="${BANDANA_OUT}" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/>
+            <path d="M -20 2 L 0 18 L 20 2 Z" fill="${BANDANA_IN}"/>
+          </g>`
+        });
+      }
+      if (cosY < -0.08) {
+        const knotX = 100 - sinY * 34;
+        const knotScale = Math.max(0.22, -cosY);
+        layers.push({
+          z: 24,
+          html: `<g transform="translate(${f1(knotX)}, ${f1(collarY + 10)}) scale(${f2(knotScale)}, 1)">
+            <path d="M -4 0 L -18 -8 L -15 8 Z M 4 0 L 18 -8 L 15 8 Z" fill="${BANDANA_OUT}" stroke="${INK}" stroke-width="4.5" stroke-linejoin="round"/>
+            <circle cx="0" cy="0" r="5.5" fill="${BANDANA_IN}" stroke="${INK}" stroke-width="3.8"/>
+          </g>`
+        });
+      }
+
+      // 6. 頭＋両耳の一体化グループ（z = 20：バンダナより常に手前なのでうつむいても食い込まない）
+      const headCenterY = 82 + jumpOffset + sinP * 14;
+      const headShapes = headBaseShapes(100, headCenterY, sinY, cosY, sinP, s.extraFluff);
+      const earL = calcEar(-1, yaw, sinP, 100, headCenterY, s.extraFluff);
+      const earR = calcEar(1, yaw, sinP, 100, headCenterY, s.extraFluff);
+
+      const earsSorted = [earL, earR].sort((a, b) => a.z - b.z);
+      const backEar = earsSorted[0];
+      const frontEar = earsSorted[1];
+
+      const earInnerMarkup = e => {
+        if (!e.front) return '';
+        return `<g transform="${e.transform}" opacity="${f2(e.innerOpacity)}">
+          <path d="${e.innerPath}" fill="${EAR_IN}"/>
+          <path d="${e.baseFur}" fill="${WHITE}"/>
+        </g>`;
+      };
+
+      const crownShade = sinP > 0.22
+        ? `<path d="M 80 ${f1(headCenterY - 22 + sinP * 5)} Q 100 ${f1(headCenterY - 29 + sinP * 5)} 120 ${f1(headCenterY - 22 + sinP * 5)}"
+                 stroke="${SOFT_SHADE}" stroke-width="4.2" stroke-linecap="round" fill="none" opacity="${f2(Math.min(0.85, (sinP - 0.22) * 1.4))}"/>`
+        : '';
+
+      const cheekFurHint = `
+        <path d="M ${f1(100 - 34)} ${f1(headCenterY + 28)} Q ${f1(100)} ${f1(headCenterY + 35)} ${f1(100 + 34)} ${f1(headCenterY + 28)}"
+              stroke="${SOFT_SHADE}" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+      `;
+
+      const frontEarAccent = Math.abs(sinY) > 0.35
+        ? `<g transform="${frontEar.transform}">
+             <path d="M -11 13 Q 0 18 11 13" stroke="${SOFT_SHADE}" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+           </g>`
+        : '';
+
+      layers.push({
+        z: 20,
+        html: `<g>
+          <!-- 統合アウトライン層 -->
+          <g fill="${INK}" stroke="${INK}" stroke-width="11.6" stroke-linejoin="round" stroke-linecap="round">
+            <g transform="${backEar.transform}"><path d="${backEar.outerPath}"/></g>
+            ${headShapes}
+            <g transform="${frontEar.transform}"><path d="${frontEar.outerPath}"/></g>
+          </g>
+          <!-- 統合白塗り層（耳と頭の境界線を消してシームレスに接続） -->
+          <g fill="${WHITE}" stroke="none">
+            <g transform="${backEar.transform}"><path d="${backEar.outerPath}"/></g>
+            ${headShapes}
+            <g transform="${frontEar.transform}"><path d="${frontEar.outerPath}"/></g>
+          </g>
+          <!-- 内耳＆付け根のもふもふかぶさり -->
+          ${earInnerMarkup(backEar)}
+          ${earInnerMarkup(frontEar)}
+          ${frontEarAccent}
+          ${cheekFurHint}
+          ${crownShade}
+        </g>`
+      });
+
+      // 7. 顔パーツ（球面投影：目・鼻・口。うつむいても頭の白い領域内に収まるよう調整）
+      const faceBaseY = headCenterY + 3 + sinP * 20;
+      const faceScaleY = Math.max(0.38, cosP);
+
+      // 目（左右）
+      [-1, 1].forEach(side => {
+        const eyeAng = yaw + side * 0.38;
+        const eCos = Math.cos(eyeAng);
+        if (eCos <= 0.08) return;
+        const ex = 100 + Math.sin(eyeAng) * 46;
+        const ey = faceBaseY - 4 * faceScaleY;
+        const ew = Math.max(0.24, eCos);
+        const eh = faceScaleY * (1 - s.blink * 0.9);
+
+        let eyeInner;
+        if (s.happiness > 0.45) {
+          eyeInner = `<path d="M -10 2 Q 0 -10 10 2" fill="none" stroke="${EYE_INK}" stroke-width="5.5" stroke-linecap="round"/>`;
+        } else {
+          const brow = s.sadness > 0.15
+            ? `<path d="M ${side === -1 ? -11 : -8} ${f1(-14 - s.sadness * 2)} Q 0 -17 ${side === -1 ? 8 : 11} ${f1(-11 + s.sadness * 3)}"
+                     stroke="#9AA4B2" stroke-width="4.4" stroke-linecap="round" opacity="${f2(Math.min(1, s.sadness * 1.3))}"/>`
+            : '';
+          eyeInner = `${brow}
+            <circle cx="0" cy="0" r="10.2" fill="${EYE_INK}"/>
+            <circle cx="-3.3" cy="-3.4" r="3.5" fill="${WHITE}"/>`;
+        }
+        layers.push({
+          z: 35 + eCos * 5,
+          html: `<g transform="translate(${f1(ex)}, ${f1(ey)}) scale(${f2(ew)}, ${f2(eh)})">${eyeInner}</g>`
+        });
+      });
+
+      // 鼻＆口（マズルは顔より少し前に出っ張る: R = 53）
+      const noseCos = Math.cos(yaw);
+      if (noseCos > -0.04) {
+        const nx = 100 + Math.sin(yaw) * 53;
+        const ny = faceBaseY + 6 * faceScaleY;
+        const nw = Math.max(0.32, Math.cos(yaw * 0.85));
+        const mouthHtml = s.sadness > 0.25
+          ? `<path d="M -8 11 Q 0 5 8 11" fill="none" stroke="${EYE_INK}" stroke-width="4.5" stroke-linecap="round"/>`
+          : `<path d="M -9.5 8 Q 0 22 9.5 8" fill="${TONGUE}" stroke="${EYE_INK}" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+             <path d="M -11.5 7 Q 0 13 11.5 7" fill="none" stroke="${EYE_INK}" stroke-width="4.4" stroke-linecap="round"/>`;
+
+        layers.push({
+          z: 42 + noseCos * 5,
+          html: `<g transform="translate(${f1(nx)}, ${f1(ny)}) scale(${f2(nw)}, ${f2(faceScaleY)})">
+            <ellipse cx="0" cy="0" rx="6.8" ry="4.8" fill="${EYE_INK}"/>
+            ${mouthHtml}
+          </g>`
+        });
+      }
+
+      layers.sort((a, b) => a.z - b.z);
+      return `
+        <ellipse cx="100" cy="183" rx="${f1(shadowRx)}" ry="8" fill="#000000" opacity="${f2(shadowOp)}"/>
+        <g transform="translate(100, 179) scale(${sx.toFixed(3)}, ${sy.toFixed(3)}) translate(-100, -179)">
+          ${layers.map(l => l.html).join('')}
+        </g>
+      `;
+    }
+
+    // =========================================================================
+    // UI 連携
+    // =========================================================================
+    const heroSvg = document.getElementById('hero-svg');
+    const mini40 = document.getElementById('mini-40');
+    const mini56 = document.getElementById('mini-56');
+    const mini96 = document.getElementById('mini-96');
+    const yawSlider = document.getElementById('yaw-slider');
+    const pitchSlider = document.getElementById('pitch-slider');
+    const yawVal = document.getElementById('yaw-val');
+    const pitchVal = document.getElementById('pitch-val');
+
+    function syncSliders() {
+      const normYaw = ((state.yawDeg + 180) % 360 + 360) % 360 - 180;
+      yawSlider.value = Math.round(normYaw);
+      pitchSlider.value = Math.round(state.pitchDeg);
+      yawVal.textContent = `${Math.round(normYaw)}°`;
+      pitchVal.textContent = `${Math.round(state.pitchDeg)}°`;
+    }
+
+    function renderTurnaround() {
+      const presets = [
+        ['pose-front', { yawDeg: 0, pitchDeg: 0, sadness: 0 }],
+        ['pose-3q',    { yawDeg: 42, pitchDeg: 0, sadness: 0 }],
+        ['pose-side',  { yawDeg: 90, pitchDeg: 0, sadness: 0 }],
+        ['pose-back',  { yawDeg: 180, pitchDeg: 0, sadness: 0 }],
+        ['pose-bow',   { yawDeg: 0, pitchDeg: 56, sadness: 1 }]
+      ];
+      for (const [id, p] of presets) {
+        document.getElementById(id).innerHTML = buildPomeranianSVG({
+          ...p,
+          jumpY: 0, squash: p.sadness ? -0.06 : 0, happiness: 0,
+          armRaise: 0, tailPhase: 0.6, blink: 0, extraFluff: state.extraFluff
+        });
+      }
+    }
+
+    yawSlider.addEventListener('input', () => {
+      state.anim = null;
+      state.yawDeg = Number(yawSlider.value);
+      yawVal.textContent = `${state.yawDeg}°`;
+    });
+    pitchSlider.addEventListener('input', () => {
+      state.anim = null;
+      state.pitchDeg = Number(pitchSlider.value);
+      state.sadness = Math.min(1, state.pitchDeg / 45);
+      pitchVal.textContent = `${state.pitchDeg}°`;
+    });
+
+    // ドラッグ回転
+    const stageEl = document.getElementById('hero-stage');
+    let dragging = false, sx = 0, sy = 0, startYaw = 0, startPitch = 0;
+    stageEl.addEventListener('pointerdown', e => {
+      dragging = true; state.anim = null;
+      sx = e.clientX; sy = e.clientY;
+      startYaw = state.yawDeg; startPitch = state.pitchDeg;
+      stageEl.setPointerCapture(e.pointerId);
+    });
+    stageEl.addEventListener('pointermove', e => {
+      if (!dragging) return;
+      state.yawDeg = startYaw + (e.clientX - sx) * 1.1;
+      state.pitchDeg = Math.max(0, Math.min(62, startPitch + (e.clientY - sy) * 0.45));
+      state.sadness = Math.min(1, state.pitchDeg / 45);
+      syncSliders();
+    });
+    const endDrag = () => { dragging = false; };
+    stageEl.addEventListener('pointerup', endDrag);
+    stageEl.addEventListener('pointercancel', endDrag);
+
+    // 角度別カードクリック
+    document.querySelectorAll('.pose-card').forEach(card => {
+      card.addEventListener('click', () => {
+        state.anim = null;
+        state.yawDeg = Number(card.dataset.yaw);
+        state.pitchDeg = Number(card.dataset.pitch);
+        state.sadness = Number(card.dataset.sad);
+        state.happiness = 0; state.jumpY = 0; state.armRaise = 0;
+        state.squash = state.sadness ? -0.06 : 0;
+        syncSliders();
+      });
+    });
+
+    // アクション再生
+    const easeInOutCubic = t => t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+
+    function playAction(name) {
+      const startTime = performance.now();
+      state.sadness = 0; state.happiness = 0; state.armRaise = 0;
+      state.jumpY = 0; state.squash = 0;
+      if (name === 'reset') {
+        state.anim = null; state.yawDeg = 0; state.pitchDeg = 0; syncSliders(); return;
+      }
+      if (name === 'spin') {
+        state.anim = {
+          duration: 1350, startTime,
+          update(t) {
+            state.yawDeg = easeInOutCubic(t) * 360;
+            state.pitchDeg = 0;
+            state.jumpY = Math.sin(t * Math.PI) * 0.45;
+            state.squash = Math.sin(t * Math.PI * 2) * 0.06;
+            state.happiness = Math.sin(t * Math.PI);
+            state.armRaise = Math.sin(t * Math.PI) * 0.55;
+          },
+          done() { state.yawDeg = 0; state.jumpY = 0; state.squash = 0; state.happiness = 0; state.armRaise = 0; }
+        };
+      } else if (name === 'bow') {
+        state.anim = {
+          duration: 2600, startTime,
+          update(t) {
+            state.yawDeg = 0;
+            let p = t < 0.32 ? easeInOutCubic(t / 0.32)
+                  : t < 0.72 ? 1 + Math.sin((t - 0.32) / 0.4 * Math.PI * 2) * 0.04
+                  : 1 - easeInOutCubic((t - 0.72) / 0.28);
+            state.pitchDeg = Math.max(0, Math.min(62, p * 56));
+            state.sadness = Math.max(0, Math.min(1, p));
+            state.squash = -p * 0.08;
+          },
+          done() { state.pitchDeg = 0; state.sadness = 0; state.squash = 0; }
+        };
+      } else if (name === 'celebrate') {
+        state.anim = {
+          duration: 1600, startTime,
+          update(t) {
+            if (t < 0.15) {
+              const u = t / 0.15;
+              state.yawDeg = 0; state.jumpY = 0;
+              state.squash = -0.14 * Math.sin(u * Math.PI * 0.5);
+              state.happiness = u; state.armRaise = u * 0.3;
+            } else if (t < 0.85) {
+              const u = (t - 0.15) / 0.70;
+              state.yawDeg = easeInOutCubic(u) * 360;
+              state.jumpY = Math.sin(u * Math.PI) * 1.0;
+              state.squash = Math.sin(u * Math.PI) * 0.10;
+              state.happiness = 1; state.armRaise = 0.3 + Math.sin(u * Math.PI) * 0.7;
+            } else {
+              const u = (t - 0.85) / 0.15;
+              state.yawDeg = 0; state.jumpY = 0;
+              state.squash = -0.12 * Math.sin(u * Math.PI);
+              state.happiness = 1 - u * 0.5; state.armRaise = (1 - u) * 0.3;
+            }
+          },
+          done() { state.yawDeg = 0; state.jumpY = 0; state.squash = 0; state.happiness = 0; state.armRaise = 0; }
+        };
+      } else if (name === 'peek') {
+        state.anim = {
+          duration: 2100, startTime,
+          update(t) {
+            state.yawDeg = Math.sin(t * Math.PI * 2) * 52;
+            state.pitchDeg = Math.max(0, Math.sin(t * Math.PI) * 10);
+            state.jumpY = Math.abs(Math.sin(t * Math.PI * 2)) * 0.12;
+            state.happiness = 0.2;
+          },
+          done() { state.yawDeg = 0; state.pitchDeg = 0; state.jumpY = 0; state.happiness = 0; }
+        };
+      }
+    }
+
+    document.querySelectorAll('[data-action]').forEach(btn => {
+      btn.addEventListener('click', () => playAction(btn.dataset.action));
+    });
+
+    const fluffBtn = document.getElementById('fluff-toggle');
+    fluffBtn.addEventListener('click', () => {
+      state.extraFluff = !state.extraFluff;
+      fluffBtn.classList.toggle('active', state.extraFluff);
+      fluffBtn.textContent = `☁️ もふもふ度：${state.extraFluff ? '増量ふわもこ' : '標準'}`;
+      renderTurnaround();
+    });
+
+    const themeBtn = document.getElementById('theme-toggle');
+    themeBtn.addEventListener('click', () => {
+      const isLight = document.body.classList.toggle('light');
+      themeBtn.textContent = isLight ? '🌙 ダーク背景' : '☀️ ライト背景';
+    });
+
+    // メインループ
+    let nextBlink = performance.now() + 2400;
+    function tick(now) {
+      state.tailPhase = now * 0.0085;
+      if (now >= nextBlink) {
+        const dt = now - nextBlink;
+        if (dt < 160) {
+          state.blink = Math.sin((dt / 160) * Math.PI);
+        } else {
+          state.blink = 0;
+          nextBlink = now + 2600 + Math.random() * 1800;
+        }
+      }
+      if (state.anim) {
+        const t = Math.min(1, (now - state.anim.startTime) / state.anim.duration);
+        state.anim.update(t);
+        syncSliders();
+        if (t >= 1) {
+          state.anim.done(); state.anim = null; syncSliders();
+        }
+      }
+
+      const svgMarkup = buildPomeranianSVG(state);
+      heroSvg.innerHTML = svgMarkup;
+      mini40.innerHTML = svgMarkup;
+      mini56.innerHTML = svgMarkup;
+      mini96.innerHTML = svgMarkup;
+      requestAnimationFrame(tick);
+    }
+
+    renderTurnaround();
+    requestAnimationFrame(tick);
+  </script>
+</body>
+</html>
