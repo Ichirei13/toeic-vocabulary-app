@@ -310,10 +310,10 @@ function renderCurrentGrammar() {
     <div class="grammar-rule-card">
       <div class="grammar-rule-header">
         <span class="grammar-rule-icon">${grammarBook(ex.b).ruleIcon}</span>
-        <span class="grammar-rule-badge-text">${grammarBook(ex.b).ruleBadgeText(ex)}</span>
-        ${ex.rule.category && ex.rule.category !== `第${ex.ch}章 ${ex.ch_title}` && ex.rule.category !== ex.ch_title ? `<span class="grammar-rule-cat">${ex.rule.category}</span>` : ''}
+        <span class="grammar-rule-badge-text">${escapeHtml(grammarBook(ex.b).ruleBadgeText(ex))}</span>
+        ${ex.rule.category && ex.rule.category !== `第${ex.ch}章 ${ex.ch_title}` && ex.rule.category !== ex.ch_title ? `<span class="grammar-rule-cat">${escapeHtml(ex.rule.category)}</span>` : ''}
       </div>
-      <div class="grammar-rule-title">${ex.rule.title}</div>
+      <div class="grammar-rule-title">${escapeHtml(ex.rule.title)}</div>
     </div>
   ` : '';
 
@@ -342,15 +342,15 @@ function renderCurrentGrammar() {
           <button type="button" class="grammar-weak-toggle" id="grammar-weak-toggle"></button>
         </div>
         <div class="grammar-your-ans" id="grammar-your-ans" style="display:none;"></div>
-        <div class="grammar-theme-revealed">${getChapterLabel(ex.b, ex.ch, ex.ch_title)} ・${ex.th_title}</div>
+        <div class="grammar-theme-revealed">${escapeHtml(getChapterLabel(ex.b, ex.ch, ex.ch_title))} ・${escapeHtml(ex.th_title || '')}</div>
         ${ruleHtml}
         ${phaseHtml}
-        <div class="grammar-exp-text">${ex.exp}</div>
+        <div class="grammar-exp-text">${escapeHtml(ex.exp || '')}</div>
         ${ex.v && ex.v.length > 0 ? `
           <div class="grammar-vocab-list">
             <div class="grammar-vocab-title">📌 重要語彙</div>
             <div class="grammar-vocab-items">
-              ${ex.v.map(v => `<span class="grammar-vocab-item"><strong>${v.word}</strong>: ${v.meaning}</span>`).join('')}
+              ${ex.v.map(v => `<span class="grammar-vocab-item"><strong>${escapeHtml(v.word)}</strong>: ${escapeHtml(v.meaning)}</span>`).join('')}
             </div>
           </div>
         ` : ''}
@@ -647,8 +647,8 @@ function obsidianSyncBarHtml() {
 // 苦手リストの 1 件に出す、金のルール／ポイントの小さな見出し
 function weakRuleHtml(ex) {
   const style = grammarBook(ex.b).weakRule;
-  if (!style) return `<div style="font-size:11px;color:var(--muted);font-weight:bold;padding:2px 6px;">${ex.rule.title}</div>`;
-  return `<div style="font-size:11px;color:${style.color};font-weight:bold;background:${style.bg};padding:2px 6px;border-radius:4px;border:1px solid ${style.border};">${style.text(ex)}</div>`;
+  if (!style) return `<div style="font-size:11px;color:var(--muted);font-weight:bold;padding:2px 6px;">${escapeHtml(ex.rule.title)}</div>`;
+  return `<div style="font-size:11px;color:${style.color};font-weight:bold;background:${style.bg};padding:2px 6px;border-radius:4px;border:1px solid ${style.border};">${escapeHtml(style.text(ex))}</div>`;
 }
 
 function renderGrammarWeakList() {
@@ -670,7 +670,7 @@ function renderGrammarWeakList() {
       <div class="weak-item" style="flex-direction:column;align-items:flex-start;gap:6px;">
         <div style="display:flex;justify-content:space-between;width:100%;align-items:center;">
           <span style="font-size:11px;color:var(--muted);font-weight:bold;display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
-            ${getBookBadge(ex.b)} ${getChapterLabel(ex.b, ex.ch, ex.ch_title)}
+            ${getBookBadge(ex.b)} ${escapeHtml(getChapterLabel(ex.b, ex.ch, ex.ch_title))}
             ${stText ? `<span style="font-weight:normal;">（${stText}）</span>` : ''}
           </span>
           <button class="del-btn" data-remove-weak="${key}">削除</button>

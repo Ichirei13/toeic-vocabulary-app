@@ -243,12 +243,12 @@ function renderLabelContents(labelId) {
     ? ({ key, ex }) => `
       <div class="weak-item label-item">
         <div class="label-item-head">
-          <span class="label-item-book">${getBookBadge(ex.b)} ${getChapterLabel(ex.b, ex.ch, ex.ch_title)}</span>
+          <span class="label-item-book">${getBookBadge(ex.b)} ${escapeHtml(getChapterLabel(ex.b, ex.ch, ex.ch_title))}</span>
           ${remove(key)}
         </div>
         <div class="label-item-q">${StudyCore.formatGrammarQuestionHtml(ex.q)}</div>
         <div class="label-item-answer">正解: ${escapeHtml(StudyCore.formatGrammarAnswer(ex))}</div>
-        ${ex.exp ? `<details class="label-item-exp"><summary>解説</summary><div class="grammar-exp-text">${ex.exp}</div></details>` : ''}
+        ${ex.exp ? `<details class="label-item-exp"><summary>解説</summary><div class="grammar-exp-text">${escapeHtml(ex.exp)}</div></details>` : ''}
       </div>`
     : ({ key, word }) => `
       <div class="weak-item label-item">

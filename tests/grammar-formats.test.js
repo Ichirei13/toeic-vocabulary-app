@@ -290,6 +290,47 @@ function startServer() {
     await page.evaluate(() => document.dispatchEvent(new KeyboardEvent('keydown', { key: '６', bubbles: true })));
     assert.strictEqual(await page.evaluate(() => state.grammarScore), 3, '全角 ６ キーで6番目を選択できる');
 
+    // 8. 解説文・テーマ名の <think of -ing> や <I wish ...> が HTML タグとして消えずそのまま表示される
+    await page.evaluate(() => {
+      const angleQ = {
+        id: 90007, b: 'toplevel', ch: 4, ch_title: '仮定法',
+        th_title: '<If S 過去形, S would 原形> の基本',
+        q: 'If I ------- a bird, I would fly to you.',
+        c: ['am', 'were', 'had been', 'will be'],
+        a: 1,
+        exp: '構文 <think of -ing> と <I wish S would 原形> の違いに注意。',
+        v: [{ word: '<be>', meaning: '〜である' }],
+      };
+      RAW_GRAMMAR.push(angleQ);
+      GRAMMAR_BY_ID.set(angleQ.id, angleQ);
+      const lbl = StudyCore.activeLabels(state.labels)[0];
+      state.labels = StudyCore.setLabel(state.labels, lbl.id, 'g:90007', true, Date.now());
+      startGrammarCustomDrill([90007], '山括弧エスケープテスト', 'near');
+    });
+    await page.keyboard.press('2');
+    const expRendered = await page.locator('#grammar-exp-box .grammar-exp-text').textContent();
+    const themeRendered = await page.locator('#grammar-exp-box .grammar-theme-revealed').textContent();
+    const vocabEm = await page.evaluate(() => {
+      const el = document.querySelector('#grammar-exp-box .grammar-vocab-title');
+      return getComputedStyle(el).fontStyle;
+    });
+    assert.ok(expRendered.includes('<think of -ing>'), '<think of -ing> が消えずに表示される');
+    assert.ok(expRendered.includes('<I wish S would 原形>'), '<I wish ...> が <i> タグにならずに表示される');
+    assert.ok(themeRendered.includes('<If S 過去形, S would 原形>'), 'th_title の <If S ...> が消えずに表示される');
+    assert.strictEqual(vocabEm, 'normal', '<I wish ...> で後続要素が斜体化しない');
+
+    await page.evaluate(() => {
+      const lbl = StudyCore.activeLabels(state.labels)[0];
+      labelListView.labelId = lbl.id;
+      labelListView.tab = 'grammar';
+      openSheet('ラベル', renderLabelList);
+    });
+    const labelExpText = await page.evaluate(() => {
+      const texts = [...document.querySelectorAll('#weak-list-content .grammar-exp-text')].map(e => e.textContent);
+      return texts.join('\n');
+    });
+    assert.ok(labelExpText.includes('<think of -ing>'), 'ラベル一覧の解説でも <think of -ing> が消えずに表示される');
+
     assert.deepStrictEqual(errors, []);
     await context.close();
     console.log('PASS grammar-formats');
