@@ -56,14 +56,14 @@ const poolIds = page => page.evaluate(() => state.grammarPool.map(g => g.id));
 // 文法の通常の出題を 1 問進めてから、グラフを開く（通常の続きがある状態にする）
 async function openGraphWithNormalSession(page) {
   await page.evaluate(() => { setApp('grammar'); applyGrammarFilters(); switchAppPage('practice'); });
-  await page.locator('#choices-container button').first().click();
+  await page.locator('#dont-know-btn').click();
   await page.evaluate(() => switchAppPage('graph'));
   await graphReady(page);
 }
 // 文法の通常の出題を 1 問進めてから、レーダーのページを開く
 async function openRadarWithNormalSession(page) {
   await page.evaluate(() => { setApp('grammar'); applyGrammarFilters(); switchAppPage('practice'); });
-  await page.locator('#choices-container button').first().click();
+  await page.locator('#dont-know-btn').click();
   await page.evaluate(() => switchAppPage('radar'));
   await waitFor(page, () => typeof RadarView !== 'undefined' && !!document.querySelector('#radar-page .graph-radar-svg'));
 }
@@ -246,7 +246,7 @@ test('問題・ルール・本のノードからも出題できる（どの種�
 test('記録の読み込み直し（別のタブの保存・同期・画面に戻る）が、近い問題の出題と通常の続きを変えない（苦手の絞り込み中・未回答）', async t => {
   const { page } = await open(t);
   await page.evaluate(() => { setApp('grammar'); state.grammarWeakFilter = 'weak_unlearned'; applyGrammarFilters(); switchAppPage('practice'); });
-  await page.locator('#choices-container button').first().click();
+  await page.locator('#dont-know-btn').click();
   await page.evaluate(() => switchAppPage('graph'));
   await graphReady(page);
   const session0 = await stored(page, SESSION_KEY);
@@ -269,9 +269,9 @@ test('記録の読み込み直し（別のタブの保存・同期・画面に�
 test('updateNearDrillBanner が未定義（読み込む版が混ざった状態）でも、回答の続きが保存される', async t => {
   const { page } = await open(t);
   await page.evaluate(() => { setApp('grammar'); applyGrammarFilters(); switchAppPage('practice'); });
-  await page.locator('#choices-container button').first().waitFor();
+  await page.locator('#dont-know-btn').waitFor();
   await page.evaluate(() => { window.updateNearDrillBanner = undefined; });
-  await page.locator('#choices-container button').first().click();
+  await page.locator('#dont-know-btn').click();
   const idx = await page.evaluate(() => JSON.parse(localStorage.getItem('toeic_session')).grammar.index);
   assert.equal(idx, 1, '続きが保存されていない');
 });
