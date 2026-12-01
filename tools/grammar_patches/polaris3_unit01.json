@@ -105,7 +105,7 @@
   "seq": 5,
   "v": [],
   "type": "order",
-  "q": "[　]内の語句を並べ替えなさい。",
+  "q": "[　]内の語句を並べ替えなさい。\nI think that [ ------- ] realize how powerful nature is.",
   "tokens": [
    "an",
    "earthquake",
@@ -148,7 +148,7 @@
   "seq": 6,
   "v": [],
   "type": "order",
-  "q": "[　]内の語句を並べ替えなさい。",
+  "q": "[　]内の語句を並べ替えなさい。\nYou call your friend George, but his mother answers the telephone and says he has not yet come home. You say, “This is Floyd. Can you [ ------- ] back from school? It’s urgent.”",
   "tokens": [
    "call",
    "as",

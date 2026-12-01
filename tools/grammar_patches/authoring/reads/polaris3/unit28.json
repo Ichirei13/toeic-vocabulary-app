@@ -9,7 +9,12 @@
     "instr": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。",
     "jp": "",
     "q": "Jason was ( ) a medal for his outstanding academic achievement.",
-    "choices": ["praised", "deserved", "honored", "awarded"],
+    "choices": [
+      "praised",
+      "deserved",
+      "honored",
+      "awarded"
+    ],
     "answer": 4,
     "heading": "awardはgive型",
     "body": "awardはgive型の動詞で、award 人 物「人に物を与える・授与する」の形をとります。今回は受動態、人 is awarded 物「人が物を授与される」です。第4文型（SVOO）の受動態は、直後に名詞がきてもOKですね。",
@@ -27,7 +32,12 @@
     "instr": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。",
     "jp": "",
     "q": "Emily! Don't be afraid of the dog. He is really well-behaved and won't do you any ( ).",
-    "choices": ["bite", "harm", "hurt", "wound"],
+    "choices": [
+      "bite",
+      "harm",
+      "hurt",
+      "wound"
+    ],
     "answer": 2,
     "heading": "\"do 人 物\"のパターン",
     "body": "do 人 物「人に物を与える」の形です。この形で、doの目的語になれる名詞は限られていて、選択肢の中では②harm「害」だけです。",
@@ -45,7 +55,12 @@
     "instr": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。",
     "jp": "メアリーは魅力的な子なのに、この写真は彼女らしく写っていないね。",
     "q": "Mary is an attractive girl, but this picture doesn't ( ) her justice.",
-    "choices": ["come", "do", "go", "make"],
+    "choices": [
+      "come",
+      "do",
+      "go",
+      "make"
+    ],
     "answer": 2,
     "heading": "justiceに反応する！",
     "body": "\"V 人 物\" の形で、justiceを目的語にとれるのは、give型のdoです。do 人 justice「人に公平を与える」➡「人を公平にあつかう・正当に評価する」です。今回はかなり意訳されて、「写真は彼女に（本来の魅力をそのまま伝えるような）公平さを与えていない」➡「彼女らしく写っていない」となっています。",
@@ -63,7 +78,12 @@
     "instr": "それぞれの空所に入る最も適切なものを選択肢から1つ選びなさい。",
     "jp": "",
     "q": "What everyone hates most about driving in big cities is the time(　　)to find a parking space.",
-    "choices": ["it makes", "that makes", "it takes", "that takes"],
+    "choices": [
+      "it makes",
+      "that makes",
+      "it takes",
+      "that takes"
+    ],
     "answer": 3,
     "heading": "「時間がかかる」を表すには？",
     "body": "It takes 人 時間 to do〜「人が〜するのに時間がかかる」の形で、問題文は the time {which} it takes to 〜 と関係代名詞が省略されています。また、今回は、It takes {人} 時間 to 〜 と人が省略されています（「一般的な人や前後から誰かわかる場合」はよく省略されます）。",
@@ -80,9 +100,28 @@
     "kind": "order",
     "instr": "日本語の意味になるように、[ ]内の語を並べ替えなさい。ただし、不要な語が1語ある。",
     "jp": "ジェインは3日間働けばそのコンピュータが買える。（1語不要）",
-    "q": "",
-    "tokens": ["buy", "computer", "days'", "if", "Jane", "the", "three", "will", "work"],
-    "ans_tokens": ["Three", "days'", "work", "will", "buy", "Jane", "the", "computer"],
+    "q": "[buy / computer / days' / if / Jane / the / three / will / work].",
+    "tokens": [
+      "buy",
+      "computer",
+      "days'",
+      "if",
+      "Jane",
+      "the",
+      "three",
+      "will",
+      "work"
+    ],
+    "ans_tokens": [
+      "Three",
+      "days'",
+      "work",
+      "will",
+      "buy",
+      "Jane",
+      "the",
+      "computer"
+    ],
     "frame": "",
     "heading": "buyはgive型",
     "body": "「3日働くことが、ジェインにコンピュータを与える」というgive型の形を考え、\"buy 人 物\"「人に物を買い与える」を使います。最初は、日本文「〜働けば」から、ifを使うことを考えるでしょうが、それでは語群の語句が足りないことから、発想を変える必要があります。",
@@ -118,8 +157,24 @@
     "instr": "日本語の意味になるように、[ ]内の語句を並べ替えなさい。",
     "jp": "私を迎えに来るお手間をとらせないために駅からタクシーに乗ります。",
     "q": "",
-    "tokens": ["me", "of", "picking", "save", "the trouble", "to", "up"],
-    "ans_tokens": ["to", "save", "the trouble", "of", "picking", "me", "up"],
+    "tokens": [
+      "me",
+      "of",
+      "picking",
+      "save",
+      "the trouble",
+      "to",
+      "up"
+    ],
+    "ans_tokens": [
+      "to",
+      "save",
+      "the trouble",
+      "of",
+      "picking",
+      "me",
+      "up"
+    ],
     "frame": "I'll get a taxi from the station [____ ____] you [____ ____ ____ ____ ____].",
     "heading": "saveはtake型",
     "body": "saveはtake型の動詞で、save 人 手間「人から手間を奪う」➡「人の手間が省ける」の形になります。ちなみに、saveの目的語は入試問題のほとんどがthe trouble of 〜の形で出ます。",
@@ -137,7 +192,12 @@
     "instr": "次の文の最後の日本語を表すのに最も適切なものを選べ。",
     "jp": "",
     "q": "Janice lent Susan $6.00 yesterday. Today she gave Janice a five-dollar bill, and said, \"Thanks. あなたにまだ1ドルの借りがあります。\"",
-    "choices": ["I still owe you $1.00.", "I borrowed $1.00 from you, yet.", "I still lent you $1.00.", "I'll pay you back $1.00, already."],
+    "choices": [
+      "I still owe you $1.00.",
+      "I borrowed $1.00 from you, yet.",
+      "I still lent you $1.00.",
+      "I'll pay you back $1.00, already."
+    ],
     "answer": 1,
     "heading": "「借りる」を表すには？",
     "body": "oweはtake型の動詞で、owe 人 お金「人からお金を（一時的に）奪う」➡「人からお金を借りている」となります。oweは「借りている」なので現在形で使ってOKです（②のborrowedは過去形なのでアウト）。",

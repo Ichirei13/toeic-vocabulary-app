@@ -81,6 +81,10 @@ def validate_question(q):
         if "fix" in q and not (isinstance(q["fix"], str) and q["fix"].strip()):
             errs.append(f"{tag}: fix が空")
     elif typ == "order":
+        q_lines = [ln.strip() for ln in (q.get("q") or "").splitlines() if ln.strip()]
+        has_blank = any(m in (q_lines[-1] if q_lines else "") for m in ("---", "___", "[", "("))
+        if len(q_lines) < 2 and not has_blank:
+            errs.append(f"{tag}: order 問題に英文フレームも日本文もありません（指示文のみ）")
         tokens = q.get("tokens")
         if not (isinstance(tokens, list) and len(tokens) >= 2 and all(isinstance(t, str) and t.strip() for t in tokens)):
             errs.append(f"{tag}: tokens は空でない文字列 2 件以上")

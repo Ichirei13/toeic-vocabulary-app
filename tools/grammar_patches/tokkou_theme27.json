@@ -32,7 +32,7 @@
   "seq": 2,
   "v": [],
   "type": "order",
-  "q": "[ ]内を並べ替えなさい。\nすべての国が直面している最も重大な問題の一つは，地球温暖化の脅威である",
+  "q": "[ ]内を並べ替えなさい。\nすべての国が直面している最も重大な問題の一つは，地球温暖化の脅威である\nOne of [ ------- ] is the threat of global warming.",
   "tokens": [
    "facing",
    "important",
@@ -92,7 +92,7 @@
   "seq": 4,
   "v": [],
   "type": "order",
-  "q": "[ ]内を並べ替えなさい。",
+  "q": "[ ]内を並べ替えなさい。\nI'd [ ------- ] passage from Ms. Gilroy's letter.",
   "tokens": [
    "to",
    "by",

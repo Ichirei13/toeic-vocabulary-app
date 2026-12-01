@@ -56,6 +56,17 @@ def make_exp(r, answer_line=None):
     return circ(exp.strip())
 
 
+def order_frame(r):
+    """語句整序の英文フレームを作る。frame が空なら q の [語句 / …] や空括弧を空欄に置き換える。"""
+    raw = _s(r.get("frame")) or _s(r.get("q"))
+    if not raw:
+        return ""
+    out = re.sub(r"\[[^\[\]]*/[^\[\]]*\]", "[ ------- ]", raw)
+    out = re.sub(r"\[\s*\]", "[ ------- ]", out)
+    out = re.sub(r"\(\s*\)", "( ------- )", out)
+    return out
+
+
 def question_text(r, body):
     parts = [p for p in (_s(r.get("instr")), _s(r.get("jp")), body) if p]
     return "\n".join(parts)
@@ -147,9 +158,12 @@ def convert_one(book, r, idx, meta):
         tokens = [_s(t) for t in (r.get("tokens") or [])]
         ans = [_s(t) for t in (r.get("ans_tokens") or [])]
         alts = [[_s(t) for t in al] for al in (r.get("ans_alt") or [])]
+        frame = order_frame(r)
         if len(tokens) < 2 or not ans:
             probs.append("tokens / ans_tokens が不足")
-        item.update({"type": "order", "q": question_text(r, _s(r.get("frame"))), "tokens": shuffled(tokens, ans, qid),
+        if not frame or not any(m in frame for m in ("---", "___")):
+            probs.append(f"order の空所付き英文（frame / q）が不正: {frame!r}")
+        item.update({"type": "order", "q": question_text(r, frame), "tokens": shuffled(tokens, ans, qid),
                      "ans": ans, "exp": make_exp(r, answer_line=" ".join(ans))})
         if alts:
             item["ansAlt"] = alts

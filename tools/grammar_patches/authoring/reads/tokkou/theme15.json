@@ -9,7 +9,12 @@
     "instr": "( )に適するものを選びなさい。",
     "jp": "",
     "q": "The answers must ( ) on one side of the paper only.",
-    "choices": ["write", "be writing", "be written", "have written"],
+    "choices": [
+      "write",
+      "be writing",
+      "be written",
+      "have written"
+    ],
     "answer": 3,
     "heading": "",
     "body": "must be written という“助動詞 be p.p.”の形です。\n直訳「書かれなければいけない」ですが、「Sを言いたくない（Sは受験者に決まってるので）」からbe＋p.p.を使ってるだけです。訳すときは能動態で「書かないといけない」としたほうが自然なんです。",
@@ -26,9 +31,27 @@
     "kind": "order",
     "instr": "日本文に合うように、[ ]内を並べ替えなさい。",
     "jp": "建物の中には、大量の食料が蓄えられている",
-    "q": "",
-    "tokens": ["been", "stored", "large", "of", "has", "food", "amount", "a"],
-    "ans_tokens": ["A", "large", "amount", "of", "food", "has", "been", "stored"],
+    "q": "[ been / stored / large / of / has / food / amount / a ] in the building.",
+    "tokens": [
+      "been",
+      "stored",
+      "large",
+      "of",
+      "has",
+      "food",
+      "amount",
+      "a"
+    ],
+    "ans_tokens": [
+      "A",
+      "large",
+      "amount",
+      "of",
+      "food",
+      "has",
+      "been",
+      "stored"
+    ],
     "frame": "",
     "heading": "",
     "body": "日本文「蓄えられている」はhas been storedです。現在完了が受動態になった“have been p.p.”の形です。\n▶ 日本語訳「蓄えられている」の「られる」をそのまま訳しても変じゃないのは「食糧が蓄えられる」は「利益」を表すからなんです。",
@@ -46,7 +69,12 @@
     "instr": "( )に適するものを選びなさい。",
     "jp": "",
     "q": "Luxury houses with ocean views are currently ( ) in southern India.",
-    "choices": ["being built", "building", "builds", "having built"],
+    "choices": [
+      "being built",
+      "building",
+      "builds",
+      "having built"
+    ],
     "answer": 1,
     "heading": "",
     "body": "“be being p.p.”（進行形＋受動態）です。be＋-ing（進行形）と be＋p.p.（受動態）を足すと、be being p.p. ができあがります。\n問題文のSはLuxury houses with ocean viewsなので、「houseはbuildされる」で、are currently being builtになります。「建設されている途中」という意味です。①以外の選択肢では「受動の関係」にはなりません。",

@@ -101,7 +101,7 @@
   "seq": 5,
   "v": [],
   "type": "order",
-  "q": "[ ]内を並べ替えなさい。",
+  "q": "[ ]内を並べ替えなさい。\n[ ------- ], will you realize how much you owe your own parents.",
   "tokens": [
    "a",
    "after",
@@ -134,7 +134,7 @@
   "seq": 6,
   "v": [],
   "type": "order",
-  "q": "日本文に合うように、[ ]内を並べ替えなさい。\nいかなる事情においても、社有車の私的な利用は認められていない。",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\nいかなる事情においても、社有車の私的な利用は認められていない。\nUnder [ ------- ] company cars for private purposes.",
   "tokens": [
    "employees",
    "to",

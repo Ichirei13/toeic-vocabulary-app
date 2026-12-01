@@ -104,7 +104,7 @@
   "seq": 5,
   "v": [],
   "type": "order",
-  "q": "[ ]内を正しく並べ替えなさい。",
+  "q": "[ ]内を正しく並べ替えなさい。\nDo not [ ------- ] of further assistance.",
   "tokens": [
    "I",
    "can",

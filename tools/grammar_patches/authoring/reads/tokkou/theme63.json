@@ -8,9 +8,19 @@
     "kind": "order",
     "instr": "日本文に合うように、[ ] 内を並べ替えなさい。",
     "jp": "「試しにやってみなさい」",
-    "q": "",
-    "tokens": ["a", "it", "try", "give"],
-    "ans_tokens": ["Give", "it", "a", "try"],
+    "q": "[ a / it / try / give ].",
+    "tokens": [
+      "a",
+      "it",
+      "try",
+      "give"
+    ],
+    "ans_tokens": [
+      "Give",
+      "it",
+      "a",
+      "try"
+    ],
     "frame": "",
     "heading": "",
     "body": "giveに注目です。“give 人 物”の形を考えます。「それ（it）に、1回試し（a try）を与える」→「試しにやってみる」と考えればOKです。",
@@ -28,7 +38,12 @@
     "instr": "( )に適するものを選びなさい。",
     "jp": "",
     "q": "These books ( ) young people great harm.",
-    "choices": ["do", "make", "have", "give"],
+    "choices": [
+      "do",
+      "make",
+      "have",
+      "give"
+    ],
     "answer": 1,
     "heading": "",
     "body": "空所直後が“人（young people）物（great harm）”の形です。harmに注目して、doを選びます。",
@@ -46,7 +61,12 @@
     "instr": "( )に適するものを選びなさい。",
     "jp": "",
     "q": "Our car broke down and it took ( ) to repair it.",
-    "choices": ["of us two days", "us two days", "two days of us", "two days us"],
+    "choices": [
+      "of us two days",
+      "us two days",
+      "two days of us",
+      "two days us"
+    ],
     "answer": 2,
     "heading": "",
     "body": "It takes 人 時間 to ～「人が～するのに時間がかかる」（Itは仮S、to ～が真S）という公式を覚えさせられたと思います。でもそんな公式はいったん忘れて、“take 人 物”「人から物を奪う」で考えてください。問題の英文は it took us two days to repair it「それを修理することは、私たちから2日間を奪った」→「修理に2日かかった」になります。",
@@ -64,7 +84,12 @@
     "instr": "( )に適するものを選びなさい。",
     "jp": "",
     "q": "The accident almost ( ) him his life.",
-    "choices": ["cost", "robbed", "lost", "deprived"],
+    "choices": [
+      "cost",
+      "robbed",
+      "lost",
+      "deprived"
+    ],
     "answer": 1,
     "heading": "",
     "body": "空所直後が“人（him）物（his life）”の形です。cost 人 命の形で、「彼から命を奪う」→「彼の命が犠牲になる」です。",
@@ -82,7 +107,10 @@
     "instr": "日本文に合うように、( )に適する語を入れなさい。",
     "jp": "「彼が電話をしてきたので、電子メールを書かずに済んだ」",
     "q": "His call ( ) me the trouble of e-mailing him.",
-    "ans_text": ["saved", "spared"],
+    "ans_text": [
+      "saved",
+      "spared"
+    ],
     "heading": "",
     "body": "日本文「書かずに済んだ」→「書く troubleを奪った」と考えて、save [spare] 人 手間「人から手間を奪う」→「人の手間が省ける」です。",
     "trans": "",
@@ -99,7 +127,12 @@
     "instr": "( )に適するものを選びなさい。",
     "jp": "",
     "q": "Could you ( ) me a few minutes?",
-    "choices": ["borrow", "take", "spare", "make"],
+    "choices": [
+      "borrow",
+      "take",
+      "spare",
+      "make"
+    ],
     "answer": 3,
     "heading": "",
     "body": "空所直後me a few minutesに注目です。spare 人 時間の形です。「私に数分を与える」→「数分割く」という意味になります。",

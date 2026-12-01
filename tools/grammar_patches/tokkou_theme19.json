@@ -80,7 +80,7 @@
   "seq": 4,
   "v": [],
   "type": "order",
-  "q": "[ ]内を並べ替えなさい。",
+  "q": "[ ]内を並べ替えなさい。\nShe is looking for a [ ------- ].",
   "tokens": [
    "bottle",
    "to",
@@ -137,7 +137,7 @@
   "seq": 6,
   "v": [],
   "type": "order",
-  "q": "日本文に合うように、[ ]内を並べ替えなさい。\nこれらの変化を起こすためには新しい法律が必要です",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\nこれらの変化を起こすためには新しい法律が必要です\n[ ------- ] these changes happen.",
   "tokens": [
    "needed",
    "to",
@@ -147,14 +147,14 @@
    "are"
   ],
   "ans": [
-   "new",
+   "New",
    "laws",
    "are",
    "needed",
    "to",
    "make"
   ],
-  "exp": "日本文「起こすためには」→「起こす目的で」ですね。\n【補足】[ ] の後ろに紙面の固定の語句 these changes happen. がある。解答は New laws are needed to make these changes happen.\n\n正解: new laws are needed to make",
+  "exp": "日本文「起こすためには」→「起こす目的で」ですね。\n【補足】[ ] の後ろに紙面の固定の語句 these changes happen. がある。解答は New laws are needed to make these changes happen.\n\n正解: New laws are needed to make",
   "rule": {
    "number": 6,
    "title": "不定詞の3用法",
@@ -219,7 +219,7 @@
   "seq": 9,
   "v": [],
   "type": "order",
-  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n企業は過剰投資のせいで利潤を生み出せないことがある",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n企業は過剰投資のせいで利潤を生み出せないことがある\nIt is possible for firms to [ ------- ] profit.",
   "tokens": [
    "investment",
    "to",

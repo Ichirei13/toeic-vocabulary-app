@@ -8,9 +8,25 @@
     "kind": "order",
     "instr": "日本文に合うように、[ ]内を並べ替えなさい。",
     "jp": "その先生はどの生徒からも尊敬されている",
-    "q": "",
-    "tokens": ["by", "every", "is", "to", "up", "looked", "student"],
-    "ans_tokens": ["is", "looked", "up", "to", "by", "every", "student"],
+    "q": "The teacher [ by / every / is / to / up / looked / student ].",
+    "tokens": [
+      "by",
+      "every",
+      "is",
+      "to",
+      "up",
+      "looked",
+      "student"
+    ],
+    "ans_tokens": [
+      "is",
+      "looked",
+      "up",
+      "to",
+      "by",
+      "every",
+      "student"
+    ],
     "frame": "",
     "heading": "",
     "body": "日本文「尊敬されている」に注目です。「～を尊敬する」はlook up to ～ ですから、それを受動態be looked up toにします。その後ろにby every studentをくっつけます。",
@@ -27,9 +43,23 @@
     "kind": "order",
     "instr": "日本文に合うように、[ ]内を並べ替えなさい。",
     "jp": "私は今日駅でブラジル人に話しかけられた",
-    "q": "",
-    "tokens": ["a", "Brazilian", "by", "spoken", "to", "was"],
-    "ans_tokens": ["was", "spoken", "to", "by", "a", "Brazilian"],
+    "q": "I [ a / Brazilian / by / spoken / to / was ] at the station today.",
+    "tokens": [
+      "a",
+      "Brazilian",
+      "by",
+      "spoken",
+      "to",
+      "was"
+    ],
+    "ans_tokens": [
+      "was",
+      "spoken",
+      "to",
+      "by",
+      "a",
+      "Brazilian"
+    ],
     "frame": "",
     "heading": "",
     "body": "日本文「話しかけられた」から、speak to ～ の受動態be spoken toにします。さらにby a Brazilianをくっつければ完成です。",
@@ -47,7 +77,12 @@
     "instr": "( )に適するものを選びなさい。",
     "jp": "",
     "q": "The thief was seen ( ) away from the building.",
-    "choices": ["run", "to run", "ran", "to running"],
+    "choices": [
+      "run",
+      "to run",
+      "ran",
+      "to running"
+    ],
     "answer": 2,
     "heading": "",
     "body": "空所直前was seenに注目です。知覚動詞seeが受動態になっているので、直後には② to runがきます。間違っても① runじゃありませんよ。",
@@ -83,7 +118,13 @@
     "instr": "( )に適するものを選びなさい。",
     "jp": "",
     "q": "The lady was seen ( ) shoes.",
-    "choices": ["be bought", "bought", "buy", "buying", "to be bought"],
+    "choices": [
+      "be bought",
+      "bought",
+      "buy",
+      "buying",
+      "to be bought"
+    ],
     "answer": 4,
     "heading": "",
     "body": "空所直前was seenに注目です。toを選ばせる問題かと思いきや、選択肢にtoがありません（さすがに⑤ to be bought「買われる」はおかしいです。to buyなら正解ですが）。そこで「-ingがそのまま」のパターンと考え、④ buyingを選びます。もとの文はThey saw the lady buying shoes. です。",
@@ -101,7 +142,12 @@
     "instr": "( )に共通して入るものを選びなさい。",
     "jp": "",
     "q": "The sign here ( ), “Danger.”\nShe ( ) three books a week.",
-    "choices": ["says", "reads", "shelves", "finishes"],
+    "choices": [
+      "says",
+      "reads",
+      "shelves",
+      "finishes"
+    ],
     "answer": 2,
     "heading": "",
     "body": "S read ～ の形で「Sは～と読める」という意味になります。\nThe sign here reads, “Danger.”は、直訳「その標識は“Danger”と読める」→「標識には“Danger”と書いてある」になります。",

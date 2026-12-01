@@ -8,7 +8,7 @@
   "seq": 1,
   "v": [],
   "type": "order",
-  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n「1日でどれくらい遠くまでいけると思いますか」",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n「1日でどれくらい遠くまでいけると思いますか」\n[ ------- ] in a day?",
   "tokens": [
    "you",
    "can",
@@ -20,7 +20,7 @@
    "how"
   ],
   "ans": [
-   "how",
+   "How",
    "far",
    "do",
    "you",
@@ -29,7 +29,7 @@
    "can",
    "go"
   ],
-  "exp": "問題文「どれくらい遠くまでいけると思いますか」は、Yes / Noで答えませんね。だから疑問詞（How far）が先頭にきます。\nまた、最後をcan we goにするミスもありますが、1つの文の中で「倒置は1回だけ」です。\n【補足】[ ]の外の文末 in a day? は紙面のまま（問題文は How far do you think we can go in a day? の形）\n\n正解: how far do you think we can go",
+  "exp": "問題文「どれくらい遠くまでいけると思いますか」は、Yes / Noで答えませんね。だから疑問詞（How far）が先頭にきます。\nまた、最後をcan we goにするミスもありますが、1つの文の中で「倒置は1回だけ」です。\n【補足】[ ]の外の文末 in a day? は紙面のまま（問題文は How far do you think we can go in a day? の形）\n\n正解: How far do you think we can go",
   "rule": {
    "number": 1,
    "title": "疑問",
@@ -69,7 +69,7 @@
   "seq": 3,
   "v": [],
   "type": "order",
-  "q": "[ ]内を並べ替えなさい。",
+  "q": "[ ]内を並べ替えなさい。\nGuess [ ------- ].",
   "tokens": [
    "old",
    "am",

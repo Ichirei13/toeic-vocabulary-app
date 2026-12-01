@@ -9,7 +9,12 @@
     "instr": "空所に入る最も適切なものを選択肢から1つ選びなさい。",
     "jp": "",
     "q": "The success of our ongoing project depends on the people ( ).",
-    "choices": ["concern", "concerned", "concerning", "concerns"],
+    "choices": [
+      "concern",
+      "concerned",
+      "concerning",
+      "concerns"
+    ],
     "answer": 2,
     "heading": "分詞の形容詞的用法",
     "body": "people concerned「利害関係者」という意味です。concern は「関係させる」という意味で、people concerned で「関係させられた人」➡「関係者」となります。",
@@ -27,7 +32,12 @@
     "instr": "次の文の下線部に最も近い意味を表す選択肢を1つ選びなさい。",
     "jp": "",
     "q": "I was terrified by something that I saw last night.",
-    "choices": ["extremely frightened", "truly irritated", "somewhat puzzled", "calmed down"],
+    "choices": [
+      "extremely frightened",
+      "truly irritated",
+      "somewhat puzzled",
+      "calmed down"
+    ],
     "answer": 1,
     "heading": "terrifyの意味は？",
     "body": "terrify ≒ frighten「怖がらせる」です。主語は I で、「私は怖がらされていた」から p.p. の形になっています。",
@@ -68,7 +78,12 @@
     "instr": "空所に入る最も適切なものを選択肢から1つ選びなさい。",
     "jp": "",
     "q": "Gordon looked out across the city and ( ) at the majestic parliament building to his left.",
-    "choices": ["amazed", "delighted", "astonished", "marveled"],
+    "choices": [
+      "amazed",
+      "delighted",
+      "astonished",
+      "marveled"
+    ],
     "answer": 4,
     "heading": "感情動詞の例外",
     "body": "空所直前 and は、Gordon looked ～ and ( ) ～ の形で、動詞を結んでいます。① amazed、② delighted、③ astonished はすべて他動詞で「～させる」という意味です。この場合、「人がその気持ちにさせられる」で、be p.p. の形になるはずです。今回は感情動詞の例外、自動詞 marvel を選びます。",
@@ -85,9 +100,27 @@
     "kind": "order",
     "instr": "日本語の意味になるように、[ ]内の語句を並べ替えなさい。",
     "jp": "お母さんはしばらくの間家にいないから、妹の面倒を見なくちゃいけないよ。",
-    "q": "while, you should take care of your sister.",
-    "tokens": ["a", "away", "being", "for", "from", "home", "your mother", "with"],
-    "ans_tokens": ["with", "your mother", "being", "away", "from", "home", "for", "a"],
+    "q": "[a / away / being / for / from / home / your mother / with] while, you should take care of your sister.",
+    "tokens": [
+      "a",
+      "away",
+      "being",
+      "for",
+      "from",
+      "home",
+      "your mother",
+      "with"
+    ],
+    "ans_tokens": [
+      "With",
+      "your mother",
+      "being",
+      "away",
+      "from",
+      "home",
+      "for",
+      "a"
+    ],
     "frame": "",
     "heading": "with OC「Oが Cのままで」",
     "body": "文の後半は you should take という SV なので、その前は「副詞のカタマリ」になります。今回は「付帯状況の with」の形 with OC にします。your mother が O、being away ～が C です。",

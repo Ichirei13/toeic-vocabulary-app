@@ -104,7 +104,7 @@
   "seq": 5,
   "v": [],
   "type": "order",
-  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n「この薬でお父さんの病気は治るでしょう」",
+  "q": "日本文に合うように、[ ]内を並べ替えなさい。\n「この薬でお父さんの病気は治るでしょう」\n[ ------- ] that disease.",
   "tokens": [
    "your",
    "medicine",
@@ -115,7 +115,7 @@
    "cure"
   ],
   "ans": [
-   "this",
+   "This",
    "medicine",
    "will",
    "cure",
@@ -123,7 +123,7 @@
    "father",
    "of"
   ],
-  "exp": "cure に注目です。cure 人 of 病気「人から病気を奪う」→「人の病気を治す」の形にすればOKです。「治す」の主語は This medicine ですね。\n【補足】解答: This medicine will cure your father of that disease.\n\n正解: this medicine will cure your father of",
+  "exp": "cure に注目です。cure 人 of 病気「人から病気を奪う」→「人の病気を治す」の形にすればOKです。「治す」の主語は This medicine ですね。\n【補足】解答: This medicine will cure your father of that disease.\n\n正解: This medicine will cure your father of",
   "rule": {
    "number": 5,
    "title": "rob型",

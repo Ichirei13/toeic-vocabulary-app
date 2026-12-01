@@ -9,7 +9,11 @@
     "instr": "各文がほぼ同じ意味になるように，( )に適するものを入れなさい。",
     "jp": "",
     "q": "(a) As soon as she came home, she began to cry.\n(b) The ( ) she came home, she began to cry.",
-    "ans_text": ["moment", "minute", "instant"],
+    "ans_text": [
+      "moment",
+      "minute",
+      "instant"
+    ],
     "heading": "",
     "body": "as soon asと同じ意味の接続詞は the moment[minute / instant] です。",
     "trans": "彼女は家に帰るとすぐに泣き出した",
@@ -26,7 +30,12 @@
     "instr": "( )に適するものを選びなさい。",
     "jp": "",
     "q": "Any bread will do as ( ) as it's fresh.",
-    "choices": ["many", "far", "much", "long"],
+    "choices": [
+      "many",
+      "far",
+      "much",
+      "long"
+    ],
     "answer": 4,
     "heading": "",
     "body": "④ long を入れてみて，as long as it's fresh「パンが新鮮である時間内は，どのパンでもOK」で十分自然なので，これが正解になります。",
@@ -44,7 +53,12 @@
     "instr": "( )に適するものを選びなさい。",
     "jp": "",
     "q": "( ) as I know, the game will be played as scheduled.",
-    "choices": ["As long", "To say", "So far", "As well"],
+    "choices": [
+      "As long",
+      "To say",
+      "So far",
+      "As well"
+    ],
     "answer": 3,
     "heading": "",
     "body": "もし As long as I know だと「私が知っている時間内は」という（まるで記憶の時間が限られてるような）変な意味になっちゃいます。ですから As far as I know と同じ意味の So far as I know「私が知っている範囲内では」が正解です。",
@@ -61,9 +75,21 @@
     "kind": "order",
     "instr": "日本文に合うように，[ ]内を並べ替えなさい。",
     "jp": "私たちが，来週，学校を休んだら，先生はなんて言うだろう",
-    "q": "next week, what will our teacher say?",
-    "tokens": ["school", "we are", "from", "absent", "suppose"],
-    "ans_tokens": ["Suppose", "we are", "absent", "from", "school"],
+    "q": "[ school / we are / from / absent / suppose ] next week, what will our teacher say?",
+    "tokens": [
+      "school",
+      "we are",
+      "from",
+      "absent",
+      "suppose"
+    ],
+    "ans_tokens": [
+      "Suppose",
+      "we are",
+      "absent",
+      "from",
+      "school"
+    ],
     "frame": "",
     "heading": "",
     "body": "日本文「学校を休んだら」で接続詞 suppose を考えます。suppose＝if なので，Suppose sv, SV. の形にすればOKです。",
@@ -81,7 +107,12 @@
     "instr": "( )に適するものを選びなさい。",
     "jp": "",
     "q": "They will not sign the shipping contract ( ) those conditions are met.",
-    "choices": ["unless", "without", "whether", "despite"],
+    "choices": [
+      "unless",
+      "without",
+      "whether",
+      "despite"
+    ],
     "answer": 1,
     "heading": "",
     "body": "空所直後 those conditions are met という sv に注目です。接続詞は，①unless「〜しない限り」，③ whether「〜であろうとなかろうと」です（② without と④ despite は前置詞）。文脈に合うのは① unless です。",
@@ -99,7 +130,12 @@
     "instr": "( )に適するものを選びなさい。",
     "jp": "",
     "q": "Let's get going now in case the bus ( ) early.",
-    "choices": ["doesn't leave", "leaves", "will leave", "won't leave"],
+    "choices": [
+      "doesn't leave",
+      "leaves",
+      "will leave",
+      "won't leave"
+    ],
     "answer": 2,
     "heading": "",
     "body": "in case に注目です。not も will もいらないので，正解は② leaves です。",

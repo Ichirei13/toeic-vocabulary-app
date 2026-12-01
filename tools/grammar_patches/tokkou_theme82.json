@@ -80,7 +80,7 @@
   "seq": 4,
   "v": [],
   "type": "order",
-  "q": "[ ]内を並べ替えなさい。",
+  "q": "[ ]内を並べ替えなさい。\nYour friend Susan has been working very hard on her homework. This morning she looks quite exhausted. You say: \"You look [ ------- ] sleep last night.\"",
   "tokens": [
    "any",
    "as",

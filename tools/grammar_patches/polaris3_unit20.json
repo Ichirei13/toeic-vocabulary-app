@@ -104,7 +104,7 @@
   "seq": 152,
   "v": [],
   "type": "order",
-  "q": "[ ]内の語を並べ替えなさい。",
+  "q": "[ ]内の語を並べ替えなさい。\nThank you very much for the information, but I have [ ------- ] down now.",
   "tokens": [
    "it",
    "to",
@@ -187,7 +187,7 @@
   "seq": 155,
   "v": [],
   "type": "order",
-  "q": "[ ]内の語を並べ替えなさい。",
+  "q": "[ ]内の語を並べ替えなさい。\n“What’s up with Jack? He seems so happy.” “He applied for a new job, and [ ------- ] an interview.”",
   "tokens": [
    "called",
    "company",

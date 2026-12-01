@@ -104,7 +104,7 @@
   "seq": 91,
   "v": [],
   "type": "order",
-  "q": "日本語の意味になるように、[ ]内の語句を並べ替えなさい。\nお母さんはしばらくの間家にいないから、妹の面倒を見なくちゃいけないよ。",
+  "q": "日本語の意味になるように、[ ]内の語句を並べ替えなさい。\nお母さんはしばらくの間家にいないから、妹の面倒を見なくちゃいけないよ。\n[ ------- ] while, you should take care of your sister.",
   "tokens": [
    "a",
    "away",
@@ -116,7 +116,7 @@
    "with"
   ],
   "ans": [
-   "with",
+   "With",
    "your mother",
    "being",
    "away",
@@ -125,7 +125,7 @@
    "for",
    "a"
   ],
-  "exp": "▶ with OC「Oが Cのままで」\n文の後半は you should take という SV なので、その前は「副詞のカタマリ」になります。今回は「付帯状況の with」の形 with OC にします。your mother が O、being away ～が C です。\n\n正解: with your mother being away from home for a",
+  "exp": "▶ with OC「Oが Cのままで」\n文の後半は you should take という SV なので、その前は「副詞のカタマリ」になります。今回は「付帯状況の with」の形 with OC にします。your mother が O、being away ～が C です。\n\n正解: With your mother being away from home for a",
   "rule": {
    "number": 91,
    "title": "with OC「Oが Cのままで」",

@@ -8,9 +8,27 @@
     "kind": "order",
     "instr": "日本文に合うように、[ ]内を並べ替えなさい。",
     "jp": "「1日でどれくらい遠くまでいけると思いますか」",
-    "q": "",
-    "tokens": ["you", "can", "go", "we", "think", "far", "do", "how"],
-    "ans_tokens": ["how", "far", "do", "you", "think", "we", "can", "go"],
+    "q": "[ you / can / go / we / think / far / do / how ] in a day?",
+    "tokens": [
+      "you",
+      "can",
+      "go",
+      "we",
+      "think",
+      "far",
+      "do",
+      "how"
+    ],
+    "ans_tokens": [
+      "How",
+      "far",
+      "do",
+      "you",
+      "think",
+      "we",
+      "can",
+      "go"
+    ],
     "frame": "",
     "heading": "",
     "body": "問題文「どれくらい遠くまでいけると思いますか」は、Yes / Noで答えませんね。だから疑問詞（How far）が先頭にきます。\nまた、最後をcan we goにするミスもありますが、1つの文の中で「倒置は1回だけ」です。",
@@ -28,7 +46,12 @@
     "instr": "( )に適するものを選びなさい。",
     "jp": "",
     "q": "What ( ) trying to do?",
-    "choices": ["do you think he is", "is he you think", "do you think is he", "you think is he"],
+    "choices": [
+      "do you think he is",
+      "is he you think",
+      "do you think is he",
+      "you think is he"
+    ],
     "answer": 1,
     "heading": "",
     "body": "1つの文の中で「倒置は1回」なので、③ do you think is he はアウトです。",
@@ -45,9 +68,19 @@
     "kind": "order",
     "instr": "[ ]内を並べ替えなさい。",
     "jp": "",
-    "q": "",
-    "tokens": ["old", "am", "I", "how"],
-    "ans_tokens": ["how", "old", "I", "am"],
+    "q": "Guess [ old / am / I / how ].",
+    "tokens": [
+      "old",
+      "am",
+      "I",
+      "how"
+    ],
+    "ans_tokens": [
+      "how",
+      "old",
+      "I",
+      "am"
+    ],
     "frame": "",
     "heading": "",
     "body": "「間接疑問（文の途中に疑問文が埋め込まれた文）」の問題です。「間接疑問では倒置は起きない」ので、Guess how old I am. であって、(×) Guess how old am I. にしないように注意です。",
@@ -88,7 +121,12 @@
     "instr": "( )に適するものを選びなさい。",
     "jp": "",
     "q": "She often wondered ( ) Australia was like.",
-    "choices": ["how", "if", "what", "whether"],
+    "choices": [
+      "how",
+      "if",
+      "what",
+      "whether"
+    ],
     "answer": 3,
     "heading": "",
     "body": "What is Australia like?「オーストラリアってどんなところ？」が、間接疑問になっているだけです。",
@@ -129,7 +167,12 @@
     "instr": "( )に適するものを選びなさい。",
     "jp": "",
     "q": "A: How come you went to Osaka? B: ( )",
-    "choices": ["By plane.", "For several weeks.", "My brother lives there.", "I drove all the way to and from Osaka."],
+    "choices": [
+      "By plane.",
+      "For several weeks.",
+      "My brother lives there.",
+      "I drove all the way to and from Osaka."
+    ],
     "answer": 3,
     "heading": "",
     "body": "How come ～?「なぜ」に対して、「大阪に行った理由」を選びます。",
@@ -147,7 +190,12 @@
     "instr": "( )に適するものを選びなさい。",
     "jp": "",
     "q": "A: How ( ) does this train leave? B: It'll leave in two minutes.",
-    "choices": ["early", "late", "soon", "rapidly"],
+    "choices": [
+      "early",
+      "late",
+      "soon",
+      "rapidly"
+    ],
     "answer": 3,
     "heading": "",
     "body": "How soon ～?「あとどれくらい？」はよく出ます。答え方にも注意です。in two minutes「2分後に」は「経過のin」で、これまたよく出ます。",
@@ -165,7 +213,12 @@
     "instr": "( )に適するものを選びなさい。",
     "jp": "",
     "q": "I didn't know ( ) go.",
-    "choices": ["whether to", "whether if I should", "if to", "that I"],
+    "choices": [
+      "whether to",
+      "whether if I should",
+      "if to",
+      "that I"
+    ],
     "answer": 1,
     "heading": "",
     "body": "what to do「何をすべきか」などの「疑問詞 to ～」は簡単ですが、whether to ～「～すべきかどうか」という形もあるんです。",
