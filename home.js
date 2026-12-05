@@ -1749,6 +1749,7 @@ function switchAppPage(page, options = {}) {
   if (page === 'radar') ensureRadarPage();
   appPageShown = true;
   if (page !== currentAppPage && typeof resetLabelSettingsEdit === 'function') resetLabelSettingsEdit(); // js/labels-ui.js
+  if (page !== 'practice' && typeof closeHighlightFloatingUI === 'function') closeHighlightFloatingUI();
   currentAppPage = page;
   const appEl = document.getElementById('app');
   if (appEl) {

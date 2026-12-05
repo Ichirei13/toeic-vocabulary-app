@@ -168,4 +168,42 @@ test('h_key_toggles_pen_only_when_exp_shown_and_without_cmd', () => withPage({},
   assert.strictEqual(await page.evaluate(() => isHighlightPenActive()), true);
 }));
 
+test('mouse_toolbar_click_with_existing_selection_does_not_apply_old_color', () => withPage({}, async page => {
+  await startKin(page);
+  await answerFirst(page);
+  await page.click('#grammar-hl-toggle');
+  await selectRange(page, '#grammar-exp-box .grammar-exp-text', 2, 10);
+  // 解説外のピンクの色ドットをマウスで押して離す（テキスト選択が残っていても誤確定しない）
+  await page.evaluate(() => {
+    const dot = document.querySelector('.grammar-hl-color[data-hl-color="p"]');
+    dot.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true, pointerType: 'mouse', button: 0 }));
+    dot.dispatchEvent(new PointerEvent('pointerup', { bubbles: true, pointerType: 'mouse', button: 0 }));
+    dot.click();
+  });
+  assert.strictEqual(await page.locator('#grammar-exp-box mark.grammar-hl').count(), 0);
+  assert.strictEqual(await page.evaluate(() => state.highlightColor), 'p');
+}));
+
+test('touch_apply_button_closes_on_page_switch_and_sheet_open', () => withPage({}, async page => {
+  await startKin(page);
+  await answerFirst(page);
+  await page.click('#grammar-hl-toggle');
+  await page.evaluate(() => {
+    const exp = document.querySelector('#grammar-exp-box .grammar-exp-text');
+    exp.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true, pointerType: 'touch' }));
+  });
+  await selectRange(page, '#grammar-exp-box .grammar-exp-text', 2, 10);
+  await page.waitForSelector('#grammar-hl-apply:not([hidden])');
+
+  await page.evaluate(() => openFilterSheet());
+  assert.strictEqual(await page.locator('#grammar-hl-apply[hidden]').count(), 1);
+
+  await page.evaluate(() => closeFilterSheet());
+  await selectRange(page, '#grammar-exp-box .grammar-exp-text', 2, 10);
+  await page.waitForSelector('#grammar-hl-apply:not([hidden])');
+
+  await page.evaluate(() => switchAppPage('home'));
+  assert.strictEqual(await page.locator('#grammar-hl-apply[hidden]').count(), 1);
+}));
+
 run();

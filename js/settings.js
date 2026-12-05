@@ -293,6 +293,7 @@ function closeSheet() {
 }
 
 function openFilterSheet() {
+  if (typeof closeHighlightFloatingUI === 'function') closeHighlightFloatingUI();
   closeSheet();
   refreshFilterApplyLabel();
   const drawer = document.getElementById('filter-drawer');
@@ -337,6 +338,7 @@ function handleOverlayClick() {
 // render は中身を #weak-list-content に描く関数（activeSheetRender に覚えて、あとで描き直せるようにする）。
 // isFixedTheme が true なら、アプリのテーマに関わらず暗い固定配色（sheet-fixed-dark）で出す
 function openSheet(title, render, isFixedTheme = false) {
+  if (typeof closeHighlightFloatingUI === 'function') closeHighlightFloatingUI();
   closeFilterSheet();
   document.getElementById('sheet-title').innerText = title;
   activeSheetRender = render;

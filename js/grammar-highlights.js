@@ -68,6 +68,7 @@ let highlightPenOn = false;
 let lastHighlightPointer = 'touch';
 let pendingTouchHighlight = null; // { qid, s, e }
 let activePopoverMarkId = null;
+let mouseSelectFromExp = false;
 
 function isHighlightPenActive() {
   return highlightPenOn;
@@ -234,7 +235,7 @@ function commitHighlightRange(qid, s, e) {
 function syncTouchApplyButton() {
   const box = document.getElementById('grammar-exp-box');
   const expEl = box && box.querySelector('.grammar-exp-text');
-  if (!highlightPenOn || !box || box.style.display === 'none' || !expEl) return hideApplyButton();
+  if (!highlightPenOn || !box || box.style.display === 'none' || box.offsetParent === null || !expEl) return hideApplyButton();
   const qid = Number(box.dataset.hlQid);
   const info = qid ? getClampedExpOffsets(expEl) : null;
   if (!info || (info.rect.width === 0 && info.rect.height === 0)) return hideApplyButton();
@@ -249,6 +250,13 @@ function syncTouchApplyButton() {
       e.preventDefault(); // タッチ時の選択消失を防ぐ
       return;
     }
+    mouseSelectFromExp = Boolean(
+      e.pointerType === 'mouse'
+      && e.button === 0
+      && e.target.closest
+      && e.target.closest('#grammar-exp-box')
+      && !e.target.closest('button, a, summary, input, #grammar-hl-toolbar')
+    );
     if (e.target.closest && (e.target.closest('#grammar-exp-box .grammar-exp-text') || e.target.closest('#grammar-hl-toolbar'))) {
       lastHighlightPointer = e.pointerType || 'touch';
     }
@@ -260,13 +268,19 @@ function syncTouchApplyButton() {
   }, true);
 
   document.addEventListener('pointerup', e => {
-    if (!highlightPenOn || (e.pointerType || lastHighlightPointer) !== 'mouse') return;
+    const fromExp = mouseSelectFromExp;
+    mouseSelectFromExp = false;
+    if (!fromExp || e.button !== 0 || !highlightPenOn || (e.pointerType || lastHighlightPointer) !== 'mouse') return;
     const box = document.getElementById('grammar-exp-box');
     const expEl = box && box.querySelector('.grammar-exp-text');
-    if (!box || box.style.display === 'none' || !expEl) return;
+    if (!box || box.style.display === 'none' || box.offsetParent === null || !expEl) return;
     const qid = Number(box.dataset.hlQid);
     const info = qid ? getClampedExpOffsets(expEl) : null;
     if (info) commitHighlightRange(qid, info.s, info.e);
+  });
+
+  document.addEventListener('pointercancel', () => {
+    mouseSelectFromExp = false;
   });
 
   document.addEventListener('selectionchange', () => {
