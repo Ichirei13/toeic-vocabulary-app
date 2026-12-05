@@ -233,6 +233,7 @@ function keepBrokenRecords() {
   [
     [WEAK_WORDS_KEY, false], ['toeic_weak_grammar', false], [WEAK_DELETED_KEY, false], [SEEN_WORDS_KEY, false],
     [WORD_STATS_KEY, false], [GRAMMAR_STATS_KEY, false], [GRAMMAR_SEEN_KEY, true],
+    ['toeic_grammar_highlights_v1', false], // js/grammar-highlights.js の GRAMMAR_HIGHLIGHTS_KEY と同じ文字列
     ['toeic_labels_v1', false], // js/labels.js の LABELS_KEY と同じ文字列
     ['toeic_daily_activity_v1', false], // home.js の DAILY_ACTIVITY_KEY と同じ文字列（home.js より先に確かめる必要がある）
   ].forEach(([key, isArray]) => {
@@ -285,6 +286,7 @@ let state = {
   grammarRule: null, // 金のルール番号で絞り込み中なら数値
   grammarLabel: null, // ラベルで絞り込み中ならラベル ID（ほかの条件は使わない）
   vocabLabel: null, // 単語をラベルで絞り込み中ならラベル ID
+  highlightColor: 'y', // 蛍光ペンの色（'y' | 'p' | 'b'。前回使った色。端末ごと）
   lastLabelId: null, // 🏷 のワンタップで付けるラベル（最後に使ったラベル。端末ごと）
   guideChapter: 'all',
   grammarPool: [],

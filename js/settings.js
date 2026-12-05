@@ -27,6 +27,7 @@ function settingsSnapshot() {
   if (state.grammarFormats.length) snapshot.grammarFormats = state.grammarFormats.slice();
   // 出題順は、教材順にしたときだけ書く（シャッフルのままなら前の版と同じ中身にして、無駄な書き込みをしない）
   ['vocabOrder', 'grammarOrder'].forEach(k => { if (state[k] === 'book') snapshot[k] = 'book'; });
+  if (state.highlightColor && state.highlightColor !== 'y') snapshot.highlightColor = state.highlightColor;
   return snapshot;
 }
 
@@ -77,6 +78,7 @@ function restoreSettings() {
   // ラベルは、今あるラベルの ID のときだけ戻す
   const labelIds = StudyCore.activeLabels(state.labels).map(l => l.id);
   ['grammarLabel', 'vocabLabel', 'lastLabelId'].forEach(k => { state[k] = labelIds.includes(saved[k]) ? saved[k] : null; });
+  state.highlightColor = pick(saved.highlightColor, ['y', 'p', 'b'], 'y');
   state.grammarWeakFilter = pick(saved.grammarWeakFilter, ['all', 'weak_unlearned', 'weak_only', 'due'], 'all');
   state.vocabOrder = pick(saved.vocabOrder, POOL_ORDERS, 'shuffle');
   state.grammarOrder = pick(saved.grammarOrder, POOL_ORDERS, 'shuffle');

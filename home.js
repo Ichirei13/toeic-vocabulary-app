@@ -47,6 +47,15 @@ const STUDY_CORE_FALLBACK = {
   recordPomoSession: log => log || {},
   sanitizePomoLog: () => { throw new Error('src/pomodoro.js を読み込めていません'); },
   mergePomoLog: () => { throw new Error('src/pomodoro.js を読み込めていません'); },
+  HIGHLIGHT_COLORS: ['y', 'p', 'b'],
+  isHighlightLabelId: () => false,
+  highlightColorOfLabel: () => null,
+  buildHighlightSegments: () => [],
+  activeHighlightLabels: () => [],
+  highlightItemKeys: () => [],
+  countHighlightItems: () => 0,
+  sanitizeHighlightStore: () => { throw new Error('src/grammar-highlights.js を読み込めていません'); },
+  mergeHighlightStores: () => { throw new Error('src/grammar-highlights.js を読み込めていません'); },
 };
 window.StudyCore = Object.assign({}, STUDY_CORE_FALLBACK, window.StudyCore || {});
 

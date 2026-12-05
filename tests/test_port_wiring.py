@@ -27,8 +27,8 @@ def test_activity_module_is_wired():
     assert HTML.index('<script src="src/activity.js"></script>') < HTML.index('<script src="home.js"></script>')
 
 
-def test_backup_format_7_is_wired_and_drive_is_untouched():
-    assert "const BACKUP_FORMAT = 7;" in HTML
+def test_backup_format_8_is_wired_and_drive_is_untouched():
+    assert "const BACKUP_FORMAT = 8;" in HTML
     assert "const EXTRA_KEYS = {" in HTML
     assert "const LOCAL_BACKUP_KEYS =" in HTML
     # Drive 同期の対象（RECORD_KEYS）に日別記録・表示設定は入れない。ラベルは入れる（端末どうしでそろえる）
@@ -38,6 +38,7 @@ def test_backup_format_7_is_wired_and_drive_is_untouched():
     assert "toeic_prefs_v1" not in block
     assert "toeic_daily_activity_v1" not in block
     assert "labels: LABELS_KEY" in block
+    assert "grammarHighlights: GRAMMAR_HIGHLIGHTS_KEY" in block
     # Drive 同期が作るファイルは従来どおり版 5（日別記録なし）
     assert HTML.count("buildBackup({ forDrive: true })") == 2
     assert "const BACKUP_FORMAT_DRIVE = 5;" in HTML
