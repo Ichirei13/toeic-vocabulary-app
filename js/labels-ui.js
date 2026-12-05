@@ -194,7 +194,10 @@ function toggleLabelList() {
 function labelEntries(labelId) {
   const grammar = [];
   const words = [];
-  StudyCore.itemsOf(state.labels, labelId).forEach(({ key }) => {
+  const keys = StudyCore.isHighlightLabelId(labelId)
+    ? StudyCore.highlightItemKeys(state.grammarHighlights, labelId, GRAMMAR_BY_ID).map(key => ({ key }))
+    : StudyCore.itemsOf(state.labels, labelId);
+  keys.forEach(({ key }) => {
     if (key.startsWith('g:')) {
       const ex = GRAMMAR_BY_ID.get(Number(key.slice(2)));
       if (ex) grammar.push({ key, ex });
@@ -208,7 +211,9 @@ function labelEntries(labelId) {
 
 function renderLabelList() {
   if (labelListView.labelId !== null) {
-    if (StudyCore.activeLabels(state.labels).some(l => l.id === labelListView.labelId)) return renderLabelContents(labelListView.labelId);
+    if (StudyCore.activeLabels(state.labels).some(l => l.id === labelListView.labelId) || StudyCore.isHighlightLabelId(labelListView.labelId)) {
+      return renderLabelContents(labelListView.labelId);
+    }
     labelListView.labelId = null; // 開いていたラベルが（別のタブなどで）削除された
   }
   document.getElementById('sheet-title').innerText = 'ラベル';
@@ -220,35 +225,46 @@ function renderLabelList() {
         <span class="label-row-count">文法 ${grammar.length}問・単語 ${words.length}語</span>
       </button>`;
   }).join('');
+  const hlRows = StudyCore.activeHighlightLabels(state.grammarHighlights, GRAMMAR_BY_ID).map(hl => `
+    <button type="button" class="label-row label-row-hl" data-label-open="${escapeHtml(hl.id)}">
+      <span class="label-row-name">${escapeHtml(hl.name)}</span>
+      <span class="label-row-count">文法 ${hl.count}問</span>
+    </button>`).join('');
   document.getElementById('weak-list-content').innerHTML = `
     <div class="label-list">
       ${rows || '<p class="label-empty">ラベルがありません。</p>'}
+      ${hlRows}
       ${typeof openLabelSettings === 'function' ? '<button type="button" class="label-edit-link" data-label-edit>ラベルを編集 →</button>' : ''}
     </div>`;
 }
 
 function renderLabelContents(labelId) {
-  const name = StudyCore.activeLabels(state.labels).find(l => l.id === labelId).name;
-  document.getElementById('sheet-title').innerText = `ラベル: ${name}`;
+  const isHl = StudyCore.isHighlightLabelId(labelId);
+  const name = isHl
+    ? StudyCore.HIGHLIGHT_LABEL_META[labelId].name
+    : StudyCore.activeLabels(state.labels).find(l => l.id === labelId).name;
+  document.getElementById('sheet-title').innerText = isHl ? name : `ラベル: ${name}`;
   const { grammar, words } = labelEntries(labelId);
-  const isGrammar = labelListView.tab === 'grammar';
+  const isGrammar = isHl || labelListView.tab === 'grammar';
   if (labelListView.sort === 'order') {
     grammar.sort((a, b) => StudyCore.compareGrammarBookOrder(a.ex, b.ex, GRAMMAR_BOOK_IDS));
     words.sort((a, b) => a.word.w.localeCompare(b.word.w, 'en', { sensitivity: 'base' }));
   }
   const list = isGrammar ? grammar : words;
   const chip = (attr, value, on, text) => `<button type="button" class="chip ${on ? 'active' : ''}" ${attr}="${value}">${text}</button>`;
-  const remove = key => `<button type="button" class="del-btn" data-label-remove="${escapeHtml(key)}">ラベルを外す</button>`;
+  const remove = (key, ex) => isHl
+    ? `<button type="button" class="del-btn" data-hl-clear="${ex.id}">${StudyCore.highlightColorOfLabel(labelId) ? 'この色を消す' : '蛍光ペンを消す'}</button>`
+    : `<button type="button" class="del-btn" data-label-remove="${escapeHtml(key)}">ラベルを外す</button>`;
   const items = list.map(isGrammar
     ? ({ key, ex }) => `
       <div class="weak-item label-item">
         <div class="label-item-head">
           <span class="label-item-book">${getBookBadge(ex.b)} ${escapeHtml(getChapterLabel(ex.b, ex.ch, ex.ch_title))}</span>
-          ${remove(key)}
+          ${remove(key, ex)}
         </div>
         <div class="label-item-q">${StudyCore.formatGrammarQuestionHtml(ex.q)}</div>
         <div class="label-item-answer">正解: ${escapeHtml(StudyCore.formatGrammarAnswer(ex))}</div>
-        ${ex.exp ? `<details class="label-item-exp"><summary>解説</summary><div class="grammar-exp-text">${escapeHtml(ex.exp)}</div></details>` : ''}
+        ${ex.exp ? `<details class="label-item-exp"><summary>解説</summary><div class="grammar-exp-text">${renderGrammarExpHtml(ex)}</div></details>` : ''}
       </div>`
     : ({ key, word }) => `
       <div class="weak-item label-item">
@@ -261,13 +277,14 @@ function renderLabelContents(labelId) {
       </div>`).join('');
   document.getElementById('weak-list-content').innerHTML = `
     <button type="button" class="label-back" data-label-back>← ラベル一覧</button>
-    <div class="filter-row" style="flex-wrap:wrap;margin-bottom:4px;">
-      ${chip('data-label-tab', 'grammar', isGrammar, `文法 ${grammar.length}`)}
-      ${chip('data-label-tab', 'vocab', !isGrammar, `単語 ${words.length}`)}
-    </div>
+    ${isHl ? '' : `
+      <div class="filter-row" style="flex-wrap:wrap;margin-bottom:4px;">
+        ${chip('data-label-tab', 'grammar', isGrammar, `文法 ${grammar.length}`)}
+        ${chip('data-label-tab', 'vocab', !isGrammar, `単語 ${words.length}`)}
+      </div>`}
     <button type="button" class="filter-apply-btn label-solve-btn" data-label-solve${list.length ? '' : ' disabled'}>このラベルで解く（${isGrammar ? '文法' : '単語'} ${list.length}）</button>
     <div class="filter-row" style="flex-wrap:wrap;margin:8px 0 4px;">
-      ${chip('data-label-sort', 'added', labelListView.sort === 'added', '付けた順')}
+      ${chip('data-label-sort', 'added', labelListView.sort === 'added', isHl ? '引いた順' : '付けた順')}
       ${chip('data-label-sort', 'order', labelListView.sort === 'order', isGrammar ? '本・章順' : 'ABC順')}
     </div>
     ${items || `<p class="label-empty">このラベルの${isGrammar ? '文法の問題' : '単語'}はありません。</p>`}`;
@@ -301,9 +318,10 @@ function renderLabelFilterChip() {
   const kind = state.app === 'grammar' ? 'grammar' : 'vocab';
   const current = state[labelFilterKey(kind)];
   const labels = StudyCore.activeLabels(state.labels);
-  el.hidden = labels.length === 0;
+  const hlLabels = kind === 'grammar' ? StudyCore.activeHighlightLabels(state.grammarHighlights, GRAMMAR_BY_ID, current) : [];
+  el.hidden = labels.length === 0 && hlLabels.length === 0;
   const chip = (id, text) => `<button type="button" class="chip ${(current || '') === id ? 'active' : ''}" data-label-filter="${escapeHtml(id)}">${text}</button>`;
-  el.innerHTML = labels.length === 0 ? '' : `
+  el.innerHTML = el.hidden ? '' : `
     <div class="filter-section-label">ラベル</div>
     <div class="filter-row" style="flex-wrap:wrap;">
       ${chip('', 'すべて')}
@@ -311,6 +329,7 @@ function renderLabelFilterChip() {
         const { grammar, words } = labelEntries(l.id);
         return chip(l.id, `🏷 ${escapeHtml(l.name)} <span class="label-chip-count">${kind === 'grammar' ? grammar.length : words.length}</span>`);
       }).join('')}
+      ${hlLabels.map(hl => chip(hl.id, `${escapeHtml(hl.name)} <span class="label-chip-count">${hl.count}</span>`)).join('')}
     </div>`;
 }
 
@@ -337,7 +356,8 @@ function onLabelFilterDropped(prev) {
 document.getElementById('weak-list-content').addEventListener('click', e => {
   const open = e.target.closest('[data-label-open]');
   if (open) {
-    labelListView = { ...labelListView, labelId: open.dataset.labelOpen, sort: 'added' };
+    const lid = open.dataset.labelOpen;
+    labelListView = { ...labelListView, labelId: lid, tab: StudyCore.isHighlightLabelId(lid) ? 'grammar' : labelListView.tab, sort: 'added' };
     return renderLabelList();
   }
   if (e.target.closest('[data-label-back]')) {
@@ -360,8 +380,18 @@ document.getElementById('weak-list-content').addEventListener('click', e => {
     refreshLabelButton();
     return renderLabelList();
   }
+  const clearHl = e.target.closest('[data-hl-clear]');
+  if (clearHl) {
+    const qid = Number(clearHl.dataset.hlClear);
+    const color = StudyCore.highlightColorOfLabel(labelListView.labelId);
+    applyHighlightChange(StudyCore.deleteHighlightsForQuestion(state.grammarHighlights, qid, color, Date.now()));
+    return renderLabelList();
+  }
   const solve = e.target.closest('[data-label-solve]');
-  if (solve && !solve.disabled) return startLabelDrill(labelListView.tab, labelListView.labelId);
+  if (solve && !solve.disabled) {
+    const kind = StudyCore.isHighlightLabelId(labelListView.labelId) ? 'grammar' : labelListView.tab;
+    return startLabelDrill(kind, labelListView.labelId);
+  }
   if (e.target.closest('[data-label-edit]')) return openLabelSettings();
 });
 
@@ -533,6 +563,11 @@ function labelSummaryHtml(kind) {
     const { grammar, words } = labelEntries(l.id);
     return { ...l, n: kind === 'grammar' ? grammar.length : words.length };
   });
+  if (kind === 'grammar') {
+    StudyCore.activeHighlightLabels(state.grammarHighlights, GRAMMAR_BY_ID).forEach(hl => {
+      counted.push({ id: hl.id, name: hl.name, n: hl.count });
+    });
+  }
   const unit = kind === 'grammar' ? '問' : '語';
   const kindName = kind === 'grammar' ? '文法' : '単語';
   const rows = counted.map(l => `

@@ -25,6 +25,7 @@ function setApp(app) {
   document.getElementById('vocab-weak-group').style.display = isGrammar ? 'none' : 'block';
   document.getElementById('grammar-weak-group').style.display = isGrammar ? 'block' : 'none';
   syncOrderUI();
+  if (typeof renderLabelFilterChip === 'function') renderLabelFilterChip();
   resetActionBar();
 
   if (isGrammar) {
