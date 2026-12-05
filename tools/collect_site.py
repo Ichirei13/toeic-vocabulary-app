@@ -7,11 +7,16 @@ GitHub Actions（.github/workflows/pages.yml）が main への push のたびに
 公開するのは、sw.js の ASSETS（オフライン用にキャッシュするファイル）と EXTRA_FILES だけ。
 アプリにファイルを足したら index.html と sw.js の ASSETS に足せば、公開にも入る。
 
+配信用の sw.js では、CACHE の行（キャッシュの版）を公開するファイルの内容のハッシュに書き換える。
+リポジトリの sw.js は変えない。内容が変わらなければ版も変わらず、変われば別の版になる
+（設計: docs/superpowers/specs/2026-12-05-sw-cache-versioning-design.md）。
+
 使い方:
   python3 tools/collect_site.py           _site/ に集める（前回の出力は作り直す）
   python3 tools/collect_site.py 出力先     指定したフォルダに集める
   python3 tools/collect_site.py --list    公開するファイルの一覧を表示するだけ
 """
+import hashlib
 import re
 import shutil
 import sys
@@ -33,6 +38,36 @@ def sw_assets(root: Path = ROOT) -> list[str]:
     if not block:
         raise SystemExit("sw.js に const ASSETS = [...] が見つからない")
     return [a for a in re.findall(r"'([^']+)'", block.group(1)) if a != "./"]
+
+
+# sw.js の版の行。リポジトリの値は開発用の仮（toeic-drill-dev）で、配信用だけ書き換える
+CACHE_LINE = re.compile(r"^const CACHE = '[^']*';[ \t]*$", re.M)
+CACHE_PREFIX = "toeic-drill-"
+VERSION_LEN = 12  # 16 進の桁数（内容が変わったのに同じ版になる確率を十分小さくする）
+
+
+def content_version(out: Path, files: list[str]) -> str:
+    """公開するファイルの中身から版を決める（同じ内容なら同じ値）。
+
+    sw.js は版の行だけ空にしてから数える。版の行を含めると、版の値そのものに依存して循環するため。
+    sw.js の処理（ロジック）を変えたときも版が変わるよう、sw.js 自身の中身は数える。
+    """
+    h = hashlib.sha256()
+    for f in sorted(files):
+        data = (out / f).read_bytes()
+        if f == "sw.js":
+            data = CACHE_LINE.sub("", data.decode("utf-8")).encode("utf-8")
+        h.update(f.encode("utf-8") + b"\0" + str(len(data)).encode() + b"\0" + data)
+    return h.hexdigest()[:VERSION_LEN]
+
+
+def stamp_sw(sw_path: Path, version: str) -> None:
+    """配信用の sw.js の版の行を書き換える。行が 1 つでないなら失敗させる（旧い版のまま黙って配らない）。"""
+    text = sw_path.read_text(encoding="utf-8")
+    found = CACHE_LINE.findall(text)
+    if len(found) != 1:
+        raise SystemExit("sw.js の const CACHE の行が %d 個（1 個のはず）: %s" % (len(found), sw_path))
+    sw_path.write_text(CACHE_LINE.sub("const CACHE = '%s%s';" % (CACHE_PREFIX, version), text), encoding="utf-8")
 
 
 def site_files(root: Path = ROOT) -> list[str]:
@@ -68,6 +103,7 @@ def collect(out: Path, root: Path = ROOT) -> list[str]:
         dest = out / f
         dest.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(root / f, dest)
+    stamp_sw(out / "sw.js", content_version(out, files))
     return files
 
 
@@ -77,7 +113,8 @@ def main(argv: list[str]) -> int:
         return 0
     out = Path(argv[0]) if argv else ROOT / "_site"
     files = collect(out)
-    print("%d ファイルを %s に集めました。" % (len(files), out))
+    version = CACHE_LINE.search((out / "sw.js").read_text(encoding="utf-8")).group(0)
+    print("%d ファイルを %s に集めました。%s" % (len(files), out, version))
     return 0
 
 
