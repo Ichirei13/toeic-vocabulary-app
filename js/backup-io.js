@@ -14,6 +14,7 @@ function buildBackup({ forDrive = false } = {}) {
     settings: settingsSnapshot(),
     session: sessionSnapshot(),
     labels: state.labels, // ドライブ同期にも入れる（端末どうしでラベルをそろえる）
+    grammarHighlights: state.grammarHighlights, // 蛍光ペンもドライブ同期に入れる
   };
   if (!forDrive) {
     data.activity = loadJSON(EXTRA_KEYS.activity, {});
@@ -106,6 +107,7 @@ function latestRecordTime(d) {
   seeEntries(d.weakGrammar);
   if (isPlainObject(d.weakDeleted)) Object.values(d.weakDeleted).forEach(see);
   if (isPlainObject(d.labels)) see(StudyCore.latestLabelTime(d.labels));
+  if (isPlainObject(d.grammarHighlights)) see(StudyCore.latestHighlightTime(d.grammarHighlights));
   return latest;
 }
 
@@ -198,6 +200,7 @@ function parseBackup(text) {
   if (d.pomoLog !== undefined && !isPlainObject(d.pomoLog)) return fail('ポモドーロの記録の形が正しくありません。');
   if (d.pomoSettings !== undefined && !isPlainObject(d.pomoSettings)) return fail('ポモドーロ設定の形が正しくありません。');
   if (d.labels !== undefined && !isPlainObject(d.labels)) return fail('ラベルの記録の形が正しくありません。');
+  if (d.grammarHighlights !== undefined && !isPlainObject(d.grammarHighlights)) return fail('蛍光ペンの記録の形が正しくありません。');
 
   const words = sanitizeWeakByMode(d.weakWords);
   const grammar = sanitizeWeakData(d.weakGrammar, isGrammarKey);
@@ -207,6 +210,7 @@ function parseBackup(text) {
   const seenGrammar = sanitizeSeenGrammar(d.seenGrammar);
   const weakDeleted = sanitizeWeakDeleted(d.weakDeleted);
   const labels = d.labels === undefined ? null : StudyCore.sanitizeLabelStore(d.labels);
+  const grammarHighlights = d.grammarHighlights === undefined ? null : StudyCore.sanitizeHighlightStore(d.grammarHighlights);
   const activity = d.activity === undefined ? null : StudyCore.sanitizeActivity(d.activity);
   const pomoLog = d.pomoLog === undefined ? null : StudyCore.sanitizePomoLog(d.pomoLog);
   const pomoSettings = d.pomoSettings === undefined ? undefined : (StudyCore.pomoSettingsPatch(d.pomoSettings) || {});
@@ -231,6 +235,7 @@ function parseBackup(text) {
       session: d.session,
       // 無いファイルは undefined のまま＝復元しても今のまま。先の時刻は「今」にそろえる（苦手の記録と同じ）
       labels: labels ? StudyCore.clampLabelStoreTimes(labels.data, Date.now()) : undefined,
+      grammarHighlights: grammarHighlights ? StudyCore.clampHighlightStoreTimes(grammarHighlights.data, Date.now()) : undefined,
     },
     // 日別の学習記録と表示設定。キーが無いファイル（版5以前など）は undefined のまま＝復元しても今のまま
     extras: {
@@ -244,7 +249,7 @@ function parseBackup(text) {
       pomoLog: pomoLog ? pomoLog.log : undefined,
       pomoSettings,
     },
-    invalid: words.invalid + grammar.invalid + seen.invalid + wordStats.invalid + grammarStats.invalid + seenGrammar.invalid + weakDeleted.invalid + (labels ? labels.invalid : 0) + invalidBeforeMigration + (activity ? activity.invalid : 0) + (pomoLog ? pomoLog.invalid : 0),
+    invalid: words.invalid + grammar.invalid + seen.invalid + wordStats.invalid + grammarStats.invalid + seenGrammar.invalid + weakDeleted.invalid + (labels ? labels.invalid : 0) + (grammarHighlights ? grammarHighlights.invalid : 0) + invalidBeforeMigration + (activity ? activity.invalid : 0) + (pomoLog ? pomoLog.invalid : 0),
     // 今のデータに無い単語・問題も、別の端末のほうがデータが新しい場合に備えて消さずに残す
     unknownWords: [...weakWordKeys].filter(k => !knownWords.has(k)).length,
     unknownGrammar: [...new Set([...Object.keys(grammar.data).map(Number), ...seenGrammar.data])].filter(id => !GRAMMAR_BY_ID.has(id)).length,
@@ -369,6 +374,8 @@ function reloadRecordsFromStorage(isRestore = true) {
   // 別のタブ・同期で、絞り込み中のラベルが削除されていたら外す（復元のときは restoreSettings が確かめる）
   if (!isRestore) settleLabelSettings(prevLabelFilters);
   if (typeof refreshLabelViews === 'function') refreshLabelViews(); // 🏷・開いているラベルの画面・設定画面（js/labels-ui.js）
+  state.grammarHighlights = loadGrammarHighlights();
+  if (typeof refreshHighlightViews === 'function') refreshHighlightViews(); // 解説の蛍光ペン・ラベルの件数（js/grammar-highlights.js）
   state.weakByMode = loadWeakByMode();
   state.grammarWeakData = loadWeakData('toeic_weak_grammar', isGrammarKey);
   state.weakDeleted = loadWeakDeleted();
@@ -454,7 +461,7 @@ function loadUndo() {
   // 文法の出題済みを足す前に残した記録には、このキーが無い（復元前に保存が無かったのと同じ扱いにする）
   // ラベル（LABELS_KEY）を足す前に残した記録にも、そのキーが無い（こちらは取り消しでも触らない。下の runUndo）
   const valid = RECORD_STORAGE_KEYS.every(k => undo.records[k] === null || typeof undo.records[k] === 'string'
-    || ((k === GRAMMAR_SEEN_KEY || k === WEAK_DELETED_KEY || k === LABELS_KEY) && undo.records[k] === undefined));
+    || ((k === GRAMMAR_SEEN_KEY || k === WEAK_DELETED_KEY || k === LABELS_KEY || k === GRAMMAR_HIGHLIGHTS_KEY) && undo.records[k] === undefined));
   // 日別の学習記録・表示設定は、以前の取り消し用の記録には無い（undefined なら取り消しでも触らない）
   const extrasValid = EXTRA_STORAGE_KEYS.every(k => undo.records[k] === undefined || undo.records[k] === null || typeof undo.records[k] === 'string');
   return valid && extrasValid ? undo : null;
@@ -469,7 +476,7 @@ function runUndo() {
   try {
     // 本体の記録は、無ければ「保存が無かった」として外す。日別記録・表示設定は、取り消し用の記録に無ければ触らない
     // ラベルも、取り消し用の記録に無ければ触らない（そのあとに付けたラベルを消さない）
-    const restoreKeys = [...RECORD_STORAGE_KEYS.filter(k => k !== LABELS_KEY || undo.records[k] !== undefined),
+    const restoreKeys = [...RECORD_STORAGE_KEYS.filter(k => (k !== LABELS_KEY && k !== GRAMMAR_HIGHLIGHTS_KEY) || undo.records[k] !== undefined),
       ...EXTRA_STORAGE_KEYS.filter(k => undo.records[k] !== undefined)];
     replaceRecords(Object.fromEntries(restoreKeys.map(k => [k, undo.records[k] === undefined ? null : undo.records[k]])), false, '取り消し');
   } catch (e) {

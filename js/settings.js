@@ -27,6 +27,7 @@ function settingsSnapshot() {
   if (state.grammarFormats.length) snapshot.grammarFormats = state.grammarFormats.slice();
   // 出題順は、教材順にしたときだけ書く（シャッフルのままなら前の版と同じ中身にして、無駄な書き込みをしない）
   ['vocabOrder', 'grammarOrder'].forEach(k => { if (state[k] === 'book') snapshot[k] = 'book'; });
+  if (state.highlightColor && state.highlightColor !== 'y') snapshot.highlightColor = state.highlightColor;
   return snapshot;
 }
 
@@ -74,9 +75,12 @@ function restoreSettings() {
   state.grammarConcepts = Array.isArray(saved.grammarConcepts) ? conceptNames.filter(n => saved.grammarConcepts.includes(n)) : [];
   state.grammarFormats = Array.isArray(saved.grammarFormats) ? StudyCore.FORMATS.filter(f => saved.grammarFormats.includes(f)) : [];
   state.grammarRule = KIN_RULES.some(r => r.number === saved.grammarRule) ? saved.grammarRule : null;
-  // ラベルは、今あるラベルの ID のときだけ戻す
+  // ラベルは、今あるラベルの ID（文法は蛍光ペン専用ラベルも含む）のときだけ戻す
   const labelIds = StudyCore.activeLabels(state.labels).map(l => l.id);
-  ['grammarLabel', 'vocabLabel', 'lastLabelId'].forEach(k => { state[k] = labelIds.includes(saved[k]) ? saved[k] : null; });
+  state.grammarLabel = (labelIds.includes(saved.grammarLabel) || StudyCore.isHighlightLabelId(saved.grammarLabel))
+    ? saved.grammarLabel : null;
+  ['vocabLabel', 'lastLabelId'].forEach(k => { state[k] = labelIds.includes(saved[k]) ? saved[k] : null; });
+  state.highlightColor = pick(saved.highlightColor, ['y', 'p', 'b'], 'y');
   state.grammarWeakFilter = pick(saved.grammarWeakFilter, ['all', 'weak_unlearned', 'weak_only', 'due'], 'all');
   state.vocabOrder = pick(saved.vocabOrder, POOL_ORDERS, 'shuffle');
   state.grammarOrder = pick(saved.grammarOrder, POOL_ORDERS, 'shuffle');
@@ -289,6 +293,7 @@ function closeSheet() {
 }
 
 function openFilterSheet() {
+  if (typeof closeHighlightFloatingUI === 'function') closeHighlightFloatingUI();
   closeSheet();
   refreshFilterApplyLabel();
   const drawer = document.getElementById('filter-drawer');
@@ -333,6 +338,7 @@ function handleOverlayClick() {
 // render は中身を #weak-list-content に描く関数（activeSheetRender に覚えて、あとで描き直せるようにする）。
 // isFixedTheme が true なら、アプリのテーマに関わらず暗い固定配色（sheet-fixed-dark）で出す
 function openSheet(title, render, isFixedTheme = false) {
+  if (typeof closeHighlightFloatingUI === 'function') closeHighlightFloatingUI();
   closeFilterSheet();
   document.getElementById('sheet-title').innerText = title;
   activeSheetRender = render;

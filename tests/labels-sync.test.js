@@ -20,10 +20,10 @@ test('labels_survive_reload', () => withPage({}, async page => {
   assert.deepStrictEqual(await labelsOf(page, 'g:1001'), ['default']);
 }));
 
-test('backup_file_includes_labels_and_is_format_7', () => withPage({}, async page => {
+test('backup_file_includes_labels_and_is_format_8', () => withPage({}, async page => {
   await addLabel(page, 'g:1001');
   const r = await page.evaluate(() => ({ file: buildBackup(), drive: buildBackup({ forDrive: true }) }));
-  assert.strictEqual(r.file.format, 7);
+  assert.strictEqual(r.file.format, 8);
   assert.strictEqual(r.file.data.labels.items['default|g:1001'].on, true);
   assert.strictEqual(r.drive.format, 5);
   assert.strictEqual(r.drive.data.labels.items['default|g:1001'].on, true);

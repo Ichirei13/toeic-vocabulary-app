@@ -27,6 +27,12 @@
   --sheet-close-bg: rgba(24, 21, 18, 0.08);
   --top-sheet-bg: #1f1a16;
   --top-sheet-border: rgba(212, 167, 89, 0.35);
+  --hl-y: rgba(250, 204, 21, 0.38);
+  --hl-p: rgba(244, 114, 182, 0.30);
+  --hl-b: rgba(56, 189, 248, 0.28);
+  --hl-dot-y: #facc15;
+  --hl-dot-p: #f472b6;
+  --hl-dot-b: #38bdf8;
 }
 
 /* 昔からの名前の別名。本体の色は上のテーマ変数で決め、別名は :root で 1 回だけ結ぶ（--gold だけテーマごとに上書きするものがある） */
@@ -68,6 +74,9 @@
   --gold: #ff9600; /* Duolingo Orange */
   --top-sheet-bg: #202f36;
   --top-sheet-border: #2c3c45;
+  --hl-y: rgba(234, 179, 8, 0.34);
+  --hl-p: rgba(236, 72, 153, 0.34);
+  --hl-b: rgba(59, 130, 246, 0.36);
 }
 
 /* Duolingo特有の3D立体感＆ゲーミフィケーションスタイル */
@@ -419,6 +428,9 @@
   --gold: #ffcd1f;
   --top-sheet-bg: #17153b;
   --top-sheet-border: #2d2b5c;
+  --hl-y: rgba(234, 179, 8, 0.34);
+  --hl-p: rgba(236, 72, 153, 0.34);
+  --hl-b: rgba(59, 130, 246, 0.36);
 }
 
 * { 
@@ -2835,4 +2847,104 @@ body {
 .grammar-input-box .type-input::placeholder {
   color: var(--text-card-muted, var(--muted));
   opacity: 0.7;
+}
+
+/* ==================== 文法解説の蛍光ペン ==================== */
+mark.grammar-hl {
+  color: inherit;
+  border-radius: 3px;
+  padding: 0 2px;
+  cursor: pointer;
+}
+mark.grammar-hl-y { background: var(--hl-y); }
+mark.grammar-hl-p { background: var(--hl-p); }
+mark.grammar-hl-b { background: var(--hl-b); }
+.grammar-hl-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.grammar-hl-toggle {
+  appearance: none;
+  border: 1px solid var(--ui-border);
+  background: transparent;
+  color: var(--text-card-muted, var(--muted));
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+}
+.grammar-hl-toggle.is-active {
+  background: var(--hl-y);
+  border-color: var(--accent);
+  color: var(--text-card);
+}
+.grammar-hl-colors {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.grammar-hl-color {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  padding: 0;
+  cursor: pointer;
+}
+.grammar-hl-dot-y { background: var(--hl-dot-y); }
+.grammar-hl-dot-p { background: var(--hl-dot-p); }
+.grammar-hl-dot-b { background: var(--hl-dot-b); }
+.grammar-hl-color.is-selected {
+  border-color: var(--text-card, var(--text-page));
+  box-shadow: 0 0 0 1px var(--bg-card, var(--bg-page));
+}
+.grammar-hl-hint {
+  font-size: 11px;
+  color: var(--text-card-muted, var(--muted));
+}
+.grammar-hl-apply,
+.grammar-hl-popover {
+  position: fixed;
+  z-index: 1200;
+  background: var(--bg-card, #fff);
+  color: var(--text-card, #000);
+  border: 1px solid var(--ui-border);
+  border-radius: 999px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.24);
+}
+.grammar-hl-apply {
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+}
+.grammar-hl-popover {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+}
+.grammar-hl-popover[hidden],
+.grammar-hl-apply[hidden] {
+  display: none !important;
+}
+.grammar-hl-pop-del {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: var(--wrong);
+  font-size: 12px;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  padding: 2px 6px;
+}
+.label-row-hl {
+  border-style: dashed;
 }

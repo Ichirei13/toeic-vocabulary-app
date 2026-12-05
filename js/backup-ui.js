@@ -21,6 +21,7 @@ function currentCounts() {
     grammar: Object.keys(state.grammarWeakData).length,
     grammarDue: dueCount(state.grammarWeakData),
     grammarSeen: state.grammarSeen.size,
+    highlights: StudyCore.countHighlightItems(state.grammarHighlights),
     wordStats: summarizeStats(state.wordStats),
     grammarStats: summarizeStats(state.grammarStats),
   };
@@ -41,9 +42,11 @@ function countsFromRaw(records) {
   const wordStats = parse(records[RECORD_KEYS.wordStats]);
   const grammarStats = parse(records[RECORD_KEYS.grammarStats]);
   const grammarSeen = parse(records[RECORD_KEYS.seenGrammar]);
+  const hl = parse(records[RECORD_KEYS.grammarHighlights]);
   return {
     ...wordCounts(isPlainObject(words) ? words : {}, isPlainObject(seen) ? seen : {}),
     grammar: isPlainObject(grammar) ? Object.keys(grammar).length : 0,
+    highlights: isPlainObject(hl) ? StudyCore.countHighlightItems(hl) : 0,
     // 出題済みの記録が無い取り消し用の記録は、取り消したあと成績と苦手リストから作り直される
     grammarSeen: records[RECORD_KEYS.seenGrammar] == null
       ? seedGrammarSeenFromRaw(grammarStats, grammar).length
@@ -62,6 +65,7 @@ function compareTable(leftLabel, rightLabel, left, right, extraRows = '') {
       ${VOCAB_MODES.map(m => `<tr><td>単語の苦手（${MODE_LABELS[m]}）</td><td>${left.words[m]}件</td><td>${right.words[m]}件</td></tr>`).join('')}
       <tr><td>文法の苦手</td><td>${left.grammar}件</td><td>${right.grammar}件</td></tr>
       <tr><td>出題済みの文法</td><td>${left.grammarSeen}問</td><td>${right.grammarSeen}問</td></tr>
+      <tr><td>文法の蛍光ペン</td><td>${left.highlights || 0}箇所</td><td>${right.highlights || 0}箇所</td></tr>
       <tr><td>学習済みの単語</td><td>${left.seen}語</td><td>${right.seen}語</td></tr>
       <tr><td>単語 累計解答数</td><td>${left.wordStats ? `${left.wordStats.totalA}問 (${left.wordStats.rate}%)` : '—'}</td><td>${right.wordStats ? `${right.wordStats.totalA}問 (${right.wordStats.rate}%)` : '—'}</td></tr>
       <tr><td>文法 累計解答数</td><td>${left.grammarStats ? `${left.grammarStats.totalA}問 (${left.grammarStats.rate}%)` : '—'}</td><td>${right.grammarStats ? `${right.grammarStats.totalA}問 (${right.grammarStats.rate}%)` : '—'}</td></tr>
@@ -129,6 +133,7 @@ function backupHomeHtml(v) {
       ${VOCAB_MODES.map(m => `<tr><td>単語の苦手（${MODE_LABELS[m]}）</td><td>${c.words[m]}件（要復習 ${c.wordsDue[m]}件）</td></tr>`).join('')}
       <tr><td>文法の苦手</td><td>${c.grammar}件（要復習 ${c.grammarDue}件）</td></tr>
       <tr><td>出題済みの文法</td><td>${c.grammarSeen}問</td></tr>
+      <tr><td>文法の蛍光ペン</td><td>${c.highlights}箇所</td></tr>
       <tr><td>学習済みの単語</td><td>${c.seen}語</td></tr>
     </table>
     <div class="backup-note">最後に書き出した日時: ${Number.isFinite(meta.lastExportAt) ? formatDateTime(meta.lastExportAt) : 'まだ書き出していません'}</div>
@@ -173,6 +178,7 @@ function backupConfirmHtml(v) {
     ...wordCounts(r.weakWords, r.seenWords),
     grammar: Object.keys(r.weakGrammar).length,
     grammarSeen: r.seenGrammar.length,
+    highlights: r.grammarHighlights ? StudyCore.countHighlightItems(r.grammarHighlights) : 0,
     wordStats: summarizeStats(r.wordStats),
     grammarStats: summarizeStats(r.grammarStats),
   };

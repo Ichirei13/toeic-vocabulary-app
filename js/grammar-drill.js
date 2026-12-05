@@ -178,7 +178,11 @@ function grammarMatcher(selection) {
 // 今の絞り込みに合う文法問題（並べ替える前）
 function filteredGrammar() {
   // ラベルで絞り込み中は、そのラベルの問題のうち、ほかの条件にも合うものだけ
-  const labelKeys = state.grammarLabel ? new Set(StudyCore.itemsOf(state.labels, state.grammarLabel).map(x => x.key)) : null;
+  const labelKeys = !state.grammarLabel ? null : new Set(
+    StudyCore.isHighlightLabelId(state.grammarLabel)
+      ? StudyCore.highlightItemKeys(state.grammarHighlights, state.grammarLabel, GRAMMAR_BY_ID)
+      : StudyCore.itemsOf(state.labels, state.grammarLabel).map(x => x.key)
+  );
   const match = grammarMatcher();
   return RAW_GRAMMAR.filter(ex => {
     if (labelKeys && !labelKeys.has(`g:${ex.id}`)) return false;
@@ -263,6 +267,7 @@ function updateNearDrillBanner() {
 }
 
 function renderCurrentGrammar() {
+  if (typeof resetHighlightPen === 'function') resetHighlightPen();
   destroyActiveOrderUI();
   resetActionBar();
   checkFilterNudge();
@@ -336,7 +341,7 @@ function renderCurrentGrammar() {
         ${gStatHtml}
       </div>
       <div class="grammar-question">${formattedQ}</div>
-      <div class="grammar-exp-container" id="grammar-exp-box" style="display:none;">
+      <div class="grammar-exp-container" id="grammar-exp-box" data-hl-qid="${ex.id}" style="display:none;">
         <div class="grammar-ans-head">
           <div class="grammar-correct-ans">正解: ${escapeHtml(answerDisplay)}</div>
           <button type="button" class="grammar-weak-toggle" id="grammar-weak-toggle"></button>
@@ -345,7 +350,8 @@ function renderCurrentGrammar() {
         <div class="grammar-theme-revealed">${escapeHtml(getChapterLabel(ex.b, ex.ch, ex.ch_title))} ・${escapeHtml(ex.th_title || '')}</div>
         ${ruleHtml}
         ${phaseHtml}
-        <div class="grammar-exp-text">${escapeHtml(ex.exp || '')}</div>
+        ${typeof highlightToolbarHtml === 'function' ? highlightToolbarHtml() : ''}
+        <div class="grammar-exp-text">${renderGrammarExpHtml(ex)}</div>
         ${ex.v && ex.v.length > 0 ? `
           <div class="grammar-vocab-list">
             <div class="grammar-vocab-title">📌 重要語彙</div>

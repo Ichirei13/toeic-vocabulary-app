@@ -47,6 +47,27 @@ document.addEventListener('keydown', e => {
     return;
   }
 
+  // Escape: 蛍光ペンポップオーバーやペンモードを解除（シート閉は上で処理済み）
+  if (e.key === 'Escape' && state.app === 'grammar') {
+    if (typeof isHighlightFloatingOpen === 'function' && isHighlightFloatingOpen()) {
+      e.preventDefault();
+      closeHighlightFloatingUI();
+      return;
+    }
+    if (typeof isHighlightPenActive === 'function' && isHighlightPenActive()) {
+      e.preventDefault();
+      resetHighlightPen();
+      return;
+    }
+  }
+
+  // H: 解説欄が見えているときだけ蛍光ペン ON/OFF
+  if (/^[hHｈＨ]$/.test(e.key) && state.app === 'grammar' && isShown(document.getElementById('grammar-exp-box')) && typeof toggleHighlightPen === 'function') {
+    e.preventDefault();
+    toggleHighlightPen();
+    return;
+  }
+
   // 単語カードモード
   if (state.app === 'vocab' && state.mode === 'flash' && document.getElementById('flash-card')) {
     if (rawKey === ' ' || e.code === 'Space') return press(document.getElementById('flash-card'));

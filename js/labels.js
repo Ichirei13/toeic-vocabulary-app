@@ -31,6 +31,7 @@ function dropStaleLabelSettings() {
   const ids = new Set(StudyCore.activeLabels(state.labels).map(l => l.id));
   let changed = false;
   ['lastLabelId', 'grammarLabel', 'vocabLabel'].forEach(k => {
+    if (k === 'grammarLabel' && StudyCore.isHighlightLabelId(state[k])) return;
     if (state[k] !== null && !ids.has(state[k])) {
       state[k] = null;
       changed = true;

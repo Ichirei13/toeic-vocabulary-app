@@ -11,6 +11,7 @@ function updatePracticeEyebrow() {
 
 // 単語／文法の切り替え。前回の続きが保存されていればそこから、なければ今の絞り込みで出題し直す
 function setApp(app) {
+  if (typeof closeHighlightFloatingUI === 'function') closeHighlightFloatingUI();
   state.app = app;
   updatePracticeEyebrow();
   const isGrammar = app === 'grammar';
@@ -25,6 +26,7 @@ function setApp(app) {
   document.getElementById('vocab-weak-group').style.display = isGrammar ? 'none' : 'block';
   document.getElementById('grammar-weak-group').style.display = isGrammar ? 'block' : 'none';
   syncOrderUI();
+  if (typeof renderLabelFilterChip === 'function') renderLabelFilterChip();
   resetActionBar();
 
   if (isGrammar) {
