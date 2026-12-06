@@ -1,0 +1,6 @@
+# 生成物（build-review-data.cjs / check.cjs が作る）
+review-data.js
+pilot-data.js
+# 作業の中間記録（手元だけ）。最終の注釈 final3.json だけ残す
+results/*
+!results/final3.json
