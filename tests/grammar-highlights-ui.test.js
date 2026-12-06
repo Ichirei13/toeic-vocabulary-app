@@ -9,6 +9,8 @@ const answerFirst = page => page.evaluate(() => document.querySelector('#choices
 async function selectRange(page, selector, startOffset, endOffset) {
   await page.evaluate(([sel, s, e]) => {
     const root = document.querySelector(sel);
+    // 色の点は解説の文の下にあるので、押すと画面が下へ動く。人は文を見て選ぶので、選ぶ前に文を画面の中央へ出す
+    root.scrollIntoView({ block: 'center' });
     const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
     let pos = 0, sn = null, so = 0, en = null, eo = 0, node;
     while ((node = w.nextNode())) {

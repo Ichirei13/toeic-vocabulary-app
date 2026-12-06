@@ -349,8 +349,6 @@ function renderCurrentGrammar() {
         <div class="grammar-your-ans" id="grammar-your-ans" style="display:none;"></div>
         <div class="grammar-theme-revealed">${escapeHtml(getChapterLabel(ex.b, ex.ch, ex.ch_title))} ・${escapeHtml(ex.th_title || '')}</div>
         ${ruleHtml}
-        ${phaseHtml}
-        ${typeof highlightToolbarHtml === 'function' ? highlightToolbarHtml() : ''}
         <div class="grammar-exp-text">${renderGrammarExpHtml(ex)}</div>
         ${ex.v && ex.v.length > 0 ? `
           <div class="grammar-vocab-list">
@@ -360,6 +358,9 @@ function renderCurrentGrammar() {
             </div>
           </div>
         ` : ''}
+        ${typeof highlightToolbarHtml === 'function' ? highlightToolbarHtml() : ''}
+        ${typeof notationBlockHtml === 'function' ? notationBlockHtml(ex) : ''}
+        ${phaseHtml}
       </div>
     </div>
   `;

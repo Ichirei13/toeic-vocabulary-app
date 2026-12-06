@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>英文法記号 確認ページ</title>
+<style>
+  :root {
+    --bg: #fafaf7; --card: #fff; --text: #1f2937; --muted: #6b7280; --line: #e5e7eb; --accent: #2563eb;
+    --noun: #2563eb; --adj: #16a34a; --adv: #ea580c; --el: #6b7280;
+    --ok: #16a34a; --ng: #dc2626; --q: #d97706;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111315; --card: #1b1e21; --text: #e8eaed; --muted: #9aa0a6; --line: #2d3136;
+      --noun: #6ea0ff; --adj: #4ade80; --adv: #fb923c; --el: #9aa0a6;
+      --ok: #4ade80; --ng: #f87171; --q: #fbbf24;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, "Hiragino Sans", sans-serif; }
+  header { padding: 14px 16px 6px; }
+  h1 { font-size: 17px; margin: 0 0 4px; }
+  .sub { font-size: 12px; color: var(--muted); line-height: 1.5; }
+  .bar { background: var(--bg); padding: 8px 12px 0; }
+  .stagebar { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 6px 12px; border-bottom: 1px solid var(--line); }
+  .row { display: flex; gap: 6px; margin-bottom: 6px; flex-wrap: wrap; }
+  .row select, .row input, .row button { font-size: 13px; padding: 7px 8px; border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 8px; }
+  .row select { flex: 1; min-width: 0; }
+  .row input[type=number] { width: 64px; }
+  .seg { display: flex; gap: 6px; }
+  .seg button { flex: 1; padding: 9px 4px; font-size: 13px; border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 8px; }
+  .seg button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: bold; }
+  .primary { background: var(--accent) !important; border-color: var(--accent) !important; color: #fff !important; }
+  .legend { font-size: 11.5px; color: var(--muted); margin-top: 6px; display: flex; flex-wrap: wrap; gap: 4px 12px; }
+  main { padding: 10px 12px 80px; max-width: 720px; margin: 0 auto; }
+  .summary { font-size: 12px; color: var(--muted); margin: 2px 2px 10px; line-height: 1.6; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px 12px; margin-bottom: 10px; }
+  .card[data-mark="ok"] { border-left: 4px solid var(--ok); }
+  .card[data-mark="ng"] { border-left: 4px solid var(--ng); }
+  .card[data-mark="q"] { border-left: 4px solid var(--q); }
+  .meta { font-size: 11px; color: var(--muted); margin-bottom: 6px; display: flex; gap: 6px; flex-wrap: wrap; }
+  .meta .tag { border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; }
+  .tag.t-explanation, .tag.t-checked { color: var(--ok); border-color: var(--ok); }
+  .tag.t-re { color: var(--adv); border-color: var(--adv); }
+  .tag.t-unclear { color: var(--q); border-color: var(--q); }
+  .sent { font-size: 17px; font-family: Georgia, "Times New Roman", serif; word-break: normal; overflow-wrap: anywhere; cursor: pointer; }
+  .acts { display: flex; gap: 6px; margin-top: 8px; align-items: center; flex-wrap: wrap; }
+  .acts button { font-size: 13px; padding: 6px 12px; border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 8px; }
+  .acts button[aria-pressed="true"][data-m="ok"] { background: var(--ok); border-color: var(--ok); color: #fff; }
+  .acts button[aria-pressed="true"][data-m="ng"] { background: var(--ng); border-color: var(--ng); color: #fff; }
+  .acts button[aria-pressed="true"][data-m="q"] { background: var(--q); border-color: var(--q); color: #fff; }
+  .acts .exp-btn { margin-left: auto; color: var(--muted); }
+  .note { width: 100%; font-size: 13px; padding: 7px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--text); margin-top: 6px; }
+  .exp { margin-top: 8px; font-size: 12.5px; line-height: 1.7; color: var(--muted); white-space: pre-wrap; border-top: 1px dashed var(--line); padding-top: 8px; }
+  .more { display: block; width: 100%; padding: 12px; font-size: 14px; border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 10px; }
+
+  .cl { --cc: var(--noun); background: color-mix(in srgb, var(--cc) 9%, transparent); border-radius: 3px; }
+  .cl-noun { --cc: var(--noun); } .cl-adj { --cc: var(--adj); } .cl-adv { --cc: var(--adv); }
+  .br { color: var(--cc); font-weight: bold; font-family: -apple-system, sans-serif; padding: 0 1px; }
+  .el { border-bottom: 1.5px solid var(--el); padding-bottom: calc(var(--h) * 11px); }
+  .lb { display: inline; position: relative; font-size: 0; line-height: 0; }
+  .lb b { position: absolute; left: 0; top: calc(0.3em + var(--h) * 11px + 2px); font: bold 9.5px/1 -apple-system, sans-serif; color: var(--el); }
+</style>
+</head>
+<body>
+<header>
+  <h1>英文法記号 確認ページ</h1>
+  <div class="sub">全 <span id="total"></span> 文の注釈の抜き取り確認用。アプリには入っていません。判定（○ ✗ ？）とメモは、このブラウザにだけ保存します。</div>
+</header>
+<div class="bar">
+  <div class="row">
+    <select id="book"></select>
+    <select id="chapter"></select>
+  </div>
+  <div class="row">
+    <select id="origin">
+      <option value="">出どころ: すべて</option>
+      <option value="unverified">解説で未確認（一致・裁定・再注釈）</option>
+      <option value="adjudicated">Sonnet が裁定した</option>
+      <option value="agree">A・B が一致した</option>
+      <option value="re">再注釈で変えた</option>
+      <option value="checked">解説と合っていると確認済み</option>
+      <option value="explanation">解説に合わせて直した</option>
+      <option value="unclear">解説と照合して判断保留</option>
+    </select>
+    <select id="mark">
+      <option value="">判定: すべて</option>
+      <option value="none">未判定</option>
+      <option value="ok">○</option>
+      <option value="ng">✗</option>
+      <option value="q">？</option>
+    </select>
+  </div>
+  <div class="row">
+    <label style="font-size:13px;align-self:center">抜き取り</label>
+    <input type="number" id="n" value="10" min="1" max="200">
+    <button id="sample" class="primary">ランダムに抜く</button>
+    <button id="all">全部表示</button>
+    <button id="export">✗ と ？ を書き出す</button>
+  </div>
+  <div class="legend">
+    <span><b style="color:var(--noun)">[ ]</b> 名詞節</span>
+    <span><b style="color:var(--adj)">( )</b> 形容詞節</span>
+    <span><b style="color:var(--adv)">&lt; &gt;</b> 副詞節</span>
+    <span>S V O C ＝ 文の要素</span>
+    <span>英文をタップで注釈の ON/OFF</span>
+  </div>
+</div>
+<div class="stagebar">
+  <div class="seg" id="seg">
+    <button data-s="0">なし</button>
+    <button data-s="1">① 節</button>
+    <button data-s="2">② 主節</button>
+    <button data-s="3">③ 全部</button>
+  </div>
+</div>
+<main>
+  <div class="summary" id="summary"></div>
+  <div id="list"></div>
+  <button class="more" id="more" hidden>もっと見る</button>
+</main>
+
+<script src="review-data.js"></script>
+<script>
+  const ELEMENTS = new Set(['S', 'V', 'O', 'C']);
+  const BR = { noun: ['[', ']'], adj: ['(', ')'], adv: ['&lt;', '&gt;'] };
+  const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const ORIGIN = { checked: '解説と一致', explanation: '解説に合わせて修正', re: '再注釈', adjudicated: '裁定', agree: 'A・B一致' };
+  const STORE = 'notation-review-v1';
+  const PAGE = 50;
+
+  function parse(tagged) {
+    const root = { tag: 'root', children: [] };
+    const stack = [root];
+    const re = /<(\/?)([A-Za-z]+)>|([^<]+)/g;
+    let m;
+    while ((m = re.exec(tagged))) {
+      if (m[3] !== undefined) { stack[stack.length - 1].children.push(m[3]); continue; }
+      if (m[1] === '/') { stack.pop(); continue; }
+      const node = { tag: m[2], children: [] };
+      stack[stack.length - 1].children.push(node);
+      stack.push(node);
+    }
+    return root;
+  }
+
+  // stage: 1 = 節の括弧だけ / 2 = ＋最上位の要素 / 3 = ＋節の中の要素。戻り値は { html, h }
+  function render(node, stage, inClause) {
+    let html = '', h = 0;
+    for (const c of node.children) {
+      if (typeof c === 'string') { html += esc(c); continue; }
+      if (ELEMENTS.has(c.tag)) {
+        const r = render(c, stage, inClause);
+        if (stage >= 3 || (stage >= 2 && !inClause)) {
+          html += `<span class="el el-${c.tag}" style="--h:${r.h}"><i class="lb" style="--h:${r.h}"><b>${c.tag}</b></i>&#8288;${r.html}</span>`;
+          h = Math.max(h, r.h + 1);
+        } else { html += r.html; h = Math.max(h, r.h); }
+      } else {
+        const r = render(c, stage, true);
+        html += `<span class="cl cl-${c.tag}"><span class="br">${BR[c.tag][0]}</span>${r.html}<span class="br">${BR[c.tag][1]}</span></span>`;
+        h = Math.max(h, r.h);
+      }
+    }
+    return { html, h };
+  }
+
+  // 判定（id → {m: 'ok'|'ng'|'q', note}）
+  let marks = {};
+  try { marks = JSON.parse(localStorage.getItem(STORE) || '{}'); } catch { marks = {}; }
+  const saveMarks = () => { try { localStorage.setItem(STORE, JSON.stringify(marks)); } catch {} };
+
+  const $ = id => document.getElementById(id);
+  let stage = 2;
+  let shown = [];       // 今の絞り込み（または抜き取り）に当たる文
+  let limit = PAGE;     // 画面に出す件数
+  const plain = new Set(); // タップで注釈を外した文
+  const open = new Set();  // 解説を開いている文
+
+  const BOOKS = [...new Set(REVIEW.map(x => x.book))];
+  $('total').textContent = REVIEW.length;
+  $('book').innerHTML = '<option value="">本: すべて</option>' + BOOKS.map(b => `<option>${esc(b)}</option>`).join('');
+
+  function chapters() {
+    const b = $('book').value;
+    const set = [];
+    for (const x of REVIEW) {
+      if (b && x.book !== b) continue;
+      const v = b ? x.chapter : x.book + ' / ' + x.chapter;
+      if (!set.includes(v)) set.push(v);
+    }
+    return set;
+  }
+  function fillChapters() {
+    $('chapter').innerHTML = '<option value="">章: すべて</option>' + chapters().map(c => `<option>${esc(c)}</option>`).join('');
+  }
+
+  function matches(x) {
+    const b = $('book').value, c = $('chapter').value, o = $('origin').value, m = $('mark').value;
+    if (b && x.book !== b) return false;
+    if (c && (b ? x.chapter : x.book + ' / ' + x.chapter) !== c) return false;
+    if (o === 'unverified' && !['agree', 'adjudicated', 're'].includes(x.origin)) return false;
+    if (o === 'unclear' && x.verdict !== 'unclear') return false;
+    if (o && o !== 'unverified' && o !== 'unclear' && x.origin !== o) return false;
+    const mk = (marks[x.id] || {}).m || 'none';
+    if (m && mk !== m) return false;
+    return true;
+  }
+
+  function applyFilter() { shown = REVIEW.filter(matches); limit = PAGE; plain.clear(); draw(); }
+
+  function sample() {
+    const pool = REVIEW.filter(matches);
+    const n = Math.max(1, Math.min(200, Number($('n').value) || 10));
+    for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
+    shown = pool.slice(0, n); limit = n; plain.clear(); draw();
+  }
+
+  function summary() {
+    const done = { ok: 0, ng: 0, q: 0 };
+    shown.forEach(x => { const m = (marks[x.id] || {}).m; if (m) done[m]++; });
+    const all = { ok: 0, ng: 0, q: 0 };
+    Object.values(marks).forEach(v => { if (v.m) all[v.m]++; });
+    $('summary').innerHTML = `この条件: ${shown.length} 文（○ ${done.ok} / ✗ ${done.ng} / ？ ${done.q} / 未判定 ${shown.length - done.ok - done.ng - done.q}）<br>全体の判定: ○ ${all.ok} / ✗ ${all.ng} / ？ ${all.q}`;
+  }
+
+  function cardHtml(x, i) {
+    const s = plain.has(x.id) ? 0 : stage;
+    let body, style;
+    if (s === 0) { body = esc(x.tagged.replace(/<\/?[A-Za-z]+>/g, '')); style = 'line-height:1.7'; }
+    else {
+      const r = render(parse(x.tagged), s, false);
+      body = r.html;
+      style = s >= 2 ? `line-height: calc(1.25em + ${r.h * 22 + 6}px)` : 'line-height:1.7';
+    }
+    const mk = marks[x.id] || {};
+    const tags = [`<span class="tag t-${x.origin}">${ORIGIN[x.origin] || x.origin}</span>`];
+    if (x.changed) tags.push('<span class="tag t-re">再注釈で変更</span>');
+    if (x.verdict === 'unclear') tags.push('<span class="tag t-unclear">解説と照合: 保留</span>');
+    const btn = (m, label) => `<button data-m="${m}" aria-pressed="${mk.m === m}">${label}</button>`;
+    return `<div class="card" data-id="${x.id}" data-mark="${mk.m || ''}">
+      <div class="meta"><span>${i + 1}.</span><span>#${x.id}</span><span>${esc(x.book)}</span><span>${esc(x.chapter)}</span>${tags.join('')}</div>
+      <div class="sent" style="${style}">${body}</div>
+      <div class="acts">${btn('ok', '○')}${btn('ng', '✗')}${btn('q', '？')}<button class="exp-btn" data-act="exp">${open.has(x.id) ? '解説を閉じる' : '解説'}</button></div>
+      ${mk.m === 'ng' || mk.m === 'q' ? `<input class="note" data-note placeholder="どこが違う？（任意）" value="${esc(mk.note || '')}">` : ''}
+      ${open.has(x.id) ? `<div class="exp">${esc(x.exp || '（解説なし）')}</div>` : ''}
+    </div>`;
+  }
+
+  function draw() {
+    document.querySelectorAll('#seg button').forEach(b => b.setAttribute('aria-pressed', String(Number(b.dataset.s) === stage)));
+    const part = shown.slice(0, limit);
+    $('list').innerHTML = part.map(cardHtml).join('') || '<div class="summary">当てはまる文がありません。</div>';
+    $('more').hidden = shown.length <= limit;
+    $('more').textContent = `もっと見る（残り ${shown.length - limit} 文）`;
+    summary();
+  }
+
+  // 1 枚だけ描き直す（スクロール位置を動かさない）
+  function redrawCard(id) {
+    const el = document.querySelector(`.card[data-id="${id}"]`);
+    const i = shown.findIndex(x => x.id === id);
+    if (!el || i < 0) return;
+    const t = document.createElement('div');
+    t.innerHTML = cardHtml(shown[i], i);
+    el.replaceWith(t.firstElementChild);
+    summary();
+  }
+
+  $('seg').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    stage = Number(b.dataset.s); plain.clear(); draw();
+  });
+  $('book').addEventListener('change', () => { fillChapters(); applyFilter(); });
+  $('chapter').addEventListener('change', applyFilter);
+  $('origin').addEventListener('change', applyFilter);
+  $('mark').addEventListener('change', applyFilter);
+  $('sample').addEventListener('click', sample);
+  $('all').addEventListener('click', applyFilter);
+  $('more').addEventListener('click', () => { limit += PAGE; draw(); });
+
+  $('list').addEventListener('click', e => {
+    const card = e.target.closest('.card'); if (!card) return;
+    const id = Number(card.dataset.id);
+    const mbtn = e.target.closest('button[data-m]');
+    if (mbtn) {
+      const cur = marks[id] || {};
+      if (cur.m === mbtn.dataset.m) delete marks[id]; else marks[id] = { m: mbtn.dataset.m, note: cur.note || '' };
+      saveMarks(); redrawCard(id); return;
+    }
+    if (e.target.closest('[data-act="exp"]')) { if (open.has(id)) open.delete(id); else open.add(id); redrawCard(id); return; }
+    if (e.target.closest('.sent')) { if (plain.has(id)) plain.delete(id); else plain.add(id); redrawCard(id); }
+  });
+  $('list').addEventListener('input', e => {
+    if (!e.target.matches('[data-note]')) return;
+    const id = Number(e.target.closest('.card').dataset.id);
+    if (marks[id]) { marks[id].note = e.target.value; saveMarks(); }
+  });
+
+  // ✗ と ？ をテキストにして、クリップボードへ（なければ画面に出す）
+  $('export').addEventListener('click', async () => {
+    const byId = new Map(REVIEW.map(x => [x.id, x]));
+    const lines = Object.entries(marks).filter(([, v]) => v.m === 'ng' || v.m === 'q').map(([id, v]) => {
+      const x = byId.get(Number(id));
+      return `${v.m === 'ng' ? '✗' : '？'} #${id} ${x.book} / ${x.chapter}\n  ${x.tagged}\n  メモ: ${v.note || ''}`;
+    });
+    const text = lines.length ? lines.join('\n') : '（✗ と ？ はまだありません）';
+    try { await navigator.clipboard.writeText(text); alert(`${lines.length} 件をクリップボードにコピーしました。`); }
+    catch { prompt('コピーしてください', text); }
+  });
+
+  fillChapters();
+  // 初期表示: 解説で未確認のものから 10 問抜く
+  $('origin').value = 'unverified';
+  sample();
+</script>
+</body>
+</html>
