@@ -104,3 +104,15 @@ def test_stamp_writes_the_given_version(tmp_path):
     sw.write_text("const CACHE = 'toeic-drill-dev';\nconst ASSETS = [];\n", encoding="utf-8")
     collect_site.stamp_sw(sw, "abcdef012345")
     assert sw.read_text(encoding="utf-8") == "const CACHE = 'toeic-drill-abcdef012345';\nconst ASSETS = [];\n"
+
+
+def test_published_sw_never_keeps_the_dev_cache_name(tmp_path):
+    # 開発用の仮の版（toeic-drill-dev）のまま配信すると、版が変わらず更新されなくなる
+    out = _build(tmp_path)
+    assert "toeic-drill-dev" not in (out / "sw.js").read_text(encoding="utf-8")
+
+
+def test_install_bypasses_the_http_cache():
+    # 公開先は max-age=600。HTTP キャッシュ越しに取ると、前の版の写しが新しい版の名前で固定される
+    sw = (ROOT / "sw.js").read_text(encoding="utf-8")
+    assert "cache: 'reload'" in sw

@@ -18,7 +18,7 @@ const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/cs
 const COUNTER = `self.__c={put:0};(()=>{const o=Cache.prototype.put;Cache.prototype.put=function(r,res){self.__c.put++;return o.call(this,r,res)}})();\n`;
 
 // 試験ごとに変えられる、サーバの振る舞い
-const behavior = { changed: new Map(), swBody: null, delayMs: 0 }; // changed: 相対パス → { body, etag }
+const behavior = { changed: new Map(), swBody: null, delayMs: 0, cacheControl: 'max-age=0' }; // changed: 相対パス → { body, etag }
 let browser, server, port;
 const base = () => `http://app.localhost:${port}`;
 const localBase = () => `http://localhost:${port}`;
@@ -42,7 +42,7 @@ before(async () => {
       const changed = behavior.changed.get(rel);
       res.writeHead(200, {
         'Content-Type': type,
-        'Cache-Control': 'max-age=0',
+        'Cache-Control': behavior.cacheControl,
         ETag: changed ? changed.etag : `W/"${st.mtimeMs.toString(16)}-${st.size.toString(16)}"`,
         'Last-Modified': st.mtime.toUTCString(),
       });
@@ -57,10 +57,12 @@ before(async () => {
 after(async () => { await browser?.close(); server.close(); });
 
 // SW が起動して、ページが SW の管理下になるまで待つ
-async function open(t, at = base()) {
+// cacheControl: 公開先（GitHub Pages）は max-age=600。HTTP キャッシュ越しの取り込みを試すときに指定する
+async function open(t, at = base(), { cacheControl = 'max-age=0' } = {}) {
   behavior.changed.clear();
   behavior.swBody = null;
   behavior.delayMs = 0;
+  behavior.cacheControl = cacheControl;
   const context = await browser.newContext({ viewport: { width: 375, height: 812 } });
   t.after(() => context.close());
   const page = await context.newPage();
@@ -143,6 +145,24 @@ test('新しい版は、開いているページがある間は切り替わら�
   }
   assert.ok(seen.startsWith('/* 次の版 */'), 'ページを閉じても新しい版に切り替わらない');
   assert.deepEqual(await next.evaluate(() => caches.keys()), ['toeic-drill-next']);
+});
+
+test('10 分以内に再デプロイしても、新しい版のキャッシュには新しい中身が入る（HTTP キャッシュの古い写しを入れない）', async t => {
+  // 公開先は max-age=600。前の版の install で取った css/app.css が HTTP キャッシュに残っている状態で、次の版を入れる
+  const { context, page } = await open(t, base(), { cacheControl: 'max-age=600' });
+  const oldCss = await cssSeenBy(page);
+  behavior.swBody = COUNTER + readRepo('sw.js').replace("const CACHE = 'toeic-drill-dev';", "const CACHE = 'toeic-drill-next';");
+  behavior.changed.set('css/app.css', { body: '/* 次の版 */\n' + oldCss, etag: 'W/"next-1"' });
+  await page.evaluate(() => navigator.serviceWorker.getRegistration().then(r => r.update()));
+  let waiting = false;
+  for (let i = 0; i < 50 && !waiting; i++) {
+    waiting = await page.evaluate(async () => Boolean((await navigator.serviceWorker.getRegistration()).waiting));
+    if (!waiting) await page.waitForTimeout(200);
+  }
+  assert.equal(waiting, true, '新しい版が待機していない');
+  // 待機中の新しい版のキャッシュを、SW を通さず直接読む
+  const stored = await page.evaluate(async () => (await (await (await caches.open('toeic-drill-next')).match('css/app.css')).text()));
+  assert.ok(stored.startsWith('/* 次の版 */'), '新しい版のキャッシュに、前の版の css/app.css が入っている');
 });
 
 test('開発サーバ（localhost）では、キャッシュを使わず、いつもネットワークから取る', async t => {

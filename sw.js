@@ -182,8 +182,12 @@ const ASSETS = [
 
 // 新しい版は、ここで全件をそろえてから待機する（skipWaiting は呼ばない）。
 // 開いているページが古い版を使っているうちは切り替えず、ページがすべて閉じてから activate する。
+// cache: 'reload' で HTTP キャッシュを通さずに取る。通すと、公開先（max-age=600）に残った前の版の写しが、
+// 新しい版の名前のキャッシュに入り、次のデプロイまで固定される（版は書き換えない設計のため）。
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)));
+  event.waitUntil(
+    caches.open(CACHE).then(cache => cache.addAll(ASSETS.map(url => new Request(url, { cache: 'reload' }))))
+  );
 });
 
 // 自分の版以外のキャッシュは消す。引退した試用版（next/、2026-11-23 削除）の toeic-next-* も消える（中身はファイルの写しだけで、学習記録は localStorage にある）
