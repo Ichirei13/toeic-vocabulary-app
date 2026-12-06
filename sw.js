@@ -1,7 +1,10 @@
 // オフラインでも開けるようにするサービスワーカー。
-// 毎回ネットワークから最新を取りに行き（取れて、版が変わっていればキャッシュも更新）、つながらないときだけキャッシュを返す。
+// キャッシュにあればそれを返す（電波が弱くても即起動する）。版（CACHE）のキャッシュは、入れたあとは書き換えない。
+// CACHE は公開のとき tools/collect_site.py が公開ファイルの中身のハッシュに書き換える（ここの値は開発用の仮）。
+// 新しい版は install で全件そろえてから待機し、開いているページがすべて閉じてから切り替わる（ページの途中で版が混ざらないため）。
+// 開発サーバ（localhost）では、キャッシュを使わず常にネットワークから取る。
 // ファイルを足したら ASSETS にも追加する。
-const CACHE = 'toeic-drill-v25';
+const CACHE = 'toeic-drill-dev';
 const ASSETS = [
   './',
   'index.html',
@@ -177,8 +180,14 @@ const ASSETS = [
   'icons/apple-touch-icon.png',
 ];
 
+// 新しい版は、ここで全件をそろえてから待機する（skipWaiting は呼ばない）。
+// 開いているページが古い版を使っているうちは切り替えず、ページがすべて閉じてから activate する。
+// cache: 'reload' で HTTP キャッシュを通さずに取る。通すと、公開先（max-age=600）に残った前の版の写しが、
+// 新しい版の名前のキャッシュに入り、次のデプロイまで固定される（版は書き換えない設計のため）。
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
+  event.waitUntil(
+    caches.open(CACHE).then(cache => cache.addAll(ASSETS.map(url => new Request(url, { cache: 'reload' }))))
+  );
 });
 
 // 自分の版以外のキャッシュは消す。引退した試用版（next/、2026-11-23 削除）の toeic-next-* も消える（中身はファイルの写しだけで、学習記録は localStorage にある）
@@ -190,42 +199,26 @@ self.addEventListener('activate', event => {
   );
 });
 
-// 取ってきた応答が、キャッシュに入っているものと同じ版か。ETag があればそれで、なければ Last-Modified で比べる。
-// どちらも無ければ（確かめようがない）違う版として扱い、必ず書く。
-function isSameVersion(cached, fresh) {
-  if (!cached) return false;
-  const etag = fresh.headers.get('ETag');
-  if (etag) return etag === cached.headers.get('ETag');
-  const modified = fresh.headers.get('Last-Modified');
-  return Boolean(modified) && modified === cached.headers.get('Last-Modified');
-}
-
-// 版が変わったときだけキャッシュに書く。起動のたびに全ファイル（約1MB）を書き直さないため
-async function updateCache(req, copy) {
-  const cache = await caches.open(CACHE);
-  if (isSameVersion(await cache.match(req), copy)) {
-    if (copy.body) await copy.body.cancel(); // 使わない写しは捨てる
-    return;
-  }
-  await cache.put(req, copy);
-}
+// 開発サーバ（.claude/launch.json の localhost）はキャッシュを使わない（ここを通すと、編集した中身がそのまま見える）。
+// 127.0.0.1 は対象外（自動テストがこのホストで SW を試すため）
+const DEV_HOST = 'localhost';
 
 self.addEventListener('fetch', event => {
   const req = event.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
-
-  event.respondWith(
-    fetch(req)
-      .then(res => {
-        // waitUntil で待つので、書き込みの途中で Service Worker が止まらない
-        if (res.ok) event.waitUntil(updateCache(req, res.clone()).catch(() => {}));
-        return res;
-      })
-      .catch(async () => {
-        const cached = await caches.match(req, { ignoreSearch: true });
-        if (cached) return cached;
-        if (req.mode === 'navigate') return (await caches.match('./')) || Response.error();
-        return Response.error();
-      })
-  );
+  if (self.location.hostname === DEV_HOST) return;
+  event.respondWith(respond(req));
 });
+
+// 版のキャッシュにあればそれを返す。書き足しはしない（版の中身は、入れたときのまま）。無ければネットワーク。
+async function respond(req) {
+  const cache = await caches.open(CACHE);
+  const cached = await cache.match(req, { ignoreSearch: true });
+  if (cached) return cached;
+  try {
+    return await fetch(req);
+  } catch (error) {
+    if (req.mode === 'navigate') return (await cache.match('./')) || Response.error();
+    return Response.error();
+  }
+}

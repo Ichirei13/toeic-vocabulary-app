@@ -393,3 +393,28 @@ function openBackupFromSettings() {
   openSheet('学習記録のバックアップ', renderBackupSheet, true);
 }
 
+// 設定 > データ管理: オフライン用の保存（Service Worker と Cache Storage）を全部消して、読み込み直す。
+// 学習記録（localStorage）には触れない。読み込み直しでネットワークから取り直し、SW が新しい版を作る
+// （キャッシュ優先なので、壊れた版・古い版に固定されたときの逃げ道）。取り直せなくなるので、オフラインでは何もしない。
+async function clearAppCacheAndReload() {
+  if (navigator.onLine === false) {
+    showToast('オフラインのため実行できません。つながる場所でやり直してください');
+    return;
+  }
+  if (!confirm('アプリのオフライン用の保存を消して、再読み込みします。\n学習記録は消えません。\nネットワークにつながっている必要があります。')) return;
+  try {
+    if ('serviceWorker' in navigator) {
+      const registrations = await navigator.serviceWorker.getRegistrations();
+      await Promise.all(registrations.map(r => r.unregister()));
+    }
+    if (window.caches) {
+      const keys = await caches.keys();
+      await Promise.all(keys.map(k => caches.delete(k)));
+    }
+  } catch (e) {
+    showToast('キャッシュを消せませんでした');
+    return;
+  }
+  location.reload();
+}
+
