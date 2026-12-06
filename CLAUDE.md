@@ -23,6 +23,8 @@ TOEIC・英文法・単語の PWA ドリル（TOEIC Drill）。ビルド処理�
   アプリの問題と Vault のノードの対応は `<Vault>/app_question_map.json`（`tools/vault_sync/app_question_map.py` が作る）が正典で、Vault への書き戻し・1 問分析の統合も `tools/vault_sync/` にある。
   データを直したら対応表 → 書き戻し → Vault の生成器 → グラフの順に作り直す（手順は `docs/grammar-data-repair-remaining.md`）。グラフに再掲（`dup`）は入れない。
 - 英文法記号（文法ドリルの解説の「🔤 英文法記号」）: 注釈データ `data/grammar_notation.js`（問題 ID → タグ付きの英文。約 0.23MB）は**生成物**。手で直さない。`tools/build_grammar_notation.mjs` が `docs/notation-prototype/results/final3.json` から作る（直したら流し直す。件数・完成文との一致は `tests/unit/grammar-notation-data.test.js` が確かめる）。
+  **文法データ（`data/grammar.js`）の英文を直したら、注釈も合わせる。** タグを外した文が、問題から作る完成文と 1 文字でも違うと、そのテストが落ちて（CI の `--fast` に入っている）公開が止まる。`tools/build_grammar_notation.mjs` を流し直すだけでは直らない（元の `final3.json` の `sentence` と比べるため）。
+  手順: `docs/notation-prototype/results/final3.json` の該当 ID の `sentence` と `tagged` を、直した文に合わせて直す（タグは外すと `sentence` に戻ること）→ `node tools/build_grammar_notation.mjs` → `node --test tests/unit/grammar-notation-data.test.js`。注釈を付け直したくなければ、その ID の `tagged` を `null` にすれば表から外れる（ボタンを押すと「まだ記号がありません」）。
   タグの解析・描画は `src/notation.js`（`StudyCore.renderNotation`。DOM に触れない）、ボタン・段階・読み込みは `js/grammar-notation.js`、見た目は `css/notation.css`。注釈の付け方は `docs/notation-prototype/annotate-prompt.md`、設計は `docs/superpowers/specs/2026-12-06-grammar-notation-design.md`。
 - 試用版「Study Desk」（`next/`）は、機能を現行版へ移植し終えたので 2026-11-23 に削除した（git の履歴には残る）。
   端末に残る試用版の保存キー `toeic_next_v1` は現行版が読まないので、消す処理も入れていない。試用版のキャッシュ（`toeic-next-*`）は `sw.js` の掃除で消える。

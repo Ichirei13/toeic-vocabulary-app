@@ -41,7 +41,7 @@ test('すべての ID が、再掲（dup）でない実在の問題で、タグ�
     const q = BY_ID.get(Number(id));
     assert.ok(q, `${id}: 問題がない`);
     assert.ok(!q.dup, `${id}: 再掲の問題には付けない（残す方の ID に付ける）`);
-    assert.equal(N.stripNotation(tagged), complete(q), `${id}: 完成文と違う（問題を直したなら生成し直す）`);
+    assert.equal(N.stripNotation(tagged), complete(q), `${id}: 完成文と違う（問題の英文を直したなら、docs/notation-prototype/results/final3.json の sentence と tagged も直してから生成し直す。CLAUDE.md の「英文法記号」の項を参照）`);
   }
 });
 
