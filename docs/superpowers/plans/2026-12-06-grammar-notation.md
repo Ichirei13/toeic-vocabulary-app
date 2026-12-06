@@ -563,7 +563,7 @@ Expected: PASS
 
 ```js
 // 解説の「🔤 英文法記号」。完成した英文に、S・V・O・C と節の括弧を 3 段階で重ねて見せる。
-// 注釈データ（data/grammar_notation.js。約 0.45MB）は起動時には読まず、ボタンを初めて押したときに読む。
+// 注釈データ（data/grammar_notation.js。約 0.23MB）は起動時には読まず、ボタンを初めて押したときに読む。
 // 学習記録・保存・同期には触れない。段階はアプリを開いている間だけメモリに覚える（保存しない）。
 // 描画の計算は src/notation.js（StudyCore.renderNotation）。
 const NOTATION_MSG_NONE = 'この問題には、まだ記号がありません。';
@@ -845,7 +845,7 @@ git commit -m "test: cover grammar notation lazy loading, retry and storage safe
 「守ること」の 15 番の次に:
 
 ```
-16. **英文法記号のデータは、ボタンを押すまで読まず、保存に触れない。** `data/grammar_notation.js`（約 0.45MB）は `index.html` に書かず、`sw.js` の `ASSETS` にだけ入れ、解説の「🔤 英文法記号」を初めて押したときに `insertGraphAsset` で読む。
+16. **英文法記号のデータは、ボタンを押すまで読まず、保存に触れない。** `data/grammar_notation.js`（約 0.23MB）は `index.html` に書かず、`sw.js` の `ASSETS` にだけ入れ、解説の「🔤 英文法記号」を初めて押したときに `insertGraphAsset` で読む。
     段階（①節 ②主節 ③全部）はメモリだけで覚え、保存キーは作らない（`RECORD_KEYS` / `EXTRA_KEYS` / `CROSS_TAB_KEYS` に足さない）。注釈は AI が付けたもので誤りがありうるので、画面に注意書きを出す。
     注釈が無い・壊れているときは、解説の画面を壊さずメッセージだけ出す。`tests/grammar-notation-ui.test.js`・`tests/unit/notation.test.js`・`tests/unit/grammar-notation-data.test.js` で確かめる。
 ```

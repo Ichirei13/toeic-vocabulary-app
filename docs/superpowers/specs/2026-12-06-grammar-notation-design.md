@@ -27,7 +27,7 @@
 
 ## データと読み込み
 
-- 注釈データは `data/grammar_notation.js`（生成物。約 0.45MB）に、`const GRAMMAR_NOTATION = { "問題ID": "タグ付きの英文", … };` として置く。
+- 注釈データは `data/grammar_notation.js`（生成物。約 0.23MB）に、`const GRAMMAR_NOTATION = { "問題ID": "タグ付きの英文", … };` として置く。
 - 起動時には読まない。ボタンを初めて押したときに、`home.js` の `insertGraphAsset`（グラフと同じ差し込みの仕組み。同じファイルは 1 回だけ、失敗したら次に押したときにやり直す）で読む。
 - `sw.js` の `ASSETS` に入れる（オフラインでも使え、公開のファイルにも入る）。`index.html` には書かない。
 - 生成は `tools/build_grammar_notation.mjs`。元は `docs/notation-prototype/results/final3.json`。タグを外すと `sentence` に一致すること・タグが閉じていることを、書く前に検査する。
