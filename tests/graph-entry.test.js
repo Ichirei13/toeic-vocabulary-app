@@ -16,13 +16,13 @@ const root = path.resolve(__dirname, '..');
 // グラフの追加で起動のリクエストが 1 件でも増えたら失敗する。
 // 注: Service Worker の install（初回と sw.js の更新時だけ）は ASSETS をまとめて取るので、そこにはグラフ用のファイルも
 // 入る（オフラインで開くため）。ここで数えるのはページ自身のリクエストだけ。
-const STARTUP_REQUESTS_BASELINE = 62; // 2026-11-21: シートの高さの計算（src/sheet-size.js）を足して 51 → 52
+const STARTUP_REQUESTS_BASELINE = 65; // 2026-11-21: シートの高さの計算（src/sheet-size.js）を足して 51 → 52。2026-12-06: 英文法記号のコード 3 本（css/notation.css・src/notation.js・js/grammar-notation.js）を足して 60 → 63（注釈データ data/grammar_notation.js は起動時に取らない）
 // 2026-11-23: 発音ボタン（src/speech.js。3f3434b で追加）の分を反映して 52 → 53
 // 2026-11-29: 多形式文法問題（src/grammar-question.js・js/grammar-order-ui.js）の 2 件を足して 53 → 55
 // 2026-11-30: 文法の絞り込みが起動時に同期で引く概念の表（data/grammar_concepts.js。約 19 KB）を足して 55 → 56
 // 2026-11-30: 文法の絞り込みの純粋ロジック（src/grammar-filter.js）と画面（js/grammar-filter-ui.js）の 2 件を足して 56 → 58
 // 2026-12-05: 文法解説の蛍光ペン（src/grammar-highlights.js・js/grammar-highlights.js）の 2 件を足して 58 → 60
-// 2026-12-06: 今日の復習（src/today-review.js・js/today-drill.js）の 2 件を足して 60 → 62
+// 2026-12-06: 今日の復習（src/today-review.js・js/today-drill.js）の 2 件を足して 63 → 65
 
 const GRAPH_FILES = [
   'css/graph.css',

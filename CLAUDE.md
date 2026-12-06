@@ -23,6 +23,10 @@ TOEIC・英文法・単語の PWA ドリル（TOEIC Drill）。ビルド処理�
   本の配置は 6 冊で、TOEIC 用 2 冊を左、大学入試用 4 冊を上から時計回り（`src/graph-force.js` の `anchors` / `bookCorners`）。`tests/unit/grammar-concepts.test.js` が、概念の表とグラフ・問題データの一致を確かめる。
   アプリの問題と Vault のノードの対応は `<Vault>/app_question_map.json`（`tools/vault_sync/app_question_map.py` が作る）が正典で、Vault への書き戻し・1 問分析の統合も `tools/vault_sync/` にある。
   データを直したら対応表 → 書き戻し → Vault の生成器 → グラフの順に作り直す（手順は `docs/grammar-data-repair-remaining.md`）。グラフに再掲（`dup`）は入れない。
+- 英文法記号（文法ドリルの解説の「🔤 英文法記号」）: 注釈データ `data/grammar_notation.js`（問題 ID → タグ付きの英文。約 0.23MB）は**生成物**。手で直さない。`tools/build_grammar_notation.mjs` が `docs/notation-prototype/results/final3.json` から作る（直したら流し直す。件数・完成文との一致は `tests/unit/grammar-notation-data.test.js` が確かめる）。
+  **文法データ（`data/grammar.js`）の英文を直したら、注釈も合わせる。** タグを外した文が、問題から作る完成文と 1 文字でも違うと、そのテストが落ちて（CI の `--fast` に入っている）公開が止まる。`tools/build_grammar_notation.mjs` を流し直すだけでは直らない（元の `final3.json` の `sentence` と比べるため）。
+  手順: `docs/notation-prototype/results/final3.json` の該当 ID の `sentence` と `tagged` を、直した文に合わせて直す（タグは外すと `sentence` に戻ること）→ `node tools/build_grammar_notation.mjs` → `node --test tests/unit/grammar-notation-data.test.js`。注釈を付け直したくなければ、その ID の `tagged` を `null` にすれば表から外れる（ボタンを押すと「まだ記号がありません」）。
+  タグの解析・描画は `src/notation.js`（`StudyCore.renderNotation`。DOM に触れない）、ボタン・段階・読み込みは `js/grammar-notation.js`、見た目は `css/notation.css`。注釈の付け方は `docs/notation-prototype/annotate-prompt.md`、設計は `docs/superpowers/specs/2026-12-06-grammar-notation-design.md`。
 - 試用版「Study Desk」（`next/`）は、機能を現行版へ移植し終えたので 2026-11-23 に削除した（git の履歴には残る）。
   端末に残る試用版の保存キー `toeic_next_v1` は現行版が読まないので、消す処理も入れていない。試用版のキャッシュ（`toeic-next-*`）は `sw.js` の掃除で消える。
 - `archive/`・`*.bak`・`_site/`・`.claude/`・`.superpowers/` は Git の対象外（手元だけ）。
@@ -78,6 +82,11 @@ TOEIC・英文法・単語の PWA ドリル（TOEIC Drill）。ビルド処理�
     2 冊以上のときだけ `grammarBooks` も書く。文法テーマ（`grammarConcepts`）・形式（`grammarFormats`）も、選んでいるときだけ書き、出題の続きの署名（`sessionSignature`）にも選んでいるときだけ足す
     （使っていないあいだは前の版と同じ値で、保存済みの続きを使える。`tests/grammar-filter-ui.test.js` が確かめる）。1 冊だけ選んでいればその本、それ以外は `'all'` を返す `grammarBookKey()` を、ホームの続き・本ごとのプリセット・復習の数え方の枠に使う。
     保存の形を変えるときは `tests/storage-writes.test.js` のゴールデンが動かないことを確かめる（データを足したときに作り直すのは、出題の中身が変わるため）。
+
+16. **英文法記号のデータは、ボタンを押すまで読まず、保存に触れない。** `data/grammar_notation.js` は `index.html` に書かず、`sw.js` の `ASSETS` にだけ入れ、解説の「🔤 英文法記号」を初めて押したときに `insertGraphAsset`（`home.js`）で読む。
+    段階（①節 ②主節 ③全部）はメモリだけで覚え、保存キーは作らない（`RECORD_KEYS` / `EXTRA_KEYS` / `CROSS_TAB_KEYS` に足さない）。注釈は AI が付けたもので誤りがありうるので、画面に注意書きを出す。
+    注釈が無い・壊れているときは、解説の画面を壊さずメッセージだけ出す。ラベルの目印（`.ntn-lb`）は inline のままにする（inline-block にすると、折り返した行の先頭の要素のラベルが前の行に出る）。
+    `tests/grammar-notation-ui.test.js`・`tests/unit/notation.test.js`・`tests/unit/grammar-notation-data.test.js` で確かめる。
 
 17. **「今日の復習」は、通常の出題の続きを書き換えない。** 復習画面のカードから始め、今日の目標の残り（目標 0・達成済みなら 30 問）を、単語の続き 4 割・文法の続き 3 割・要復習の苦手 3 割で組む
     （計画の作り方は `src/today-review.js`、候補集め・ブロックの進行は `js/today-drill.js`、設計は `docs/superpowers/specs/2026-12-06-todays-review-design.md`）。単語 → 文法の 2 ブロックで解く。
