@@ -42,7 +42,7 @@
   /* 文の要素: 下線と小さなラベル。入れ子は深さごとに下へずらす（--h は中にある要素の段数） */
   .el { border-bottom: 1.5px solid var(--el); padding-bottom: calc(var(--h) * 11px); }
   /* ラベルは幅 0 の目印（.lb）から下へ吊るす。折り返した要素でも先頭の位置に出る */
-  .lb { display: inline-block; width: 0; height: 0; position: relative; }
+  .lb { display: inline; position: relative; font-size: 0; line-height: 0; }
   .lb b { position: absolute; left: 0; top: calc(0.3em + var(--h) * 11px + 2px); font: bold 9.5px/1 -apple-system, sans-serif; color: var(--el); }
 </style>
 </head>

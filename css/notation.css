@@ -66,9 +66,11 @@
 .ntn-cl-adv { --cc: var(--ntn-adv); }
 .ntn-br { color: var(--cc); font-weight: 700; font-family: -apple-system, sans-serif; padding: 0 1px; }
 /* 文の要素: 下線と小さなラベル。入れ子は深さごとに下へずらす（--h は中にある要素の段数）。
-   ラベルは幅 0 の目印（.ntn-lb）から吊るすので、折り返した要素でも先頭の位置に出る */
+   ラベルは幅 0・高さ 0 の目印（.ntn-lb。文字と同じ行に置く inline で、atomic な inline-block にはしない）から吊るす。
+   inline-block だと、行の折り返しで目印だけが前の行に残り、ラベルが前の行の右端に出ることがあった（Chromium・WebKit とも）。
+   font-size:0 にするのは、目印の上端を基準線に合わせて、ラベルの縦位置（top）を字体に依らず決めるため */
 .ntn-el { border-bottom: 1.5px solid var(--text-card-muted); padding-bottom: calc(var(--h) * 11px); }
-.ntn-lb { display: inline-block; width: 0; height: 0; position: relative; }
+.ntn-lb { display: inline; position: relative; font-size: 0; line-height: 0; }
 .ntn-lb b {
   position: absolute;
   left: 0;
