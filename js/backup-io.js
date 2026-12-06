@@ -322,8 +322,8 @@ function replaceRecords(rawByKey, saveUndo, label) {
 // 問題が 0 問（未着手）だったときは出題し直し、解いている最中なら今表示中の問題まで（0..index）を維持して
 // 残りの未出題部分（index + 1 以降）だけを最新の条件で差し替える。
 function refreshPoolAfterRecordSync() {
-  // 近い問題の出題中は作り直さない（その問題は苦手の絞り込みと関係がなく、作り直すと通常の続きも上書きされる）
-  if (typeof nearDrillActive === 'function' && nearDrillActive()) return;
+  // 近い問題・今日の復習の出題中は作り直さない（その問題は苦手の絞り込みと関係がなく、作り直すと通常の続きも上書きされる）
+  if (typeof customDrillActive === 'function' && customDrillActive()) return;
   const isGrammar = state.app === 'grammar';
   const weakFilter = isGrammar ? state.grammarWeakFilter : state.weakFilter;
   const activeLabel = isGrammar ? state.grammarLabel : state.vocabLabel;

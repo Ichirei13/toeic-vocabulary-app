@@ -30,13 +30,13 @@ function setApp(app) {
   resetActionBar();
 
   if (isGrammar) {
-    // 近い問題の続きがあればそれを、なければ通常の続きを、どちらもなければ今のフィルターで出題し直す
-    if (!restoreNearDrill() && !restoreSession('grammar')) return applyGrammarFilters();
+    // 近い問題の続き → 今日の復習の続き → 通常の続き の順に探し、どれもなければ今のフィルターで出題し直す
+    if (!restoreNearDrill() && !restoreTodayDrill('grammar') && !restoreSession('grammar')) return applyGrammarFilters();
     updateGrammarWeakBadge();
     updateFilterSummary();
     renderCurrentGrammar();
   } else {
-    if (!restoreSession('vocab')) return applyFilters();
+    if (!restoreTodayDrill('vocab') && !restoreSession('vocab')) return applyFilters();
     updateWeakBadge();
     updateFilterSummary();
     renderCurrent();

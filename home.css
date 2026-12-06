@@ -882,6 +882,9 @@
 .review-block-stats b { font-size: 22px; color: var(--accent); }
 .review-block-stats small { font-size: 11px; color: var(--text-muted); }
 .review-block-actions { display: flex; gap: 8px; }
+.today-review-desc { margin: 0; font-size: 12.5px; line-height: 1.6; color: var(--text-muted); }
+.today-review-desc b { color: var(--accent); }
+.today-done { margin-top: 8px; font-size: 15px; font-weight: 700; color: var(--accent); }
 .home-inline-link {
   margin-left: 6px;
   padding: 2px 8px;

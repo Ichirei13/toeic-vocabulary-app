@@ -59,6 +59,7 @@ function filteredWords() {
 }
 
 function applyFilters() {
+  clearTodayDrillFor('vocab'); // 今日の復習の単語のブロックも終わり
   // 教材順は data/words.js の並び（日々の単語は追加日の順 → TEPPAN は番号の順）
   state.pool = arrangePool(filteredWords(), state.vocabOrder, w => WORD_INDEX.get(w));
   resetReview();
