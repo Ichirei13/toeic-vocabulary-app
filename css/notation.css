@@ -1,0 +1,78 @@
+/* 解説の「🔤 英文法記号」（js/grammar-notation.js）。解説の枠は、テーマによって明るい地にも暗い地にもなるので、
+   色は中間の濃さにして、文字色・補助色はテーマの変数（--text-card / --text-card-muted）を使う */
+.grammar-notation {
+  --ntn-noun: #3b82f6;
+  --ntn-adj: #16a34a;
+  --ntn-adv: #ea580c;
+  margin: 4px 0 10px;
+}
+.grammar-notation-toggle {
+  appearance: none;
+  border: 1px solid var(--ui-border);
+  background: transparent;
+  color: var(--text-card);
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 12.5px;
+  cursor: pointer;
+}
+.grammar-notation-toggle[aria-expanded="true"] { border-color: var(--accent); }
+.grammar-notation-body {
+  margin-top: 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--ui-border);
+  border-radius: 10px;
+  color: var(--text-card);
+}
+.grammar-notation-stages { display: flex; gap: 6px; margin-bottom: 8px; }
+.grammar-notation-stage {
+  appearance: none;
+  flex: 1;
+  padding: 6px 4px;
+  font-size: 12.5px;
+  border: 1px solid var(--ui-border);
+  background: transparent;
+  color: var(--text-card);
+  border-radius: 8px;
+  cursor: pointer;
+}
+.grammar-notation-stage[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-btn-text);
+  font-weight: 700;
+}
+.grammar-notation-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 12px;
+  font-size: 11.5px;
+  color: var(--text-card-muted);
+  margin-bottom: 8px;
+}
+.grammar-notation-sent {
+  font-size: 16px;
+  font-family: Georgia, "Times New Roman", serif;
+  overflow-wrap: anywhere;
+}
+.grammar-notation-note,
+.grammar-notation-msg { font-size: 11.5px; color: var(--text-card-muted); margin-top: 8px; }
+.grammar-notation-msg { margin-top: 0; }
+
+/* 描画（src/notation.js）。節の括弧が主役で、色は補助 */
+.ntn-cl { --cc: var(--ntn-noun); background: color-mix(in srgb, var(--cc) 10%, transparent); border-radius: 3px; }
+.ntn-cl-noun { --cc: var(--ntn-noun); }
+.ntn-cl-adj { --cc: var(--ntn-adj); }
+.ntn-cl-adv { --cc: var(--ntn-adv); }
+.ntn-br { color: var(--cc); font-weight: 700; font-family: -apple-system, sans-serif; padding: 0 1px; }
+/* 文の要素: 下線と小さなラベル。入れ子は深さごとに下へずらす（--h は中にある要素の段数）。
+   ラベルは幅 0 の目印（.ntn-lb）から吊るすので、折り返した要素でも先頭の位置に出る */
+.ntn-el { border-bottom: 1.5px solid var(--text-card-muted); padding-bottom: calc(var(--h) * 11px); }
+.ntn-lb { display: inline-block; width: 0; height: 0; position: relative; }
+.ntn-lb b {
+  position: absolute;
+  left: 0;
+  top: calc(0.3em + var(--h) * 11px + 2px);
+  font: 700 9.5px/1 -apple-system, sans-serif;
+  color: var(--text-card-muted);
+}
