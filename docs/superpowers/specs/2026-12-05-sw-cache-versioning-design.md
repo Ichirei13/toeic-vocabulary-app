@@ -123,6 +123,13 @@ fetch（同じ生成元の GET のみ）:
 5. **版の値は 12 桁。** `sw.js` の処理（ロジック）も数える（版の行だけ除く）。処理だけ直したときも版が変わるように。
 6. **`collect_site.py` は `collect()` の中で毎回書き換える**（CI だけでなく、ローカルで集めたときも）。`--list` は変えない。
 
+7. **install は HTTP キャッシュを通さない（2026-12-06 追記）。** `cache.addAll` は既定で HTTP キャッシュを通す。公開先は `max-age=600` なので、10 分以内に再デプロイすると、
+   前の版の写しが新しい版の名前のキャッシュに入り、版は書き換えない設計のため次のデプロイまで固定される（実験で再現）。
+   `install` は `new Request(url, { cache: 'reload' })` で取る。`tests/sw-cache-writes.test.js` が `max-age=600` のサーバで確かめる。
+8. **設定に脱出口を足した（2026-12-06 追記）。** 設定 > データ管理の「アプリのキャッシュを消して再読み込み」（`js/settings.js` の `clearAppCacheAndReload`）。
+   SW の解除と全キャッシュの削除のあと、すぐ再読み込みする。学習記録（`localStorage`）には触れない。オフラインでは何もしない。
+   キャッシュ優先なので、壊れた版・古い版に固定されたときの逃げ道になる。
+
 実装の場所: `tools/collect_site.py`（`content_version` / `stamp_sw`）、`sw.js`、`tests/sw-cache-writes.test.js`（書き直し）、`tests/test_sw_version.py`（新規）。
 `tests/test_file_lists.py` と `.github/workflows/pages.yml` は変更なし。
 

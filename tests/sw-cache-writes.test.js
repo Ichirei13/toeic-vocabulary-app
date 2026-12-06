@@ -197,3 +197,50 @@ test('新しい版が入るとき、自分の版以外のキャッシュ（引�
   }
   assert.deepEqual(keys, [cacheName]);
 });
+
+// 設定 > データ管理 の「アプリのキャッシュを消して再読み込み」を押す
+async function clickClearCache(page) {
+  await page.click('.top-page-tab[data-page="settings"]');
+  await page.click('text=アプリのキャッシュを消して再読み込み');
+}
+
+test('設定の「キャッシュを消して再読み込み」: 全キャッシュを消して作り直し、学習記録は残る', async t => {
+  const { page } = await open(t);
+  const cacheName = /const CACHE = '([^']+)'/.exec(readRepo('sw.js'))[1];
+  await page.evaluate(async name => {
+    await (await caches.open('toeic-drill-stale')).put('/dummy', new Response('old'));
+    await (await caches.open(name)).put('/dummy', new Response('broken'));
+    localStorage.setItem('toeic_clear_cache_probe', 'keep');
+  }, cacheName);
+  const dialogs = [];
+  page.on('dialog', d => { dialogs.push(d.message()); d.accept(); });
+  await Promise.all([page.waitForNavigation(), clickClearCache(page)]);
+  assert.equal(dialogs.length, 1, '確認が 1 回出る');
+  assert.ok(dialogs[0].includes('学習記録は消えません'));
+  await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
+  let state = null;
+  for (let i = 0; i < 40; i++) {
+    state = await page.evaluate(async name => {
+      const keys = await caches.keys();
+      const cache = keys.includes(name) ? await caches.open(name) : null;
+      return { keys, dummy: cache ? Boolean(await cache.match('/dummy')) : null, probe: localStorage.getItem('toeic_clear_cache_probe') };
+    }, cacheName);
+    if (state.keys.length === 1 && state.keys[0] === cacheName) break;
+    await page.waitForTimeout(200);
+  }
+  assert.deepEqual(state.keys, [cacheName], '全部消えて、今の版が作り直されている');
+  assert.equal(state.dummy, false, '壊れた版の中身が残っていない');
+  assert.equal(state.probe, 'keep', '学習記録（localStorage）は消えない');
+});
+
+test('設定の「キャッシュを消して再読み込み」: オフラインのときは何も消さない', async t => {
+  const { context, page } = await open(t);
+  await page.evaluate(async () => { await (await caches.open('toeic-drill-stale')).put('/dummy', new Response('old')); });
+  let asked = false;
+  page.on('dialog', d => { asked = true; d.dismiss(); });
+  await context.setOffline(true);
+  await clickClearCache(page);
+  await page.waitForTimeout(500);
+  assert.equal(asked, false, 'オフラインでは確認も出さない');
+  assert.ok((await page.evaluate(() => caches.keys())).includes('toeic-drill-stale'));
+});

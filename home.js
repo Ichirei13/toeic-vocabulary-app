@@ -1218,6 +1218,16 @@ function renderSettingsPage() {
             </div>
             <span class="settings-menu-item-arrow">›</span>
           </button>
+          <button type="button" class="settings-menu-item" onclick="clearAppCacheAndReload()">
+            <div class="settings-menu-item-left">
+              <div class="settings-menu-item-icon" aria-hidden="true">🧹</div>
+              <div>
+                <div class="settings-menu-item-title">アプリのキャッシュを消して再読み込み</div>
+                <div class="settings-menu-item-subtitle">表示が古い・おかしいときに。学習記録は消えません</div>
+              </div>
+            </div>
+            <span class="settings-menu-item-arrow">›</span>
+          </button>
         </div>
 
         <div class="settings-subgroup">
