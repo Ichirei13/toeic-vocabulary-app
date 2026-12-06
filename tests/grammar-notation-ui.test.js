@@ -146,4 +146,32 @@ test('notation_labels_stay_on_the_line_of_their_element', () => withPage({}, asy
   assert.strictEqual(r.bad, 0, `ラベルの目印が要素の先頭の行にない: ${r.bad} / ${r.total}`);
 }));
 
+test('explanation_layout_puts_the_text_first_and_the_tools_below', () => withPage({}, async page => {
+  // 解説の文を上に置き、重要語彙・蛍光ペン・英文法記号・章ごとの解き方手順はその下に並べる
+  await startKin(page);
+  let checked = 0;
+  for (let i = 0; i < 60 && !checked; i++) {
+    await answerFirst(page);
+    const order = await page.evaluate(() => {
+      const sel = ['.grammar-exp-text', '.grammar-vocab-list', '#grammar-hl-toolbar', '#grammar-notation', '.grammar-phase-details'];
+      const els = sel.map(s => document.querySelector('#grammar-exp-box ' + s));
+      if (els.some(e => !e)) return null; // 5 つそろっている問題だけ見る
+      return els.map((e, k) => [sel[k], els.filter(o => o !== e && (e.compareDocumentPosition(o) & Node.DOCUMENT_POSITION_PRECEDING)).length]);
+    });
+    if (order) {
+      checked++;
+      assert.deepStrictEqual(order.map(x => x[0]).sort((a, b) => order.find(o => o[0] === a)[1] - order.find(o => o[0] === b)[1]),
+        ['.grammar-exp-text', '.grammar-vocab-list', '#grammar-hl-toolbar', '#grammar-notation', '.grammar-phase-details'], '上から: 解説の文・重要語彙・蛍光ペン・英文法記号・解き方手順');
+      // ルールと章・テーマは、解説の文より上のまま
+      const above = await page.evaluate(() => {
+        const t = document.querySelector('#grammar-exp-box .grammar-exp-text');
+        const th = document.querySelector('#grammar-exp-box .grammar-theme-revealed');
+        return !!(th.compareDocumentPosition(t) & Node.DOCUMENT_POSITION_FOLLOWING);
+      });
+      assert.ok(above, '章・テーマは解説の文より上');
+    } else await page.click('#next-btn');
+  }
+  assert.ok(checked >= 1, '5 つそろった問題が見つからなかった');
+}));
+
 run();
