@@ -686,6 +686,7 @@ function renderGrammarWeakList() {
         <div class="grammar-weak-q">${StudyCore.formatGrammarQuestionHtml(ex.q)}</div>
         <div style="font-size:12px;color:var(--jade);">正解: ${escapeHtml(StudyCore.formatGrammarAnswer(ex))}</div>
         ${dueLabel(entry)}
+        ${typeof grammarExpDetailHtml === 'function' ? grammarExpDetailHtml(ex) : ''}
       </div>
     `;
   });

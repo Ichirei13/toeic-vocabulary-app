@@ -274,6 +274,7 @@ function renderLabelContents(labelId) {
         </div>
         <div class="weak-meaning">${escapeHtml(word.m)}</div>
         ${word.e ? `<div class="label-item-example">${word.e}</div>` : ''}
+        ${typeof wordTipDetailHtml === 'function' ? wordTipDetailHtml(word) : ''}
       </div>`).join('');
   document.getElementById('weak-list-content').innerHTML = `
     <button type="button" class="label-back" data-label-back>← ラベル一覧</button>

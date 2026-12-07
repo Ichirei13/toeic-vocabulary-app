@@ -74,16 +74,51 @@ function renderWordWeakList() {
     const stText = wordStatLabel(key, mode);
     html += `
       <div class="weak-item">
-        <div>
+        <div style="flex:1;min-width:0;">
           <div class="weak-word">${escapeHtml(word.w)}${stText ? ` <span style="font-family:sans-serif;font-size:11px;font-weight:normal;color:var(--muted);">（${stText}）</span>` : ''}</div>
           <div class="weak-meaning">${escapeHtml(word.m)}</div>
           ${dueLabel(entry)}
+          ${wordTipDetailHtml(word)}
         </div>
         <button class="del-btn" data-remove-weak="${escapeHtml(key)}">削除</button>
       </div>
     `;
   });
   container.innerHTML = html;
+}
+
+// ---- 一覧の行ごとの「覚え方」（単語）と「解説」（文法） ----
+// 行に折りたたみを付け、開いたときに初めて中身を作る（苦手が数百件あっても、一覧を開く動きが重くならない）。
+// 苦手リストとラベルの一覧が使う。中身は出題画面と同じ文章（単語の豆知識 data/tips.js、文法の解説 ex.exp）。
+// 出題画面用の id つきの要素（#tip-box など）は、一覧の中で重複するので使わない
+
+const LAZY_DETAIL_LABELS = { tip: '覚え方', exp: '解説' };
+
+function lazyDetailHtml(kind, key) {
+  return `<details class="lazy-detail" data-lazy-detail="${kind}" data-detail-key="${escapeHtml(String(key))}"><summary>${LAZY_DETAIL_LABELS[kind]}</summary><div class="lazy-detail-body"></div></details>`;
+}
+
+// 豆知識がある単語だけ
+function wordTipDetailHtml(word) {
+  return word && typeof WORD_TIPS !== 'undefined' && WORD_TIPS[word.w] ? lazyDetailHtml('tip', word.w) : '';
+}
+
+// 解説がある問題だけ
+function grammarExpDetailHtml(ex) {
+  return ex && ex.exp ? lazyDetailHtml('exp', ex.id) : '';
+}
+
+// 開いたときに入れる中身。データが見つからなければ空
+function lazyDetailBodyHtml(kind, key) {
+  if (kind === 'tip') {
+    const tip = typeof WORD_TIPS !== 'undefined' ? WORD_TIPS[key] : '';
+    return tip ? `<div class="tip-box"><span class="tip-label">${pomeranianImage('status-idea', 'tip-mascot', 20)} 豆知識</span>${escapeHtml(tip)}</div>` : '';
+  }
+  if (kind === 'exp') {
+    const ex = GRAMMAR_BY_ID.get(Number(key));
+    return ex && ex.exp ? `<div class="grammar-exp-text">${renderGrammarExpHtml(ex)}</div>` : '';
+  }
+  return '';
 }
 
 // 苦手から外す。削除した印（markWeakDeleted）も残すのは、バックアップや Drive の統合で、
@@ -144,3 +179,13 @@ document.getElementById('weak-list-content').addEventListener('click', e => {
   if (e.target.closest('[data-obsidian-export]')) exportObsidianGrammarSync();
   if (e.target.closest('[data-obsidian-import]')) importObsidianGrammarSync();
 });
+
+// 折りたたみを初めて開いたときに、中身を入れる（toggle は上に伝わらないので、捕捉の段階で受ける）
+document.getElementById('weak-list-content').addEventListener('toggle', e => {
+  const details = e.target;
+  if (!details || !details.matches || !details.matches('details[data-lazy-detail]') || !details.open) return;
+  const body = details.querySelector('.lazy-detail-body');
+  if (!body || body.dataset.filled) return;
+  body.innerHTML = lazyDetailBodyHtml(details.dataset.lazyDetail, details.dataset.detailKey);
+  body.dataset.filled = '1';
+}, true);
