@@ -56,8 +56,9 @@
  {
   "id": 10,
   "sentence": "The rumor that Robin Vargas would quit and start working for a competitor appears not to be true.",
-  "tagged": "<S>The rumor <noun>that <S>Robin Vargas</S> <V>would quit</V> and <V>start working</V> for a competitor</noun></S> <V>appears</V> <C>not to be true</C>.",
-  "source": "new"
+  "tagged": "<S>The rumor <noun>that <S>Robin Vargas</S> <V>would quit</V> and <V>start working</V> for a competitor</noun></S> <V>appears not to be</V> <C>true</C>.",
+  "source": "sonnet-check",
+  "prev3": "<S>The rumor <noun>that <S>Robin Vargas</S> <V>would quit</V> and <V>start working</V> for a competitor</noun></S> <V>appears</V> <C>not to be true</C>."
  },
  {
   "id": 11,
@@ -184,8 +185,9 @@
  {
   "id": 31,
   "sentence": "Processing employment applications can take as long as four weeks.",
-  "tagged": "<S>Processing employment applications</S> <V>can take</V> as long as four weeks.",
-  "source": "agree"
+  "tagged": "<S>Processing employment applications</S> <V>can take</V> <O>as long as four weeks</O>.",
+  "source": "sonnet-check",
+  "prev3": "<S>Processing employment applications</S> <V>can take</V> as long as four weeks."
  },
  {
   "id": 32,
@@ -300,8 +302,9 @@
  {
   "id": 58,
   "sentence": "Mr. Briggs has decided to rent a storage unit to store his growing guitar collection.",
-  "tagged": "<S>Mr. Briggs</S> <V>has decided</V> <O>to rent a storage unit</O> to store his growing guitar collection.",
-  "source": "agree"
+  "tagged": "<S>Mr. Briggs</S> <V>has decided</V> <O>to rent a storage unit to store his growing guitar collection</O>.",
+  "source": "sonnet-check",
+  "prev3": "<S>Mr. Briggs</S> <V>has decided</V> <O>to rent a storage unit</O> to store his growing guitar collection."
  },
  {
   "id": 59,
@@ -536,8 +539,9 @@
  {
   "id": 103,
   "sentence": "The higher the humidity, the longer it takes for acrylic paint to dry.",
-  "tagged": "The higher the humidity, the longer <S>it</S> <V>takes</V> for acrylic paint to dry.",
-  "source": "agree"
+  "tagged": "The higher the humidity, the longer it <V>takes</V> <S>for acrylic paint to dry</S>.",
+  "source": "sonnet-check",
+  "prev3": "The higher the humidity, the longer <S>it</S> <V>takes</V> for acrylic paint to dry."
  },
  {
   "id": 104,
@@ -886,8 +890,9 @@
  {
   "id": 1026,
   "sentence": "Included with this letter are a map of Cedarville and a pamphlet with information about the town's history.",
-  "tagged": "Included with this letter <V>are</V> <S>a map of Cedarville and a pamphlet with information about the town's history</S>.",
-  "source": "agree"
+  "tagged": "<C>Included with this letter</C> <V>are</V> <S>a map of Cedarville and a pamphlet with information about the town's history</S>.",
+  "source": "sonnet-check",
+  "prev3": "Included with this letter <V>are</V> <S>a map of Cedarville and a pamphlet with information about the town's history</S>."
  },
  {
   "id": 1027,
@@ -964,8 +969,9 @@
  {
   "id": 1039,
   "sentence": "A color illustration of the blender will be added to the instruction manual, with all parts clearly labeled.",
-  "tagged": "<S>A color illustration of the blender</S> <V>will be added</V> to the instruction manual, with all parts clearly labeled.",
-  "source": "agree"
+  "tagged": "<S>A color illustration of the blender</S> <V>will be added</V> to the instruction manual, with <O>all parts</O> <C>clearly labeled</C>.",
+  "source": "sonnet-check",
+  "prev3": "<S>A color illustration of the blender</S> <V>will be added</V> to the instruction manual, with all parts clearly labeled."
  },
  {
   "id": 1040,
@@ -1150,8 +1156,9 @@
  {
   "id": 1070,
   "sentence": "The machinery installation was very fast, and the follow-up service has proven to be exceptional so far.",
-  "tagged": "<S>The machinery installation</S> <V>was</V> <C>very fast</C>, and <S>the follow-up service</S> <V>has proven</V> <C>to be exceptional</C> so far.",
-  "source": "A"
+  "tagged": "<S>The machinery installation</S> <V>was</V> <C>very fast</C>, and <S>the follow-up service</S> <V>has proven to be</V> <C>exceptional</C> so far.",
+  "source": "sonnet-check",
+  "prev3": "<S>The machinery installation</S> <V>was</V> <C>very fast</C>, and <S>the follow-up service</S> <V>has proven</V> <C>to be exceptional</C> so far."
  },
  {
   "id": 1071,
@@ -1234,8 +1241,9 @@
  {
   "id": 1084,
   "sentence": "Revenues for the e-commerce company were up 54 percent, with book sales accounting for 24 percent of the total.",
-  "tagged": "<S>Revenues for the e-commerce company</S> <V>were up</V> 54 percent, with book sales accounting for 24 percent of the total.",
-  "source": "agree"
+  "tagged": "<S>Revenues for the e-commerce company</S> <V>were up</V> 54 percent, with <O>book sales</O> <C>accounting for 24 percent of the total</C>.",
+  "source": "sonnet-check",
+  "prev3": "<S>Revenues for the e-commerce company</S> <V>were up</V> 54 percent, with book sales accounting for 24 percent of the total."
  },
  {
   "id": 1085,
@@ -1434,10 +1442,11 @@
  {
   "id": 1117,
   "sentence": "It is easy to create a persuasive presentation yourself using the latest software from Multecho Systems.",
-  "tagged": "<S>It</S> <V>is</V> <C>easy to create a persuasive presentation yourself</C> using the latest software from Multecho Systems.",
-  "source": "explanation",
+  "tagged": "It <V>is</V> <C>easy</C> <S>to create a persuasive presentation yourself</S> using the latest software from Multecho Systems.",
+  "source": "sonnet-check",
   "prev": "<S>It</S> <V>is</V> <C>easy to create a persuasive presentation yourself using the latest software from Multecho Systems</C>.",
-  "prevSource": "agree"
+  "prevSource": "agree",
+  "prev3": "<S>It</S> <V>is</V> <C>easy to create a persuasive presentation yourself</C> using the latest software from Multecho Systems."
  },
  {
   "id": 1118,
@@ -1678,8 +1687,9 @@
  {
   "id": 1157,
   "sentence": "Radio advertising has proven to be highly effective for reaching certain types of consumers.",
-  "tagged": "<S>Radio advertising</S> <V>has proven</V> <C>to be highly effective for reaching certain types of consumers</C>.",
-  "source": "B"
+  "tagged": "<S>Radio advertising</S> <V>has proven to be</V> <C>highly effective for reaching certain types of consumers</C>.",
+  "source": "sonnet-check",
+  "prev3": "<S>Radio advertising</S> <V>has proven</V> <C>to be highly effective for reaching certain types of consumers</C>."
  },
  {
   "id": 1158,
@@ -2230,10 +2240,11 @@
  {
   "id": 2094,
   "sentence": "It goes without saying that correct pronunciation is just as important as correct spelling.",
-  "tagged": "It <V>goes without saying</V> <S><noun>that <S>correct pronunciation</S> <V>is</V> <C>just as important as correct spelling</C></noun></S>.",
-  "source": "re-agree",
+  "tagged": "<S>It</S> <V>goes without saying</V> <noun>that <S>correct pronunciation</S> <V>is</V> <C>just as important as correct spelling</C></noun>.",
+  "source": "sonnet-check",
   "prev2": "<S>It</S> <V>goes without saying</V> <noun>that <S>correct pronunciation</S> <V>is</V> <C>just as important as correct spelling</C></noun>.",
-  "prev2Source": "A"
+  "prev2Source": "A",
+  "prev3": "It <V>goes without saying</V> <S><noun>that <S>correct pronunciation</S> <V>is</V> <C>just as important as correct spelling</C></noun></S>."
  },
  {
   "id": 2095,
@@ -2438,8 +2449,9 @@
  {
   "id": 2127,
   "sentence": "no matter how hard I study, I don't seem to make any progress.",
-  "tagged": "<adv>no matter how hard <S>I</S> <V>study</V></adv>, <S>I</S> <V>don't seem</V> <C>to make any progress</C>.",
-  "source": "A"
+  "tagged": "no matter how hard <S>I</S> <V>study</V>, <S>I</S> <V>don't seem to make</V> <O>any progress</O>.",
+  "source": "sonnet-check",
+  "prev3": "<adv>no matter how hard <S>I</S> <V>study</V></adv>, <S>I</S> <V>don't seem</V> <C>to make any progress</C>."
  },
  {
   "id": 2128,
@@ -2524,8 +2536,9 @@
  {
   "id": 2141,
   "sentence": "Is it true that Osaka is the third largest city in Japan?",
-  "tagged": "<V>Is</V> <S>it</S> <C>true <noun>that <S>Osaka</S> <V>is</V> <C>the third largest city in Japan</C></noun></C>?",
-  "source": "A"
+  "tagged": "<V>Is</V> it <C>true</C> <S><noun>that <S>Osaka</S> <V>is</V> <C>the third largest city in Japan</C></noun></S>?",
+  "source": "sonnet-check",
+  "prev3": "<V>Is</V> <S>it</S> <C>true <noun>that <S>Osaka</S> <V>is</V> <C>the third largest city in Japan</C></noun></C>?"
  },
  {
   "id": 2142,
@@ -2732,8 +2745,9 @@
  {
   "id": 2178,
   "sentence": "It matters little where you live as long as you are happy.",
-  "tagged": "<S>It</S> <V>matters</V> little <adv>where <S>you</S> <V>live</V></adv> <adv>as long as <S>you</S> <V>are</V> <C>happy</C></adv>.",
-  "source": "agree"
+  "tagged": "It <V>matters</V> little <S><noun>where <S>you</S> <V>live</V></noun></S> <adv>as long as <S>you</S> <V>are</V> <C>happy</C></adv>.",
+  "source": "sonnet-check",
+  "prev3": "<S>It</S> <V>matters</V> little <adv>where <S>you</S> <V>live</V></adv> <adv>as long as <S>you</S> <V>are</V> <C>happy</C></adv>."
  },
  {
   "id": 2179,
@@ -2974,8 +2988,9 @@
  {
   "id": 2218,
   "sentence": "There are two public libraries in the city, but neither of them is located close to where I live.",
-  "tagged": "There <V>are</V> <S>two public libraries in the city</S>, but <S>neither of them</S> <V>is located</V> close to <adv>where <S>I</S> <V>live</V></adv>.",
-  "source": "B"
+  "tagged": "There <V>are</V> <S>two public libraries in the city</S>, but <S>neither of them</S> <V>is located</V> close to <noun>where <S>I</S> <V>live</V></noun>.",
+  "source": "sonnet-check",
+  "prev3": "There <V>are</V> <S>two public libraries in the city</S>, but <S>neither of them</S> <V>is located</V> close to <adv>where <S>I</S> <V>live</V></adv>."
  },
  {
   "id": 2219,
@@ -3888,8 +3903,9 @@
  {
   "id": 2382,
   "sentence": "who is it that you want me to see at the party?",
-  "tagged": "<O>who</O> <V>is</V> <S>it</S> <adj>that <S>you</S> <V>want</V> <O>me</O> <C>to see</C> at the party</adj>?",
-  "source": "B"
+  "tagged": "<C>who</C> <V>is</V> <S>it</S> <adj>that <S>you</S> <V>want</V> <O>me</O> <C>to see</C> at the party</adj>?",
+  "source": "sonnet-check",
+  "prev3": "<O>who</O> <V>is</V> <S>it</S> <adj>that <S>you</S> <V>want</V> <O>me</O> <C>to see</C> at the party</adj>?"
  },
  {
   "id": 2383,
@@ -4200,8 +4216,9 @@
  {
   "id": 3034,
   "sentence": "How long has it been since you first started studying Chinese?",
-  "tagged": "How long <V>has</V> <S>it</S> <V>been</V> <adv>since <S>you</S> first <V>started</V> <O>studying Chinese</O></adv>?",
-  "source": "agree"
+  "tagged": "<C>How long</C> <V>has</V> <S>it</S> <V>been</V> <adv>since <S>you</S> first <V>started</V> <O>studying Chinese</O></adv>?",
+  "source": "sonnet-check",
+  "prev3": "How long <V>has</V> <S>it</S> <V>been</V> <adv>since <S>you</S> first <V>started</V> <O>studying Chinese</O></adv>?"
  },
  {
   "id": 3035,
@@ -4496,8 +4513,9 @@
  {
   "id": 3089,
   "sentence": "I can't find my cell phone. I could have left it at home, but it's also possible I dropped it somewhere.",
-  "tagged": "<S>I</S> <V>can't find</V> <O>my cell phone</O>. <S>I</S> <V>could have left</V> <O>it</O> at home, but <S>it</S><V>'s</V> also <C>possible</C> <noun><S>I</S> <V>dropped</V> <O>it</O> somewhere</noun>.",
-  "source": "agree"
+  "tagged": "<S>I</S> <V>can't find</V> <O>my cell phone</O>. <S>I</S> <V>could have left</V> <O>it</O> at home, but it<V>'s</V> also <C>possible</C> <S><noun><S>I</S> <V>dropped</V> <O>it</O> somewhere</noun></S>.",
+  "source": "sonnet-check",
+  "prev3": "<S>I</S> <V>can't find</V> <O>my cell phone</O>. <S>I</S> <V>could have left</V> <O>it</O> at home, but <S>it</S><V>'s</V> also <C>possible</C> <noun><S>I</S> <V>dropped</V> <O>it</O> somewhere</noun>."
  },
  {
   "id": 3090,
@@ -4508,8 +4526,9 @@
  {
   "id": 3091,
   "sentence": "= It is natural that you should be angry with him.",
-  "tagged": "= <S>It</S> <V>is</V> <C>natural</C> <noun>that <S>you</S> <V>should be</V> <C>angry with him</C></noun>.",
-  "source": "A"
+  "tagged": "= It <V>is</V> <C>natural</C> <S><noun>that <S>you</S> <V>should be</V> <C>angry with him</C></noun></S>.",
+  "source": "sonnet-check",
+  "prev3": "= <S>It</S> <V>is</V> <C>natural</C> <noun>that <S>you</S> <V>should be</V> <C>angry with him</C></noun>."
  },
  {
   "id": 3092,
@@ -5012,8 +5031,9 @@
  {
   "id": 3176,
   "sentence": "The old man who they decided was drowned in the river proved to be alive.",
-  "tagged": "<S>The old man <adj><S>who</S> they decided <V>was drowned</V> in the river</adj></S> <V>proved</V> <C>to be alive</C>.",
-  "source": "agree"
+  "tagged": "<S>The old man <adj><S>who</S> they decided <V>was drowned</V> in the river</adj></S> <V>proved to be</V> <C>alive</C>.",
+  "source": "sonnet-check",
+  "prev3": "<S>The old man <adj><S>who</S> they decided <V>was drowned</V> in the river</adj></S> <V>proved</V> <C>to be alive</C>."
  },
  {
   "id": 3177,
@@ -5254,10 +5274,11 @@
  {
   "id": 3216,
   "sentence": "As is often the case with him, he is late for school on rainy days.",
-  "tagged": "<adv><S>As</S> <V>is</V> often <C>the case with him</C></adv>, <S>he</S> <V>is</V> <C>late for school on rainy days</C>.",
-  "source": "re-B",
+  "tagged": "<adj><S>As</S> <V>is</V> often <C>the case with him</C></adj>, <S>he</S> <V>is</V> <C>late for school on rainy days</C>.",
+  "source": "sonnet-check",
   "prev2": "<adv><S>As</S> <V>is</V> often <C>the case with him</C></adv>, <S>he</S> <V>is</V> <C>late for school</C> on rainy days.",
-  "prev2Source": "A"
+  "prev2Source": "A",
+  "prev3": "<adv><S>As</S> <V>is</V> often <C>the case with him</C></adv>, <S>he</S> <V>is</V> <C>late for school on rainy days</C>."
  },
  {
   "id": 3217,
@@ -6222,8 +6243,9 @@
  {
   "id": 3416,
   "sentence": "With so many choices of wireless technology available, it is difficult to determine which offers the best quality.",
-  "tagged": "With so many choices of wireless technology available, <S>it</S> <V>is</V> <C>difficult to determine <noun><S>which</S> <V>offers</V> <O>the best quality</O></noun></C>.",
-  "source": "agree"
+  "tagged": "With <O>so many choices of wireless technology</O> <C>available</C>, it <V>is</V> <C>difficult</C> <S>to determine <noun><S>which</S> <V>offers</V> <O>the best quality</O></noun></S>.",
+  "source": "sonnet-check",
+  "prev3": "With so many choices of wireless technology available, <S>it</S> <V>is</V> <C>difficult to determine <noun><S>which</S> <V>offers</V> <O>the best quality</O></noun></C>."
  },
  {
   "id": 3418,
@@ -6280,8 +6302,9 @@
  {
   "id": 3431,
   "sentence": "At the grocery store he stops by every morning, business magazines sell well due to its location.",
-  "tagged": "At the grocery store <S>he</S> <V>stops by</V> every morning, <S>business magazines</S> <V>sell</V> well due to its location.",
-  "source": "agree"
+  "tagged": "At the grocery store <adj><S>he</S> <V>stops by</V> every morning</adj>, <S>business magazines</S> <V>sell</V> well due to its location.",
+  "source": "sonnet-check",
+  "prev3": "At the grocery store <S>he</S> <V>stops by</V> every morning, <S>business magazines</S> <V>sell</V> well due to its location."
  },
  {
   "id": 3432,
@@ -6374,10 +6397,11 @@
  {
   "id": 3450,
   "sentence": "People with metabolic syndrome are almost twice as likely to have heart disease.",
-  "tagged": "<S>People with metabolic syndrome</S> <V>are</V> almost twice as <C>likely to have heart disease</C>.",
-  "source": "re-agree",
+  "tagged": "<S>People with metabolic syndrome</S> <V>are</V> <C>almost twice as likely to have heart disease</C>.",
+  "source": "sonnet-check",
   "prev2": "<S>People with metabolic syndrome</S> <V>are</V> <C>almost twice as likely to have heart disease</C>.",
-  "prev2Source": "A"
+  "prev2Source": "A",
+  "prev3": "<S>People with metabolic syndrome</S> <V>are</V> almost twice as <C>likely to have heart disease</C>."
  },
  {
   "id": 3451,
@@ -6430,10 +6454,11 @@
  {
   "id": 3463,
   "sentence": "The older you get, the more difficult it becomes to get enough sleep.",
-  "tagged": "<adv>The older <S>you</S> <V>get</V></adv>, <C>the more difficult</C> it <V>becomes</V> <S>to get enough sleep</S>.",
-  "source": "explanation",
+  "tagged": "<adv><C>The older</C> <S>you</S> <V>get</V></adv>, <C>the more difficult</C> it <V>becomes</V> <S>to get enough sleep</S>.",
+  "source": "sonnet-check",
   "prev": "<adv>The older <S>you</S> <V>get</V></adv>, <C>the more difficult</C> <S>it</S> <V>becomes</V> to get enough sleep.",
-  "prevSource": "agree"
+  "prevSource": "agree",
+  "prev3": "<adv>The older <S>you</S> <V>get</V></adv>, <C>the more difficult</C> it <V>becomes</V> <S>to get enough sleep</S>."
  },
  {
   "id": 3464,
@@ -6574,8 +6599,9 @@
  {
   "id": 3495,
   "sentence": "It is essential that we all should listen to what our coach has to say about the big game.",
-  "tagged": "<S>It</S> <V>is</V> <C>essential <noun>that <S>we</S> all <V>should listen to</V> <O><noun><O>what</O> <S>our coach</S> <V>has to say</V> about the big game</noun></O></noun></C>.",
-  "source": "A"
+  "tagged": "It <V>is</V> <C>essential</C> <S><noun>that <S>we</S> all <V>should listen to</V> <O><noun><O>what</O> <S>our coach</S> <V>has to say</V> about the big game</noun></O></noun></S>.",
+  "source": "sonnet-check",
+  "prev3": "<S>It</S> <V>is</V> <C>essential <noun>that <S>we</S> all <V>should listen to</V> <O><noun><O>what</O> <S>our coach</S> <V>has to say</V> about the big game</noun></O></noun></C>."
  },
  {
   "id": 3496,
@@ -6882,8 +6908,9 @@
  {
   "id": 4047,
   "sentence": "He repents of having neglected his studies in his school days.",
-  "tagged": "<S>He</S> <V>repents of</V> having neglected his studies in his school days.",
-  "source": "B"
+  "tagged": "<S>He</S> <V>repents of</V> <O>having neglected his studies</O> in his school days.",
+  "source": "sonnet-check",
+  "prev3": "<S>He</S> <V>repents of</V> having neglected his studies in his school days."
  },
  {
   "id": 4048,
@@ -6984,14 +7011,16 @@
  {
   "id": 4068,
   "sentence": "Over the course of time, it will probably be for the government to make certain adjustments in the details of the new economic plan which was recently unveiled by the Prime Minister.",
-  "tagged": "Over the course of time, <S>it</S> <V>will</V> probably <V>be</V> <C>for the government to make certain adjustments in the details of the new economic plan <adj><S>which</S> <V>was</V> recently <V>unveiled</V> by the Prime Minister</adj></C>.",
-  "source": "A"
+  "tagged": "Over the course of time, it <V>will</V> probably <V>be</V> <S>for the government to make certain adjustments in the details of the new economic plan <adj><S>which</S> <V>was</V> recently <V>unveiled</V> by the Prime Minister</adj></S>.",
+  "source": "sonnet-check",
+  "prev3": "Over the course of time, <S>it</S> <V>will</V> probably <V>be</V> <C>for the government to make certain adjustments in the details of the new economic plan <adj><S>which</S> <V>was</V> recently <V>unveiled</V> by the Prime Minister</adj></C>."
  },
  {
   "id": 4069,
   "sentence": "Ireland was the first nation to pass a law intended to reduce the use of plastic bags. In 2002, all plastic grocery bags had a tax imposed on them.",
-  "tagged": "<S>Ireland</S> <V>was</V> <C>the first nation to pass a law intended to reduce the use of plastic bags</C>. In 2002, <S>all plastic grocery bags</S> <V>had</V> <O>a tax imposed on them</O>.",
-  "source": "agree"
+  "tagged": "<S>Ireland</S> <V>was</V> <C>the first nation to pass a law intended to reduce the use of plastic bags</C>. In 2002, <S>all plastic grocery bags</S> <V>had</V> <O>a tax</O> <C>imposed on them</C>.",
+  "source": "sonnet-check",
+  "prev3": "<S>Ireland</S> <V>was</V> <C>the first nation to pass a law intended to reduce the use of plastic bags</C>. In 2002, <S>all plastic grocery bags</S> <V>had</V> <O>a tax imposed on them</O>."
  },
  {
   "id": 4070,
@@ -7210,10 +7239,11 @@
  {
   "id": 4112,
   "sentence": "It's vital that nobody can tell that you are a bodyguard. You have to be able to blend in completely with whatever situation you are in.",
-  "tagged": "It<V>'s</V> <C>vital</C> <S><noun>that <S>nobody</S> <V>can tell</V> <O><noun>that <S>you</S> <V>are</V> <C>a bodyguard</C></noun></O></noun></S>. <S>You</S> <V>have to be</V> <C>able to blend in completely with whatever situation <adj><S>you</S> <V>are</V> in</adj></C>.",
-  "source": "re-agree",
+  "tagged": "It<V>'s</V> <C>vital</C> <S><noun>that <S>nobody</S> <V>can tell</V> <O><noun>that <S>you</S> <V>are</V> <C>a bodyguard</C></noun></O></noun></S>. <S>You</S> <V>have to be</V> <C>able to blend in completely with <noun>whatever situation <S>you</S> <V>are</V> in</noun></C>.",
+  "source": "sonnet-check",
   "prev2": "<S>It</S><V>'s</V> <C>vital <noun>that <S>nobody</S> <V>can tell</V> <O><noun>that <S>you</S> <V>are</V> <C>a bodyguard</C></noun></O></noun></C>. <S>You</S> <V>have to be able to blend in</V> completely with whatever situation <adj><S>you</S> <V>are</V> in</adj>.",
-  "prev2Source": "new"
+  "prev2Source": "new",
+  "prev3": "It<V>'s</V> <C>vital</C> <S><noun>that <S>nobody</S> <V>can tell</V> <O><noun>that <S>you</S> <V>are</V> <C>a bodyguard</C></noun></O></noun></S>. <S>You</S> <V>have to be</V> <C>able to blend in completely with whatever situation <adj><S>you</S> <V>are</V> in</adj></C>."
  },
  {
   "id": 4113,
@@ -7474,8 +7504,9 @@
  {
   "id": 4160,
   "sentence": "The director of the division is of the opinion that they should give up the enormous project.",
-  "tagged": "<S>The director of the division</S> <V>is</V> of the opinion <noun>that <S>they</S> <V>should give up</V> <O>the enormous project</O></noun>.",
-  "source": "A"
+  "tagged": "<S>The director of the division</S> <V>is</V> <C>of the opinion <noun>that <S>they</S> <V>should give up</V> <O>the enormous project</O></noun></C>.",
+  "source": "sonnet-check",
+  "prev3": "<S>The director of the division</S> <V>is</V> of the opinion <noun>that <S>they</S> <V>should give up</V> <O>the enormous project</O></noun>."
  },
  {
   "id": 4161,
@@ -7498,8 +7529,9 @@
  {
   "id": 4165,
   "sentence": "Because university is a considerable investment of time and money, it is important to think about what you want to get out of the experience before you even begin. Is university really for everybody?",
-  "tagged": "<adv>Because <S>university</S> <V>is</V> <C>a considerable investment of time and money</C></adv>, <S>it</S> <V>is</V> <C>important to think about <noun><O>what</O> <S>you</S> <V>want to get</V> out of the experience</noun> <adv>before <S>you</S> even <V>begin</V></adv></C>. <V>Is</V> <S>university</S> really for everybody?",
-  "source": "new"
+  "tagged": "<adv>Because <S>university</S> <V>is</V> <C>a considerable investment of time and money</C></adv>, it <V>is</V> <C>important</C> <S>to think about <noun><O>what</O> <S>you</S> <V>want to get</V> out of the experience</noun> <adv>before <S>you</S> even <V>begin</V></adv></S>. <V>Is</V> <S>university</S> really for everybody?",
+  "source": "sonnet-check",
+  "prev3": "<adv>Because <S>university</S> <V>is</V> <C>a considerable investment of time and money</C></adv>, <S>it</S> <V>is</V> <C>important to think about <noun><O>what</O> <S>you</S> <V>want to get</V> out of the experience</noun> <adv>before <S>you</S> even <V>begin</V></adv></C>. <V>Is</V> <S>university</S> really for everybody?"
  },
  {
   "id": 4166,
@@ -7540,8 +7572,9 @@
  {
   "id": 4174,
   "sentence": "My father, curious and alert as he was to new technology, does not appear to have investigated the operating system of the machine.",
-  "tagged": "<S>My father, curious and alert <adv>as <S>he</S> <V>was</V></adv> to new technology</S>, <V>does not appear</V> <C>to have investigated the operating system of the machine</C>.",
-  "source": "B"
+  "tagged": "<S>My father, curious and alert <adv>as <S>he</S> <V>was</V></adv> to new technology</S>, <V>does not appear to have investigated</V> <O>the operating system of the machine</O>.",
+  "source": "sonnet-check",
+  "prev3": "<S>My father, curious and alert <adv>as <S>he</S> <V>was</V></adv> to new technology</S>, <V>does not appear</V> <C>to have investigated the operating system of the machine</C>."
  },
  {
   "id": 4175,
@@ -7680,8 +7713,9 @@
  {
   "id": 4202,
   "sentence": "Local police have arrested a 16-year-old high school student who they say admitted to having participated in a number of robberies over the last several years.",
-  "tagged": "<S>Local police</S> <V>have arrested</V> <O>a 16-year-old high school student <adj><S>who</S> they say <V>admitted</V> <O>to having participated in a number of robberies over the last several years</O></adj></O>.",
-  "source": "B"
+  "tagged": "<S>Local police</S> <V>have arrested</V> <O>a 16-year-old high school student <adj><S>who</S> they say <V>admitted</V> to having participated in a number of robberies over the last several years</adj></O>.",
+  "source": "sonnet-check",
+  "prev3": "<S>Local police</S> <V>have arrested</V> <O>a 16-year-old high school student <adj><S>who</S> they say <V>admitted</V> <O>to having participated in a number of robberies over the last several years</O></adj></O>."
  },
  {
   "id": 4203,
@@ -7876,8 +7910,9 @@
  {
   "id": 4241,
   "sentence": "I was touched by what he was meaning to say even though he left much unsaid.",
-  "tagged": "<S>I</S> <V>was touched</V> by <noun><O>what</O> <S>he</S> <V>was meaning to say</V></noun> <adv>even though <S>he</S> <V>left</V> <C>much unsaid</C></adv>.",
-  "source": "agree"
+  "tagged": "<S>I</S> <V>was touched</V> by <noun><O>what</O> <S>he</S> <V>was meaning to say</V></noun> <adv>even though <S>he</S> <V>left</V> <O>much</O> <C>unsaid</C></adv>.",
+  "source": "sonnet-check",
+  "prev3": "<S>I</S> <V>was touched</V> by <noun><O>what</O> <S>he</S> <V>was meaning to say</V></noun> <adv>even though <S>he</S> <V>left</V> <C>much unsaid</C></adv>."
  },
  {
   "id": 4242,
@@ -8990,8 +9025,9 @@
  {
   "id": 5467,
   "sentence": "In order to avoid making mistakes in your e-mail, it is advisable to check your message before you send it.",
-  "tagged": "In order to avoid making mistakes in your e-mail, <S>it</S> <V>is</V> <C>advisable to check your message <adv>before <S>you</S> <V>send</V> <O>it</O></adv></C>.",
-  "source": "new"
+  "tagged": "In order to avoid making mistakes in your e-mail, it <V>is</V> <C>advisable</C> <S>to check your message <adv>before <S>you</S> <V>send</V> <O>it</O></adv></S>.",
+  "source": "sonnet-check",
+  "prev3": "In order to avoid making mistakes in your e-mail, <S>it</S> <V>is</V> <C>advisable to check your message <adv>before <S>you</S> <V>send</V> <O>it</O></adv></C>."
  },
  {
   "id": 5468,
@@ -9216,8 +9252,9 @@
  {
   "id": 5583,
   "sentence": "The old man who they decided was drowned in the river proved to be alive.",
-  "tagged": "<S>The old man <adj><S>who</S> they decided <V>was drowned</V> in the river</adj></S> <V>proved</V> <C>to be alive</C>.",
-  "source": "agree"
+  "tagged": "<S>The old man <adj><S>who</S> they decided <V>was drowned</V> in the river</adj></S> <V>proved to be</V> <C>alive</C>.",
+  "source": "sonnet-check",
+  "prev3": "<S>The old man <adj><S>who</S> they decided <V>was drowned</V> in the river</adj></S> <V>proved</V> <C>to be alive</C>."
  },
  {
   "id": 5584,
@@ -10207,8 +10244,9 @@
  {
   "id": 6146,
   "sentence": "What do you think it is like to become a famous singer overnight?",
-  "tagged": "<C>What</C> <V>do</V> <S>you</S> <V>think</V> <O><noun><S>it</S> <V>is</V> like to become a famous singer overnight</noun></O>?",
-  "source": "new"
+  "tagged": "<C>What</C> <V>do</V> <S>you</S> <V>think</V> <O><noun>it <V>is</V> like <S>to become a famous singer overnight</S></noun></O>?",
+  "source": "sonnet-check",
+  "prev3": "<C>What</C> <V>do</V> <S>you</S> <V>think</V> <O><noun><S>it</S> <V>is</V> like to become a famous singer overnight</noun></O>?"
  },
  {
   "id": 6147,
@@ -10327,8 +10365,9 @@
  {
   "id": 6223,
   "sentence": "I hear that the men who robbed the bank last week have been arrested.",
-  "tagged": "<S>I</S> <V>hear</V> <O><noun>that <S>the men <adj><S>who</S> <V>robbed</V> <O>the bank</O></adj></S> last week <V>have been arrested</V></noun></O>.",
-  "source": "agree"
+  "tagged": "<S>I</S> <V>hear</V> <O><noun>that <S>the men <adj><S>who</S> <V>robbed</V> <O>the bank</O> last week</adj></S> <V>have been arrested</V></noun></O>.",
+  "source": "sonnet-check",
+  "prev3": "<S>I</S> <V>hear</V> <O><noun>that <S>the men <adj><S>who</S> <V>robbed</V> <O>the bank</O></adj></S> last week <V>have been arrested</V></noun></O>."
  },
  {
   "id": 6224,
@@ -10357,8 +10396,9 @@
  {
   "id": 6243,
   "sentence": "Our car broke down and it took us two days to repair it.",
-  "tagged": "<S>Our car</S> <V>broke down</V> and <S>it</S> <V>took</V> <O>us</O> <O>two days</O> to repair it.",
-  "source": "A"
+  "tagged": "<S>Our car</S> <V>broke down</V> and it <V>took</V> <O>us</O> <O>two days</O> <S>to repair it</S>.",
+  "source": "sonnet-check",
+  "prev3": "<S>Our car</S> <V>broke down</V> and <S>it</S> <V>took</V> <O>us</O> <O>two days</O> to repair it."
  },
  {
   "id": 6244,
@@ -10435,8 +10475,9 @@
  {
   "id": 6303,
   "sentence": "If the birthrate continues to fall in Japan, it will be difficult to stop the pension system from collapsing.",
-  "tagged": "<adv>If <S>the birthrate</S> <V>continues</V> <O>to fall in Japan</O></adv>, <S>it</S> <V>will be</V> <C>difficult to stop the pension system from collapsing</C>.",
-  "source": "B"
+  "tagged": "<adv>If <S>the birthrate</S> <V>continues</V> <O>to fall in Japan</O></adv>, it <V>will be</V> <C>difficult</C> <S>to stop the pension system from collapsing</S>.",
+  "source": "sonnet-check",
+  "prev3": "<adv>If <S>the birthrate</S> <V>continues</V> <O>to fall in Japan</O></adv>, <S>it</S> <V>will be</V> <C>difficult to stop the pension system from collapsing</C>."
  },
  {
   "id": 6304,
@@ -10605,8 +10646,9 @@
  {
   "id": 6423,
   "sentence": "The police said it was careless of the hotel guest to leave his room unlocked when he went out.",
-  "tagged": "<S>The police</S> <V>said</V> <O><noun><S>it</S> <V>was</V> <C>careless of the hotel guest to leave his room unlocked <adv>when <S>he</S> <V>went out</V></adv></C></noun></O>.",
-  "source": "B"
+  "tagged": "<S>The police</S> <V>said</V> <O><noun>it <V>was</V> <C>careless of the hotel guest</C> <S>to leave his room unlocked <adv>when <S>he</S> <V>went out</V></adv></S></noun></O>.",
+  "source": "sonnet-check",
+  "prev3": "<S>The police</S> <V>said</V> <O><noun><S>it</S> <V>was</V> <C>careless of the hotel guest to leave his room unlocked <adv>when <S>he</S> <V>went out</V></adv></C></noun></O>."
  },
  {
   "id": 6424,
