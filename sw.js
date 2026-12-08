@@ -23,6 +23,7 @@ const ASSETS = [
   'js/labels-ui.js',
   'js/grammar-highlights.js',
   'js/grammar-notation.js',
+  'js/grammar-emphasis.js',
   'js/explain-reader.js',
   'js/grammar-order-ui.js',
   'js/grammar-drill.js',
@@ -61,6 +62,7 @@ const ASSETS = [
   'src/notation.js',
   'src/today-review.js',
   'src/reader-prefs.js',
+  'src/emphasis.js',
   'assets/pomeranian/encourage.svg',
   'assets/pomeranian/reflect.svg',
   'assets/pomeranian/neutral.svg',
@@ -166,6 +168,7 @@ const ASSETS = [
   'data/grammar.js',
   'data/grammar_concepts.js',
   'data/grammar_notation.js',
+  'data/grammar_emphasis.js',
   // 文法グラフとレーダー（起動時には読まず、開いたときに home.js の loadGraphAssets / loadRadarAssets が差し込む）
   'data/grammar_graph.js',
   'src/mastery.js',

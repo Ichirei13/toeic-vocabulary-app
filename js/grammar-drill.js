@@ -271,6 +271,7 @@ function updateNearDrillBanner() {
 function renderCurrentGrammar() {
   // 読書レイヤーが解説の枠を預かっているときは、カードを作り直す前に元の位置へ戻す
   if (typeof closeExplainReader === 'function') closeExplainReader();
+  if (typeof ensureGrammarEmphasis === 'function') ensureGrammarEmphasis(); // 解説の太字データ（初回だけ読む）
   if (typeof resetHighlightPen === 'function') resetHighlightPen();
   destroyActiveOrderUI();
   resetActionBar();

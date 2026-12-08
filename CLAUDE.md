@@ -15,6 +15,9 @@ TOEIC・英文法・単語の PWA ドリル（TOEIC Drill）。ビルド処理�
   （開いたときに `home.js` の `RADAR_SCRIPTS` を差し込む。概念の並び順は `src/graph-report.js` の `DEFAULT_CONCEPT_ORDER` で、`GRAMMAR_CONCEPT_ORDER` と同じことを `tests/unit/graph-report.test.js` が確かめる）。
   下から出る詳細シートは `js/graph-sheet.js`（`GraphSheet`）をグラフと共用する。入口はホーム（文法）のカード・復習・グラフの見出し。2026-11-23 まではグラフの 3 つ目のモードだった。
 - 解説の全画面ビュー（読書レイヤー）: 回答画面の「📖 解説」ボタンで開く。中身は `js/explain-reader.js`、見た目は `css/reader.css`、設定の純粋ロジックは `src/reader-prefs.js`（約束事 18）。
+- 解説の太字（H1）: 解説の中の「判断の決め手」を 1〜2 か所だけ太字にする。語句の表 `data/grammar_emphasis.js`（問題 ID → 本文に現れる文字列）は**生成物**。手で直さない。
+  元データは `docs/emphasis/results/emphasis.json`、生成は `tools/build_grammar_emphasis.mjs`（全問の作り方・基準は `docs/emphasis/annotate-prompt.md`、バッチ分けは `tools/emphasis_batches.mjs`）。
+  語句の探し方と描画の合成は `src/emphasis.js`（約束事 19）、ドリルを始めるときの遅延読み込みは `js/grammar-emphasis.js`。
 - 文法の絞り込み（絞り込みシートの文法の部分）: 条件の判定・選択の足し引きは `src/grammar-filter.js`（`StudyCore.makeMatcher` など。単体テストあり）、画面は `js/grammar-filter-ui.js`。
   本の定義は `js/grammar-drill.js` の `GRAMMAR_BOOKS`（定義の順が本の順。`field` が TOEIC 用 / 大学入試用、`groupOf` が章の区分）。本を足すときは、足す場所を `tests/test_book_config.py` が検出する。
 - `data/`: `words.js` / `grammar.js`（2027 件・出題 2014 問。教材ごとに ID 範囲が分かれる: 1〜、1001〜、2001〜、3001〜、4001〜、5001〜）/ `tips.js` / `grammar_graph.js` / `grammar_concepts.js`。
@@ -104,6 +107,13 @@ TOEIC・英文法・単語の PWA ドリル（TOEIC Drill）。ビルド処理�
     設定（文字サイズ・回答したら自動で開く）はこの端末だけのキー `toeic_reader_prefs_v1` に置き、`saveJSON` に乗せず `localStorage` を直接書いて失敗は無視する
     （バックアップ・同期・別タブへの反映の対象外。`RECORD_KEYS` / `EXTRA_KEYS` / `CROSS_TAB_KEYS` に足さない。約束事 14 と同じ扱い）。開閉だけでは `localStorage` を書かない。
     Esc は、蛍光ペンの操作中ならそれを先に解き、なければレイヤーを閉じる（`js/keyboard.js`）。`tests/explain-reader.test.js` と `tests/unit/reader-prefs.test.js` で確かめる。
+
+19. **解説の太字は、本文（`ex.exp`）を書き換えず、語句の文字列で持つ。** 位置の数字で持たないのは、蛍光ペンが本文の文字位置（`s`/`e`）を覚えているため（本文は 1 文字も変えない）。
+    描画は `renderGrammarExpHtml` で、蛍光ペンの区間（`<mark>`）の中に `<strong class="exp-em">` を入れ子にする（`StudyCore.layoutExplanation`）。区間の境界をまたぐ太字は区間ごとに割る。
+    データはドリルを始めるとき（`renderCurrentGrammar`）とラベル一覧を開くときに 1 回だけ遅延で読み、起動のリクエストは増やさない。読み込みが遅れたら、終わった時点で `refreshHighlightViews` で描き直す。失敗しても太字が付かないだけ。
+    保存キーは作らない（`RECORD_KEYS` / `EXTRA_KEYS` / `CROSS_TAB_KEYS` に足さない）。再掲（`dup`）の問題には付けず、残す方の ID を引く。
+    **文法データの解説を直して語句が一致しなくなると、`tests/unit/grammar-emphasis-data.test.js` が落ちて公開が止まる。** `node tools/build_grammar_emphasis.mjs --prune` で、一致しない語句を取り除いて作り直す。
+    `tests/unit/emphasis.test.js`・`tests/unit/grammar-emphasis-data.test.js`・`tests/grammar-emphasis-ui.test.js` で確かめる。
 
 7〜10 と保存まわりの消失・巻き戻りは `tests/data-safety.test.js` で確かめる（経緯: 2026-11-10 の調査。番号 1〜5 のシナリオ）。
 

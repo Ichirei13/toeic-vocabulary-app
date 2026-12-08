@@ -25,16 +25,21 @@ function renderGrammarExpHtml(ex) {
   const text = (ex && ex.exp) || '';
   if (!text) return '';
   const segs = StudyCore.buildHighlightSegments(text, state.grammarHighlights, ex.id);
-  if (!segs.length) return escapeHtml(text);
-  let out = '';
-  let pos = 0;
-  segs.forEach(seg => {
-    if (seg.s > pos) out += escapeHtml(text.slice(pos, seg.s));
-    out += `<mark class="grammar-hl grammar-hl-${escapeHtml(seg.c)}" data-hl-id="${escapeHtml(seg.id)}" data-hl-color="${escapeHtml(seg.c)}">${escapeHtml(text.slice(seg.s, seg.e))}</mark>`;
-    pos = seg.e;
-  });
-  if (pos < text.length) out += escapeHtml(text.slice(pos));
-  return out;
+  // 太字の語句（data/grammar_emphasis.js。読み込み前・表にない問題は太字なし）。本文の文字は変えず、蛍光ペンの区間の中に入れ子にする
+  const em = typeof GRAMMAR_EMPHASIS !== 'undefined'
+    ? StudyCore.findEmphasisRanges(text, StudyCore.emphasisPhrasesFor(GRAMMAR_EMPHASIS, ex))
+    : [];
+  if (!segs.length && !em.length) return escapeHtml(text);
+  const part = p => {
+    const t = escapeHtml(text.slice(p.s, p.e));
+    return p.em ? `<strong class="exp-em">${t}</strong>` : t;
+  };
+  return StudyCore.layoutExplanation(text, segs, em).map(b => {
+    const inner = b.parts.map(part).join('');
+    return b.hl
+      ? `<mark class="grammar-hl grammar-hl-${escapeHtml(b.hl.c)}" data-hl-id="${escapeHtml(b.hl.id)}" data-hl-color="${escapeHtml(b.hl.c)}">${inner}</mark>`
+      : inner;
+  }).join('');
 }
 
 function refreshGrammarExpHighlights() {
