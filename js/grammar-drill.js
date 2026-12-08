@@ -269,6 +269,8 @@ function updateNearDrillBanner() {
 }
 
 function renderCurrentGrammar() {
+  // 読書レイヤーが解説の枠を預かっているときは、カードを作り直す前に元の位置へ戻す
+  if (typeof closeExplainReader === 'function') closeExplainReader();
   if (typeof resetHighlightPen === 'function') resetHighlightPen();
   destroyActiveOrderUI();
   resetActionBar();
@@ -610,6 +612,8 @@ function revealGrammarAnswer(ex) {
     renderCurrentGrammar();
   });
   updateFooter();
+  // 設定が「回答したら自動で開く」なら、解説を全画面で出す（見直しでは開かない）
+  if (typeof maybeAutoOpenExplainReader === 'function') maybeAutoOpenExplainReader();
 }
 
 // 正解の選択肢に印を付け、解説を開く。回答直後と見直しで共通
@@ -627,6 +631,7 @@ function markGrammarAnswer(ex) {
 
   const expBox = document.getElementById('grammar-exp-box');
   if (expBox) expBox.style.display = 'block';
+  if (typeof showReaderButton === 'function') showReaderButton(ex);
 }
 
 function recordWeakGrammar(ex, isCorrect) {

@@ -264,7 +264,7 @@ function renderLabelContents(labelId) {
         </div>
         <div class="label-item-q">${StudyCore.formatGrammarQuestionHtml(ex.q)}</div>
         <div class="label-item-answer">正解: ${escapeHtml(StudyCore.formatGrammarAnswer(ex))}</div>
-        ${ex.exp ? `<details class="label-item-exp"><summary>解説</summary><div class="grammar-exp-text">${renderGrammarExpHtml(ex)}</div></details>` : ''}
+        ${ex.exp ? `<div class="label-item-exp-row"><details class="label-item-exp"><summary>解説</summary><div class="grammar-exp-text">${renderGrammarExpHtml(ex)}</div></details><button type="button" class="label-item-read" data-reader-open="${ex.id}">📖 全画面で読む</button></div>` : ''}
       </div>`
     : ({ key, word }) => `
       <div class="weak-item label-item">

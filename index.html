@@ -19,6 +19,7 @@
 <link rel="stylesheet" href="css/shell.css">
 <link rel="stylesheet" href="css/theme-ios.css">
 <link rel="stylesheet" href="css/notation.css">
+<link rel="stylesheet" href="css/reader.css">
 </head>
 <body>
 <div id="app">
@@ -81,6 +82,7 @@
   <div class="action-bar">
     <button id="back-btn" class="back-btn" onclick="reviewBack()" aria-label="前の問題に戻る">← 前へ</button>
     <button id="label-btn" class="label-btn" type="button" aria-label="ラベルを付ける" style="display:none"><span aria-hidden="true">🏷</span><span id="label-btn-text" class="label-btn-text"></span></button>
+    <button id="reader-btn" class="reader-btn" type="button" aria-label="解説を全画面で読む" style="display:none"><span aria-hidden="true">📖</span><span class="reader-btn-text">解説</span></button>
     <button id="skip-btn" class="skip-btn" type="button" style="display:none">スキップ</button>
     <button id="dont-know-btn" class="dont-know-btn">わからない</button>
     <button id="next-btn" class="next-btn">次へ</button>
@@ -250,6 +252,25 @@
     <h2 style="margin-top:0;" id="sheet-title">苦手リスト</h2>
     <div id="weak-list-content"></div>
   </div>
+  <!-- 解説の全画面ビュー（読書レイヤー）。中身は js/explain-reader.js が出し入れする。設計: docs/explanation-ux-ideas-2026-12-08.md の C -->
+  <div id="explain-reader" class="explain-reader" role="dialog" aria-modal="true" aria-label="解説" data-size="md" hidden>
+    <div class="reader-backdrop" data-reader-close></div>
+    <div class="reader-panel" id="reader-panel">
+      <div class="reader-head">
+        <button type="button" id="reader-close" class="reader-close" aria-label="閉じて回答画面に戻る">✕ 戻る</button>
+        <span class="reader-title">解説</span>
+        <span class="reader-size" role="group" aria-label="文字の大きさ">
+          <button type="button" id="reader-size-down" class="reader-size-btn" aria-label="文字を小さく">A−</button>
+          <button type="button" id="reader-size-up" class="reader-size-btn" aria-label="文字を大きく">A＋</button>
+        </span>
+      </div>
+      <div class="reader-q" id="reader-q" hidden></div>
+      <div class="reader-body" id="reader-body"></div>
+      <div class="reader-foot" id="reader-foot">
+        <button type="button" id="reader-next" class="reader-next">次の問題へ</button>
+      </div>
+    </div>
+  </div>
 </div>
 
 <!--
@@ -286,6 +307,7 @@
 <script src="src/grammar-highlights.js"></script>
 <script src="src/notation.js"></script>
 <script src="src/today-review.js"></script>
+<script src="src/reader-prefs.js"></script>
 <script src="js/util.js"></script>
 <script src="js/theme-audio.js"></script>
 <script src="js/review-interval.js"></script>
@@ -293,6 +315,7 @@
 <script src="js/labels.js"></script>
 <script src="js/grammar-highlights.js"></script>
 <script src="js/grammar-notation.js"></script>
+<script src="js/explain-reader.js"></script>
 <script src="js/grammar-order-ui.js"></script>
 <script src="js/grammar-drill.js"></script>
 <script src="js/grammar-filter-ui.js"></script>

@@ -1,0 +1,188 @@
+/* 解説の全画面ビュー（読書レイヤー）。js/explain-reader.js が出し入れする。
+   狭い画面では #app いっぱいに、広い画面では中央の読みやすい列として、後ろを暗くして出す。
+   回答画面の部品（#grammar-exp-box）をそのまま中に移すので、蛍光ペンや英文法記号の見た目の規則もそのまま効く。 */
+
+/* ---------- 回答画面の「📖 解説」ボタン（ラベルのボタンと同じ作り） ---------- */
+.reader-btn {
+  background: transparent;
+  color: var(--text-muted);
+  border: 1px solid var(--ui-border);
+  font-family: inherit;
+  padding: 0 12px;
+  min-height: 46px;
+  border-radius: 13px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+.reader-btn-text { font-size: 13px; }
+@media (max-width: 380px) {
+  .action-bar .reader-btn { padding: 0 9px; }
+}
+
+/* ---------- レイヤー本体 ---------- */
+.explain-reader {
+  --reader-fs: 15px;
+  position: absolute;
+  inset: 0;
+  z-index: 150;
+  display: flex;
+  justify-content: center;
+}
+.explain-reader[hidden] { display: none; }
+.explain-reader[data-size="sm"] { --reader-fs: 14px; }
+.explain-reader[data-size="md"] { --reader-fs: 15px; }
+.explain-reader[data-size="lg"] { --reader-fs: 17px; }
+
+.reader-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+.reader-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  background: var(--bg-card);
+  color: var(--text-card);
+  padding-top: env(safe-area-inset-top, 0);
+}
+@media (min-width: 640px) {
+  .reader-panel {
+    max-width: 720px;
+    border-left: 1px solid var(--bg-card-border);
+    border-right: 1px solid var(--bg-card-border);
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.35);
+  }
+}
+
+/* ---------- 見出し・問題文・足元 ---------- */
+.reader-head {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 4px 12px;
+  border-bottom: 1px solid var(--ui-border);
+}
+.reader-title {
+  flex: 1;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 700;
+}
+.reader-close,
+.reader-size-btn {
+  font-family: inherit;
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid var(--ui-border);
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  min-height: 36px;
+  padding: 0 10px;
+  cursor: pointer;
+}
+.reader-size { display: inline-flex; gap: 6px; }
+.reader-size-btn { min-width: 40px; padding: 0 8px; }
+.reader-size-btn:disabled { opacity: 0.35; cursor: default; }
+
+.reader-q {
+  flex: 0 0 auto;
+  padding: 8px 16px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--text-card-muted);
+  border-bottom: 1px dashed var(--ui-border);
+  cursor: pointer;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  white-space: pre-line;
+  text-align: left;
+}
+.reader-q[hidden] { display: none; }
+.reader-q.open { display: block; -webkit-line-clamp: unset; line-clamp: unset; }
+
+.reader-body {
+  flex: 1 1 0%;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 12px 16px 24px;
+  text-align: left;
+}
+.reader-foot {
+  flex: 0 0 auto;
+  padding: 8px 16px max(10px, env(safe-area-inset-bottom, 10px));
+  border-top: 1px solid var(--ui-border);
+  background: var(--bg-card);
+}
+.reader-foot[hidden] { display: none; }
+.reader-next {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  background: var(--accent-btn-bg);
+  color: var(--accent-btn-text);
+  border: none;
+  border-radius: 13px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 16px var(--accent-glow);
+}
+
+/* ---------- 中に移した解説の枠を、広い一枚の読み物として並べ直す ---------- */
+#explain-reader .grammar-exp-container {
+  display: flex !important;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  width: 100%;
+}
+#explain-reader .grammar-ans-head { order: 0; }
+#explain-reader .grammar-your-ans { order: 1; }
+#explain-reader .grammar-rule-card { order: 2; }
+#explain-reader .grammar-exp-text { order: 3; }
+#explain-reader .grammar-vocab-list { order: 4; }
+#explain-reader .grammar-hl-toolbar { order: 5; }
+#explain-reader .grammar-notation { order: 6; }
+#explain-reader .grammar-phase-details { order: 7; }
+#explain-reader .grammar-theme-revealed { order: 9; margin-top: 12px; }
+#explain-reader .grammar-exp-text {
+  font-size: var(--reader-fs);
+  line-height: 1.9;
+  margin: 8px 0 16px;
+}
+
+/* 一覧から開いたとき（読み取り専用）の枠。id を持たないので、ドリルの枠と重ならない */
+#explain-reader .reader-static { display: flex; flex-direction: column; }
+#explain-reader .reader-static .grammar-correct-ans { margin-bottom: 4px; }
+
+/* ラベル一覧の解説にある「📖 全画面で読む」ボタン */
+.label-item-read {
+  font-family: inherit;
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid var(--ui-border);
+  border-radius: 10px;
+  font-size: 12.5px;
+  font-weight: 600;
+  min-height: 34px;
+  padding: 0 12px;
+  margin: 6px 0 2px;
+  cursor: pointer;
+}

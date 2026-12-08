@@ -1150,6 +1150,10 @@ function renderSettingsPage() {
           <input id="setting-live-timer" type="checkbox" ${prefs.liveTimer ? 'checked' : ''} onchange="handleLiveTimerSetting(this)">
           <span>解いている間、画面の下に経過時間を表示する（解き始めからのカウントアップ）</span>
         </label>
+        <label class="settings-toggle" for="setting-reader-auto">
+          <input id="setting-reader-auto" type="checkbox" ${readerPrefs().auto ? 'checked' : ''} onchange="setReaderAutoOpen(this.checked)">
+          <span>文法ドリルで回答したら、解説を全画面で自動的に開く（この端末だけの設定）</span>
+        </label>
         <div class="settings-actions-row">
           <button type="button" class="settings-action-btn" onclick="resetLearningGoals()">標準に戻す</button>
         </div>

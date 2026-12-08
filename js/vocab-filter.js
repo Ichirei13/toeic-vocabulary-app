@@ -95,6 +95,7 @@ function resetActionBar() {
   nextBtn.style.display = 'none';
   nextBtn.innerText = '次へ';
   hideLabelButton();
+  if (typeof hideReaderButton === 'function') hideReaderButton();
 }
 
 function showNextButton(onNext) {
