@@ -18,6 +18,7 @@ let readerKind = null;       // null（閉じている）/ 'drill' / 'static'
 let readerBox = null;        // ドリルのとき、移した #grammar-exp-box
 let readerSlot = null;       // 元の位置の目印
 let readerReturnFocus = null;
+let readerStaticEx = null;   // 一覧（読み取り専用）のとき、出している問題
 
 function readerPrefs() {
   if (readerPrefsCache) return readerPrefsCache;
@@ -98,6 +99,7 @@ function openExplainReader() {
   readerBox = box;
   setReaderQuestion(ex);
   showReaderHost('drill');
+  TesterLog.bump('reader');
 }
 
 // 回答直後に呼ぶ。「自動で開く」の設定がオンのときだけ開く
@@ -134,8 +136,19 @@ function readerStaticHtml(ex) {
     </div>`;
 }
 
+// 太字データが遅れて読み込まれたとき、一覧から開いている読書レイヤーを描き直す（スクロール位置は保つ）
+function refreshReaderStatic() {
+  if (readerKind !== 'static' || !readerStaticEx) return;
+  const body = readerEl('reader-body');
+  const top = body.scrollTop;
+  body.innerHTML = readerStaticHtml(readerStaticEx);
+  body.scrollTop = top;
+}
+
 function openExplainReaderFor(ex) {
   if (readerKind || !ex || !ex.exp) return;
+  readerStaticEx = ex;
+  if (typeof ensureGrammarEmphasis === 'function') ensureGrammarEmphasis();
   readerEl('reader-body').innerHTML = readerStaticHtml(ex);
   setReaderQuestion(ex);
   showReaderHost('static');
@@ -152,6 +165,7 @@ function closeExplainReader() {
   if (readerSlot) readerSlot.remove();
   readerBox = null;
   readerSlot = null;
+  readerStaticEx = null;
   readerEl('reader-body').innerHTML = '';
   readerEl('reader-q').hidden = true;
   readerEl('explain-reader').hidden = true;

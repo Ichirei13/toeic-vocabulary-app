@@ -288,6 +288,7 @@ function renderLabelContents(labelId) {
       ${chip('data-label-sort', 'order', labelListView.sort === 'order', isGrammar ? '本・章順' : 'ABC順')}
     </div>
     ${items || `<p class="label-empty">このラベルの${isGrammar ? '文法の問題' : '単語'}はありません。</p>`}`;
+  if (isGrammar && typeof ensureGrammarEmphasis === 'function') ensureGrammarEmphasis(); // 解説の太字（初回だけ読む）
 }
 
 // ---- ラベルで絞り込んで解く ----

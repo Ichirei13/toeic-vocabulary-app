@@ -1714,6 +1714,10 @@ body {
   white-space: pre-line;
   margin-bottom: 12px;
 }
+/* 解説の太字（H1）。判断の決め手など、AI が選んだ 1〜2 か所。色は本文と同じ（蛍光ペンの色とぶつからない） */
+.grammar-exp-text .exp-em {
+  font-weight: 700;
+}
 .grammar-vocab-list {
   background: rgba(0, 0, 0, 0.05);
   border-radius: 10px;

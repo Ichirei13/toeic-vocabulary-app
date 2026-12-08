@@ -176,6 +176,7 @@ async function syncWithGoogleDrive({ interactive = false, silent = false } = {})
   }
 
   gdriveIsSyncing = true;
+  if (interactive) TesterLog.bump('sync');
   if (!silent) showToast('☁️ Google ドライブと同期・合算中...');
   try {
     const found = await findGoogleDriveBackupFile(token);

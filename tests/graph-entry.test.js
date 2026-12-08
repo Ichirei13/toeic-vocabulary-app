@@ -16,7 +16,7 @@ const root = path.resolve(__dirname, '..');
 // グラフの追加で起動のリクエストが 1 件でも増えたら失敗する。
 // 注: Service Worker の install（初回と sw.js の更新時だけ）は ASSETS をまとめて取るので、そこにはグラフ用のファイルも
 // 入る（オフラインで開くため）。ここで数えるのはページ自身のリクエストだけ。
-const STARTUP_REQUESTS_BASELINE = 68; // 2026-12-08: 解説の読書レイヤーのコード 3 本（css/reader.css・src/reader-prefs.js・js/explain-reader.js）を足して 65 → 68。2026-11-21: シートの高さの計算（src/sheet-size.js）を足して 51 → 52。2026-12-06: 英文法記号のコード 3 本（css/notation.css・src/notation.js・js/grammar-notation.js）を足して 60 → 63（注釈データ data/grammar_notation.js は起動時に取らない）
+const STARTUP_REQUESTS_BASELINE = 72; // 2026-12-08: テスターレポートの記録のコード 2 本（src/tester-report.js・js/tester-log.js）を足して 70 → 72。同日: 解説の太字のコード 2 本（src/emphasis.js・js/grammar-emphasis.js）を足して 68 → 70（太字データ data/grammar_emphasis.js はドリルを始めるときに読む）。同日: 解説の読書レイヤーのコード 3 本（css/reader.css・src/reader-prefs.js・js/explain-reader.js）を足して 65 → 68。2026-11-21: シートの高さの計算（src/sheet-size.js）を足して 51 → 52。2026-12-06: 英文法記号のコード 3 本（css/notation.css・src/notation.js・js/grammar-notation.js）を足して 60 → 63（注釈データ data/grammar_notation.js は起動時に取らない）
 // 2026-11-23: 発音ボタン（src/speech.js。3f3434b で追加）の分を反映して 52 → 53
 // 2026-11-29: 多形式文法問題（src/grammar-question.js・js/grammar-order-ui.js）の 2 件を足して 53 → 55
 // 2026-11-30: 文法の絞り込みが起動時に同期で引く概念の表（data/grammar_concepts.js。約 19 KB）を足して 55 → 56

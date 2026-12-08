@@ -46,6 +46,7 @@ function markExported() {
 }
 
 function downloadBackup() {
+  TesterLog.bump('backup');
   const file = backupFile();
   const url = URL.createObjectURL(file);
   const a = document.createElement('a');
