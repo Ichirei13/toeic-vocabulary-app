@@ -99,6 +99,7 @@ function openExplainReader() {
   readerBox = box;
   setReaderQuestion(ex);
   showReaderHost('drill');
+  TesterLog.bump('reader');
 }
 
 // 回答直後に呼ぶ。「自動で開く」の設定がオンのときだけ開く

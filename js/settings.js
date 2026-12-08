@@ -389,6 +389,7 @@ function closeSheet() {
 }
 
 function openFilterSheet() {
+  TesterLog.bump('filter');
   if (typeof closeHighlightFloatingUI === 'function') closeHighlightFloatingUI();
   closeSheet();
   refreshFilterApplyLabel();

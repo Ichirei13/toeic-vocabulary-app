@@ -18,6 +18,7 @@ TOEIC・英文法・単語の PWA ドリル（TOEIC Drill）。ビルド処理�
 - 解説の太字（H1）: 解説の中の「判断の決め手」を 1〜2 か所だけ太字にする。語句の表 `data/grammar_emphasis.js`（問題 ID → 本文に現れる文字列）は**生成物**。手で直さない。
   元データは `docs/emphasis/results/emphasis.json`、生成は `tools/build_grammar_emphasis.mjs`（全問の作り方・基準は `docs/emphasis/annotate-prompt.md`、バッチ分けは `tools/emphasis_batches.mjs`）。
   語句の探し方と描画の合成は `src/emphasis.js`（約束事 19）、ドリルを始めるときの遅延読み込みは `js/grammar-emphasis.js`。
+- テスターレポートの記録（改善用の解答ログなど。端末の中だけ）: `src/tester-report.js`（純粋ロジック）と `js/tester-log.js`（記録）。書き出しの画面と分析のスクリプトは未実装（設計書のフェーズ 2・3）。約束事 20。
 - 文法の絞り込み（絞り込みシートの文法の部分）: 条件の判定・選択の足し引きは `src/grammar-filter.js`（`StudyCore.makeMatcher` など。単体テストあり）、画面は `js/grammar-filter-ui.js`。
   本の定義は `js/grammar-drill.js` の `GRAMMAR_BOOKS`（定義の順が本の順。`field` が TOEIC 用 / 大学入試用、`groupOf` が章の区分）。本を足すときは、足す場所を `tests/test_book_config.py` が検出する。
 - `data/`: `words.js` / `grammar.js`（2027 件・出題 2014 問。教材ごとに ID 範囲が分かれる: 1〜、1001〜、2001〜、3001〜、4001〜、5001〜）/ `tips.js` / `grammar_graph.js` / `grammar_concepts.js`。
@@ -114,6 +115,13 @@ TOEIC・英文法・単語の PWA ドリル（TOEIC Drill）。ビルド処理�
     保存キーは作らない（`RECORD_KEYS` / `EXTRA_KEYS` / `CROSS_TAB_KEYS` に足さない）。再掲（`dup`）の問題には付けず、残す方の ID を引く。
     **文法データの解説を直して語句が一致しなくなると、`tests/unit/grammar-emphasis-data.test.js` が落ちて公開が止まる。** `node tools/build_grammar_emphasis.mjs --prune` で、一致しない語句を取り除いて作り直す。
     `tests/unit/emphasis.test.js`・`tests/unit/grammar-emphasis-data.test.js`・`tests/grammar-emphasis-ui.test.js` で確かめる。
+
+20. **テスターレポートの記録（解答ログ・機能の利用回数・不具合の兆候）は、端末の中だけに置く。** 設計は `docs/superpowers/specs/2026-12-08-tester-report-design.md`、純粋ロジックは `src/tester-report.js`、記録は `js/tester-log.js`（`TesterLog`。`js/util.js` の次に読むので、ほかの js から素直に呼べる）。
+    解答ログは 200 件ずつの塊（`toeic_alog_v1_<番号>`、今の番号は `toeic_alog_meta_v1`）に分け、最新 3000 件だけ残す。書き込みは今の塊だけ（全体を書き直さない。負荷の実測は設計書）。
+    **1 回答ごとには書かない。** メモリに溜め、20 件ごと・タブを離れるとき（`visibilitychange`）・閉じるとき（`pagehide`）に書く。機能の利用回数（`toeic_usage_v1`）も同じで、**開く操作では書かない**（約束事 16・18。`TesterLog.bump` はメモリに数えるだけ）。
+    不具合の兆候（`toeic_diag_v1`）は、エラー・保存失敗の発生時に書く（1 回の表示で 20 件まで）。`saveJSON` に乗せず `localStorage` を直接書き、失敗しても学習は止めない（書けなければその表示のあいだは記録を止める）。`failedSaveKeys` に残さない。
+    バックアップ・同期・別タブへの反映の対象外（`RECORD_KEYS` / `EXTRA_KEYS` / `CROSS_TAB_KEYS` に足さない。`BACKUP_FORMAT` は変えない）。記録を止めるキーは `toeic_tester_log_off_v1`（`'1'` で止まる）。数える機能の名前は `StudyCore.USAGE_FEATURES` の一覧だけ。
+    `tests/tester-log.test.js` と `tests/unit/tester-report.test.js` で確かめる。
 
 7〜10 と保存まわりの消失・巻き戻りは `tests/data-safety.test.js` で確かめる（経緯: 2026-11-10 の調査。番号 1〜5 のシナリオ）。
 

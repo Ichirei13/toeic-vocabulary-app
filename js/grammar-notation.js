@@ -67,6 +67,7 @@ async function openNotation(box) {
   const body = box.querySelector('#grammar-notation-body');
   btn.setAttribute('aria-expanded', 'true');
   body.hidden = false;
+  TesterLog.bump('notation');
   if (typeof GRAMMAR_NOTATION === 'undefined') notationMessage(body, '読み込み中…');
   const qid = box.dataset.qid;
   try { await loadGrammarNotation(); }

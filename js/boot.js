@@ -37,6 +37,7 @@ function reloadRecordsSavedElsewhere() {
   crossTabReloadTimer = null;
   // 保存できていない記録があるタブは、メモリにしかない回答を持っている。読み込み直すとそれを捨ててしまうので、そのままにする
   if (failedSaveKeys.size > 0) return;
+  TesterLog.bump('reload_elsewhere');
   // 同期のときと同じ読み込み直し。解いている最中の画面は作り直さない
   reloadRecordsFromStorage(false);
   if (typeof reloadActivityAndPrefs === 'function') reloadActivityAndPrefs();

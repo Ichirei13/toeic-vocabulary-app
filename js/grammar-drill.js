@@ -233,6 +233,7 @@ function startGrammarCustomDrill(ids, label, kind) {
     grammarAnsweredCount: 0,
     nearDrill: { label: String(label == null ? '' : label).slice(0, 60), kind: kind === 'theme' ? 'theme' : 'near' },
   });
+  TesterLog.bump('near');
   updateGrammarWeakBadge();
   updateFilterSummary();
   renderCurrentGrammar();
@@ -478,6 +479,7 @@ function handleGrammarAnswer(selectedIdx, btn) {
   if (state.grammarAnswered) return;
   const ex = state.grammarPool[state.currentGrammarIndex];
   const isCorrect = selectedIdx === ex.a;
+  TesterLog.setChosen(selectedIdx); // 回答の記録（recordWeakGrammar → TesterLog.noteAnswer）が、選んだ選択肢を使う
   const answerDisplay = StudyCore.formatGrammarAnswer(ex);
   playDuoSound(isCorrect);
   showDuoBanner(isCorrect, answerDisplay);
@@ -573,6 +575,7 @@ function handleGrammarSkip() {
 // 「わからない」: 正解と解説を見せて苦手に登録。スコアは増やさず、赤表示や揺れは出さない
 function handleGrammarDontKnow() {
   if (state.grammarAnswered) return;
+  TesterLog.setChosen(-1);
   const ex = state.grammarPool[state.currentGrammarIndex];
   const qType = StudyCore.questionType(ex);
   if (qType === 'order') {

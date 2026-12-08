@@ -1764,6 +1764,7 @@ function switchAppPage(page, options = {}) {
   }
   if (page === 'radar') ensureRadarPage();
   appPageShown = true;
+  if (page !== currentAppPage && (page === 'graph' || page === 'radar' || page === 'review')) TesterLog.bump(page);
   if (page !== currentAppPage && typeof resetLabelSettingsEdit === 'function') resetLabelSettingsEdit(); // js/labels-ui.js
   if (page !== 'practice' && typeof closeHighlightFloatingUI === 'function') closeHighlightFloatingUI();
   currentAppPage = page;
@@ -2103,6 +2104,7 @@ function initHomeAndPages() {
       const wasWeak = Boolean(wordWeak()[word.w]);
       const res = origRecordWeak.apply(this, arguments);
       recordAnswerPaceAndActivity('vocab', isCorrect);
+      TesterLog.noteAnswer('vocab', word, isCorrect, lastAnswerPace && lastAnswerPace.sec);
       noteSessionReview('vocab', wasWeak, Boolean(wordWeak()[word.w]), isCorrect);
       return res;
     };
@@ -2114,6 +2116,7 @@ function initHomeAndPages() {
       const wasWeak = Boolean(state.grammarWeakData[ex.id]);
       const res = origRecordWeakGrammar.apply(this, arguments);
       recordAnswerPaceAndActivity('grammar', isCorrect);
+      TesterLog.noteAnswer('grammar', ex, isCorrect, lastAnswerPace && lastAnswerPace.sec);
       noteSessionReview('grammar', wasWeak, Boolean(state.grammarWeakData[ex.id]), isCorrect);
       return res;
     };

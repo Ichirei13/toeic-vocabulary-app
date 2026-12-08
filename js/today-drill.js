@@ -93,6 +93,7 @@ function startTodayDrill() {
   clearTodayDrill();
   writeTodayDrill(plan);
   enterTodayBlock(plan.blocks[0].kind);
+  TesterLog.bump('today');
   return true;
 }
 
