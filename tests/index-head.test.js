@@ -22,7 +22,7 @@ test('index.html は、フォントの CSS にも先行接続にも触れない'
 
 test('自分のサイトの CSS は、これまでどおり普通に読み込む（見た目が崩れないよう、ブロックする）', () => {
   const local = links(head).filter(l => attr(l, 'rel') === 'stylesheet');
-  assert.deepEqual(local.map(l => attr(l, 'href')), ['home.css', 'css/app.css', 'css/shell.css', 'css/theme-ios.css', 'css/notation.css']);
+  assert.deepEqual(local.map(l => attr(l, 'href')), ['home.css', 'css/app.css', 'css/shell.css', 'css/theme-ios.css', 'css/notation.css', 'css/reader.css']);
   local.forEach(l => assert.equal(attr(l, 'media'), undefined, `${attr(l, 'href')} に media が付いている`));
 });
 

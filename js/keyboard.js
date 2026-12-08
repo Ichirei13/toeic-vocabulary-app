@@ -11,6 +11,15 @@ document.addEventListener('keydown', e => {
   // 修飾キー（Command, Ctrl, Alt）が押されている時はブラウザ操作を優先
   if (e.ctrlKey || e.metaKey || e.altKey) return;
 
+  // 解説の読書レイヤーが開いている間の Esc: 蛍光ペンの操作中ならそちらを先に解き、なければレイヤーを閉じる
+  if (e.key === 'Escape' && typeof isExplainReaderOpen === 'function' && isExplainReaderOpen()) {
+    e.preventDefault();
+    if (typeof isHighlightFloatingOpen === 'function' && isHighlightFloatingOpen()) closeHighlightFloatingUI();
+    else if (typeof isHighlightPenActive === 'function' && isHighlightPenActive()) resetHighlightPen();
+    else closeExplainReader();
+    return;
+  }
+
   if (document.getElementById('filter-nudge-modal') && document.getElementById('filter-nudge-modal').classList.contains('open')) {
     // モーダルが開いている間は、背後の問題に答えたり次へ進んだりしない
     if (e.key === 'Escape') dismissNudge();
