@@ -6,6 +6,9 @@ const SESSION_KEY = 'toeic_session';
 // グラフの「近い問題を解く」の続き。この端末だけに置く（バックアップ・同期・別のタブへの反映の対象にしない。
 // RECORD_KEYS / EXTRA_KEYS / CROSS_TAB_KEYS に足さないこと）。中身は { ids, index, score, answered, label }
 const NEAR_DRILL_KEY = 'toeic_near_drill_v1';
+// 「今日の復習」の計画と進み具合（src/today-review.js の計画の形）。近い問題と同じく、この端末だけに置く
+// （RECORD_KEYS / EXTRA_KEYS / CROSS_TAB_KEYS に足さないこと。学習記録ではないので saveJSON にも乗せない）
+const TODAY_DRILL_KEY = 'toeic_today_drill_v1';
 // 出題中の並びは、単語を RAW_WORDS の番号、文法を問題の id で保存する。戻すときの逆引き用
 const WORD_INDEX = new Map(RAW_WORDS.map((w, i) => [w, i]));
 const GRAMMAR_BY_ID = new Map(RAW_GRAMMAR.map(g => [g.id, g]));
@@ -112,8 +115,8 @@ function sessionSignature(app) {
 // 本ごとの続きは home.js の saveBookSessionSnapshot が別に持つ（同じ形）
 function sessionSnapshot() {
   const sessions = loadJSON(SESSION_KEY, {});
-  // 近い問題の出題中は、通常の続きを書き換えない（保存済みのものをそのまま返す。バックアップにも通常の続きが入る）
-  if (nearDrillActive()) return sessions;
+  // 近い問題・今日の復習の出題中は、通常の続きを書き換えない（保存済みのものをそのまま返す。バックアップにも通常の続きが入る）
+  if (customDrillActive()) return sessions;
   // 回答済みの問題は開き直したときに出し直さないよう、次の問題から再開する
   if (state.app === 'grammar') {
     sessions.grammar = {
@@ -136,13 +139,105 @@ function sessionSnapshot() {
 }
 
 function saveSession() {
-  // 近い問題の出題中は、通常の続き（SESSION_KEY）に触れず、専用のキーにだけ保存する
+  // 近い問題・今日の復習の出題中は、通常の続き（SESSION_KEY）に触れず、専用のキーにだけ保存する
   if (nearDrillActive()) { saveNearDrill(); return; }
+  if (todayDrillActive()) { saveTodayDrill(); return; }
   saveJSON(SESSION_KEY, sessionSnapshot());
 }
 
 function nearDrillActive() {
   return state.app === 'grammar' && !!state.nearDrill;
+}
+
+// ---- 今日の復習の出題（js/today-drill.js が始める。ここは保存・復元と、通常の続きとの切り分け） ----
+// 出題中の状態は state.todayDrill（計画。block が今のブロック）に持ち、今の問題の並びと位置は単語・文法の state が持つ
+
+function todayDateString() {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+
+// 今のブロックの種類（'vocab' | 'grammar'）。出題中でなければ null
+function todayDrillKind() {
+  const p = state.todayDrill;
+  return p && p.blocks && p.blocks[p.block] ? p.blocks[p.block].kind : null;
+}
+
+// 今、画面が今日の復習のブロックを出しているか（ブロックの種類と今のアプリが同じときだけ。別のアプリを開いているあいだは通常の出題）
+function todayDrillActive() {
+  return !!state.todayDrill && state.app === todayDrillKind();
+}
+
+// 通常の出題の続き（SESSION_KEY・本ごとの続き）に触れてはいけない出題中か
+function customDrillActive() {
+  return nearDrillActive() || todayDrillActive();
+}
+
+function saveTodayDrill() {
+  const p = state.todayDrill;
+  if (!p) return;
+  // 回答済みの問題は開き直したときに出し直さないよう、次の問題から再開する（通常の続きと同じ）
+  if (todayDrillKind() === 'grammar') {
+    p.index = Math.min(state.currentGrammarIndex + (state.grammarAnswered ? 1 : 0), state.grammarPool.length);
+    p.score = state.grammarScore;
+    p.answered = state.grammarAnsweredCount;
+  } else {
+    p.index = Math.min(state.currentIndex + (state.answered ? 1 : 0), state.pool.length);
+    p.score = state.score;
+    p.answered = state.answeredCount;
+  }
+  writeTodayDrill(p);
+}
+
+// 学習記録ではないので saveJSON（failedSaveKeys）に乗せない。書けなくても学習は止めない
+function writeTodayDrill(plan) {
+  try { localStorage.setItem(TODAY_DRILL_KEY, JSON.stringify(plan)); } catch (e) { /* 書けなければ、再開できないだけ */ }
+}
+
+// 今日の復習をやめる（メモリの計画と、保存した計画の両方を消す）。出題そのものは呼び出し側が入れ替える
+function clearTodayDrill() {
+  state.todayDrill = null;
+  try { localStorage.removeItem(TODAY_DRILL_KEY); } catch (e) { /* 消せなくても、次に読むときに形を確かめる */ }
+}
+
+// 通常の出題に戻る経路から呼ぶ。今のブロックがこのアプリのものなら、今日の復習は終わり（別のアプリのブロックは残す）
+function clearTodayDrillFor(app) {
+  if (todayDrillKind() === app) clearTodayDrill();
+}
+
+// 保存した計画が今のデータで使えるか
+function isKnownTodayKey(kind, key) {
+  return kind === 'grammar' ? GRAMMAR_BY_ID.has(key) : !!RAW_WORDS[key];
+}
+
+// 保存した今日の復習の続きを読み、app のブロックなら出題に戻して true。
+// 別のアプリのブロックのときは、計画だけをメモリに戻して false（通常の出題のまま）。壊れている・古い・解き終えているときは消して false
+function restoreTodayDrill(app) {
+  let raw = null;
+  try { raw = localStorage.getItem(TODAY_DRILL_KEY); } catch (e) { return false; }
+  if (raw === null) return false;
+  let parsed = null;
+  try { parsed = JSON.parse(raw); } catch (e) { parsed = null; }
+  const plan = StudyCore.sanitizePlan(parsed, todayDateString(), isKnownTodayKey);
+  if (!plan) { clearTodayDrill(); return false; }
+  const block = plan.blocks[plan.block];
+  if (block.kind !== app) { state.todayDrill = plan; return false; }
+  if (block.kind === 'vocab' && state.mode !== block.mode) { clearTodayDrill(); return false; } // 解く途中でモードが変わった
+  clearNearDrill(); // 近い問題と今日の復習が同時に残らないように
+  resetReview();
+  if (block.kind === 'grammar') {
+    Object.assign(state, {
+      grammarPool: block.keys.map(id => GRAMMAR_BY_ID.get(id)),
+      currentGrammarIndex: plan.index, grammarScore: plan.score, grammarAnsweredCount: plan.answered,
+    });
+  } else {
+    Object.assign(state, {
+      pool: block.keys.map(k => RAW_WORDS[k]),
+      currentIndex: plan.index, score: plan.score, answeredCount: plan.answered,
+    });
+  }
+  state.todayDrill = plan;
+  return true;
 }
 
 function saveNearDrill() {
@@ -197,6 +292,7 @@ function restoreSession(app) {
   const score = Number.isInteger(saved.score) ? saved.score : 0;
   const answered = Number.isInteger(saved.answered) ? saved.answered : 0;
   if (app === 'grammar') clearNearDrill(); // 通常の続きに戻すので、近い問題の出題は終わり
+  clearTodayDrillFor(app); // 今日の復習のブロックも終わり（別のアプリのブロックは残す）
   resetReview();
   if (app === 'grammar') {
     Object.assign(state, { grammarPool: pool, currentGrammarIndex: index, grammarScore: score, grammarAnsweredCount: answered });

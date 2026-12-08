@@ -589,8 +589,8 @@ function recordCurrentBookPreset(updateLastBook = false) {
 // 参考書ごとの途中セッション保存（他の参考書に行っても前の参考書の続きを保持できるようにする）
 // 保存する形は settings.js の sessionSnapshot と同じ。違うのは本ごとのキー（'grammar:kin' など）で持つ点
 function saveBookSessionSnapshot() {
-  // 近い問題の出題中は、本ごとの続きを書き換えない（settings.js の sessionSnapshot と同じ扱い）
-  if (state.app === 'grammar' && state.nearDrill) return;
+  // 近い問題・今日の復習の出題中は、本ごとの続きを書き換えない（settings.js の sessionSnapshot と同じ扱い）
+  if (customDrillActive()) return;
   const bookSessions = loadJSON(BOOK_SESSIONS_KEY, {});
   if (state.app === 'grammar') {
     const key = `grammar:${grammarBookKey()}`;
@@ -625,6 +625,7 @@ function restoreBookSessionSnapshot(kind, bookId) {
   const score = Number.isInteger(saved.score) ? saved.score : 0;
   const answered = Number.isInteger(saved.answered) ? saved.answered : 0;
   if (kind === 'grammar') clearNearDrill(); // 本の続きに戻すので、近い問題の出題は終わり
+  clearTodayDrillFor(kind); // 今日の復習のブロックも終わり
   resetReview();
   if (kind === 'grammar') {
     Object.assign(state, { grammarPool: pool, currentGrammarIndex: index, grammarScore: score, grammarAnsweredCount: answered });
@@ -1050,6 +1051,7 @@ function renderReviewPage() {
       <p class="review-today">${mastered > 0
         ? `${pomeranianImage('praise-medal', 'review-mascot', 32)}<span>今日は苦手を <b>${mastered} 問</b> 克服しました！</span>`
         : '苦手を正解して、間隔をあけた復習を最後まで終えると「克服」になります。'}</p>
+      ${typeof todayReviewCardHtml === 'function' ? todayReviewCardHtml() : ''}
       ${block('vocab', '単語', `モード：${MODE_LABELS[state.mode || 'e2j']}`)}
       ${block('grammar', '文法', '全 4 冊')}
       <section class="review-block" aria-label="文法グラフ">

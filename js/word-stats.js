@@ -291,6 +291,7 @@ let state = {
   guideChapter: 'all',
   grammarPool: [],
   nearDrill: null, // グラフの「近い問題を解く」「テーマの問題を解く」の出題中だけ { label, kind: 'near' | 'theme' }。通常の出題の続きとは別に持つ
+  todayDrill: null, // 「今日の復習」の出題中だけ、計画 { date, blocks: [{ kind, keys, mode? }], block, index, score, answered }。通常の出題の続きとは別に持つ（js/settings.js）
   currentGrammarIndex: 0,
   grammarScore: 0,
   grammarAnsweredCount: 0,

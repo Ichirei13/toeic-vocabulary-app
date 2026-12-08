@@ -1251,7 +1251,17 @@ body {
 }
 .choices.compact .choice-text { display: none; }
 .choices.compact .choice-btn.correct .choice-label,
-.choices.compact .choice-btn.wrong .choice-label { color: #fff; }
+.choices.compact .choice-btn.wrong .choice-label,
+.choices.compact .choice-btn.correct .choice-tag,
+.choices.compact .choice-btn.wrong .choice-tag { color: #fff; }
+
+/* 単語ドリルの選択肢の記号（A〜D）。縮めたときだけ見せる（文法ドリルの .choice-label は常に出す） */
+.choice-tag { display: none; }
+.choices.compact .choice-tag {
+  display: inline-block;
+  font-weight: 700;
+  color: var(--accent);
+}
 
 .grammar-your-ans {
   font-size: 13px;

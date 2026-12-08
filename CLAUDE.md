@@ -7,6 +7,7 @@ TOEIC・英文法・単語の PWA ドリル（TOEIC Drill）。ビルド処理�
 
 - 本体: `index.html` ＋ `home.js` / `home.css`（ホーム・復習・設定・グラフの画面）＋ `js/*.js`（ドリル、フィルター、バックアップ、Google ドライブ同期 など）＋ `css/`。
 - `src/*.js`: DOM にも localStorage にも触れない純粋ロジック（ブラウザでは `StudyCore.*`、Node では `require`）。単体テストは `tests/unit/`。
+  今日の復習の出題計画は `src/today-review.js`（約束事 17）。
 - `vendor/`: d3-force 3.0.0 とその依存（UMD、無改変）。グラフを開いたときだけ読む。配置の力の定義は `src/graph-force.js` で、
   ビルド（`tools/lib/layout.mjs`）とアプリ（`js/graph-view.js`）が共有する。`GRAPH_LAYOUT` を変えると生成物 `data/grammar_graph.js` の座標が変わる
   （`tests/build_graph.test.js` がコミット済みの座標の再現を確かめる）。実行時の調整は教材軸が `GRAPH_RUNTIME`、文法軸（16 概念の円周配置）は `GRAPH_GRAMMAR` で行う。
@@ -86,6 +87,14 @@ TOEIC・英文法・単語の PWA ドリル（TOEIC Drill）。ビルド処理�
     段階（①節 ②主節 ③全部）はメモリだけで覚え、保存キーは作らない（`RECORD_KEYS` / `EXTRA_KEYS` / `CROSS_TAB_KEYS` に足さない）。注釈は AI が付けたもので誤りがありうるので、画面に注意書きを出す。
     注釈が無い・壊れているときは、解説の画面を壊さずメッセージだけ出す。ラベルの目印（`.ntn-lb`）は inline のままにする（inline-block にすると、折り返した行の先頭の要素のラベルが前の行に出る）。
     `tests/grammar-notation-ui.test.js`・`tests/unit/notation.test.js`・`tests/unit/grammar-notation-data.test.js` で確かめる。
+
+17. **「今日の復習」は、通常の出題の続きを書き換えない。** 復習画面のカードから始め、今日の目標の残り（目標 0・達成済みなら 30 問）を、単語の続き 4 割・文法の続き 3 割・要復習の苦手 3 割で組む
+    （計画の作り方は `src/today-review.js`、候補集め・ブロックの進行は `js/today-drill.js`、設計は `docs/superpowers/specs/2026-12-06-todays-review-design.md`）。単語 → 文法の 2 ブロックで解く。
+    出題中（`state.todayDrill`。今のブロックの種類と `state.app` が同じとき `todayDrillActive()`）は `SESSION_KEY` と本ごとの続きに触れず、続きはこの端末だけのキー `toeic_today_drill_v1` に置く
+    （バックアップ・同期・別のタブへの反映の対象外。`RECORD_KEYS` / `EXTRA_KEYS` / `CROSS_TAB_KEYS` に足さない。`saveJSON` に乗せず `localStorage` を直接書き、失敗は無視する）。
+    通常の続きに触れてはいけない判定は `customDrillActive()`（近い問題 + 今日の復習）に 1 本化してある。通常の出題に戻る経路（`applyFilters`・`applyGrammarFilters`・`restoreSession`・`restoreBookSessionSnapshot`）は
+    `clearTodayDrillFor(app)` で、そのアプリのブロックの印を消す。別のアプリのブロックは残る（`setApp` が戻ったときに `restoreTodayDrill` で続きから）。近い問題を始めると今日の復習は終わる。
+    保存した計画は読み込むときに形・日付・問題の実在を確かめ（`StudyCore.sanitizePlan`）、合わなければ捨てる。`tests/today-drill.test.js` と `tests/unit/today-review.test.js` で確かめる。
 
 7〜10 と保存まわりの消失・巻き戻りは `tests/data-safety.test.js` で確かめる（経緯: 2026-11-10 の調査。番号 1〜5 のシナリオ）。
 

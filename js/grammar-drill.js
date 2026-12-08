@@ -199,6 +199,7 @@ function filteredGrammar() {
 
 function applyGrammarFilters() {
   clearNearDrill(); // フィルターで出題し直すので、近い問題の出題は終わり
+  clearTodayDrillFor('grammar'); // 今日の復習の文法のブロックも終わり
   // 教材順は 本順（GRAMMAR_BOOK_IDS）→ 章（ch）→ 本の問題番号（ポラリス2は rule.number、その他は id）
   state.grammarPool = arrangePool(
     filteredGrammar(),
@@ -222,6 +223,7 @@ function startGrammarCustomDrill(ids, label, kind) {
   const pool = (Array.isArray(ids) ? ids : []).map(id => GRAMMAR_BY_ID.get(id)).filter(Boolean);
   if (pool.length === 0) return false;
   saveSession();                                   // 今の続き（通常の、または前の近い問題の）を先に保存する
+  clearTodayDrill();                               // 今日の復習の途中だったときは、そちらは終わり（近い問題を優先する）
   if (state.app !== 'grammar') setApp('grammar');  // 単語から来たときは文法に切り替える（表示の切り替えも含む）
   resetReview();
   Object.assign(state, {
@@ -288,7 +290,7 @@ function renderCurrentGrammar() {
   if (!review && state.currentGrammarIndex >= state.grammarPool.length) {
     // テーマの演習（レーダーのページから）はレーダーへ、近い問題（グラフから）はグラフへ戻る。exitNearDrill で state.nearDrill が消えるので先に決める
     const backToRadar = nearDrillActive() && !!state.nearDrill && state.nearDrill.kind === 'theme';
-    container.innerHTML = `<div class="card completion-card">${pomeranianImage('celebrate', 'completion-mascot', 96)}<div class="meaning-display">文法ドリル完了！</div><div style="font-size:14px;color:var(--muted);margin-top:8px;">正答: ${state.grammarScore} / ${state.grammarAnsweredCount}</div>${typeof completionPraiseHtml === 'function' ? completionPraiseHtml(state.grammarScore, state.grammarAnsweredCount) : ''}${typeof sessionReviewHtml === 'function' ? sessionReviewHtml('grammar') : ''}${nearDrillActive() ? `<button type="button" class="home-weak-btn near-drill-back">${backToRadar ? 'レーダーに戻る' : 'グラフに戻る'}</button>` : (typeof completionActionsHtml === 'function' ? completionActionsHtml('grammar') : '')}</div>`;
+    container.innerHTML = `<div class="card completion-card">${pomeranianImage('celebrate', 'completion-mascot', 96)}<div class="meaning-display">文法ドリル完了！</div><div style="font-size:14px;color:var(--muted);margin-top:8px;">正答: ${state.grammarScore} / ${state.grammarAnsweredCount}</div>${typeof completionPraiseHtml === 'function' ? completionPraiseHtml(state.grammarScore, state.grammarAnsweredCount) : ''}${typeof sessionReviewHtml === 'function' ? sessionReviewHtml('grammar') : ''}${nearDrillActive() ? `<button type="button" class="home-weak-btn near-drill-back">${backToRadar ? 'レーダーに戻る' : 'グラフに戻る'}</button>` : (todayDrillActive() ? todayDrillCompletionHtml() : (typeof completionActionsHtml === 'function' ? completionActionsHtml('grammar') : ''))}</div>`;
     const backBtn = container.querySelector('.near-drill-back');
     // 通常の続きに戻してからグラフ（またはレーダー）を開く（解き終えた問題で、通常の続きを上書きしないため）
     if (backBtn) backBtn.addEventListener('click', () => { exitNearDrill(); switchAppPage(backToRadar ? 'radar' : 'graph'); });

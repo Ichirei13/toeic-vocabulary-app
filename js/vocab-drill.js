@@ -107,7 +107,7 @@ function renderCurrent() {
   }
 
   if (!review && state.currentIndex >= state.pool.length) {
-    container.innerHTML = `<div class="card completion-card">${pomeranianImage('celebrate', 'completion-mascot', 96)}<div class="meaning-display">完了！</div><div style="font-size:14px;color:var(--muted);margin-top:8px;">正答: ${state.score} / ${state.answeredCount}</div>${typeof completionPraiseHtml === 'function' ? completionPraiseHtml(state.score, state.answeredCount) : ''}${typeof sessionReviewHtml === 'function' ? sessionReviewHtml('vocab') : ''}${typeof completionActionsHtml === 'function' ? completionActionsHtml('vocab') : ''}</div>`;
+    container.innerHTML = `<div class="card completion-card">${pomeranianImage('celebrate', 'completion-mascot', 96)}<div class="meaning-display">完了！</div><div style="font-size:14px;color:var(--muted);margin-top:8px;">正答: ${state.score} / ${state.answeredCount}</div>${typeof completionPraiseHtml === 'function' ? completionPraiseHtml(state.score, state.answeredCount) : ''}${typeof sessionReviewHtml === 'function' ? sessionReviewHtml('vocab') : ''}${todayDrillActive() ? todayDrillCompletionHtml() : (typeof completionActionsHtml === 'function' ? completionActionsHtml('vocab') : '')}</div>`;
     choicesDiv.innerHTML = '';
     updateFooter();
     return;
@@ -133,7 +133,7 @@ function renderCurrent() {
     options.forEach((opt, idx) => {
       const btn = document.createElement('button');
       btn.className = 'choice-btn';
-      btn.innerHTML = `<span class="choice-key">${idx + 1}</span><span class="choice-text">${state.mode === 'e2j' ? opt.m : opt.w}</span>`;
+      btn.innerHTML = `<span class="choice-key">${idx + 1}</span><span class="choice-tag">${String.fromCharCode(65 + idx)}</span><span class="choice-text">${state.mode === 'e2j' ? opt.m : opt.w}</span>`;
       if (!review) btn.onclick = () => handleAnswer(opt, btn);
       if (review) {
         if (opt.w === word.w) btn.classList.add('correct');
@@ -262,9 +262,19 @@ function answerChoice(isCorrect, selectedBtn) {
   showAnswerDetails();
 }
 
+// 回答後・見直し中は、選択肢のタップで記号だけの1行に縮めて解説を広く読める（再タップで戻る。文法ドリルと同じ）。
+// タイプ入力・カードモードは選択肢が無いので何も起きない。縮んだ状態はメモリだけで持ち、保存しない
+function bindChoiceCompactToggle() {
+  const choicesDiv = document.getElementById('choices-container');
+  choicesDiv.querySelectorAll('.choice-btn').forEach(b => {
+    b.onclick = () => choicesDiv.classList.toggle('compact');
+  });
+}
+
 // 回答後に品詞・例文・豆知識を見せて次へボタンを出す（4択・タイプ共通）
 function showAnswerDetails() {
   revealPos();
+  bindChoiceCompactToggle();
   document.getElementById('example-box').style.display = 'block';
   const tip = document.getElementById('tip-box');
   if (tip) {
@@ -398,5 +408,6 @@ function updateFooter() {
   saveSession();
   // 別ファイルの新しい関数。読み込む版が混ざっても、上の保存を飛ばさないよう最後に、有無を確かめて呼ぶ
   if (typeof updateNearDrillBanner === 'function') updateNearDrillBanner();
+  if (typeof updateTodayDrillBanner === 'function') updateTodayDrillBanner();
 }
 
