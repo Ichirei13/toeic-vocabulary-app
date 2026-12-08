@@ -19,7 +19,7 @@ const TABLE = load('grammar_emphasis.js', 'GRAMMAR_EMPHASIS');
 const RAW = load('grammar.js', 'RAW_GRAMMAR');
 const BY_ID = new Map(RAW.map(q => [q.id, q]));
 // 全問の生成が済んだら、生成の失敗を見逃さないよう、ここを実際の件数に近い値へ上げる
-const MIN_ENTRIES = 4;
+const MIN_ENTRIES = 1900;
 
 test('件数が極端に減っていない（生成の失敗を見逃さない）', () => {
   assert.ok(Object.keys(TABLE).length >= MIN_ENTRIES, `件数 ${Object.keys(TABLE).length}`);
