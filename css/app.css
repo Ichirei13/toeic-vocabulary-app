@@ -223,11 +223,13 @@
 
 /* 全テーマ・全モード共通の回答結果バナー */
 #practice-page .duo-banner {
+  position: relative;
   display: flex;
   align-items: center;
   flex: 0 0 auto;
   gap: 10px;
-  padding: 8px 12px;
+  padding: 14px 12px 6px; /* 上の 14px はつまみ（.duo-banner-grab）の場所。前は 8px・8px で、全体は 4px 高い（横画面の上限 64px と同じ） */
+  transition: transform 0.18s ease; /* つまみを離したとき、元の位置へ戻す */
   border: 1px solid var(--ui-border);
   border-radius: 14px;
   margin: 0 20px 8px;
@@ -245,6 +247,45 @@
 }
 #practice-page .duo-banner.hide {
   display: none !important;
+}
+/* この回答の間だけ隠す（格納）。戻すつまみは出さない。次の回答で class が付け直されると、また出る */
+#practice-page .duo-banner.stowed {
+  display: none;
+}
+/* 選択肢を1行に縮めたら、バナーも隠して解説の領域を広げる（戻すと出る） */
+#practice-page:has(#choices-container.compact) .duo-banner {
+  display: none;
+}
+/* バナーの上端の帯。下へ動かすかタップで格納する */
+.duo-banner-grab {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 14px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: none; /* 押したまま動かしても、バナーの中身がスクロールしない */
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.duo-banner-grab::before {
+  content: '';
+  width: 36px;
+  height: 4px;
+  border-radius: 2px;
+  background: currentColor;
+  opacity: 0.3;
+}
+.duo-banner-grab:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
+  border-radius: 8px;
 }
 .duo-banner-icon {
   width: 44px;
