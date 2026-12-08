@@ -151,6 +151,7 @@ function feedbackPose(isCorrect, { review = false, skipped = false, flash = fals
 function showDuoBanner(isCorrect, answerText, { review = false, skipped = false, flash = false } = {}) {
   const banner = document.getElementById('duo-banner');
   if (!banner) return;
+  bindDuoBannerStow();
   const mascot = document.querySelector('#duo-banner-icon img');
   const title = document.getElementById('duo-banner-title');
   const sub = document.getElementById('duo-banner-sub');
@@ -161,7 +162,10 @@ function showDuoBanner(isCorrect, answerText, { review = false, skipped = false,
     if (isCorrect) duoXP += 10;
   }
   document.getElementById('practice-page').classList.add('has-feedback');
+  // className を付け直すので、前の回答で格納した状態（stowed）も消え、このバナーは出る
   banner.className = `duo-banner ${isCorrect ? 'correct' : 'wrong'}`;
+  banner.style.transform = '';
+  banner.style.transition = '';
   banner.scrollTop = 0;
   const pose = feedbackPose(isCorrect, { review, skipped, flash });
   setPomeranianPose(mascot, pose);
@@ -183,4 +187,67 @@ function hideDuoBanner() {
   const banner = document.getElementById('duo-banner');
   if (banner) banner.classList.add('hide');
   document.getElementById('practice-page')?.classList.remove('has-feedback');
+}
+
+// 回答後のバナーを、この回答の間だけ隠す（格納）。戻すつまみは出さない。
+// 保存はしない。次の回答で showDuoBanner が class を付け直すと、また出る。
+function stowDuoBanner() {
+  const banner = document.getElementById('duo-banner');
+  if (!banner) return;
+  banner.style.transform = '';
+  banner.style.transition = '';
+  banner.classList.add('stowed');
+}
+
+// つまみ（.duo-banner-grab）の操作。下へ DUO_STOW_DISTANCE 以上動かして離すか、タップで格納する。
+// 少ししか動かさなければ元の位置に戻す。距離はタブバーの格納（js/shell-chrome.js の THRESHOLD）と同じ。
+const DUO_STOW_DISTANCE = 36;
+function bindDuoBannerStow() {
+  const banner = document.getElementById('duo-banner');
+  const grab = document.getElementById('duo-banner-grab');
+  if (!banner || !grab || grab.dataset.bound) return;
+  grab.dataset.bound = '1';
+  let pointerId = null, startY = 0, dy = 0, dragging = false, suppressClick = false;
+  const move = e => {
+    if (e.pointerId !== pointerId) return;
+    dy = Math.max(0, e.clientY - startY); // 下向きだけ追う
+    if (!dragging && dy > 8) {
+      dragging = true;
+      banner.style.transition = 'none';
+    }
+    if (dragging) banner.style.transform = `translateY(${dy}px)`;
+  };
+  const finish = e => {
+    if (e.pointerId !== pointerId) return;
+    document.removeEventListener('pointermove', move);
+    document.removeEventListener('pointerup', finish);
+    document.removeEventListener('pointercancel', finish);
+    pointerId = null;
+    if (!dragging) return; // 動かしていなければ、続けて出る click をタップとして扱う
+    dragging = false;
+    // ドラッグの直後に出る click を捨て、動かしたついでに二度隠れたりしないようにする
+    suppressClick = true;
+    setTimeout(() => { suppressClick = false; }, 350);
+    if (dy >= DUO_STOW_DISTANCE) {
+      stowDuoBanner();
+    } else {
+      banner.style.transition = '';
+      banner.style.transform = '';
+    }
+  };
+  grab.addEventListener('pointerdown', e => {
+    if (pointerId !== null || (e.pointerType === 'mouse' && e.button !== 0)) return;
+    pointerId = e.pointerId;
+    startY = e.clientY;
+    dy = 0;
+    dragging = false;
+    document.addEventListener('pointermove', move);
+    document.addEventListener('pointerup', finish);
+    document.addEventListener('pointercancel', finish);
+  });
+  // タップ（キーボードの Enter・Space を含む）で格納する
+  grab.addEventListener('click', () => {
+    if (suppressClick) return;
+    stowDuoBanner();
+  });
 }
