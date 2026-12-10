@@ -3003,3 +3003,149 @@ mark.grammar-hl-b { background: var(--hl-b); }
 .label-row-hl {
   border-style: dashed;
 }
+
+/* === ビジネス テーマ（配色指示書のパレット business-2） ===
+   すべて [data-theme="business"] の中に閉じてあり、他のテーマには影響しない。端末がダークでもライトのまま。
+   起動のリクエスト数を増やさないよう、別ファイルにせずここに置く（tests/graph-entry.test.js が数を確かめる）。
+   3 色で組む（面積比 70 : 25 : 5）:
+     base   #CDCCC9（グレー）… ページの背景・カード・シート
+     sub    #EE9F2F（オレンジ）… 選択中のタブ・区分・チップ、見出しの帯
+     accent #215270（紺）… 主ボタン・リンク・強調
+   派生色は配色指示書の式（color-mix(in oklab, …)）で計算した値を 16 進で書いている。
+   グラフ（Canvas）は CSS 変数の値をそのまま fillStyle に渡すので、color-mix() の文字列を渡さないため。
+   例外: 正解・不正解・蛍光ペン・グラフの状態の色は、意味を表す色なので 3 色の制限から外す（✓/✗ と文字も添えてある）。
+   コントラスト比は tests/theme-business.test.js が確かめる（本文 4.5 以上）。 */
+
+[data-theme="business"] {
+  color-scheme: light;
+
+  /* パレット本体 */
+  --c-base: #CDCCC9;
+  --c-sub: #EE9F2F;
+  --c-accent: #215270;
+  /* 派生色 */
+  --c-bg: #D4D4D1;            /* base 85% + 白。ページ背景（真っ白にはしない） */
+  --c-surface: #EBEAE9;       /* base 40% + 白。カード・入力欄 */
+  --c-sub-soft: #DFC3A2;      /* sub 35% + bg。sub の薄い版 */
+  --c-sub-strong: #774D12;    /* sub 60% + 黒。sub を文字に使うとき */
+  --c-accent-hover: #184059;  /* accent 85% + 黒 */
+  --c-text: #312A22;          /* sub 12% + #1C1C1C。ほぼ黒 */
+  --c-text-muted: #4E4841;    /* text 80% + bg（指示書の 65% では 4.19 で 4.5 に届かず、少し暗い面の上でも読めるよう割合だけ変えた） */
+  --c-border: #B9B8B4;        /* text 15% + bg */
+
+  /* アプリの色変数への割り当て */
+  --bg-page: var(--c-bg);
+  --bg-page-gradient: linear-gradient(180deg, #D4D4D1 0%, #D4D4D1 100%);
+  --text-page: var(--c-text);
+  --bg-card: var(--c-surface);
+  --text-card: var(--c-text);
+  --text-card-muted: var(--c-text-muted);
+  --bg-card-border: var(--c-border);
+  --ui-surface: rgba(49, 42, 34, 0.06);
+  --ui-border: var(--c-border);
+  --text-muted: var(--c-text-muted);
+  --accent: var(--c-accent);
+  --accent-glow: rgba(33, 82, 112, 0.22);
+  --accent-btn-bg: var(--c-accent);
+  --accent-btn-text: #FFFFFF;
+  --correct: #2A7353;
+  --correct-bg: #2A7353;
+  --correct-border: #23624A;
+  --correct-glow: rgba(42, 115, 83, 0.22);
+  --wrong: #A8352A;
+  --wrong-bg: #A8352A;
+  --wrong-border: #8F2D24;
+  --wrong-glow: rgba(168, 53, 42, 0.22);
+  --sheet-bg: var(--c-bg);
+  --sheet-text: var(--c-text);
+  --sheet-close-bg: rgba(49, 42, 34, 0.08);
+  --top-sheet-bg: var(--c-bg);
+  --top-sheet-border: var(--c-border);
+  --gold: var(--c-sub-strong);
+  /* 設定画面・シートが使う固定ダーク色（--fd-*）も、パレットの明るい色に差し替える */
+  --fd-bg: var(--c-bg);
+  --fd-surface: var(--c-surface);
+  --fd-field: var(--c-bg);
+  --fd-border: var(--c-border);
+  --fd-text: var(--c-text);
+  --fd-muted: var(--c-text-muted);
+}
+
+/* --- sub（オレンジ）: 選択中のもの・見出しの帯。上の文字はほぼ黒（6.5） --- */
+[data-theme="business"] .top-page-nav { background: rgba(49, 42, 34, 0.04); }
+[data-theme="business"] .top-page-tab.active,
+[data-theme="business"] .segment.active,
+[data-theme="business"] .top-sheet .segment.active,
+[data-theme="business"] .top-sheet .chip.active {
+  background: var(--c-sub);
+  border-color: var(--c-sub);
+  color: var(--c-text);
+  box-shadow: 0 2px 6px rgba(238, 159, 47, 0.3);
+}
+[data-theme="business"] .home-streak-badge {
+  background: var(--c-sub-soft);
+  border-color: var(--c-sub);
+  color: var(--c-text);
+}
+[data-theme="business"] .home-others-scroll { background: rgba(49, 42, 34, 0.04); }
+[data-theme="business"] .home-other-bar { background: rgba(49, 42, 34, 0.1); }
+
+/* --- accent（紺）: 主ボタン --- */
+[data-theme="business"] .next-btn:hover,
+[data-theme="business"] .home-btn-primary:hover { background: var(--c-accent-hover); }
+
+/* 文法ドリルの選択肢の記号（A〜D）は accent の文字なので、正解・不正解の塗りの上では白にする（紺のままだと読めない） */
+[data-theme="business"] .choice-btn.correct .choice-label,
+[data-theme="business"] .choice-btn.wrong .choice-label { color: #FFFFFF; }
+
+/* --- 設定画面: 固定ダーク用に直書きされている色を、明るいシートに合わせる --- */
+[data-theme="business"] .settings-theme-card,
+[data-theme="business"] .settings-menu-item {
+  background: var(--c-surface);
+  border-color: var(--c-border);
+  color: var(--c-text);
+}
+[data-theme="business"] .settings-theme-card:hover,
+[data-theme="business"] .settings-menu-item:hover { background: #E2E1DF; border-color: #ADABA7; }
+[data-theme="business"] .settings-theme-card.active {
+  background: var(--c-sub-soft);
+  border-color: var(--c-sub);
+  color: var(--c-text);
+  box-shadow: 0 0 0 1px var(--c-sub);
+}
+[data-theme="business"] .settings-theme-check { color: var(--c-text); }
+[data-theme="business"] .settings-menu-item-arrow { color: var(--c-text-muted); }
+/* 操作ボタン（標準に戻す・Obsidian 連携）とデータの状況。暗い背景向けの薄い灰色がベタ書きなので、明るいカードでは読めない */
+[data-theme="business"] .settings-action-btn {
+  background: var(--c-surface);
+  border-color: var(--c-border);
+  color: var(--c-accent);
+}
+[data-theme="business"] .settings-action-btn:hover {
+  background: #E2E1DF;
+  border-color: #ADABA7;
+  color: var(--c-accent);
+}
+[data-theme="business"] .settings-data-status { border-color: var(--c-border); }
+[data-theme="business"] .settings-status-title { color: var(--c-text-muted); }
+[data-theme="business"] .settings-status-row { color: var(--c-text); }
+[data-theme="business"] .settings-status-badge { color: var(--c-accent); background: rgba(33, 82, 112, 0.1); }
+/* バックアップのシート（sheet-fixed-dark）も、暗い背景向けのベタ書きを差し替える */
+[data-theme="business"] .bottom-sheet.sheet-fixed-dark .backup-back { color: var(--c-accent) !important; }
+[data-theme="business"] .bottom-sheet.sheet-fixed-dark .backup-table th { color: var(--c-text-muted) !important; }
+[data-theme="business"] .bottom-sheet.sheet-fixed-dark .backup-undo { color: var(--c-text) !important; }
+[data-theme="business"] .bottom-sheet.sheet-fixed-dark .backup-btn { border-color: var(--c-border) !important; }
+[data-theme="business"] .bottom-sheet.sheet-fixed-dark .backup-btn:hover { background: var(--ui-surface) !important; }
+[data-theme="business"] .bottom-sheet.sheet-fixed-dark .backup-btn.primary,
+[data-theme="business"] .bottom-sheet.sheet-fixed-dark .backup-btn.primary:hover {
+  background: var(--c-accent) !important;
+  border-color: var(--c-accent) !important;
+  color: #FFFFFF !important;
+}
+[data-theme="business"] .bottom-sheet.sheet-fixed-dark .backup-paste-area { border-color: var(--c-border) !important; }
+
+/* --- 本のバッジ: 本ごとの色相をやめ、accent の薄い塗りにそろえる（本の名前が書いてあるので、色が無くても区別できる） --- */
+[data-theme="business"] .grammar-book-badge {
+  background: rgba(33, 82, 112, 0.1);
+  color: var(--c-accent);
+}

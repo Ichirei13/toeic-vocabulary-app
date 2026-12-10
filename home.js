@@ -1086,7 +1086,8 @@ function renderSettingsPage() {
     { id: 'forest', name: 'フォレスト', color: '#10b981', bg: '#0a1713' },
     { id: 'nordic', name: 'チャコール', color: '#a1a1aa', bg: '#18181b' },
     { id: 'light', name: 'セピア', color: '#d97706', bg: '#f6f3ed' },
-    { id: 'ios', name: 'iOS', color: '#007aff', bg: '#f2f2f7' }
+    { id: 'ios', name: 'iOS', color: '#007aff', bg: '#f2f2f7' },
+    { id: 'business', name: 'ビジネス', color: '#215270', bg: '#d4d4d1' }
   ];
 
   container.innerHTML = `
