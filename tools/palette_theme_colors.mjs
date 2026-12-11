@@ -126,6 +126,9 @@ export function themeVars({ base, sub, accent, tone }) {
     v['panel-border'] = v.border;
   }
   const dark = tone === 'dark';
+  // 下から出るシート。明るいテーマはページと同じ、暗いテーマは今の暗いテーマ（フォレストなど）と同じく明るいカードの色
+  v['sheet-bg'] = dark ? v.card : v.bg;
+  v['sheet-text'] = v['card-text'];
   // sub: 選択中のタブ・区分・チップ。上の文字は、ほぼ黒か白のうち読みやすい方
   v['on-sub'] = best(sub, v['card-text'], WHITE);
   v['sub-border'] = edgeOf(sub, v.bg);
@@ -163,7 +166,7 @@ export function themeVars({ base, sub, accent, tone }) {
 
 // 割り当ての順（CSS の並び）。パレット本体 → ページ → カード → パネル → sub → accent → 塗り
 const ORDER = ['base', 'sub', 'accent', 'bg', 'surface', 'text', 'text-muted', 'border',
-  'card', 'card-text', 'card-muted', 'card-border', 'card-accent', 'card-accent-tint', 'card-tint', 'sheet-tint',
+  'card', 'card-text', 'card-muted', 'card-border', 'card-accent', 'card-accent-tint', 'card-tint', 'sheet-bg', 'sheet-text', 'sheet-tint',
   'panel-bg', 'panel-surface', 'panel-text', 'panel-muted', 'panel-border', 'surface-hover', 'border-hover',
   'on-sub', 'sub-border', 'sub-soft', 'sub-glow', 'gold',
   'accent-btn', 'on-accent', 'accent-border', 'accent-hover', 'accent-ink', 'accent-tint', 'accent-glow',

@@ -504,7 +504,7 @@ test('1280px・375px で全軸 100% でもラベルがカード枠内に収ま�
   });
   await waitFor(page, () => !!document.querySelector('#host .graph-bar-badge.is-due'));
 
-  const themes = ['ink', 'duolingo', 'navy', 'forest', 'nordic', 'quizlet', 'light', 'business', 'ios'];
+  const themes = ['ink', 'duolingo', 'navy', 'forest', 'nordic', 'quizlet', 'light', 'pal-business', 'ios'];
   const checkContrast = () => page.evaluate(() => {
     const parse = s => (s.match(/[\d.]+/g) || []).slice(0, 3).map(Number);
     const lum = ([r, g, b]) => {

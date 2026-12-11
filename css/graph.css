@@ -2,7 +2,8 @@
    Canvas の色はここの CSS 変数を、マウント時とテーマ変更時にだけ読む（描画のたびには読まない）。
    変数は Canvas の fillStyle にそのまま渡すので、単色（グラデーション不可）にすること。
    テーマ: 既定はライト。端末のダーク（prefers-color-scheme）と、アプリの暗いテーマ（ink・duolingo・navy・forest・
-   nordic・quizlet）はダーク。light と business は端末がダークでもライト。ios は端末に従う。背景はテーマの --bg-page に合わせる。 */
+   nordic・quizlet と、パレットテーマの藍・青鈍）はダーク。light と明るいパレットテーマ（pal-…）は端末がダークでもライト。ios は端末に従う。
+   背景はテーマの --bg-page に合わせる。 */
 
 .graph-view {
   /* ライト */
@@ -135,7 +136,7 @@
 }
 
 [data-theme="light"] .graph-view,
-[data-theme="business"] .graph-view {
+[data-theme="pal-business"] .graph-view {
   --graph-bg: #f6f7f9;
   --graph-unseen: #b8bec7;
   --graph-due: #e5484d;
@@ -181,7 +182,8 @@
   [data-theme="ios"] .graph-view { --graph-bg: var(--bg-page, #000000); --graph-surface: #1c1c1e; --graph-chip-on-bg: var(--accent, #0a84ff); --graph-chip-on-text: #ffffff; }
 }
 [data-theme="light"] .graph-view { --graph-bg: var(--bg-page, #e8e4dc); --graph-good: var(--correct, #34c759); --graph-chip-on-bg: var(--accent, #b45309); }
-[data-theme="business"] .graph-view { --graph-bg: var(--bg-page, #d4d4d1); --graph-surface: var(--bg-card, #ebeae9); --graph-unseen: #989795; --graph-good: var(--correct, #2a7353); --graph-chip-on-bg: var(--accent, #215270); }
+/* パレットテーマ（css/app.css の末尾）。色はテーマの変数から引く。暗いテーマは、面をページ側の暗い色にし、正解の色を暗い背景で見える緑に戻す */
+[data-theme^="pal-"] .graph-view { --graph-bg: var(--bg-page); --graph-surface: var(--bg-card); --graph-unseen: var(--c-graph-unseen); --graph-good: var(--correct); --graph-chip-on-bg: var(--accent); --graph-chip-on-text: var(--c-on-accent); }
 [data-theme="navy"] .graph-view { --graph-bg: var(--bg-page, #0b1120); --graph-chip-on-bg: var(--accent, #38bdf8); --graph-chip-on-text: #0b1120; }
 [data-theme="forest"] .graph-view { --graph-bg: var(--bg-page, #0a1713); --graph-chip-on-bg: var(--accent, #eab308); --graph-chip-on-text: #0a1713; }
 [data-theme="nordic"] .graph-view { --graph-bg: var(--bg-page, #121214); --graph-chip-on-bg: var(--accent, #818cf8); --graph-chip-on-text: #121214; }

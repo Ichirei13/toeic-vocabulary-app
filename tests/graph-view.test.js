@@ -882,7 +882,7 @@ test('性能: 力学（CPU 4 倍スロットル、記録用。苦手 110 問 = �
 
 // アプリの本物のテーマの一覧と、暗い / 明るいの分類（css/app.css の --bg-page で決めた）。
 // テーマを足したら、ここと css/graph.css の両方を直す（下のテストで CSS の一覧と照合するので、足し忘れると落ちる）
-const APP_THEMES = { ink: 'dark', duolingo: 'dark', navy: 'dark', forest: 'dark', nordic: 'dark', quizlet: 'dark', light: 'light', business: 'light', ios: 'light' }; // ios は最後に置く（下で端末ダークの ios を確かめる）
+const APP_THEMES = { ink: 'dark', duolingo: 'dark', navy: 'dark', forest: 'dark', nordic: 'dark', quizlet: 'dark', light: 'light', 'pal-business': 'light', ios: 'light' }; // ios は最後に置く（下で端末ダークの ios を確かめる）
 const lum = ([r, g, b]) => (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255;
 
 test('アプリの全テーマで、グラフの背景が暗いテーマでは暗く、明るいテーマでは明るい（本物の app.css・theme-ios.css）', async t => {
