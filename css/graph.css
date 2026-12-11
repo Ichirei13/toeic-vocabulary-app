@@ -95,7 +95,9 @@
 [data-theme="navy"] .graph-view,
 [data-theme="forest"] .graph-view,
 [data-theme="nordic"] .graph-view,
-[data-theme="quizlet"] .graph-view {
+[data-theme="quizlet"] .graph-view,
+[data-theme="pal-ai"] .graph-view,
+[data-theme="pal-aonibi"] .graph-view {
   --graph-bg: #121418;
   --graph-unseen: #5d646d;
   --graph-due: #ff5a5f;
@@ -136,7 +138,13 @@
 }
 
 [data-theme="light"] .graph-view,
-[data-theme="pal-business"] .graph-view {
+[data-theme="pal-business"] .graph-view,
+[data-theme="pal-retro"] .graph-view,
+[data-theme="pal-asagi"] .graph-view,
+[data-theme="pal-jouhin"] .graph-view,
+[data-theme="pal-natsuzora"] .graph-view,
+[data-theme="pal-natural"] .graph-view,
+[data-theme="pal-pastel"] .graph-view {
   --graph-bg: #f6f7f9;
   --graph-unseen: #b8bec7;
   --graph-due: #e5484d;
@@ -183,7 +191,9 @@
 }
 [data-theme="light"] .graph-view { --graph-bg: var(--bg-page, #e8e4dc); --graph-good: var(--correct, #34c759); --graph-chip-on-bg: var(--accent, #b45309); }
 /* パレットテーマ（css/app.css の末尾）。色はテーマの変数から引く。暗いテーマは、面をページ側の暗い色にし、正解の色を暗い背景で見える緑に戻す */
-[data-theme^="pal-"] .graph-view { --graph-bg: var(--bg-page); --graph-surface: var(--bg-card); --graph-unseen: var(--c-graph-unseen); --graph-good: var(--correct); --graph-chip-on-bg: var(--accent); --graph-chip-on-text: var(--c-on-accent); }
+[data-theme^="pal-"] .graph-view { --graph-bg: var(--bg-page); --graph-surface: var(--bg-card); --graph-unseen: var(--c-graph-unseen); --graph-good: var(--correct); --graph-chip-on-bg: var(--c-accent-btn); --graph-chip-on-text: var(--c-on-accent); }
+[data-theme="pal-ai"] .graph-view,
+[data-theme="pal-aonibi"] .graph-view { --graph-surface: var(--c-surface); --graph-good: #3ccf6e; }
 [data-theme="navy"] .graph-view { --graph-bg: var(--bg-page, #0b1120); --graph-chip-on-bg: var(--accent, #38bdf8); --graph-chip-on-text: #0b1120; }
 [data-theme="forest"] .graph-view { --graph-bg: var(--bg-page, #0a1713); --graph-chip-on-bg: var(--accent, #eab308); --graph-chip-on-text: #0a1713; }
 [data-theme="nordic"] .graph-view { --graph-bg: var(--bg-page, #121214); --graph-chip-on-bg: var(--accent, #818cf8); --graph-chip-on-text: #121214; }

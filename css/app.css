@@ -3153,7 +3153,7 @@ mark.grammar-hl-b { background: var(--hl-b); }
 /* --- テーマごとの変数（tools/palette_theme_colors.mjs で作る） ---
    ビジネスだけは、移す前の値を保つため、設定のホバー 2 色とグラフの未学習の色を手で合わせてある */
 
-/* pal-business: base #CDCCC9 / accent #215270 / sub #EE9F2F。明るい */
+/* ビジネス（business-2）: base #CDCCC9 / accent #215270 / sub #EE9F2F。明るい */
 [data-theme="pal-business"] {
   color-scheme: light;
   --c-base: #CDCCC9;
@@ -3197,4 +3197,370 @@ mark.grammar-hl-b { background: var(--hl-b); }
   --c-tint-ui: rgba(49, 42, 34, 0.06);
   --c-tint-strong: rgba(49, 42, 34, 0.1);
   --c-graph-unseen: #989795;
+}
+
+/* レトロ（retro-4）: base #E7D9B8 / accent #9FBF4E / sub #844D1F。明るい */
+[data-theme="pal-retro"] {
+  color-scheme: light;
+  --c-base: #E7D9B8;
+  --c-sub: #844D1F;
+  --c-accent: #9FBF4E;
+  --c-bg: #EBDFC3;
+  --c-surface: #F5F0E3;
+  --c-text: #28221E;
+  --c-text-muted: #4A433B;
+  --c-border: #CBBFA7;
+  --c-card: #F5F0E3;
+  --c-card-text: #28221E;
+  --c-card-muted: #4A433B;
+  --c-card-border: #CBBFA7;
+  --c-card-accent: #536A00;
+  --c-card-accent-tint: rgba(83, 106, 0, 0.1);
+  --c-card-tint: rgba(40, 34, 30, 0.06);
+  --c-sheet-bg: #EBDFC3;
+  --c-sheet-text: #28221E;
+  --c-sheet-tint: rgba(40, 34, 30, 0.08);
+  --c-panel-bg: #EBDFC3;
+  --c-panel-surface: #F5F0E3;
+  --c-panel-text: #28221E;
+  --c-panel-muted: #4A433B;
+  --c-panel-border: #CBBFA7;
+  --c-surface-hover: #E9E4D8;
+  --c-border-hover: #B9AE98;
+  --c-on-sub: #FFFFFF;
+  --c-sub-border: #844D1F;
+  --c-sub-soft: #C7AA89;
+  --c-sub-glow: rgba(132, 77, 31, 0.3);
+  --c-gold: #3F220A;
+  --c-accent-btn: #9FBF4E;
+  --c-on-accent: #28221E;
+  --c-accent-border: #9FBF4E;
+  --c-accent-hover: #7F993D;
+  --c-accent-ink: #536A00;
+  --c-accent-tint: rgba(83, 106, 0, 0.1);
+  --c-accent-glow: rgba(159, 191, 78, 0.22);
+  --c-tint: rgba(40, 34, 30, 0.04);
+  --c-tint-ui: rgba(40, 34, 30, 0.06);
+  --c-tint-strong: rgba(40, 34, 30, 0.1);
+  --c-graph-unseen: #A0957F;
+}
+
+/* 浅葱（wafu-3）: base #72BEC0 / accent #C24657 / sub #E47578。明るい */
+[data-theme="pal-asagi"] {
+  color-scheme: light;
+  --c-base: #72BEC0;
+  --c-sub: #E47578;
+  --c-accent: #C24657;
+  --c-bg: #89C8C9;
+  --c-surface: #C8E5E5;
+  --c-text: #312626;
+  --c-text-muted: #434343;
+  --c-border: #7CADAE;
+  --c-card: #C8E5E5;
+  --c-card-text: #312626;
+  --c-card-muted: #434343;
+  --c-card-border: #7CADAE;
+  --c-card-accent: #8E1D33;
+  --c-card-accent-tint: rgba(142, 29, 51, 0.1);
+  --c-card-tint: rgba(49, 38, 38, 0.06);
+  --c-sheet-bg: #89C8C9;
+  --c-sheet-text: #312626;
+  --c-sheet-tint: rgba(49, 38, 38, 0.08);
+  --c-panel-bg: #89C8C9;
+  --c-panel-surface: #C8E5E5;
+  --c-panel-text: #312626;
+  --c-panel-muted: #434343;
+  --c-panel-border: #7CADAE;
+  --c-surface-hover: #C0DADA;
+  --c-border-hover: #759E9F;
+  --c-on-sub: #312626;
+  --c-sub-border: #E47578;
+  --c-sub-soft: #B4AEAD;
+  --c-sub-glow: rgba(228, 117, 120, 0.3);
+  --c-gold: #723739;
+  --c-accent-btn: #C24657;
+  --c-on-accent: #FFFFFF;
+  --c-accent-border: #C24657;
+  --c-accent-hover: #9C3744;
+  --c-accent-ink: #8E1D33;
+  --c-accent-tint: rgba(142, 29, 51, 0.1);
+  --c-accent-glow: rgba(194, 70, 87, 0.22);
+  --c-tint: rgba(49, 38, 38, 0.04);
+  --c-tint-ui: rgba(49, 38, 38, 0.06);
+  --c-tint-strong: rgba(49, 38, 38, 0.1);
+  --c-graph-unseen: #5F8787;
+}
+
+/* 上品（jouhin-4）: base #CDDBE0 / accent #EEBE8E / sub #BBD2CC。明るい */
+[data-theme="pal-jouhin"] {
+  color-scheme: light;
+  --c-base: #CDDBE0;
+  --c-sub: #BBD2CC;
+  --c-accent: #EEBE8E;
+  --c-bg: #D4E0E5;
+  --c-surface: #EBF0F3;
+  --c-text: #2C2E2E;
+  --c-text-muted: #4A4E4E;
+  --c-border: #B8C3C7;
+  --c-card: #EBF0F3;
+  --c-card-text: #2C2E2E;
+  --c-card-muted: #4A4E4E;
+  --c-card-border: #B8C3C7;
+  --c-card-accent: #7C5935;
+  --c-card-accent-tint: rgba(124, 89, 53, 0.1);
+  --c-card-tint: rgba(44, 46, 46, 0.06);
+  --c-sheet-bg: #D4E0E5;
+  --c-sheet-text: #2C2E2E;
+  --c-sheet-tint: rgba(44, 46, 46, 0.08);
+  --c-panel-bg: #D4E0E5;
+  --c-panel-surface: #EBF0F3;
+  --c-panel-text: #2C2E2E;
+  --c-panel-muted: #4A4E4E;
+  --c-panel-border: #B8C3C7;
+  --c-surface-hover: #E0E5E8;
+  --c-border-hover: #A9B3B6;
+  --c-on-sub: #2C2E2E;
+  --c-sub-border: #6F827D;
+  --c-sub-soft: #CBDBDC;
+  --c-sub-glow: rgba(187, 210, 204, 0.3);
+  --c-gold: #596562;
+  --c-accent-btn: #EEBE8E;
+  --c-on-accent: #2C2E2E;
+  --c-accent-border: #9C754E;
+  --c-accent-hover: #C09871;
+  --c-accent-ink: #7C5935;
+  --c-accent-tint: rgba(124, 89, 53, 0.1);
+  --c-accent-glow: rgba(238, 190, 142, 0.22);
+  --c-tint: rgba(44, 46, 46, 0.04);
+  --c-tint-ui: rgba(44, 46, 46, 0.06);
+  --c-tint-strong: rgba(44, 46, 46, 0.1);
+  --c-graph-unseen: #929B9E;
+}
+
+/* 夏空（season-2）: base #78C3E1 / accent #ED7765 / sub #FFE860。明るい */
+[data-theme="pal-natsuzora"] {
+  color-scheme: light;
+  --c-base: #78C3E1;
+  --c-sub: #FFE860;
+  --c-accent: #ED7765;
+  --c-bg: #8ECCE6;
+  --c-surface: #CBE7F3;
+  --c-text: #323126;
+  --c-text-muted: #444D48;
+  --c-border: #80B3C6;
+  --c-card: #CBE7F3;
+  --c-card-text: #323126;
+  --c-card-muted: #444D48;
+  --c-card-border: #80B3C6;
+  --c-card-accent: #8D2F23;
+  --c-card-accent-tint: rgba(141, 47, 35, 0.1);
+  --c-card-tint: rgba(50, 49, 38, 0.06);
+  --c-sheet-bg: #8ECCE6;
+  --c-sheet-text: #323126;
+  --c-sheet-tint: rgba(50, 49, 38, 0.08);
+  --c-panel-bg: #8ECCE6;
+  --c-panel-surface: #CBE7F3;
+  --c-panel-text: #323126;
+  --c-panel-muted: #444D48;
+  --c-panel-border: #80B3C6;
+  --c-surface-hover: #C3DDE8;
+  --c-border-hover: #78A5B4;
+  --c-on-sub: #323126;
+  --c-sub-border: #FFE860;
+  --c-sub-soft: #B7D8C2;
+  --c-sub-glow: rgba(255, 232, 96, 0.3);
+  --c-gold: #5B5004;
+  --c-accent-btn: #ED7765;
+  --c-on-accent: #323126;
+  --c-accent-border: #ED7765;
+  --c-accent-hover: #BF5F50;
+  --c-accent-ink: #8D2F23;
+  --c-accent-tint: rgba(141, 47, 35, 0.1);
+  --c-accent-glow: rgba(237, 119, 101, 0.22);
+  --c-tint: rgba(50, 49, 38, 0.04);
+  --c-tint-ui: rgba(50, 49, 38, 0.06);
+  --c-tint-strong: rgba(50, 49, 38, 0.1);
+  --c-graph-unseen: #618E9C;
+}
+
+/* 藍（wafu-2）: base #1F4F6A / accent #A28C65 / sub #943030。暗いページ + 明るいカード */
+[data-theme="pal-ai"] {
+  --c-base: #1F4F6A;
+  --c-sub: #943030;
+  --c-accent: #A28C65;
+  --c-bg: #14384D;
+  --c-surface: #1F4F6A;
+  --c-text: #ECF0F3;
+  --c-text-muted: #B2BEC7;
+  --c-border: #52758B;
+  --c-card: #EEF2F4;
+  --c-card-text: #2A201F;
+  --c-card-muted: #4D4444;
+  --c-card-border: #CECFD0;
+  --c-card-accent: #7E6A47;
+  --c-card-accent-tint: rgba(126, 106, 71, 0.1);
+  --c-card-tint: rgba(42, 32, 31, 0.06);
+  --c-sheet-bg: #EEF2F4;
+  --c-sheet-text: #2A201F;
+  --c-sheet-tint: rgba(42, 32, 31, 0.08);
+  --c-panel-bg: #14384D;
+  --c-panel-surface: #1F4F6A;
+  --c-panel-text: #ECF0F3;
+  --c-panel-muted: #B2BEC7;
+  --c-panel-border: #52758B;
+  --c-surface-hover: #2A5671;
+  --c-border-hover: #618195;
+  --c-on-sub: #FFFFFF;
+  --c-sub-border: #943030;
+  --c-sub-soft: #493B46;
+  --c-sub-glow: rgba(148, 48, 48, 0.3);
+  --c-gold: #E1827C;
+  --c-accent-btn: #A28C65;
+  --c-on-accent: #2A201F;
+  --c-accent-border: #A28C65;
+  --c-accent-hover: #B09D7B;
+  --c-accent-ink: #CFB994;
+  --c-accent-tint: rgba(162, 140, 101, 0.18);
+  --c-accent-glow: rgba(162, 140, 101, 0.22);
+  --c-tint: rgba(236, 240, 243, 0.04);
+  --c-tint-ui: rgba(236, 240, 243, 0.06);
+  --c-tint-strong: rgba(236, 240, 243, 0.1);
+  --c-graph-unseen: #638397;
+}
+
+/* ナチュラル（natural-1）: base #EFEDDA / accent #938176 / sub #B6C89B。明るい */
+[data-theme="pal-natural"] {
+  color-scheme: light;
+  --c-base: #EFEDDA;
+  --c-sub: #B6C89B;
+  --c-accent: #938176;
+  --c-bg: #F1F0E0;
+  --c-surface: #F9F8F0;
+  --c-text: #2C2E29;
+  --c-text-muted: #4F5049;
+  --c-border: #D0D0C2;
+  --c-card: #F9F8F0;
+  --c-card-text: #2C2E29;
+  --c-card-muted: #4F5049;
+  --c-card-border: #D0D0C2;
+  --c-card-accent: #79685E;
+  --c-card-accent-tint: rgba(121, 104, 94, 0.1);
+  --c-card-tint: rgba(44, 46, 41, 0.06);
+  --c-sheet-bg: #F1F0E0;
+  --c-sheet-text: #2C2E29;
+  --c-sheet-tint: rgba(44, 46, 41, 0.08);
+  --c-panel-bg: #F1F0E0;
+  --c-panel-surface: #F9F8F0;
+  --c-panel-text: #2C2E29;
+  --c-panel-muted: #4F5049;
+  --c-panel-border: #D0D0C2;
+  --c-surface-hover: #EEEDE5;
+  --c-border-hover: #BEBEB1;
+  --c-on-sub: #2C2E29;
+  --c-sub-border: #B6C89B;
+  --c-sub-soft: #DCE2C8;
+  --c-sub-glow: rgba(182, 200, 155, 0.3);
+  --c-gold: #59634B;
+  --c-accent-btn: #827167;
+  --c-on-accent: #FFFFFF;
+  --c-accent-border: #827167;
+  --c-accent-hover: #685A51;
+  --c-accent-ink: #79685E;
+  --c-accent-tint: rgba(121, 104, 94, 0.1);
+  --c-accent-glow: rgba(130, 113, 103, 0.22);
+  --c-tint: rgba(44, 46, 41, 0.04);
+  --c-tint-ui: rgba(44, 46, 41, 0.06);
+  --c-tint-strong: rgba(44, 46, 41, 0.1);
+  --c-graph-unseen: #A7A799;
+}
+
+/* 青鈍（shibui-3）: base #486370 / accent #918543 / sub #145346。暗いページ + 明るいカード */
+[data-theme="pal-aonibi"] {
+  --c-base: #486370;
+  --c-sub: #145346;
+  --c-accent: #918543;
+  --c-bg: #293A43;
+  --c-surface: #486370;
+  --c-text: #EFF2F3;
+  --c-text-muted: #D6DDE1;
+  --c-border: #6F858F;
+  --c-card: #F1F3F4;
+  --c-card-text: #1D2221;
+  --c-card-muted: #414645;
+  --c-card-border: #CDD0D1;
+  --c-card-accent: #796D2E;
+  --c-card-accent-tint: rgba(121, 109, 46, 0.1);
+  --c-card-tint: rgba(29, 34, 33, 0.06);
+  --c-sheet-bg: #F1F3F4;
+  --c-sheet-text: #1D2221;
+  --c-sheet-tint: rgba(29, 34, 33, 0.08);
+  --c-panel-bg: #293A43;
+  --c-panel-surface: #486370;
+  --c-panel-text: #EFF2F3;
+  --c-panel-muted: #D6DDE1;
+  --c-panel-border: #6F858F;
+  --c-surface-hover: #506A76;
+  --c-border-hover: #7B8F99;
+  --c-on-sub: #FFFFFF;
+  --c-sub-border: #578B7D;
+  --c-sub-soft: #254344;
+  --c-sub-glow: rgba(20, 83, 70, 0.3);
+  --c-gold: #79AA9D;
+  --c-accent-btn: #958A48;
+  --c-on-accent: #1D2221;
+  --c-accent-border: #958A48;
+  --c-accent-hover: #A49B64;
+  --c-accent-ink: #E8DEA3;
+  --c-accent-tint: rgba(145, 133, 67, 0.18);
+  --c-accent-glow: rgba(149, 138, 72, 0.22);
+  --c-tint: rgba(239, 242, 243, 0.04);
+  --c-tint-ui: rgba(239, 242, 243, 0.06);
+  --c-tint-strong: rgba(239, 242, 243, 0.1);
+  --c-graph-unseen: #7E919B;
+}
+
+/* パステル（kawaii-3）: base #EAF6FB / accent #FBDEE5 / sub #B2DEE0。明るい */
+[data-theme="pal-pastel"] {
+  color-scheme: light;
+  --c-base: #EAF6FB;
+  --c-sub: #B2DEE0;
+  --c-accent: #FBDEE5;
+  --c-bg: #EDF7FC;
+  --c-surface: #F7FBFD;
+  --c-text: #2C3030;
+  --c-text-muted: #4E5354;
+  --c-border: #CDD6DA;
+  --c-card: #F7FBFD;
+  --c-card-text: #2C3030;
+  --c-card-muted: #4E5354;
+  --c-card-border: #CDD6DA;
+  --c-card-accent: #7F6A6F;
+  --c-card-accent-tint: rgba(127, 106, 111, 0.1);
+  --c-card-tint: rgba(44, 48, 48, 0.06);
+  --c-sheet-bg: #EDF7FC;
+  --c-sheet-text: #2C3030;
+  --c-sheet-tint: rgba(44, 48, 48, 0.08);
+  --c-panel-bg: #EDF7FC;
+  --c-panel-surface: #F7FBFD;
+  --c-panel-text: #2C3030;
+  --c-panel-muted: #4E5354;
+  --c-panel-border: #CDD6DA;
+  --c-surface-hover: #ECF0F2;
+  --c-border-hover: #BBC4C7;
+  --c-on-sub: #2C3030;
+  --c-sub-border: #6F9496;
+  --c-sub-soft: #D9EEF2;
+  --c-sub-glow: rgba(178, 222, 224, 0.3);
+  --c-gold: #576F70;
+  --c-accent-btn: #FBDEE5;
+  --c-on-accent: #2C3030;
+  --c-accent-border: #9E878D;
+  --c-accent-hover: #CAB3B8;
+  --c-accent-ink: #7F6A6F;
+  --c-accent-tint: rgba(127, 106, 111, 0.1);
+  --c-accent-glow: rgba(251, 222, 229, 0.22);
+  --c-tint: rgba(44, 48, 48, 0.04);
+  --c-tint-ui: rgba(44, 48, 48, 0.06);
+  --c-tint-strong: rgba(44, 48, 48, 0.1);
+  --c-graph-unseen: #A4ADB0;
 }

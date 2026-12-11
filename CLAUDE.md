@@ -21,6 +21,10 @@ TOEIC・英文法・単語の PWA ドリル（TOEIC Drill）。ビルド処理�
 - テスターレポートの記録（改善用の解答ログなど。端末の中だけ）: `src/tester-report.js`（純粋ロジック）と `js/tester-log.js`（記録）。書き出しの画面と分析のスクリプトは未実装（設計書のフェーズ 2・3）。約束事 20。
 - 文法の絞り込み（絞り込みシートの文法の部分）: 条件の判定・選択の足し引きは `src/grammar-filter.js`（`StudyCore.makeMatcher` など。単体テストあり）、画面は `js/grammar-filter-ui.js`。
   本の定義は `js/grammar-drill.js` の `GRAMMAR_BOOKS`（定義の順が本の順。`field` が TOEIC 用 / 大学入試用、`groupOf` が章の区分）。本を足すときは、足す場所を `tests/test_book_config.py` が検出する。
+- カラーテーマ: `css/app.css` の `[data-theme="…"]`（iOS だけ `css/theme-ios.css`）。選択は `js/theme-audio.js` の `setAppTheme`、設定画面のカードは `home.js` の `themes`。
+  配色指示書のパレットから作ったテーマ（ID が `pal-` で始まる 9 つ）は、`app.css` の末尾で共通の上書き（`[data-theme^="pal-"]`。`--c-*` の変数だけで書く）とテーマごとの変数に分けてある。
+  変数の値は `tools/palette_theme_colors.mjs` が 3 色から作る（手で貼る）。テーマを足したら `home.js`・`css/graph.css` の明暗の塊・`tests/theme-palettes.test.js`・`tests/graph-view.test.js` の `APP_THEMES`・`tests/radar-view.test.js` の一覧に足す。
+  設計は `docs/superpowers/specs/2026-12-10-palette-themes-design.md`。
 - `data/`: `words.js` / `grammar.js`（2027 件・出題 2014 問。教材ごとに ID 範囲が分かれる: 1〜、1001〜、2001〜、3001〜、4001〜、5001〜）/ `tips.js` / `grammar_graph.js` / `grammar_concepts.js`。
 - 本の復習テストの再掲など、別の ID と同じ問題には `dup`（残す方の ID）を付け、通常の出題・章の一覧・件数・進み具合から外す（`js/grammar-drill.js` の `uniqueGrammar`。苦手リストに入っていれば出題する）。
   ID は学習記録のキーなので消さない。印の正しさは `tools/apply_grammar_patches.py` の `validate_duplicates` が検査する。出題の続きの署名（`js/settings.js`）は再掲も含めた `RAW_GRAMMAR.length` のまま。

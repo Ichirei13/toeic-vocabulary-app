@@ -109,8 +109,11 @@ export function themeVars({ base, sub, accent, tone }) {
     v['panel-border'] = v.border;
   } else {
     // 指示書の暗いトーンは bg = base・surface = base 85% + 白。base が中くらいの暗さ（青鈍 #486370 など）だと、
-    // 明るい surface の上で accent の文字や薄い文字が白にしかならないので、ページを base 80% + 黒に下げ、surface を base にする
-    v.bg = mixOklab(base, '#000000', 0.80);
+    // 明るい surface の上で accent の文字や薄い文字が白にしかならないので、ページを base 80% + 黒（以下）に下げ、surface を base にする
+    // さらに、暗いページとして扱えるよう相対輝度 0.045 以下になるまで黒に寄せる（グラフも暗いテーマの色で描くため）
+    let t = 0.80;
+    v.bg = mixOklab(base, '#000000', t);
+    while (luminance(v.bg) > 0.045 && t > 0.3) { t -= 0.05; v.bg = mixOklab(base, '#000000', t); }
     v.surface = base;
     v.text = mixOklab(base, WHITE, 0.08);
     v['text-muted'] = ensureContrast(mixOklab(v.text, v.bg, 0.75), v.surface, 4.6);

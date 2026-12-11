@@ -1087,7 +1087,16 @@ function renderSettingsPage() {
     { id: 'nordic', name: 'チャコール', color: '#a1a1aa', bg: '#18181b' },
     { id: 'light', name: 'セピア', color: '#d97706', bg: '#f6f3ed' },
     { id: 'ios', name: 'iOS', color: '#007aff', bg: '#f2f2f7' },
-    { id: 'pal-business', name: 'ビジネス', color: '#215270', bg: '#d4d4d1' }
+    // パレットテーマ（css/app.css の末尾）。color は accent、bg はページの背景
+    { id: 'pal-business', name: 'ビジネス', color: '#215270', bg: '#d4d4d1' },
+    { id: 'pal-retro', name: 'レトロ', color: '#9fbf4e', bg: '#ebdfc3' },
+    { id: 'pal-asagi', name: '浅葱', color: '#c24657', bg: '#89c8c9' },
+    { id: 'pal-jouhin', name: '上品', color: '#eebe8e', bg: '#d4e0e5' },
+    { id: 'pal-natsuzora', name: '夏空', color: '#ed7765', bg: '#8ecce6' },
+    { id: 'pal-ai', name: '藍', color: '#a28c65', bg: '#14384d' },
+    { id: 'pal-natural', name: 'ナチュラル', color: '#938176', bg: '#f1f0e0' },
+    { id: 'pal-aonibi', name: '青鈍', color: '#918543', bg: '#293a43' },
+    { id: 'pal-pastel', name: 'パステル', color: '#fbdee5', bg: '#edf7fc' }
   ];
 
   container.innerHTML = `

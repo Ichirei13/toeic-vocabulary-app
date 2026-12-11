@@ -13,7 +13,15 @@ const { chromium } = require('playwright');
 
 // [ID, 設定画面の名前, 明暗, base, accent, sub]
 const PALETTE_THEMES = [
-  ['pal-business', 'ビジネス', 'light', '#CDCCC9', '#215270', '#EE9F2F']
+  ['pal-business', 'ビジネス', 'light', '#CDCCC9', '#215270', '#EE9F2F'],
+  ['pal-retro', 'レトロ', 'light', '#E7D9B8', '#9FBF4E', '#844D1F'],
+  ['pal-asagi', '浅葱', 'light', '#72BEC0', '#C24657', '#E47578'],
+  ['pal-jouhin', '上品', 'light', '#CDDBE0', '#EEBE8E', '#BBD2CC'],
+  ['pal-natsuzora', '夏空', 'light', '#78C3E1', '#ED7765', '#FFE860'],
+  ['pal-ai', '藍', 'dark', '#1F4F6A', '#A28C65', '#943030'],
+  ['pal-natural', 'ナチュラル', 'light', '#EFEDDA', '#938176', '#B6C89B'],
+  ['pal-aonibi', '青鈍', 'dark', '#486370', '#918543', '#145346'],
+  ['pal-pastel', 'パステル', 'light', '#EAF6FB', '#FBDEE5', '#B2DEE0']
 ];
 
 const root = path.resolve(__dirname, '..');
